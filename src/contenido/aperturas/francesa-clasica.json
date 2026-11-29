@@ -13,6 +13,45 @@
     }
   ],
   "resumen": "Con 3...Cf6 el negro ataca e4. Las blancas pueden clavar con 4.Ag5 (Clásica) o avanzar con 4.e5 (Steinitz), en ambos casos echando al caballo a d7. En la Steinitz siguen con f4 para sostener e5; el negro ataca la base de la cadena con ...c5. En la Clásica, la idea de Alekhine y Chatard es h4: si el negro toma en g5, la columna h se abre.",
+  "organizacion": "La Clásica es la rama que sale de 3.Cc3 Cf6: el negro ataca e4 sin permitir la clavada y sin ceder el centro. Hoy suena natural, pero FCO cuenta que durante décadas fue «la defensa normal» y por eso ni siquiera tuvo nombre; cayó en desuso en la época de la Winawer y se redescubrió en los años ochenta.\n\nEl árbol se organiza por lo que hagan las blancas con el peón de e4 en la cuarta jugada. Con 4.e5 (Steinitz) el caballo se retira a d7 y la estructura se parece a la del Avance y a la de la Tarrasch con ...Cf6: las blancas sostienen e5 con f4 y juegan en el flanco de rey, y el negro ataca la base d4 con ...c5, ...Cc6 y ...Db6. Con 4.Ag5, la clavada, el negro tiene tres respuestas que definen tres caracteres distintos: ...Ae7 (Clásica propiamente dicha), donde después de 5.e5 Cfd7 las blancas pueden intentar el ataque Alekhine-Chatard con h4; ...dxe4 (Burn), que se parece a la Rubinstein y suele terminar con las blancas con más espacio y el negro con la pareja de alfiles; y ...Ab4 (McCutcheon), que contraataca en lugar de defenderse.\n\nDentro de la Steinitz, lo que ordena las líneas es la forma de sostener d4 y de responder a ...c5: Cf3 y Ae3 con juego de piezas, Cce2 para apoyar con c3, o la toma temprana en c5, que abre el juego.",
+  "caracterVariantes": [
+    {
+      "nombre": "Steinitz (4.e5)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7",
+      "texto": "La estructura de cadena d4-e5 contra e6-d5, con el caballo negro en d7 apuntando a c5 y b6. Las blancas ganan espacio y piensan en el flanco de rey; el negro intenta debilitar d4 y, más adelante, e5. Según FCO, el caballo en c3 no es siempre el mejor ubicado, porque le quita a las blancas el apoyo natural c3."
+    },
+    {
+      "nombre": "Steinitz, 5.f4",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7 f2f4 c7c5 g1f3",
+      "texto": "Las blancas sostienen e5 con peones y completan el desarrollo; el negro juega ...c5, ...Cc6 y ...Db6 y decide si cambia en d4 y busca ...Ac5, o si mantiene la tensión. Watson la ve como el camino hacia las líneas principales de la variante."
+    },
+    {
+      "nombre": "Steinitz, 5.Cf3",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7 g1f3",
+      "texto": "Desarrollo natural, pero deja e5 vulnerable después de ...c5 y ...Cc6. Si las blancas adaptan su juego (dxc5 y Af4) todo sigue controlado, aunque el negro suele eliminar el último peón central con ...Axc5. Watson la considera bastante inofensiva."
+    },
+    {
+      "nombre": "Clásica (4.Ag5 Ae7)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8e7",
+      "texto": "El negro rompe la clavada y deja que las blancas decidan: cambiar en f6, avanzar con 5.e5 o tomar en d5. Con 5.e5 Cfd7 6.Axe7 Dxe7 la estructura es la del Avance pero con los alfiles de casillas negras cambiados, lo que libera la posición del negro, siempre algo apretada en la Francesa."
+    },
+    {
+      "nombre": "Ataque Alekhine-Chatard (6.h4)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8e7 e4e5 f6d7 h2h4",
+      "texto": "Un sacrificio de peón posicional: si el negro toma en g5, hxg5 abre la columna h y las blancas atacan por ahí. En la práctica casi todos prefieren rechazar el gambito con jugadas sólidas; es un recurso agudo que conviene conocer más que una línea que haya que memorizar."
+    },
+    {
+      "nombre": "Burn (4.Ag5 dxe4)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 d5e4",
+      "texto": "El negro captura en e4 cuando el alfil ya salió. Es hermana de la Rubinstein, y en la línea con 5.Cxe4 Ae7 las blancas tienen más espacio y el negro la pareja de alfiles. Watson la considera más de doble filo que los otros esquemas con ...dxe4, porque el negro amenaza con igualar en el centro mientras las blancas conservan el espacio."
+    },
+    {
+      "nombre": "McCutcheon (4.Ag5 Ab4)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8b4",
+      "texto": "El negro responde al ataque con un contraataque, clavando el caballo. Después de 5.e5 h6 la partida se juega en dos frentes: las blancas atacan en el flanco de rey (h4-h5, la dama hacia f4 y f6) y el negro en el de dama, con ...cxd4 o con el avance más lento ...c4 y ...b5."
+    }
+  ],
+  "historia": "Según Fundamental Chess Openings, 3...Cf6 era tan natural en la época anterior a la Winawer que nadie se tomó el trabajo de bautizarla (se la llamaba, como mucho, «la defensa normal»); durante el auge de la Winawer cayó en desuso y se redescubrió en los años ochenta, y desde entonces se la llama Clásica.",
   "planesBlancas": [
     "Sostener e5 con f4 y atacar en el flanco de rey.",
     "Ataque Alekhine-Chatard con h4."
@@ -92,7 +131,7 @@
       "porQue": "Suma presión sobre d4."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7 f2f4 c7c5 g1f3 b8c6 c1e3": {
-      "porQue": "Sostiene d4: la posición básica de la Steinitz."
+      "porQue": "Sostiene d4: la posición básica de la Steinitz. McDonald (cap. 4) explica por qué d4 es la casilla clave: si el negro la despeja con ...cxd4, un caballo blanco que recaptura ahí queda soberbio, porque el negro ya gastó el empuje ...c5 que podría haberlo echado. De ahí la carrera por controlarla: ...cxd4, ...Cc6, ...Ac5 y ...Db6 del negro contra Cf3, Ae3, Dd2 y O-O-O de las blancas."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7 f2f4 c7c5 g1f3 b8c6 c1e3 c5d4 f3d4 f8c5": {
       "porQue": "Cambia en d4 y opone el alfil al de e3: prepara ...Db6."
@@ -101,7 +140,7 @@
       "porQue": "Variante Burn: cambia en e4 ahora que el alfil ya salió a g5."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8b4": {
-      "porQue": "McCutcheon: contraataca en lugar de defenderse del avance e5."
+      "porQue": "McCutcheon: contraataca en lugar de defenderse del avance e5. McDonald (cap. 5) dice que el negro desprecia la amenaza e5 y la pone en el segundo plano a cambio de contrajuego en el flanco de dama; al rechazar 4...Ae7 acepta sacar su alfil de casillas negras del flanco de rey, lo que permite un ataque rápido con Dg4. Capablanca elegía esta variante porque da más posibilidades de tomar la iniciativa."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8e7 e4e5 f6d7 g5e7 d8e7 f2f4": {
       "porQue": "Sostiene e5. Con los alfiles de casillas negras cambiados, el negro tiene más libertad y rompe con ...c5 y ...f6."
@@ -219,7 +258,7 @@
       "porQue": "Avanza contra el enroque blanco."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7 c3e2": {
-      "porQue": "El caballo va a e2 para sostener d4 con c3."
+      "porQue": "El caballo va a e2 para sostener d4 con c3. Según McDonald (cap. 4), el caballo en c3 le quita a d4 su apoyo natural c3 en la Steinitz, de modo que el negro ataca el peón cuanto antes con ...c5; con Cce2 y c3 las blancas sobreprotegen d4 en lugar de apoyar e5 con f4."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7 c3e2 c7c5": {
       "porQue": "Golpea la cadena de peones."
@@ -294,6 +333,9 @@
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 f1d3 c7c5 e4d5 e6d5 g1f3": {
       "porQue": "Desarrolla."
+    },
+    "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8b4 e4e5 h7h6": {
+      "porQue": "McDonald (cap. 5) cuenta que las blancas probaron casi todo aquí; la única jugada descartada de plano fue 6.Af4, quizá porque después de 6...Ce4 7.Dg4 el negro gana tiempo con 7...g5."
     }
   },
   "fuentes": [
@@ -318,6 +360,10 @@
     {
       "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
       "capitulo": "cap. 13 «Classical Variation: 4 e5» (introducción y 5.Cf3 / 5.f4)"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«French Defence»: introducción a 3...Cf6 y secciones «Classical», «Steinitz», «Burn» y «McCutcheon Variation»"
     }
   ],
   "verificacion": {
@@ -652,6 +698,10 @@
       "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 f1d3 c7c5 e4d5 e6d5 g1f3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8b4 e4e5 h7h6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,5 para el bando que mueve"
       }
     }
   }

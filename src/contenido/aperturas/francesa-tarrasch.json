@@ -3,6 +3,40 @@
   "nombre": "Francesa Tarrasch",
   "raiz": "e2e4 e7e6 d2d4 d7d5 b1d2",
   "resumen": "Con 3.Cd2 las blancas evitan la clavada ...Ab4 y dejan c3 libre para el peón, pero controlan menos d4 y d5 y encierran su alfil de dama. Por eso el negro golpea enseguida con 3...c5: si 4.exd5 exd5, la lucha gira alrededor del peón aislado de d5; si 4...Dxd5, la estructura es como la de la Rubinstein, sin debilidades. Con 3...Cf6 4.e5 Cfd7 las blancas arman un centro muy firme (Ad3, c3, Ce2) y el negro lo ataca con ...c5 y ...f6.",
+  "organizacion": "Con 3.Cd2 las blancas hacen lo mismo que con 3.Cc3, defender e4 y esperar a decidir entre e5 y exd5, pero evitan la clavada ...Ab4 y dejan libre el peón de c para jugar c3. El costo es que el caballo en d2 presiona menos sobre d5 y encierra al alfil de c1. De ahí que el negro tenga varias maneras de plantear la partida, y el árbol se divide justamente según esa elección.\n\nCon 3...c5 el negro rompe de inmediato: después de 4.exd5 puede retomar con el peón (exd5) y la lucha gira alrededor del peón aislado de d5, o con la dama (Dxd5), con una estructura sin debilidades que recuerda a la Rubinstein y a ciertas posiciones de Siciliana. Con 3...Cf6 4.e5 Cfd7 se llega a una estructura de cadena como la del Avance y la de la Clásica: las blancas la sostienen con Ad3, c3 y Ce2, y el negro la ataca con ...c5 y más tarde ...f6. Con 3...Ae7 (según Watson, una espera con sentido profiláctico) el negro deja que las blancas se comprometan antes de decidir entre ...c5 y ...Cf6. Existen, además, el Fort Knox con ...dxe4 y ...Ad7, que McDonald recomienda porque funciona contra 3.Cc3 y contra 3.Cd2, y el sistema con 3...Cc6.\n\nEn todas las ramas, lo importante es saber contra qué estructura se juega: peón aislado, cadena de peones o un centro sin tensión. Lo demás son detalles de orden de jugadas.",
+  "caracterVariantes": [
+    {
+      "nombre": "3...c5 4.exd5 exd5",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 e6d5",
+      "texto": "El negro acepta un peón aislado en d5 a cambio de piezas activas y de la ruptura de la cadena blanca. Las blancas juegan contra el peón aislado de d5; el negro lo compensa con piezas activas y la apertura de la posición."
+    },
+    {
+      "nombre": "3...c5 4.exd5 Dxd5",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 d8d5",
+      "texto": "La dama retoma y deja una estructura sin debilidades. Watson explica que romper el centro blanco cuanto antes, aun a costa de tiempo, desbarata el plan de e5 y lleva a posiciones parecidas a la Siciliana: la mayoría central del negro compensa el mejor desarrollo de las blancas."
+    },
+    {
+      "nombre": "3...Cf6 4.e5 Cfd7",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2 g8f6 e4e5 f6d7",
+      "texto": "Estructura de cadena d4-e5, como en el Avance y la Steinitz. Las blancas la defienden con Ad3, c3 y Ce2 (o f4 en otras líneas) y el negro la ataca con ...c5, ...Cc6 y a veces ...f6. Son partidas de planes a largo plazo."
+    },
+    {
+      "nombre": "3...Ae7",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2 f8e7",
+      "texto": "Una jugada de espera que se volvió línea principal: el negro desarrolla y deja que las blancas se comprometan antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces juega ...c5. Se aprende más de las intenciones del rival haciendo menos, dice Watson."
+    },
+    {
+      "nombre": "3...Cc6",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2 b8c6",
+      "texto": "En lugar de atacar e4, el negro presiona d4 con la misma idea que 3...Cf6 o 3...Ab4: obligar a las blancas a decidir. Es una opción menos habitual, aceptada por la teoría."
+    },
+    {
+      "nombre": "Fort Knox (3...dxe4 4.Cxe4 Ad7)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7",
+      "texto": "El alfil de c8 sale enseguida y el negro se arma una posición muy sólida y poco teórica. McDonald lo recomienda para quien quiere una defensa que sirva tanto contra 3.Cc3 como contra 3.Cd2."
+    }
+  ],
+  "historia": "Fundamental Chess Openings dice que la recomendó primero Siegbert Tarrasch (1862-1934), aunque más tarde la criticó; el nombre le quedó pegado igual, y la variante no prosperó hasta mucho después de su época.",
   "planesBlancas": [
     "Contra ...c5, jugar contra el peón aislado del negro.",
     "Contra ...Cf6, centro c3-d4-e5 sostenido con f4."
@@ -41,7 +75,7 @@
       "porQue": "Gana espacio."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 g8f6 e4e5 f6d7": {
-      "porQue": "La retirada habitual: desde d7 apoya ...c5."
+      "porQue": "La retirada habitual: desde d7 apoya ...c5. Para Moskalenko (cap. 2, parte 1), con el caballo en d7 la posición es bastante pasiva (en el Avance, su casilla de origen g8 es más flexible): el negro necesita atacar el centro enseguida con las dos rupturas típicas, ...c5 y ...f6. Las blancas tienen hasta cinco planes interesantes."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 g8f6 e4e5 f6d7 f1d3": {
       "porQue": "Desarrollo; después c3, Ce2 y f4, con un centro muy firme.",
@@ -59,7 +93,7 @@
       "porQue": "Acepta un peón aislado a cambio de piezas activas."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 d8d5": {
-      "porQue": "Retoma con la dama: estructura sin debilidades, como en la Rubinstein. Watson (cap. 6) explica la filosofía de la variante: romper el centro enseguida, aun a costa de algo de tiempo, desbarata el plan blanco de encerrar al negro con e5 y lleva a una posición parecida a la Siciliana, en la que la mayoría central negra compensa el mejor desarrollo blanco. Dice que todavía queda mucho por descubrir."
+      "porQue": "Retoma con la dama: estructura sin debilidades, como en la Rubinstein. Watson (cap. 6) explica la filosofía de la variante: romper el centro enseguida, aun a costa de algo de tiempo, desbarata el plan blanco de encerrar al negro con e5 y lleva a una posición parecida a la Siciliana, en la que la mayoría central negra compensa el mejor desarrollo blanco. Dice que todavía queda mucho por descubrir. Moskalenko (cap. 2, parte 2) la llama una defensa «híbrida», al estilo franco-escandinavo: se acepta una estructura sin debilidades a cambio de que la dama salga temprano."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 d8d5 g1f3 c5d4 f1c4": {
       "porQue": "Gana tiempo sobre la dama y recupera d4 después, con el desarrollo en marcha."
@@ -71,7 +105,7 @@
       "porQue": "Ataca la cadena por la cabeza: tras exf6 Cxf6 el negro tiene juego de piezas, aunque e6 queda retrasado."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 f8e7": {
-      "porQue": "Una jugada de espera: el negro desarrolla y deja que el blanco se comprometa antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces ...c5. Watson (cap. 7) subraya que parece pasiva, pero se volvió línea principal: es una espera con sentido profiláctico, porque cada jugada lógica de las blancas las compromete con una estructura frente a la cual el negro puede elegir un esquema que con otra tercera jugada no tendría. Se aprende más de las intenciones del rival haciendo menos."
+      "porQue": "Una jugada de espera: el negro desarrolla y deja que el blanco se comprometa antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces ...c5. Watson (cap. 7) subraya que parece pasiva, pero se volvió línea principal: es una espera con sentido profiláctico, porque cada jugada lógica de las blancas las compromete con una estructura frente a la cual el negro puede elegir un esquema que con otra tercera jugada no tendría. Se aprende más de las intenciones del rival haciendo menos. Moskalenko (cap. 2, parte 2) cuenta que la descubrió Romanishin en los años setenta, que Knaak la usó en los ochenta y que hoy es muy popular con jugadores como Morozevich y Nepomniashchy: una jugada de espera asimétrica, al estilo del póker, mediante la cual el negro deja que las blancas gasten tiempo."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 f8e7 e4e5 c7c5": {
       "porQue": "Contraataque inmediato contra la base de la cadena. Si 5.Dg4, Watson estudia 5...g6 y 5...Rf8."
@@ -583,7 +617,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6 f1d3 b8d7": {
-      "porQue": "Desarrolla."
+      "porQue": "Desarrolla sin apuro: en el Fort Knox el caballo de b8 sale a d7 y el de g8 a f6 recién después (McDonald, cap. 3, aconseja no apurarse con ...Cf6). Es una estructura sólida y poco teórica; si las blancas consiguen avanzar d4-d5 sin problemas, algo salió mal en el desarrollo negro."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6 f1d3 b8d7 e1g1": {
       "porQue": "Enroca."
@@ -752,6 +786,18 @@
     "e2e4 e7e6 d2d4 d7d5 b1d2 f7f5": {
       "porQue": "Una rareza.",
       "inferior": true
+    },
+    "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6": {
+      "porQue": "La posición básica del Fort Knox. McDonald (cap. 3) la presenta como el «ahorro de trabajo» de la Francesa: sirve contra 3.Cc3 y contra 3.Cd2, y solo hay un esquema de peones que estudiar. El alfil de c8 llega a c6 por un camino exprés y desde ahí discute el caballo de e4; el costo es que el negro gasta un par de tiempos en desarrollar piezas, pero con el centro fijo puede permitírselo."
+    },
+    "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6 e4g5 f8d6": {
+      "porQue": "El antídoto contra 6.Ceg5, la alternativa agresiva a 6.Ad3 (McDonald, cap. 3): el alfil de d6 cubre e7 y el caballo de f3 deja de tener el sacrificio en f7 como argumento. Hay que conocer este recurso antes de jugar el Fort Knox.",
+      "porQueNo": [
+        {
+          "uci": "h7h6",
+          "texto": "6...h6? 7.Cxf7! Rxf7 8.Ce5+ y las blancas obtienen una ventaja clara con un ataque directo contra el rey."
+        }
+      ]
     }
   },
   "fuentes": [
@@ -780,6 +826,10 @@
     {
       "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
       "capitulo": "cap. 6 «Tarrasch Variation: Introduction and 3...c5» (introducción y 3...c5 4.exd5 Dxd5)"
+    },
+    {
+      "titulo": "Neil McDonald — How to Play Against 1 e4 (Everyman, 2008)",
+      "capitulo": "introducción (el Fort Knox contra 3.Cc3 y 3.Cd2)"
     }
   ],
   "verificacion": {
@@ -1734,6 +1784,18 @@
       "e2e4 e7e6 d2d4 d7d5 b1d2 f7f5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) prefiere c5: −0,2 contra −1,0 (marcada como inferior pero jugable)"
+      },
+      "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,6 para el bando que mueve"
+      },
+      "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6 e4g5 f8d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
+      },
+      "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6 e4g5 h7h6 (por qué no)": {
+        "ok": true,
+        "detalle": "Pierde 32 puntos de chances: −0,1 → −4,3. Refutación: Cxf7 Rxf7 Ce5+ Rf6 Dg4 De8"
       }
     }
   }
