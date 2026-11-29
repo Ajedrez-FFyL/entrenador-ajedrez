@@ -335,7 +335,7 @@ Forma: `#/biblioteca/<ID>`. Abre la ficha del libro (el ID no distingue mayúscu
 | Pawn Power in Chess (ed. 1990), Hans Kmoch | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L123` |
 | Los secretos de la estrategia moderna, John Watson | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L124` |
 | Comprender el juego de peones en ajedrez (vol. 1), Drazen Marovic | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L125` |
-| Juego dinámico de peones en ajedrez, Drazen Marovic | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L126` |
+| Juego dinámico de peones en ajedrez (fragmento: solo el cap. 5), Drazen Marovic | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L126` |
 | Introducción y Peón Aislado (fragmento de Comprender el juego de peones en ajedrez, 2000), Drazen Marovic | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L127` |
 | La estructura de peones centrales (col. Escaques n.º 20, Martínez Roca, 1972; reimpr. 1984; trad. del ruso de Agustín Puig), Boris Persits | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L128` |
 | Pawn Power, Angus Dunnington | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L129` |
@@ -406,7 +406,7 @@ Forma: `#/biblioteca/<ID>`. Abre la ficha del libro (el ID no distingue mayúscu
 | El camino hacia la cumbre (Ediciones Tutor, 1999; trad. Antonio Gude; notas y revisión de John Nunn; orig. The Road to the Top, Batsford, 1996), Paul Keres | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L201` |
 | En busca de la perfección (Ediciones Tutor, 1999; trad. Antonio Gude; orig. The Quest for Perfection, Batsford, 1997), Paul Keres y John Nunn | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L202` |
 | El aprendiz de brujo (Paidotribo, col. Caissa, 2.ª ed., 1998), David Bronstein y Tom Fürstenberg | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L203` |
-| Бобби Фишер бежит на войну (en ruso) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L204` |
+| Bobby Fischer se fue a la guerra (Random House Mondadori, 2006), David Edmonds y John Eidinow | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L204` |
 | Birth of the Chess Queen, Marilyn Yalom | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L205` |
 | Los años locos del ajedrez argentino, parte 1 | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L206` |
 | Los años locos del ajedrez argentino, parte 2 (caps. XXIII a XL) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L207` |
@@ -437,10 +437,10 @@ Forma: `#/biblioteca/<ID>`. Abre la ficha del libro (el ID no distingue mayúscu
 | Mi sistema, Aaron Nimzowitsch | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L233` |
 | Disculpen las aperturas, los finales son fundamentales. Parte 1: peones y piezas menores, D. Barlov y N. Karaklajic | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L234` |
 | Disculpen las aperturas, los finales son fundamentales. Parte 2: piezas pesadas, D. Barlov y N. Karaklajic | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L235` |
-| Escuela de ajedrez 1, Antonio Gude | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L236` |
+| Escuela de ajedrez 1 (fragmento: caps. 1 y 2, págs. 13-43), Antonio Gude | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L236` |
 | Improve Your Chess Pattern Recognition, Arthur van de Oudeweetering | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L237` |
-| Motivos tácticos básicos, Caramia | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L238` |
-| Maestros y campeones, Oscar Panno | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L239` |
+| Motivos tácticos básicos (fragmento: págs. 13 a 40), Javier Caramia | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L238` |
+| Maestros y campeones (fragmento de «Ajedrez con Panno»), Oscar Panno | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L239` |
 | Adaptación de modelos de aprendizaje profundo para ajedrez, H. Bernal Martí | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L249` |
 | A History of Chess, H. J. R. Murray | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L250` |
 | Historia general del ajedrez, Julio Ganzo | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L251` |
@@ -449,7 +449,7 @@ Forma: `#/biblioteca/<ID>`. Abre la ficha del libro (el ID no distingue mayúscu
 | El ajedrez. Tratado de sus principios fundamentales (1858), G. Borao | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L254` |
 | Filosofía del ajedrez, Ezequiel Martínez Estrada | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L255` |
 | Movimientos en blanco y negro: historia, literatura y arte en el ajedrez argentino, Biblioteca Nacional (2017) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L256` |
-| Ajedrez en la historia argentina, tomos 2 y 4 | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L257` |
+| Ajedrez en la historia argentina. Micro-biografías, tomo II (Ajedrez de Estilo, 2012), Juan Sebastián Morgado | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L257` |
 | Libro de axedrez, dados e tablas, y El libro de las tablas, Alfonso X | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L258` |
 | Cuentos de ajedrez | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L259` |
 | Juegos y problemas de ajedrez para Sherlock Holmes, Raymond Smullyan | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L260` |
