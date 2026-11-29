@@ -3217,7 +3217,7 @@
  },
  {
   "id": "L126",
-  "titulo": "Juego dinámico de peones en ajedrez",
+  "titulo": "Juego dinámico de peones en ajedrez (fragmento: solo el cap. 5)",
   "autor": "Drazen Marovic",
   "tema": "Estrategia",
   "subtema": "",
@@ -4477,15 +4477,15 @@
  },
  {
   "id": "L204",
-  "titulo": "Бобби Фишер бежит на войну (en ruso)",
-  "autor": "",
+  "titulo": "Bobby Fischer se fue a la guerra (Random House Mondadori, 2006)",
+  "autor": "David Edmonds y John Eidinow",
   "tema": "Partidas y biografías",
   "subtema": "",
   "nivel": "Todos",
   "dificultad": null,
-  "idioma": "Otro",
+  "idioma": "Castellano",
   "paginas": 384,
-  "queCubre": "",
+  "queCubre": "Crónica del match Fischer-Spassky de Reikiavik (1972): la infancia de Fischer en Brooklyn, el ajedrez soviético, el camino al match, la política y los medios que lo rodearon, y el desenlace.",
   "destino": "Solo ficha",
   "enApp": {
    "problemas": 0,
@@ -5446,7 +5446,7 @@
  },
  {
   "id": "L236",
-  "titulo": "Escuela de ajedrez 1",
+  "titulo": "Escuela de ajedrez 1 (fragmento: caps. 1 y 2, págs. 13-43)",
   "autor": "Antonio Gude",
   "tema": "Manuales y enseñanza",
   "subtema": "",
@@ -5484,8 +5484,8 @@
  },
  {
   "id": "L238",
-  "titulo": "Motivos tácticos básicos",
-  "autor": "Caramia",
+  "titulo": "Motivos tácticos básicos (fragmento: págs. 13 a 40)",
+  "autor": "Javier Caramia",
   "tema": "Táctica",
   "subtema": "",
   "nivel": "Inicial",
@@ -5503,7 +5503,7 @@
  },
  {
   "id": "L239",
-  "titulo": "Maestros y campeones",
+  "titulo": "Maestros y campeones (fragmento de «Ajedrez con Panno»)",
   "autor": "Oscar Panno",
   "tema": "Partidas y biografías",
   "subtema": "",
@@ -5674,8 +5674,8 @@
  },
  {
   "id": "L257",
-  "titulo": "Ajedrez en la historia argentina, tomos 2 y 4",
-  "autor": "",
+  "titulo": "Ajedrez en la historia argentina. Micro-biografías, tomo II (Ajedrez de Estilo, 2012)",
+  "autor": "Juan Sebastián Morgado",
   "tema": "Historia y cultura",
   "subtema": "",
   "nivel": "Todos",

@@ -2,6 +2,10 @@
 
 Resumen para retomar el trabajo en cualquier sesión. El detalle de métodos y herramientas está en `CLAUDE.md`.
 
+## Biblioteca: títulos corregidos (2026-11-29)
+
+- Títulos a pedido de Mati: L204 en castellano (*Bobby Fischer se fue a la guerra*, Edmonds y Eidinow; el libro está en castellano, solo el nombre del archivo está en ruso), L257 (*Micro-biografías*, tomo II, Morgado) y los fragmentos L126, L236, L238 y L239 dicen «fragmento» en el título. CSV nuevo: `Catalogo biblioteca completo 2026-11-29.csv` (en `Claude outputs` de la PC).
+
 ## Biblioteca: correcciones (2026-11-28)
 
 - Ficha L160 (Seneca, *Problemas de ajedrez*) retirada: el archivo era una copia rota y se borró el 27/11. En el catálogo pasó a destino «Descartar» (CSV nuevo: `Catalogo biblioteca completo 2026-11-28.csv`, en `Claude outputs` de la PC). Quedan 242 fichas.

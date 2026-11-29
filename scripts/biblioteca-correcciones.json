@@ -17,20 +17,27 @@
   "L224": "Psicología del jugador de ajedrez (col. Escaques, Martínez Roca, 1974; trad. Ignacio Gaos)",
   "L144": "Finales prácticos (edición en notación algebraica)",
   "L189": "Computers in Chess: Solving Inexact Search Problems (Springer, 1984)",
-  "L236": "Escuela de ajedrez 1",
-  "L238": "Motivos tácticos básicos",
+  "L236": "Escuela de ajedrez 1 (fragmento: caps. 1 y 2, págs. 13-43)",
+  "L238": "Motivos tácticos básicos (fragmento: págs. 13 a 40)",
   "L149": "Tactics Time! 1001 Chess Tactics from the Games of Everyday Chess Players (2012)",
   "L094": "Center Counter Defense: The Portuguese Variation (Pickard & Son, 1997)",
   "L095": "Scandinavian: Portuguese Variation (Chess Enterprises, 1998)",
   "L070": "Vienna Game (Everyman, 2000)",
   "L078": "Sicilian Grand Prix Attack (Everyman, 2000)",
-  "L073": "The Attack with the Halloween Gambit (Unorthodox Openings Newsletter n.º 8, número especial, 2003)"
+  "L073": "The Attack with the Halloween Gambit (Unorthodox Openings Newsletter n.º 8, número especial, 2003)",
+  "L204": "Bobby Fischer se fue a la guerra (Random House Mondadori, 2006)",
+  "L257": "Ajedrez en la historia argentina. Micro-biografías, tomo II (Ajedrez de Estilo, 2012)",
+  "L126": "Juego dinámico de peones en ajedrez (fragmento: solo el cap. 5)",
+  "L239": "Maestros y campeones (fragmento de «Ajedrez con Panno»)"
  },
  "autor": {
   "L203": "David Bronstein y Tom Fürstenberg",
   "L094": "Selby Anderson",
   "L070": "Gary Lane",
-  "L078": "James Plaskett"
+  "L078": "James Plaskett",
+  "L204": "David Edmonds y John Eidinow",
+  "L257": "Juan Sebastián Morgado",
+  "L238": "Javier Caramia"
  },
  "paginas": {
   "L060": null,
