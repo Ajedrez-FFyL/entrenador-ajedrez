@@ -16,6 +16,22 @@
   /** FEN de la posición de la raíz: es la que se manda al reportar un error de un texto general. */
   const fenRaiz = $derived(fensDeLinea(explicacion.raiz.split(' ')).at(-1) ?? INICIAL)
 
+  /** Una fuente por libro: si el mismo título aparece varias veces (con capítulos distintos), se juntan los capítulos. */
+  const fuentes = $derived.by(() => {
+    const porTitulo = new Map<string, { titulo: string; url?: string; licencia?: string; capitulos: string[] }>()
+    for (const f of explicacion.fuentes) {
+      const previa = porTitulo.get(f.titulo)
+      if (previa) {
+        if (f.capitulo && !previa.capitulos.includes(f.capitulo)) previa.capitulos.push(f.capitulo)
+        previa.url ??= f.url
+        previa.licencia ??= f.licencia
+      } else {
+        porTitulo.set(f.titulo, { titulo: f.titulo, url: f.url, licencia: f.licencia, capitulos: f.capitulo ? [f.capitulo] : [] })
+      }
+    }
+    return [...porTitulo.values()]
+  })
+
   const parrafos = $derived((explicacion.organizacion ?? '').split(/\n\s*\n/).filter((p) => p.trim()))
   const planes = $derived(
     color === 'white'
@@ -120,9 +136,9 @@
   <div class="bloque">
     <h3>Fuentes</h3>
     <ul>
-      {#each explicacion.fuentes as f (f.titulo + (f.capitulo ?? ''))}
+      {#each fuentes as f (f.titulo)}
         <li>
-          {#if f.url}<a href={f.url} target="_blank" rel="noopener">{f.titulo}</a>{:else}<cite>{f.titulo}</cite>{/if}{f.capitulo ? `, ${f.capitulo}` : ''}{f.licencia ? ` (${f.licencia})` : ''}
+          {#if f.url}<a href={f.url} target="_blank" rel="noopener">{f.titulo}</a>{:else}<cite>{f.titulo}</cite>{/if}{f.capitulos.length ? `, ${f.capitulos.join('; ')}` : ''}{f.licencia ? ` (${f.licencia})` : ''}
         </li>
       {/each}
     </ul>
