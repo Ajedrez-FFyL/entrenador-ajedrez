@@ -59,7 +59,7 @@
       "porQue": "Acepta un peón aislado a cambio de piezas activas."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 d8d5": {
-      "porQue": "Retoma con la dama: estructura sin debilidades, como en la Rubinstein."
+      "porQue": "Retoma con la dama: estructura sin debilidades, como en la Rubinstein. Watson (cap. 6) explica la filosofía de la variante: romper el centro enseguida, aun a costa de algo de tiempo, desbarata el plan blanco de encerrar al negro con e5 y lleva a una posición parecida a la Siciliana, en la que la mayoría central negra compensa el mejor desarrollo blanco. Dice que todavía queda mucho por descubrir."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 d8d5 g1f3 c5d4 f1c4": {
       "porQue": "Gana tiempo sobre la dama y recupera d4 después, con el desarrollo en marcha."
@@ -71,7 +71,7 @@
       "porQue": "Ataca la cadena por la cabeza: tras exf6 Cxf6 el negro tiene juego de piezas, aunque e6 queda retrasado."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 f8e7": {
-      "porQue": "Una jugada de espera: el negro desarrolla y deja que el blanco se comprometa antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces ...c5."
+      "porQue": "Una jugada de espera: el negro desarrolla y deja que el blanco se comprometa antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces ...c5. Watson (cap. 7) subraya que parece pasiva, pero se volvió línea principal: es una espera con sentido profiláctico, porque cada jugada lógica de las blancas las compromete con una estructura frente a la cual el negro puede elegir un esquema que con otra tercera jugada no tendría. Se aprende más de las intenciones del rival haciendo menos."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 f8e7 e4e5 c7c5": {
       "porQue": "Contraataque inmediato contra la base de la cadena. Si 5.Dg4, Watson estudia 5...g6 y 5...Rf8."
@@ -776,12 +776,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
+      "capitulo": "cap. 6 «Tarrasch Variation: Introduction and 3...c5» (introducción y 3...c5 4.exd5 Dxd5)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-29",
     "resultados": {
       "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5": {
         "ok": true,

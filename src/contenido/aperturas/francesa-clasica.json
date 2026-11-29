@@ -132,7 +132,7 @@
       "porQue": "El alfil se retira a e7."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7": {
-      "porQue": "El caballo se retira y prepara ...c5: es la variante Steinitz."
+      "porQue": "El caballo se retira y prepara ...c5: es la variante Steinitz. Watson (cap. 13) señala que la estructura se parece a la del Avance y a la de las líneas de la Tarrasch con ...Cf6 y e5. Las blancas eligen entre 5.Cf3, que busca juego de piezas y se considera bastante inofensivo, y 5.f4, que apoya e5 con peones y lleva a las líneas principales."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7 f2f4 c7c5 g1f3 b8c6 c1e3 c5d4": {
       "porQue": "Cambia en d4."
@@ -314,12 +314,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
+      "capitulo": "cap. 13 «Classical Variation: 4 e5» (introducción y 5.Cf3 / 5.f4)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-29",
     "resultados": {
       "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5": {
         "ok": true,

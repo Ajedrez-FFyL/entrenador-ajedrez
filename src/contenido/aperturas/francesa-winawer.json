@@ -51,7 +51,7 @@
       ]
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 d1g4": {
-      "porQue": "Ataca g7: el negro ya no tiene su alfil de casillas negras para defenderlo."
+      "porQue": "Ataca g7: el negro ya no tiene su alfil de casillas negras para defenderlo. Watson (cap. 10) la considera la variante central de la Winawer: las blancas, con peones doblados, necesitan sacarle partido a los alfiles, y el peón de e5 aprieta y hace del flanco de rey el terreno natural. Aun así, los dos bandos suelen jugar en los dos flancos."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 d1g4 d8c7": {
       "porQue": "Contraataca c3 y e5: si Dxg7, ...Tg8 y ...cxd4 con juego.",
@@ -70,10 +70,10 @@
       "porQue": "Mantiene la clavada; si b4, lo consecuente es ...cxd4."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 d1g4 e8g8": {
-      "porQue": "La interpretación moderna: enroca hacia el ataque y confía en una defensa precisa."
+      "porQue": "La interpretación moderna: enroca hacia el ataque, protege g7 y confía en una defensa precisa. Según Watson (cap. 10, con mucho material de Kindermann y Dirr), al negro le conviene casi siempre alguna acción central (...f6, ...f5 o ...cxd4) para abrir líneas y colocar los caballos. Si en cambio cierra todo con ...c4 y ...f5, los alfiles blancos quedan sin oposición: las blancas reordenan sus piezas con calma y rompen después con g4."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 g1f3": {
-      "porQue": "El enfoque posicional: desarrollo y a4 más adelante, sin la salida de la dama."
+      "porQue": "El enfoque posicional: desarrollo y a4 más adelante, sin la salida de la dama. Watson (cap. 11) destaca que las blancas mantienen las piezas cerca del centro y tienen planes en los dos flancos: h4-h5-h6 contra el rey, a4 con Aa3 y a5 en el flanco de dama, o dxc5 con Cd4. El negro presiona por la columna c, bloquea el flanco de dama con ...Ad7-a4 o ...Da5-a4 y tarde o temprano ataca el centro con ...f6."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 d8a5": {
       "porQue": "Los «caprichos de la dama negra» (Moskalenko): la dama ataca c3 y, después de Ad2, puede ir a a4 para frenar el juego blanco en el flanco de dama."
@@ -509,12 +509,16 @@
     {
       "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
       "capitulo": "caps. 11 y 12, «Winawer Variation: Positional Lines» y «Black Plays 6...Dc7»"
+    },
+    {
+      "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
+      "capitulo": "introducciones de los caps. 10 y 11, con las ideas estratégicas de 7.Dg4 y de las líneas posicionales"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-29",
     "resultados": {
       "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3": {
         "ok": true,
