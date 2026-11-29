@@ -840,7 +840,7 @@
  },
  {
   "id": "L073",
-  "titulo": "The Attack with the Halloween Gambit (número especial de UON, ed. Davide Rozzoni)",
+  "titulo": "The Attack with the Halloween Gambit (Unorthodox Openings Newsletter n.º 8, número especial, 2003)",
   "autor": "Paul Keiser",
   "tema": "Aperturas",
   "subtema": "1.e4 e5",
@@ -1026,8 +1026,8 @@
  },
  {
   "id": "L070",
-  "titulo": "Vienna Game",
-  "autor": "",
+  "titulo": "Vienna Game (Everyman, 2000)",
+  "autor": "Gary Lane",
   "tema": "Aperturas",
   "subtema": "1.e4 e5",
   "nivel": "Intermedio",
@@ -2129,8 +2129,8 @@
  },
  {
   "id": "L094",
-  "titulo": "Center Counter Defence",
-  "autor": "",
+  "titulo": "Center Counter Defense: The Portuguese Variation (Pickard & Son, 1997)",
+  "autor": "Selby Anderson",
   "tema": "Aperturas",
   "subtema": "Otras defensas contra 1.e4",
   "nivel": "Intermedio",
@@ -2143,7 +2143,12 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [
+    {
+     "id": "escandinava",
+     "nombre": "Defensa Escandinava"
+    }
+   ]
   }
  },
  {
@@ -2224,7 +2229,7 @@
  },
  {
   "id": "L095",
-  "titulo": "Portuguese Variation",
+  "titulo": "Scandinavian: Portuguese Variation (Chess Enterprises, 1998)",
   "autor": "",
   "tema": "Aperturas",
   "subtema": "Otras defensas contra 1.e4",
@@ -2238,12 +2243,7 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": [
-    {
-     "id": "escandinava",
-     "nombre": "Defensa Escandinava"
-    }
-   ]
+   "aperturas": []
   }
  },
  {
@@ -2304,7 +2304,7 @@
   "dificultad": 4,
   "idioma": "Inglés",
   "paginas": 212,
-  "queCubre": "Moderna. El índice alfabético de partidas completas confirma el libro: 69 partidas principales, muchas del propio Hillarp Persson, más otras de Azmaiparashvili, Gurevich, Speelman, Chernin, Tkachiev, Bologan…",
+  "queCubre": "Moderna, con 69 partidas principales, muchas del propio Hillarp Persson, más otras de Azmaiparashvili, Gurevich, Speelman, Chernin, Tkachiev y Bologan.",
   "destino": "Aperturas",
   "enApp": {
    "problemas": 0,
@@ -2479,7 +2479,7 @@
   "dificultad": 3,
   "idioma": "Inglés",
   "paginas": 212,
-  "queCubre": "",
+  "queCubre": "Anti-siciliana 1.e4 c5 2.a3.",
   "destino": "Aperturas",
   "enApp": {
    "problemas": 0,
@@ -2595,8 +2595,8 @@
  },
  {
   "id": "L078",
-  "titulo": "Sicilian Grand Prix Attack",
-  "autor": "",
+  "titulo": "Sicilian Grand Prix Attack (Everyman, 2000)",
+  "autor": "James Plaskett",
   "tema": "Aperturas",
   "subtema": "Siciliana",
   "nivel": "Intermedio",
@@ -2885,25 +2885,6 @@
   "paginas": 174,
   "queCubre": "Nueva selección de acertijos de Sam Loyd.",
   "destino": "Solo ficha",
-  "enApp": {
-   "problemas": 0,
-   "partidas": 0,
-   "finales": [],
-   "aperturas": []
-  }
- },
- {
-  "id": "L160",
-  "titulo": "Problemas de ajedrez (Martínez Roca)",
-  "autor": "Camil Seneca",
-  "tema": "Táctica",
-  "subtema": "",
-  "nivel": "Intermedio",
-  "dificultad": 3,
-  "idioma": "Castellano",
-  "paginas": 103,
-  "queCubre": "Libro de problemas de ajedrez.",
-  "destino": "Problemas",
   "enApp": {
    "problemas": 0,
    "partidas": 0,

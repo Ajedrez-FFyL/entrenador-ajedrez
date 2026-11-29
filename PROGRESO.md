@@ -2,6 +2,12 @@
 
 Resumen para retomar el trabajo en cualquier sesión. El detalle de métodos y herramientas está en `CLAUDE.md`.
 
+## Biblioteca: correcciones (2026-11-28)
+
+- Ficha L160 (Seneca, *Problemas de ajedrez*) retirada: el archivo era una copia rota y se borró el 27/11. En el catálogo pasó a destino «Descartar» (CSV nuevo: `Catalogo biblioteca completo 2026-11-28.csv`, en `Claude outputs` de la PC). Quedan 242 fichas.
+- Asignaciones dudosas del PR #15, revisadas abriendo los PDF: Lane → L070, Plaskett → L078, Reinfeld → L148 y Keiser → L072 estaban bien. Anderson (*Center Counter Defense: The Portuguese Variation*, Pickard & Son, 1997) es **L094**, no L095; L095 es otro libro (*Scandinavian: Portuguese Variation*, Chess Enterprises, 1998), todavía sin usar. L073 es el UON n.º 8 (2003), una versión anterior del trabajo de Keiser. Títulos y autores corregidos en `scripts/biblioteca-correcciones.json`.
+- `docs/links-directos.md` regenerado (421 links).
+
 ## Fase A2 — Links directos (2026-11-27, mergeado: PR #16)
 
 - El hash admite `#/<seccion>/<resto>` (los links viejos, como `#/tactica`, siguen igual): `#/tactica/tema/<tema>[/libros]`, `#/aperturas/curso/<curso>[/blancas|/negras]`, `#/finales/tema/<id>`, `#/biblioteca/<ID>`. Reglas en `src/lib/enlaces.ts`; cada pantalla recibe `resto`. Un id desconocido abre la pestaña normal con un aviso («No encontré ese tema»).

@@ -19,10 +19,18 @@
   "L189": "Computers in Chess: Solving Inexact Search Problems (Springer, 1984)",
   "L236": "Escuela de ajedrez 1",
   "L238": "Motivos tácticos básicos",
-  "L149": "Tactics Time! 1001 Chess Tactics from the Games of Everyday Chess Players (2012)"
+  "L149": "Tactics Time! 1001 Chess Tactics from the Games of Everyday Chess Players (2012)",
+  "L094": "Center Counter Defense: The Portuguese Variation (Pickard & Son, 1997)",
+  "L095": "Scandinavian: Portuguese Variation (Chess Enterprises, 1998)",
+  "L070": "Vienna Game (Everyman, 2000)",
+  "L078": "Sicilian Grand Prix Attack (Everyman, 2000)",
+  "L073": "The Attack with the Halloween Gambit (Unorthodox Openings Newsletter n.º 8, número especial, 2003)"
  },
  "autor": {
-  "L203": "David Bronstein y Tom Fürstenberg"
+  "L203": "David Bronstein y Tom Fürstenberg",
+  "L094": "Selby Anderson",
+  "L070": "Gary Lane",
+  "L078": "James Plaskett"
  },
  "paginas": {
   "L060": null,

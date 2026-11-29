@@ -1,6 +1,6 @@
 # Links directos del Entrenador de ajedrez
 
-Generado con `node scripts/listar-links.ts`: no editar a mano. Hay **422 links** (Táctica 26, Aperturas 96, Finales 57, Biblioteca 243).
+Generado con `node scripts/listar-links.ts`: no editar a mano. Hay **421 links** (Táctica 26, Aperturas 96, Finales 57, Biblioteca 242).
 
 Cada link abre la app en ese tema, curso o ficha; el botón "Copiar link" de la app arma el mismo link. Un id que no existe abre la pestaña normal con el aviso "No encontré…".
 
@@ -206,7 +206,7 @@ Forma: `#/finales/tema/<tema>`. Abre ese tema del temario, con su explicación y
 | Finales de torres: torre detrás del peón y lado largo (nivel 4) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/finales/tema/kling-horwitz` |
 | Finales de peones: el hombro y el péndulo (nivel 3) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/finales/tema/hombro-y-pendulo` |
 
-## Biblioteca (243)
+## Biblioteca (242)
 
 Forma: `#/biblioteca/<ID>`. Abre la ficha del libro (el ID no distingue mayúsculas, `l042` y `L042` van igual).
 
@@ -279,15 +279,15 @@ Forma: `#/biblioteca/<ID>`. Abre la ficha del libro (el ID no distingue mayúscu
 | The King's Gambit, John Shaw | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L067` |
 | The Four Knights | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L068` |
 | The Bishop's Opening Explained (Batsford, 2004), Gary Lane | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L069` |
-| Vienna Game | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L070` |
+| Vienna Game (Everyman, 2000), Gary Lane | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L070` |
 | The Latvian Gambit Lives! | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L071` |
 | Critical Lines in the Halloween Gambit (UON 13, 31-10-2005), Paul Keiser | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L072` |
-| The Attack with the Halloween Gambit (número especial de UON, ed. Davide Rozzoni), Paul Keiser | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L073` |
+| The Attack with the Halloween Gambit (Unorthodox Openings Newsletter n.º 8, número especial, 2003), Paul Keiser | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L073` |
 | Return of the Elephant Gambit (Blackmar Press, 1997), Rasmus Pape, Jensen y Tom Purser | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L074` |
 | La Variante Cerrada de la Defensa Siciliana (pack, sept. 2006), EDAMI | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L075` |
 | How to Beat the Sicilian Defence | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L076` |
 | Challenging the Sicilian with 2.a3 | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L077` |
-| Sicilian Grand Prix Attack | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L078` |
+| Sicilian Grand Prix Attack (Everyman, 2000), James Plaskett | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L078` |
 | Starting Out: Sicilian Grand Prix Attack (Everyman, 2008), Gawain Jones | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L079` |
 | Chess Explained: The c3 Sicilian (Gambit, 2007), Sam Collins | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L080` |
 | How to Play Against 1.e4, Neil McDonald | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L081` |
@@ -303,8 +303,8 @@ Forma: `#/biblioteca/<ID>`. Abre la ficha del libro (el ID no distingue mayúscu
 | Tiger's Modern (Quality Chess, 2005), Tiger Hillarp Persson | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L091` |
 | Winning with the Modern (Batsford, 1994), David Norwood | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L092` |
 | The Complete Pirc (Batsford, 1989; reimpr. 1990), John Nunn | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L093` |
-| Center Counter Defence | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L094` |
-| Portuguese Variation | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L095` |
+| Center Counter Defense: The Portuguese Variation (Pickard & Son, 1997), Selby Anderson | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L094` |
+| Scandinavian: Portuguese Variation (Chess Enterprises, 1998) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L095` |
 | Play 1...b6: A Dynamic and Hypermodern Opening System for Black (Everyman, 2005), Christian Bauer | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L096` |
 | Play the St. George, Michael Basman | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L097` |
 | Defensa hipopótamo | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L098` |
@@ -369,7 +369,6 @@ Forma: `#/biblioteca/<ID>`. Abre la ficha del libro (el ID no distingue mayúscu
 | Middlegames (Könemann, 1998; textos en inglés, alemán, francés y castellano), László Polgár | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L157` |
 | Maestría en el cálculo, Jacob Aagaard | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L158` |
 | Problemas de cálculo, Antonio Gude | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L159` |
-| Problemas de ajedrez (Martínez Roca), Camil Seneca | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L160` |
 | Juegos de ajedrez y los misteriosos caballos de Arabia (1981), Raymond Smullyan | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L161` |
 | Los acertijos de Sam Loyd, Martin Gardner | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L162` |
 | Nuevos acertijos de Sam Loyd, Martin Gardner | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/biblioteca/L163` |
