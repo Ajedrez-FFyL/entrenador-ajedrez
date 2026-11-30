@@ -175,13 +175,13 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6": {
-      "porQue": "Variante del Cambio: entrega la pareja de alfiles a cambio de una mejor estructura de peones para el final."
+      "porQue": "Variante del Cambio: entrega la pareja de alfiles a cambio de una mejor estructura de peones para el final. FCO explica por qué el cambio no es tan malo para el negro como parece: su atraso de desarrollo es menor de lo que aparenta, porque al recapturar con el peón de d abre una diagonal para el alfil de dama y varias piezas ya están medio desarrolladas. Para las blancas la baza es la mayoría 4 contra 3 en el flanco de rey, que a largo plazo produce un peón pasado; para el negro, la pareja de alfiles."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6": {
-      "porQue": "Retoma hacia el centro y abre la diagonal del alfil de c8 y la columna d."
+      "porQue": "Retoma hacia el centro y abre la diagonal del alfil de c8 y la columna d. Para Bologan, con 4...dxc6 el negro busca un campo de batalla abierto para sus alfiles, mientras que las blancas apuntan a d4, el cambio de damas y de una pareja de torres, y a neutralizar el alfil de casillas oscuras con su alfil restante. En el final con torre y tres piezas menores, el negro ataca la mayoría blanca (normalmente con ...f5), gana influencia en las casillas claras y puede usar los alfiles contra el flanco de dama blanco."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 e1g1": {
-      "porQue": "Enroca y recién después amenaza Cxe5: hoy el peón está defendido indirectamente.",
+      "porQue": "Enroca y recién después amenaza Cxe5: hoy el peón está defendido indirectamente. Contra 5.O-O (la línea de Fischer), la más usada en libros y videos, Bologan prepara dos enfoques completamente distintos: 5...Ce7!? (Böök) y 5...Ae7!? (Reshevsky). En el nivel de club es obligatorio conocer 5.d4, y en el nivel de maestros es más probable enfrentar 5.Cc3.",
       "porQueNo": [
         {
           "uci": "f3e5",
@@ -205,7 +205,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 e1g1 f7f6": {
-      "porQue": "La defensa más simple y sólida de e5."
+      "porQue": "La defensa más simple y sólida de e5. FCO ve en 5...f6 la defensa más sencilla y de buena reputación: protege e5 con un peón, aunque la jugada extra ...f6 sirve de muy poco en el tipo de posición que sigue a 6.d4 exd4 7.Cxd4 c5 8.Cb3 (o 8.Ce2) Dxd1. Aun así es una posición de partida importante. Bologan, por su parte, observa que sin el alfil blanco de casillas claras ...f6 no puede ser malo, pero que si el blanco recaptura con 7.Dxd4 resulta bastante difícil superarlo."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f6e4": {
       "porQue": "Variante Abierta: toma e4. Las blancas lo recuperan, pero el negro obtiene juego activo con ...b5, ...d5 y ...Ae6."
@@ -2279,6 +2279,30 @@
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 c2c3": {
       "porQue": "Prepara d4.",
       "inferior": true
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 e1g1 d8d6 b1a3": {
+      "porQue": "Con 5...Dd6 6.Ca3, muy popular desde los noventa según FCO, el Cambio muestra su costado táctico y explosivo, muy distinto de las posiciones secas y técnicas de 5...f6: la lucha pasa por jugadas concretas y no por la estructura."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 c2c3 d8d3": {
+      "porQue": "Bologan aprovecha en este orden el «agujero de Paulsen» en d3: tras 5.c3 la dama negra entra con 5...Dd3!, y después de 6.De2 Dxe2+ 7.Rxe2 f6 8.d4 exd4 9.cxd4 f5! el negro queda mejor."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 f3e5 d8d4": {
+      "porQue": "Bologan apunta que 5.Cxe5, la línea más popular entre aficionados, no gana el peón: 5...Dd4! es un doble ataque más fuerte que el «pinchazo» desde e7. Si 6.Cf3, sigue 6...Dxe4+ y el negro recupera el peón con una posición cómoda."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 d2d3 f8d6 e1g1 g8e7 b1d2 f7f6 d2c4 c8e6 c1d2 d8d7": {
+      "porQue": "Según Bologan, las blancas puntúan por debajo del 50 % con 5.d3. El esquema del negro (...Ad6, ...Ce7, ...f6, ...Ae6 y ...Dd7) es el de un desarrollo armónico sin tocar el centro, apuntando al final."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 e4f5 e5e4": {
+      "porQue": "El primer punto de 3...f5, según FCO: si 4.exf5, el negro responde 4...e4 y las blancas no tienen una buena casilla para el caballo de f3."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d4 f5e4 f3e5 c6e5 d4e5 c7c6": {
+      "porQue": "El segundo punto de la Schliemann, mucho más traicionero: si las blancas juegan la enérgica 4.d4, la defensa 4...fxe4 5.Cxe5 Cxe5 6.dxe5 c6! pone en aprietos al alfil de b5."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d3 f5e4 d3e4 g8f6 e1g1 f8c5": {
+      "porQue": "FCO dice que 4.d3 es una respuesta lógica pero que no alcanza para preocupar al negro. Antes se jugaba 6...d6 para proteger c5; hoy la línea principal es la agresiva 6...Ac5."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 c2c3 f6e4 f1e1 e4c5 a4c6 d7c6 f3e5 c5d3": {
+      "porQue": "Bologan cita este ejemplo del «agujero de Paulsen» en d3, que aparece cuando el blanco tarda en jugar c3 y d4: tras 9.Cxe5 el caballo negro llega a d3 y permite un cambio adicional."
     }
   },
   "fuentes": [
@@ -2296,7 +2320,7 @@
     },
     {
       "titulo": "Victor Bologan — Bologan's Ruy Lopez for Black (New In Chess, 2015)",
-      "capitulo": "resúmenes «Traps» de los caps. 7 (Löwenthal-Anderssen), 10 (Wormald cerrada), 11 (Steinitz: 5.d3) y 14 (Anti-Marshall con 8.d4); cap. 3 (6.Axc6) y cap. 8 «The Open Wormald System» (5.De2 Ac5)"
+      "capitulo": "resúmenes «Traps» de los caps. 7 (Löwenthal-Anderssen), 10 (Wormald cerrada), 11 (Steinitz: 5.d3) y 14 (Anti-Marshall con 8.d4); cap. 3 (6.Axc6) y cap. 8 «The Open Wormald System» (5.De2 Ac5); «Arsenal of Strategic Ideas & Themes» y cap. 1 «The Exchange Line»"
     },
     {
       "titulo": "Ruy Lopez (Wikipedia en inglés)",
@@ -2324,7 +2348,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e5": {
         "ok": true,
@@ -5105,6 +5129,38 @@
       "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 c2c3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) prefiere O-O: +0,3 contra −0,2 (marcada como inferior pero jugable)"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 e1g1 d8d6 b1a3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 c2c3 d8d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,6 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 f3e5 d8d4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,6 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 d2d3 f8d6 e1g1 g8e7 b1d2 f7f6 d2c4 c8e6 c1d2 d8d7": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 e4f5 e5e4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d4 f5e4 f3e5 c6e5 d4e5 c7c6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d3 f5e4 d3e4 g8f6 e1g1 f8c5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,6 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 c2c3 f6e4 f1e1 e4c5 a4c6 d7c6 f3e5 c5d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,8 para el bando que mueve"
       }
     }
   }

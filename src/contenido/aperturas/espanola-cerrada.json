@@ -167,10 +167,10 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5": {
-      "porQue": "Chigorin: el caballo deja libre el peón de c para jugar ...c5; el alfil blanco se retira a c2."
+      "porQue": "Chigorin: el caballo deja libre el peón de c para jugar ...c5; el alfil blanco se retira a c2. Marin reconoce que 9...Ca5 parece una pequeña desviación del desarrollo lógico: mueve por segunda vez una pieza ya desarrollada y el alfil de c8 sigue en casa. Lo natural sería 9...Ab7 (Zaitsev), pero ninguna de las novenas jugadas negras es claramente la mejor, y para él la elección es cuestión de gusto, estilo e incluso del humor del día. Elige la Chigorin porque es la más antigua y tiene detrás una historia con campeones del mundo."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7": {
-      "porQue": "La jugada clásica: refuerza e5 y prepara la columna c."
+      "porQue": "La jugada clásica: refuerza e5 y prepara la columna c. Marin la llama la posición principal de la Chigorin y observa que el negro defiende e5 con la dama en aproximadamente tres cuartos de las partidas, para mantener la máxima flexibilidad. El caballo de c6 está atado a la defensa de e5 y por eso no se puede usar el peón de c para minar d4; y 10.d4 no se puede impedir, así que el negro busca la manera óptima de recibirlo."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6b8 d2d4 b8d7": {
       "porQue": "El caballo llega a d7, desde donde apoya e5. Si las blancas cierran con d5, el negro responde ...c6."
@@ -179,7 +179,7 @@
       "porQue": "Zaitsev: presiona e4 y prepara ...Af8."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 d2d4 c6d4": {
-      "porQue": "Contra 8.d4, el negro cambia en d4 con el caballo y mantiene la tensión.",
+      "porQue": "Contra 8.d4, el negro cambia en d4 con el caballo y mantiene la tensión. Es la primera de las ideas estratégicas de Bologan: cuando d4 no está apoyado por c3, el negro debe capturar sin piedad. Las dos excepciones son el Anti-Marshall de Judd (con ...b5 ya insertado), donde la captura obligada es con el caballo, y el de Matulovic (con a4 y ...b4), donde conviene ...d6.",
       "porQueNo": [
         {
           "uci": "e5d4",
@@ -203,7 +203,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7 d4d5": {
-      "porQue": "El Sistema Petrosian: el blanco cierra el centro y le quita al caballo de a5 su retirada natural a c6. Marin dedica su primer capítulo a este problema: el caballo queda fuera de juego en a5 o b7, y si el blanco frena su regreso por c5 con b4 (o b3), el negro puede quedar con una desventaja duradera."
+      "porQue": "El Sistema Petrosian: el blanco cierra el centro y le quita al caballo de a5 su retirada natural a c6. Marin dedica su primer capítulo a este problema: el caballo queda fuera de juego en a5 o b7, y si el blanco frena su regreso por c5 con b4 (o b3), el negro puede quedar con una desventaja duradera. El problema de la Chigorin es el destino del caballo de a5. Marin cita la advertencia de Tarrasch («si una pieza está mal, toda la posición está mal») y muestra partidas donde el caballo, encerrado en b7 por b4 y d5, decidió el resultado aunque casi todas las piezas ya estuvieran cambiadas. La medicina es el contrajuego rápido en el flanco de dama (...a5) o, si hace falta, un sacrificio del caballo en a5 para que las piezas negras puedan colaborar."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7 d4d5 a5c4": {
       "porQue": "Lo más activo y la preferida de Stockfish: el caballo salta a c4 antes de que b3 le quite la casilla, en lugar de retirarse a b7, donde quedaría encerrado."
@@ -305,7 +305,7 @@
       "porQue": "Arma el centro de peones."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7 b1d2": {
-      "porQue": "Desarrolla el caballo hacia f1 y g3."
+      "porQue": "Desarrolla el caballo hacia f1 y g3. Desarrolla el caballo hacia f1 y g3, y de paso deja claro el centro de la partida: según Marin, a las blancas les falta un paso para su objetivo principal, la ocupación estable del centro, pero eso no significa que el negro ya haya ganado la batalla estratégica."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7 b1d2 a5c6": {
       "porQue": "Vuelve con el caballo al centro para presionar d4.",
@@ -642,6 +642,24 @@
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 b3c2": {
       "porQue": "Retira el alfil a c2."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 a2a3": {
+      "porQue": "Contra 8.a3 (Suetin) Bologan propone la simple 8...d6, que acorta la preparación. Para él, la idea de dejar libre la casilla c3 para disuadir el Marshall está sobrevalorada."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 b3d5 f6d5 e4d5 c6b4": {
+      "porQue": "Bologan advierte contra 8.Ad5!? que, aunque tiene un buen puntaje práctico, la respuesta del negro es lógica: tomar y contraatacar d5 con el caballo. Después de 10.Cxe5 Cxd5 11.d4 Ab7 el desarrollo es sencillo."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 c2c3 d7d5 e4d5 f6d5 f3e5 c6e5 e1e5 c7c6 d2d3 e7d6 e5e1 d8h4 g2g3 h4h3 e1e4": {
+      "porQue": "Bologan advierte que 11...c6 jugado de forma mecánica deja a las blancas una ventaja segura tras 12.d3 Ad6 13.Te1 Dh4 14.g3 Dh3 15.Te4 (Stockfish coincide: alrededor de +0,3), y por eso presenta caminos alternativos al esquema con ...Ad6 y ...Dh4."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 d2d3 c6a5 b3c2 c7c5": {
+      "porQue": "Bologan observa que, cuando las blancas postergan d3 hasta que el alfil negro está en e7, el negro puede usar el esquema de Chigorin (...Ca5 y después ...c5), como en la variante Pilnik. El plan ...c5 puede combinarse luego con una cadena de peones en el flanco de dama."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6": {
+      "porQue": "Marin elige este orden (7...d6 antes de enrocar) en lugar de 7...O-O: según su análisis, enrocar en la jugada 7 dejaría algunos problemas menores tras 8.a4, y además el Ataque Marshall no forma parte de su repertorio. Con 7...d6 el negro sobreprotege e5 y amenaza ...Ca5, y abre la diagonal c8-h3 para el alfil."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 a2a4 c8g4": {
+      "porQue": "Para Marin, 8.a4 es menos eficaz que 8.c3 por 8...Ag4, con amenaza de ...Cd4 o de ...Axf3 seguido de ...Cd4. Si después 9.c3 O-O, el negro cuestiona la estrategia blanca con ...Ca5 y ...b4: el avance temprano del peón de a deja expuesto al alfil español."
     }
   },
   "fuentes": [
@@ -651,11 +669,11 @@
     },
     {
       "titulo": "Mihail Marin — A Spanish Repertoire for Black (Quality Chess, 2007)",
-      "capitulo": "cap. 1 «The Chigorin Variation - General Aspects» y cap. 3 «The Petrosian System»"
+      "capitulo": "cap. 1 «The Chigorin Variation - General Aspects» y cap. 3 «The Petrosian System»; cap. 1 «The Chigorin Variation – General Aspects»"
     },
     {
       "titulo": "Victor Bologan — Bologan's Ruy Lopez for Black (New In Chess, 2015)",
-      "capitulo": "caps. 14 «The Judd Anti-Marshall», 15 «The Gambit Lanka Line» (8.h3 Ab7) y 24 «The Pinkus Line» (13.Te2 Ag4 14.f3 Af5)"
+      "capitulo": "caps. 14 «The Judd Anti-Marshall», 15 «The Gambit Lanka Line» (8.h3 Ab7) y 24 «The Pinkus Line» (13.Te2 Ag4 14.f3 Af5); «Arsenal of Strategic Ideas & Themes»; caps. 12-14 (Anti-Marshall) y 19-28 (Marshall)"
     },
     {
       "titulo": "Ruy Lopez (Wikipedia en inglés)",
@@ -679,7 +697,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3": {
         "ok": true,
@@ -1388,6 +1406,30 @@
       "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 b3c2": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 a2a3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,0 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 b3d5 f6d5 e4d5 c6b4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 c2c3 d7d5 e4d5 f6d5 f3e5 c6e5 e1e5 c7c6 d2d3 e7d6 e5e1 d8h4 g2g3 h4h3 e1e4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 d2d3 c6a5 b3c2 c7c5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 a2a4 c8g4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
       }
     }
   }

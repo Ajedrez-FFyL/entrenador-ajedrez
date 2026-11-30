@@ -58,13 +58,13 @@
   ],
   "notas": {
     "e2e4 e7e5 g1f3 g8f6": {
-      "porQue": "Contraataca e4 en vez de defender e5."
+      "porQue": "Contraataca e4 en vez de defender e5. Janjgava presenta la Petrov como una defensa sólida que obliga a las blancas a luchar duro por la iniciativa, especialmente apropiada contra un jugador de ataque peligroso, a quien las posiciones resultantes pueden no gustarle. En la élite, donde las negras se conforman con tablas, es un caballito de batalla de muchos de los mejores del mundo; es también muy jugada por principiantes que simplemente copian al rival."
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5": {
       "porQue": "Toma el peón: ahora el negro tiene que recuperarlo con cuidado."
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6": {
-      "porQue": "Primero echa al caballo: así, cuando tome en e4, no va a haber descubiertos por la columna e. Es la forma más segura (3...Cxe4 también se juega, pero tras 4.De2 hay que conocer las trampas).",
+      "porQue": "Primero echa al caballo: así, cuando tome en e4, no va a haber descubiertos por la columna e. Es la forma más segura (3...Cxe4 también se juega, pero tras 4.De2 hay que conocer las trampas). El punto de 3...d6 según FCO: el negro echa primero al caballo de e5 y recién después toma en e4, de modo que recupera el peón de manera perfectamente natural. Esa es la gran diferencia con 3...Cxe4?!, que no pierde enseguida (4.De2 De7!) pero es apenas un sacrificio dudoso de peón, ya que las blancas siguen con 6.d4; y con 3...De7?!, que recupera el peón pero deja la dama muy expuesta tras 4.Cf3 o 4.d4 d6 5.Cf3 Dxe4+ 6.Ae2.",
       "porQueNo": [
         {
           "uci": "b8c6",
@@ -128,7 +128,7 @@
       "porQue": "Más en el espíritu de la Petrov que 3...Cc6 (que lleva a los Cuatro Caballos): si 4.Cxe5, el negro enroca y recupera el peón más tarde."
     },
     "e2e4 e7e5 g1f3 g8f6 b1c3 f8b4 f3e5 e8g8 f1e2": {
-      "porQue": "La forma correcta de sostener e4: sigue 5...Te8 6.Cd3 Axc3 7.dxc3 Cxe4 8.O-O, con igualdad.",
+      "porQue": "La forma correcta de sostener e4: sigue 5...Te8 6.Cd3 Axc3 7.dxc3 Cxe4 8.O-O, con igualdad. Para FCO, tras 4.Cxe5 O-O probablemente no conviene proteger el peón de e4 con 5.d3, porque 5...d5! da una fuerte iniciativa al negro. La línea principal es 5.Ae2 Te8 6.Cd3 Axc3 7.dxc3 Cxe4 8.O-O.",
       "porQueNo": [
         {
           "uci": "d2d3",
@@ -143,10 +143,10 @@
       "porQue": "La forma tranquila: el caballo vuelve, la posición es sólida, pero la iniciativa queda por ahora en manos blancas."
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 d6d5 f1d3 f8e7 e1g1 b8c6": {
-      "porQue": "Más activo que 7...O-O: el caballo presiona d4 y prepara la respuesta ...Ag4 contra el natural Te1."
+      "porQue": "Más activo que 7...O-O: el caballo presiona d4 y prepara la respuesta ...Ag4 contra el natural Te1. FCO observa que, en esta posición clásica, la jugada del negro que realmente es línea principal no es el insípido 7...O-O sino la más agresiva 7...Cc6 (o 6...Cc6 7.O-O Ae7). Es una forma excelente de anticipar el natural 8.Te1."
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 d6d5 f1d3 f8e7 e1g1 b8c6 f1e1 c8g4": {
-      "porQue": "La clavada sostiene el caballo de e4 de forma indirecta: si 9.Axe4 dxe4 10.Txe4 Axf3 11.Dxf3 Cxd4, el negro recupera el peón y no hay ventaja blanca."
+      "porQue": "La clavada sostiene el caballo de e4 de forma indirecta: si 9.Axe4 dxe4 10.Txe4 Axf3 11.Dxf3 Cxd4, el negro recupera el peón y no hay ventaja blanca. Ante 8.Te1 el negro tiene la réplica agresiva 8...Ag4. Si 9.Axe4 dxe4 10.Txe4 Axf3 11.Dxf3 (o 11.gxf3 f5) 11...Cxd4, las blancas no tienen ninguna ventaja. Y si protegen d4 con 9.c3, el negro aprovecha esa pausa para jugar 9...f5, un avance que suele ser poco fiable por c4 y Ce5 pero que aquí se juega con más seguridad."
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 d6d5 f1d3 f8e7 e1g1 b8c6 f1e1 c8g4 c2c3 f7f5": {
       "porQue": "Con c3 ya jugado, el avance ...f5 es sólido: c4 y Ce5 pierden fuerza con las piezas negras tan activas."
@@ -158,7 +158,7 @@
       "porQue": "La otra gran opción: si las blancas juegan c4 para socavar e4, el negro sostiene d5 con ...c6."
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 d6d5 f1d3 f8d6 e1g1 e8g8 c2c4 c7c6": {
-      "porQue": "El punto de 6...Ad6: la cadena c6-d5 sostiene el caballo de e4. La partida puede volverse muy aguda."
+      "porQue": "El punto de 6...Ad6: la cadena c6-d5 sostiene el caballo de e4. La partida puede volverse muy aguda. El sentido de 6...Ad6 es que el negro quiere contestar al plan c4 con ...c6. Para FCO, la posición crítica surge tras 7.O-O O-O 8.c4 c6; el blanco tiene un peón de dama aislado en varias líneas y la partida exige entender posiciones y valorar pequeñas ventajas más que un olfato táctico."
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 d6d5 f1d3 f8d6 e1g1 e8g8 c2c4 c7c6 c4d5 c6d5 b1c3 e4c3 b2c3 c8g4": {
       "porQue": "Clavar el caballo es lo más prudente: sin el caballo de e4, el flanco de rey negro queda expuesto, y 11...Cc6 12.Cg5 ya es peligroso."
@@ -167,10 +167,10 @@
       "porQue": "Hasta 1970 se la consideraba tan buena como 3...Cxe4; hoy la eligen quienes quieren evitar las líneas más analizadas."
     },
     "e2e4 e7e5 g1f3 g8f6 d2d4 e5d4 e4e5 f6e4 d1d4 d7d5 e5d6 e4d6": {
-      "porQue": "Cuidado con el negro: las blancas tienen una pequeña ventaja de desarrollo (por ejemplo 7.Cc3 Cc6 8.Df4) que no hay que dejar crecer."
+      "porQue": "Cuidado con el negro: las blancas tienen una pequeña ventaja de desarrollo (por ejemplo 7.Cc3 Cc6 8.Df4) que no hay que dejar crecer. Con 3.d4 las blancas buscan el mismo tipo de posición que tras 3.Cxe5; la única diferencia es dónde está el caballo (f3 en un caso, e5 en el otro). En la línea 4.e5 Ce4 5.Dxd4 d5 6.exd6 Cxd6, FCO advierte que tras 7.Cc3 Cc6 8.Df4 el negro debe jugar con mucho cuidado."
     },
     "e2e4 e7e5 g1f3 g8f6 d2d4 f6e4 f1d3 b8c6": {
-      "porQue": "El hallazgo de Murei (1993): devuelve el peón de e5 para desarrollar rápido. Si 5.Axe4, 5...d5 recupera la pieza."
+      "porQue": "El hallazgo de Murei (1993): devuelve el peón de e5 para desarrollar rápido. Si 5.Axe4, 5...d5 recupera la pieza. La jugada 4...Cc6!? del ruso Murey (1993) puede desarmar toda la variante 3.d4: si 5.Axe4, el negro recupera la pieza con 5...d5 6.Ad3 e4, e incluso la ingeniosa 5.d5 no la refuta, por 5...Cc5 (o 5...Cf6) 6.dxc6 e4. Con el análisis se vio que las blancas igual conservan chances, y 4...d5 siguió siendo la jugada más usada."
     },
     "e2e4 e7e5 g1f3 g8f6 d2d4 f6e4 f1d3 b8c6 d3e4 d7d5 e4d3 e5e4": {
       "porQue": "La horquilla de peón: el alfil de d3 y el caballo de f3 están atacados a la vez y el negro recupera la pieza."
@@ -197,7 +197,7 @@
       "porQue": "Cambia caballos: el blanco retoma con el peón d y enroca largo."
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f7": {
-      "porQue": "Según Stockfish es un error: era mejor 4. Cf3 (+0,5 contra −0,7, para el bando que juega).",
+      "porQue": "Según Stockfish es un error: era mejor 4. Cf3 (+0,5 contra −0,7, para el bando que juega). Para FCO el impacto de 4.Cxf7 es sobre todo psicológico: el negro que contaba con su plácido medio juego de Petrov debe decidir si se intimida; el blanco, si de verdad cree en sus chances. A cambio de la pieza, las blancas obtienen una iniciativa larga, basada en un centro de peones amenazante y en la inseguridad del rey negro tras 4...Rxf7 5.d4. El motor la considera un error: el curso la marca así.",
       "error": true
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f7 e8f7": {
@@ -228,14 +228,14 @@
       "porQue": "Cambia el alfil por el caballo centralizado."
     },
     "e2e4 e7e5 g1f3 g8f6 f1c4": {
-      "porQue": "Según Stockfish es un error: era mejor 3. Cxe5 (+0,5 contra −0,5, para el bando que juega).",
+      "porQue": "Según Stockfish es un error: era mejor 3. Cxe5 (+0,5 contra −0,5, para el bando que juega). Para Janjgava, 3.Ac4 se analizó en el siglo XIX y tuvo una nueva ola de popularidad a principios de los noventa. Las blancas tienen que estar dispuestas a sacrificar un peón a cambio de chances reales de ataque, pero el negro puede declinar la oferta y neutralizar buena parte de su potencial.",
       "error": true
     },
     "e2e4 e7e5 g1f3 g8f6 f1c4 f6e4": {
       "porQue": "Toma el peón."
     },
     "e2e4 e7e5 g1f3 g8f6 f1c4 f6e4 b1c3": {
-      "porQue": "Ofrece cambiar caballos para ganar tiempo."
+      "porQue": "Ofrece cambiar caballos para ganar tiempo. En la mayoría de las líneas de la Petrov los peones de e4 y e5 desaparecen, lo que reduce la tensión central. La pregunta entonces es si las blancas pueden aprovechar su tiempo de ventaja. Si no lo logran, la estructura simétrica y la columna e abierta pueden llevar a cambios tempranos y a una igualdad muerta; pero si eligen una de las líneas críticas, el juego se vuelve muy agudo, y a veces es el negro quien sacrifica material para ganar la iniciativa."
     },
     "e2e4 e7e5 g1f3 g8f6 f1c4 f6e4 b1c3 d7d5": {
       "porQue": "Sostiene el caballo y ataca el alfil de c4.",
@@ -537,7 +537,7 @@
       "porQue": "Recupera el peón."
     },
     "e2e4 e7e5 g1f3 g8f6 b1c3 f8b4 f3e5 e8g8 f1e2 f8e8 e5d3 b4c3 d2c3 f6e4 e1g1": {
-      "porQue": "Enroca."
+      "porQue": "Enroca. Con 6...Axc3 7.dxc3 Cxe4 el negro recupera el peón; las blancas quedan con peones doblados en c, pero con la pareja de alfiles y la columna d abierta para las torres."
     },
     "e2e4 e7e5 g1f3 g8f6 b1c3 f8b4 f3e5 e8g8 f1e2 f8e8 e5d3 b4c3 d2c3 f6e4 e1g1 d7d6": {
       "porQue": "Sostiene la estructura."
@@ -938,6 +938,10 @@
     },
     "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 f8e7 f1d3": {
       "porQue": "Desarrolla y ataca el caballo de e4."
+    },
+    "e2e4 e7e5 g1f3 g8f6 d2d3": {
+      "porQue": "Para FCO, 3.d3 no es suficientemente agresiva para preocupar al negro: es el tipo de jugada que indica la disposición de abandonar la teoría en lugar de hacer un aporte. Stockfish prefiere 3.Cxe5 (3.d3 pierde 0,09), por eso se marca como algo inferior.",
+      "inferior": true
     }
   },
   "fuentes": [
@@ -958,12 +962,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Lasha Janjgava — The Petroff Defence (trad. Graham Burgess; material adicional de John Nunn; Gambit, 2001)",
+      "capitulo": "Introducción; cap. 1 «Unusual Third Moves for White»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e5 g1f3 g8f6": {
         "ok": true,
@@ -2104,6 +2112,10 @@
       "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 f8e7 f1d3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 g8f6 d2d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18) prefiere Cxe5: +0,5 contra −0,0 (marcada como inferior pero jugable)"
       }
     }
   }

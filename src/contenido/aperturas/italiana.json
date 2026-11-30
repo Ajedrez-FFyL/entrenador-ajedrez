@@ -113,7 +113,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 d2d3": {
-      "porQue": "Giuoco Pianissimo: defiende e4 y deja d4 para más adelante. Juego lento y de maniobras."
+      "porQue": "Giuoco Pianissimo: defiende e4 y deja d4 para más adelante. Juego lento y de maniobras. Según FCO, 4.c3 es el movimiento clásico, pero ha perdido terreno. El tratamiento moderno pasa por 5.d3 (o 5.b4 Ab6 6.d3): en el segundo caso la pregunta es si b4 es un paso extra útil o solo un avance que da al alfil negro una casilla estable en b6."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 d2d3 d7d6": {
       "porQue": "Sostiene e5 y abre el alfil de c8: estructura sólida y simétrica.",
@@ -178,7 +178,7 @@
       "porQue": "El Giuoco Pianissimo («juego muy tranquilo»): sólido, posterga la lucha. Con c3, O-O, Te1 y a veces a4 se volvió una de las líneas principales de 1.e4 e5."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6": {
-      "porQue": "Lo más natural: ataca e4 y obliga al blanco a sostenerlo."
+      "porQue": "Lo más natural: ataca e4 y obliga al blanco a sostenerlo. FCO observa que 4.d3 es el hermano gemelo de 3...Cf6 4.d3: las blancas optan por una lucha posicional lenta, no por líneas tácticas llamativas."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6 e1g1 d7d6 c2c3": {
       "porQue": "El plan moderno: c3 prepara d4 y le deja al alfil la retirada a c2 si lo atacan con ...Ca5."
@@ -306,7 +306,7 @@
       "inferior": true
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b1c3 g8f6 d2d3": {
-      "porQue": "Defiende e4 con un peón."
+      "porQue": "Defiende e4 con un peón. Para FCO, esta es la transposición moderna a una Italiana de cuatro caballos: las blancas juegan d3 y mantienen todas sus opciones, sin comprometerse todavía con c3 y d4. El esquema es el mismo que en la Española con d3."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b1c3 g8f6 d2d3 d7d6 c1g5 h7h6 g5f6": {
       "porQue": "Cambia el alfil por el caballo y dobla los peones negros."
@@ -596,7 +596,7 @@
       "porQue": "Retira el alfil."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 b2b4 c5b6 d2d3": {
-      "porQue": "Sostiene e4."
+      "porQue": "Sostiene e4. El alfil negro se retira a b6 y sigue apuntando a f2. FCO deja abierta la pregunta de si b4 es un paso adelante realmente útil."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 b2b4 c5b6 d2d3 d7d6": {
       "porQue": "Sostiene e5."
@@ -865,6 +865,12 @@
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6 e1g1 d7d6 c2c3 e8g8 h2h3 a7a5 f1e1": {
       "porQue": "La torre apoya e4."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1c4 f8e7 d2d4 d7d6": {
+      "porQue": "Es la vieja Defensa Húngara: sólida y con poca teoría. FCO la menciona como alternativa para quien no confíe en sí mismo en las líneas agudas de 3...Ac5 y 3...Cf6, a las que considera las pruebas críticas de 3.Ac4."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 d2d3": {
+      "porQue": "Es el enfoque moderno, igual que contra 3...Ac5: las blancas optan por una lucha posicional lenta y no por líneas llamativas (según FCO)."
     }
   },
   "fuentes": [
@@ -894,7 +900,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e5": {
         "ok": true,
@@ -1915,6 +1921,14 @@
       "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6 e1g1 d7d6 c2c3 e8g8 h2h3 a7a5 f1e1": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1c4 f8e7 d2d4 d7d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 d2d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
       }
     }
   }

@@ -134,7 +134,7 @@
       "porQue": "Echa otra vez al caballo con tiempo."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6a5 c4b5 c7c6 d5c6 b7c6 b5e2 h7h6 g5f3 e5e4 f3e5": {
-      "porQue": "El caballo se instala en e5.",
+      "porQue": "El caballo se instala en e5. FCO considera 9.Cf3 la jugada clásica: el negro seguirá hostigando al caballo con 9...e4 10.Ce5. 9.Ch3 deja al caballo bastante afuera de juego, pero tiene la ventaja de dejar que las blancas desarrollen más rápido el flanco de dama.",
       "porQueNo": [
         {
           "uci": "f3g1",
@@ -237,7 +237,7 @@
       "porQue": "Variante Ulvestad: ofrece un peón para desviar al alfil de la diagonal a2-g8 y recuperar d5."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 b7b5 c4f1": {
-      "porQue": "La retirada que recomienda Estrin, y la mejor según Stockfish: el alfil no se deja desviar.",
+      "porQue": "La retirada que recomienda Estrin, y la mejor según Stockfish: el alfil no se deja desviar. FCO nota la paradoja de la Ulvestad: 6.Axb5 Dxd5 da la iniciativa al negro, mientras que la retirada 6.Af1, que parece poco probable, es la opción de lucha real: si 6...Dxd5 las blancas tienen la poderosa 7.Cc3 (y solo después 8.Axb5), y 6...Cxd5 se contesta con 7.Axb5, tras lo cual el negro ya no puede responder ...Dd5.",
       "porQueNo": [
         {
           "uci": "c4b5",
@@ -269,7 +269,7 @@
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5 d2d4": {
       "inferior": true,
-      "porQue": "Ataque Lolli: abre el centro antes de sacrificar en f7. Si el negro toma con el peón, 0-0, Te1 y el sacrificio en f7 llegan con mucha fuerza; pero según Stockfish es algo menos fuerte que 6.Cxf7, porque el negro tiene 6...Cxd4."
+      "porQue": "Ataque Lolli: abre el centro antes de sacrificar en f7. Si el negro toma con el peón, 0-0, Te1 y el sacrificio en f7 llegan con mucha fuerza; pero según Stockfish es algo menos fuerte que 6.Cxf7, porque el negro tiene 6...Cxd4. FCO señala que 6.d4! es todavía más fuerte que 6.Cxf7!?: si 6...Cxd4 7.c3 el negro simplemente pierde una pieza, y con 6...exd4 7.O-O las blancas consiguen un ataque tremendo por la columna e. Un ejemplo: 7...Ae7 8.Cxf7 Rxf7 9.Dh5+ Re6?, que pierde por 10.Te1+."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5 d2d4 c6d4": {
       "porQue": "Lo mejor según Stockfish: el caballo se instala en d4 y, si c3, ...b5 echa al alfil de la diagonal hacia f7.",
@@ -366,7 +366,7 @@
       "porQue": "Defiende e4 y desarrolla."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 b1c3 f6e4 c3e4 d7d5": {
-      "porQue": "Horquilla de peón: ataca el alfil y el caballo para recuperar la pieza."
+      "porQue": "Horquilla de peón: ataca el alfil y el caballo para recuperar la pieza. FCO destaca que 4.Cc3 muestra un lado negativo de 3.Ac4: lejos de defender e4, la jugada es una invitación a tomarlo. Con la combinación estándar 4...Cxe4! 5.Cxe4 d5, y por ejemplo 6.Ad3 dxe4 7.Axe4 Ad6, el negro puede estar muy conforme: desarrolla libremente y, con el peón en e5, tiene una posición central sólida."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 d2d3 f8c5": {
       "porQue": "Desarrolla el alfil a su mejor diagonal."
@@ -697,6 +697,15 @@
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6b4": {
       "porQue": "El caballo apunta a d5 y c2.",
       "inferior": true
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5": {
+      "porQue": "Según FCO, 3...Cf6 es en realidad un sacrificio de peón, y 4.Cg5 es la manera de aceptarlo, con grandes complicaciones. Como alternativa «normal», las blancas pueden jugar 4.d4, que combina motivos de la Italiana y de la Escocesa."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 e1g1 f6e4 d2d4 d7d5": {
+      "porQue": "A diferencia de la Española (donde 4.O-O es la réplica más peligrosa a 3...Cf6), aquí el negro simplemente captura en e4: tanto 5.d4 como 5.Te1 (o 5.De2) se contestan con 5...d5, que protege al caballo y ataca al alfil."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 f8c5 c4f7 e8e7 f7d5 h8f8": {
+      "porQue": "Según FCO, si 5.Axf7+ el negro responde con calma 5...Re7: juzga (o espera) que tras 6.Ad5 Tf8, por ejemplo, su ventaja de desarrollo compense el peón perdido. Es una muestra de optimismo y audacia que palidece frente a lo que pasa tras 5.Cxf7 Axf2+!, de donde nacen algunas de las variantes más misteriosas de la apertura."
     }
   },
   "fuentes": [
@@ -710,7 +719,7 @@
     },
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Italian Game», sección «Two Knights Defence»"
+      "capitulo": "«Italian Game», sección «Two Knights Defence»; «Italian Game», sección «Two Knights Defence: 3...Cf6»"
     },
     {
       "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 2 (Quality Chess, 2012)",
@@ -730,7 +739,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6a5 c4b5": {
         "ok": true,
@@ -1463,6 +1472,18 @@
       "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6b4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) prefiere Ca5: −0,3 contra −0,7 (marcada como inferior pero jugable)"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 e1g1 f6e4 d2d4 d7d5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,7 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 f8c5 c4f7 e8e7 f7d5 h8f8": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −1,1 para el bando que mueve"
       }
     }
   }

@@ -57,7 +57,7 @@
   "trampas": [],
   "notas": {
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4": {
-      "porQue": "Lo más directo: amenaza dxe5 y abre el centro.",
+      "porQue": "Lo más directo: amenaza dxe5 y abre el centro. Igual que en la Abierta, otras maneras de recuperar el peón (5.Axc6 o 5.Te1 Cd6 6.Cxe5 Ae7) son demasiado modestas para molestar al negro. Con 5.d4 las blancas buscan desarrollar con la mayor agresividad posible, y frustrar esa agresividad es justamente el sentido del juego del negro en esta línea.",
       "porQueNo": [
         {
           "uci": "b1c3",
@@ -69,7 +69,7 @@
       "porQue": "También bueno: recupera el peón después de ...Cd6."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6": {
-      "porQue": "El caballo ataca al alfil de b5."
+      "porQue": "El caballo ataca al alfil de b5. Si se hubieran insertado antes 3...a6 4.Aa4, el negro no tendría este ataque al alfil. FCO destaca que, por esta razón, la apertura toma un carácter único: no hay en toda la teoría de aperturas un paralelo exacto."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6 b5c6": {
       "porQue": "Cambia para entrar en el final de la Berlina.",
@@ -97,7 +97,7 @@
       "porQue": "Cambia damas: el rey negro pierde el enroque. Es el famoso final de la Berlina."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6 b5c6 d7c6 d4e5 d6f5 d1d8 e8d8": {
-      "porQue": "Única: el rey retoma."
+      "porQue": "Única: el rey retoma. FCO cuenta cómo esta posición se convirtió, en pocos años, en una pesadilla para el jugador de 1.e4 que busca un ataque franco: el manual repetía que el blanco está algo mejor, pero lo difícil es decir qué debe hacer. Por eso se la llama el «Muro de Berlín». La posición negra es algo estrecha pero sin debilidades, la pareja de alfiles puede empezar a dictar el curso, y el rey va a c8 o e8: sin damas, crear algo parecido a un ataque contra él es una tarea ardua."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6 b5c6 d7c6 d4e5 d6f5 d1d8 e8d8 b1c3": {
       "porQue": "Desarrollo; el plan blanco es avanzar la mayoría del flanco de rey.",
@@ -109,7 +109,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6 b5c6 d7c6 d4e5 d6f5 d1d8 e8d8 b1c3 c8d7": {
-      "porQue": "Prepara ...Rc8: el rey negro busca refugio en el flanco de dama."
+      "porQue": "Prepara ...Rc8: el rey negro busca refugio en el flanco de dama. La jugada que permite ...Rc8: el rey se refugia en el flanco de dama y la torre de a8 queda libre. FCO señala que casi todas estas variantes obligan al blanco a iniciar un ataque largo en el flanco de rey, avanzando f4 y g4, mientras el negro acecha para contraatacar; exige perspicacia posicional y paciencia a ambos."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6 b5c6 d7c6 d4e5 d6f5 d1d8 e8d8 b1c3 h7h6": {
       "porQue": "Una jugada útil: le quita g5 a las piezas blancas."
@@ -157,7 +157,7 @@
       "porQue": "Toma el peón."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 d7d6 d2d4": {
-      "porQue": "Ocupa el centro."
+      "porQue": "Ocupa el centro. FCO ve 4...d6 como un orden más preciso que 3...d6, porque las blancas ya enrocaron corto y no pueden elegir el enroque largo, algo habitual en la Steinitz propiamente dicha."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 d7d6 d2d4 f6d7": {
       "porQue": "Defiende e5 con el caballo."
@@ -519,12 +519,18 @@
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 d2d4 e5d4 e1g1 a7a6 b5c6": {
       "porQue": "Cambia el alfil por el caballo."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1": {
+      "porQue": "Según FCO, enrocar es lejos la jugada más popular y teóricamente crítica; el blanco tiene las mismas opciones que tras 3...a6 4.Aa4 Cf6: 4.d3, 4.d4, 4.De2 y 4.Cc3 (que transpone a los Cuatro Caballos), y hasta 4.Axc6 se jugó, aunque la teoría casi no la considera. 4...Ae7 y 4...Ac5 son legales pero mucho menos jugadas y, por lo tanto, menos analizadas."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6 b5c6 d7c6 d4e5 d6f5 d1d8 e8d8 b1c3 c8e6 f3g5": {
+      "porQue": "Para FCO, 9...Ae6 parece natural pero invita a 10.Cg5, que elimina la pareja de alfiles. Por eso el negro preparó 9...h6 o 9...Re8, y luego se vio que 9...Ad7, que permite ...Rc8, también es una opción seria."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Ruy Lopez», sección «Berlin Defence»"
+      "capitulo": "«Ruy Lopez», sección «Berlin Defence»; «Ruy Lopez», «Berlin Defence» (4.O-O y el Muro de Berlín)"
     },
     {
       "titulo": "Ruy Lopez (Wikipedia en inglés)",
@@ -544,7 +550,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4": {
         "ok": true,
@@ -1141,6 +1147,14 @@
       "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 d2d4 e5d4 e1g1 a7a6 b5c6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6 b5c6 d7c6 d4e5 d6f5 d1d8 e8d8 b1c3 c8e6 f3g5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
       }
     }
   }
