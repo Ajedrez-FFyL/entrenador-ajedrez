@@ -3,6 +3,40 @@
   "nombre": "Defensa Semieslava",
   "raiz": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6",
   "resumen": "El negro sostiene d5 con dos peones (c6 y e6). La amenaza escondida es ...dxc4 seguida de ...b5 para quedarse con el peón. Las blancas eligen entre el juego tranquilo con e3 (que lleva a la Merano) y las líneas muy agudas con Ag5 (Moscú y Botvinnik).",
+  "organizacion": "La Semieslava combina las dos defensas vecinas: como en la Eslava, el negro sostiene d5 con el peón de c; como en el Gambito de Dama rehusado, también con el peón de e. Ese doble apoyo parece encerrar al alfil de c8, y Shaw advierte que el negro no piensa mantener d5 a cualquier costo: su plan verdadero es tomar en c4 en el momento justo, jugar ...b5 y ...Ab7, y después preparar ...c5 para abrir la diagonal. Por eso la amenaza escondida detrás de 4...e6 es ...dxc4.\n\nEsa amenaza obliga a las blancas a decidir en la quinta jugada, y el árbol se parte justo ahí. Con 5.e3 se juega la partida posicional: después de 5...Cbd7 las blancas eligen entre 6.Ad3, que lleva a la Merano (el negro toma en c4, juega ...b5 y gana espacio en el flanco de dama con tiempo sobre el alfil), y 6.Dc2, la Anti-Merano, que evita ese tiempo perdido y suele ser más tranquila. Con 5.Ag5 las blancas clavan el caballo y desafían al negro a tomar en c4: 5...dxc4 es la Botvinnik, con material desequilibrado y un rey negro expuesto a cambio de una mayoría de peones en el flanco de dama, y 5...h6 es la Moscú, que pregunta al alfil antes de decidir.\n\nLas dos grandes ramas son, entonces, la Merano (estrategia, planes de peones y ruptura en e4 y c5) y las variantes con Ag5 (táctica pura, con mucha teoría). Según Shaw, un jugador no preparado que entra a cualquiera de las líneas principales contra un rival bien preparado se arriesga a perder enseguida.",
+  "caracterVariantes": [
+    {
+      "nombre": "Merano (5.e3 Cbd7 6.Ad3)",
+      "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 f1d3 d5c4 d3c4 b7b5 c4d3",
+      "texto": "El negro espera a que el alfil blanco salga a d3 y recién entonces toma en c4: la jugada de alfil blanco queda gastada y ...b5 llega con tiempo. De acá se bifurca en 8...a6 y 8...Ab7, dos líneas con miles de partidas y un enorme cuerpo de teoría que Shaw desaconseja memorizar a un jugador sin experiencia."
+    },
+    {
+      "nombre": "Merano: 8...a6 9.e4 c5",
+      "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 f1d3 d5c4 d3c4 b7b5 c4d3 a7a6 e3e4 c6c5",
+      "texto": "La ruptura típica de la Merano: las blancas ocupan el centro con e4 y el negro lo ataca de inmediato con ...c5. Es la posición en la que cada bando juega su plan y la tensión central se resuelve rápido."
+    },
+    {
+      "nombre": "Anti-Merano (6.Dc2)",
+      "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 d1c2",
+      "texto": "Las blancas evitan la Merano porque no gastan una jugada en Ad3. Según Shaw, es una línea relativamente tranquila y de poca teoría, aunque con un par de variantes suicidas. Tomar en c4 enseguida no conviene al negro: después de 6...dxc4 7.Axc4 las blancas tienen la Dc2 de regalo respecto de la línea principal."
+    },
+    {
+      "nombre": "Botvinnik (5.Ag5 dxc4)",
+      "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7",
+      "texto": "Es tan complicada y confusa como se puede en ajedrez, dice Shaw. Las blancas sacrifican una pieza por dos peones y un ataque; el negro queda con piezas muy activas (...Ab7, ...Db6, enroque largo, ...c5) y una mayoría peligrosa en el flanco de dama, a cambio de un rey expuesto y un peón h pasado blanco, que puede coronar si se simplifica. Hay tanta teoría que se han escrito libros enteros sobre ella."
+    },
+    {
+      "nombre": "Moscú (5.Ag5 h6)",
+      "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 h7h6 g5h4",
+      "texto": "El negro evita la Botvinnik y le pregunta al alfil antes de decidir. Shaw destaca dos respuestas interesantes: la controlada 6.Axf6, que acepta el cambio, y el gambito 6.Ah4, en el que las blancas dejan en el aire el peón de c4 para jugar e4. Es un sistema táctico, de líneas largas y forzadas, para quien disfruta del conocimiento teórico."
+    },
+    {
+      "nombre": "5.e3 a6 (otro orden)",
+      "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 a7a6",
+      "texto": "El negro prepara ...dxc4 y ...b5 en un orden distinto al de la Merano: la jugada ...a6 ya está hecha antes de que las blancas decidan dónde poner el alfil. Es una línea de poco uso, que se resuelve con las mismas ideas de peones que la Merano."
+    }
+  ],
+  "historia": "Según FCO, el nombre Semieslava alude al carácter híbrido de la variante: con la jugada característica 4...e6 es, en los hechos, un cruce entre la Eslava y el Gambito de Dama rehusado.",
   "planesBlancas": [
     "Con e3 y Ad3: ganar el tiempo que pierde el negro al tomar en c4 y buscar e4.",
     "Con Ag5: clavar el caballo y entrar en líneas tácticas."
@@ -26,7 +60,7 @@
       "porQue": "Sostiene d5 con los dos peones y abre el alfil de f8. Amenaza ...dxc4 y ...b5 para quedarse con el peón."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3": {
-      "porQue": "Sostiene d4 y deja salir al alfil de f1: lleva a la Merano.",
+      "porQue": "La alternativa modesta, simple y popular, según Schandorff: también puede volverse muy aguda si los dos bandos insisten, y tras 5...Cbd7 6.Ad3 dxc4 7.Axc4 b5 8.Ad3 se llega a la Merano. Sugiere además la ingeniosa 6.Dc2 Ad6 7.g4 como alternativa a 5.Ag5. Ni una ni otra es un atajo: si las blancas no mantienen la iniciativa, las esperanzas de ventaja se esfuman.",
       "porQueNo": [
         {
           "uci": "e2e4",
@@ -39,10 +73,10 @@
       ]
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5": {
-      "porQue": "Clava el caballo: lleva a las variantes Moscú (...h6) y Botvinnik (...dxc4), muy tácticas."
+      "porQue": "La respuesta más activa y crítica, según Schandorff: lleva a complicaciones extremas y a posiciones muy desequilibradas, y quien la juega debe estar dispuesto a arriesgar y a que el análisis por computadora lo supere. Muchas variantes están al borde del filo y una sola novedad puede dar vuelta las evaluaciones; por eso hay que seguir de cerca la teoría. Con buen conocimiento de los fundamentos y confianza, dice, es un arma tremenda."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7": {
-      "porQue": "Desarrolla y prepara ...dxc4 con ...b5, o la ruptura ...e5.",
+      "porQue": "Primero se espera a que el alfil blanco salga de f1: si el negro tomara en c4 enseguida (5...dxc4 6.Axc4 Cbd7), perdería un tiempo bastante feo antes de empezar el plan ...b5 (Shaw).",
       "porQueNo": [
         {
           "uci": "d5c4",
@@ -77,7 +111,7 @@
       "porQue": "Merano: gana espacio en el flanco de dama con tiempo sobre el alfil."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 f1d3 d5c4 d3c4 b7b5 c4d3": {
-      "porQue": "La mejor casilla: desde d3 el alfil vigila e4."
+      "porQue": "Es la Merano: el negro decide entre 8...a6 y 8...Ab7, dos jugadas muy respetadas que se jugaron miles de veces y tienen una enorme teoría. Shaw le aconseja a un jugador sin experiencia no tratar de memorizarla. Desde d3 el alfil vigila e4."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 f1d3 d5c4 d3c4 b7b5 c4d3 a7a6": {
       "porQue": "Prepara ...c5, la ruptura clave para atacar d4."
@@ -104,7 +138,7 @@
       "porQue": "Lo normal: tras 7.Ad3 O-O 8.O-O, el negro puede elegir entre ...dxc4 con ...b5 o ...e5, o una jugada de espera como ...De7."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 d1c2 f8d6 g2g4": {
-      "porQue": "El salvaje 7.g4: complicaciones insondables. Es el único problema teórico serio de 6...Ad6."
+      "porQue": "Hace unos diez años, dice Shaw (2002), esta jugada era casi desconocida y hoy es una de las líneas principales. Tiene una lógica posicional escondida: las blancas pueden enrocar largo con facilidad y el negro no, así que, si se abre el flanco de rey, el rey negro lo va a pasar mal. Es el único problema teórico serio de 6...Ad6."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 f1d3 d5c4 d3c4 b7b5 c4d3 a7a6 e3e4 c6c5 e4e5 c5d4": {
       "porQue": "La respuesta fuerte a 10.e5: abre una verdadera jungla de variantes. Tras 11.Cxb5, el negro elige entre ...Cg4, ...axb5 y ...Cxe5."
@@ -964,6 +998,33 @@
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 d1c2 f8d6 g2g4 h7h6 h2h3 e8g8 c1d2 d5c4 g4g5": {
       "porQue": "Avanza contra el enroque."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 f1d3 d5c4 d3c4 b7b5 c4d3 a7a6 e3e4 c6c5 e4e5 c5d4 c3b5": {
+      "porQue": "Una línea principal enormemente complicada y teórica. Shaw la pone como ejemplo de la clase de variante que un jugador poco experimentado debería evitar: la cantidad de líneas tácticas forzadas hace que, entre jugadores de club, gane el que tiene mejor memoria."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 e5f6": {
+      "porQue": "El orden de jugadas normal para llegar a la línea principal; con 11.g3 se puede llegar a líneas muy distintas y también teóricas, aunque en la partida de Shaw se transpone a la misma (Rogozenko-Tella)."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8a8 e1h1 c6c5": {
+      "porQue": "Una posición clásica de la Botvinnik: el negro tiene piezas activas y una mayoría peligrosa en el flanco de dama; la desventaja es el rey expuesto y el peón h pasado blanco (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 h8g8": {
+      "porQue": "Evita que las blancas vuelvan a la línea principal con ...Ab7, Ag2 y exf6 (Shaw, partida Ravi-Harikrishna)."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 h7h6 g5h4 d5c4 e2e4 g7g5": {
+      "porQue": "El sentido de este orden de jugadas: tras 6.Ah4 dxc4 7.e4, la jugada 7...g5 evita la línea Botvinnik. Este gambito tuvo períodos de popularidad entre los jugadores atacantes, según Shaw, y 6.Ah4 es la continuación más común probablemente porque mantiene el control de la posición."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 h7h6 g5f6": {
+      "porQue": "El cambio controlado, según Shaw: el negro se queda con la pareja de alfiles a cambio de que las blancas simplifiquen la clavada. Es una de las dos maneras interesantes de responder a 5...h6."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 h7h6 g5h4 d5c4 e2e4 g7g5 h4g3 b7b5": {
+      "porQue": "Acá las blancas sacrificaron un peón, pero a diferencia de la Botvinnik la compensación es obvia: ventaja de desarrollo y un flanco de rey negro debilitado que puede atacarse con h4 (Schandorff). La pregunta es si vale más que un peón."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 b8d7 e2e3 d8a5": {
+      "porQue": "La Cambridge Springs en el orden de jugadas de la Semieslava. El negro clava el caballo de c3 y amenaza ...Ce4, y las blancas deben reaccionar con energía para mantener la iniciativa (Schandorff)."
+    },
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 f8e7": {
+      "porQue": "El negro opta por una posición de Gambito de Dama rehusado. Schandorff observa que ...c6 se jugó prematuramente, y que las blancas no tienen dificultades para conseguir una ventaja posicional."
     }
   },
   "fuentes": [
@@ -988,12 +1049,16 @@
     {
       "titulo": "Lars Schandorff — Playing the Queen's Gambit: A Grandmaster Guide (Quality Chess, 2009)",
       "capitulo": "cap. 4, «The Semi-Slav»: «Theory: Moscow Gambit»"
+    },
+    {
+      "titulo": "John Shaw — Starting Out: The Queen's Gambit (Everyman, 2002)",
+      "capitulo": "caps. 4 y 5, «The Semi-Slav»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6": {
         "ok": true,
@@ -2166,6 +2231,42 @@
       "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 d1c2 f8d6 g2g4 h7h6 h2h3 e8g8 c1d2 d5c4 g4g5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 e2e3 b8d7 f1d3 d5c4 d3c4 b7b5 c4d3 a7a6 e3e4 c6c5 e4e5 c5d4 c3b5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 e5f6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,5 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8a8 e1h1 c6c5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,7 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 h8g8": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 h7h6 g5h4 d5c4 e2e4 g7g5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 h7h6 g5f6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 h7h6 g5h4 d5c4 e2e4 g7g5 h4g3 b7b5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 b8d7 e2e3 d8a5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 f8e7": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
       }
     }
   }

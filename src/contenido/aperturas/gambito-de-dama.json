@@ -3,6 +3,45 @@
   "nombre": "Gambito de Dama",
   "raiz": "d2d4 d7d5 c2c4",
   "resumen": "Tras 1.d4 d5 el peón de d5 está bien defendido, pero las blancas pueden atacarlo con 2.c4. No es un gambito de verdad: si el negro toma en c4, las blancas lo recuperan casi siempre. El ataque es más lento que en 1.e4 e5 y de naturaleza estratégica. El negro tiene tres defensas principales. Con 2...e6 (Rehusado) sostiene d5 y abre su alfil de rey, aunque encierra el de dama. Con 2...c6 (Eslava) mantiene libre el alfil de c8. Con 2...dxc4 (Aceptado) cede el centro un momento para contraatacarlo con ...c5 o ...e5 mientras las blancas recuperan el peón.",
+  "organizacion": "Con 2.c4 las blancas amenazan cambiar en d5 y destruir el centro negro, y la partida entera gira alrededor de una disyuntiva que Shaw resume bien: el negro tiene que elegir entre mantener el peón de d5 y desarrollar activamente el alfil de c8, y las blancas intentan impedir que logre las dos cosas a la vez. A diferencia de 1.e4 e5, el ataque es lento y estratégico, y las blancas casi siempre recuperan el peón si el negro lo toma. No es un gambito de verdad.\n\nEl árbol se parte por la segunda jugada negra, que es la decisión sobre el alfil. Con 2...e6 (Gambito de Dama rehusado) el negro sostiene d5 con un peón y abre el alfil de f8, a costa de encerrar el de c8; es la rama más grande, y se subdivide después por lo que hagan las blancas con el caballo de f6: la clavada con 4.Ag5 (curso propio), el cambio con 4.cxd5 (curso propio) o el desarrollo con 4.Cf3, que lleva a la Ragozin, la Semi-Tarrasch y los sistemas con Af4. Con 2...c6 (Eslava) el negro sostiene d5 sin encerrar el alfil, y con 2...dxc4 (Gambito de Dama aceptado) se desprende del peón para usar el tiempo en preparar ...e5 o ...c5. Las respuestas menos frecuentes, 2...Cc6 (Chigorin) y 2...c5, completan el árbol.\n\nLo que une todas las ramas es el centro: las blancas lo quieren ocupar con d4, c4 y, si pueden, e4; el negro, por su parte, busca el momento de la ruptura ...c5 o ...e5. En las variantes clásicas del rehusado, según Panczyk e Ilczuk, el negro suele quedar en el borde entre la igualdad y una pequeña ventaja blanca, a menudo sin chances reales de ganar; las más agudas, en cambio, exigen una tensión permanente.",
+  "caracterVariantes": [
+    {
+      "nombre": "GDR: 4.Ag5 (clásico)",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5",
+      "texto": "La clavada que da origen a las defensas más antiguas del Gambito de Dama (Tartakower, Lasker, Capablanca, Cambridge Springs). Era la manera de defenderse más común a principios del siglo XX y hoy sigue siendo la línea con más variantes, desde las muy sólidas hasta las muy agudas. Tiene curso propio."
+    },
+    {
+      "nombre": "GDR: 4.cxd5 (Cambio)",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5",
+      "texto": "Estructura Carlsbad: el ataque de minorías (b4-b5) contra un peón de c6 o un peón aislado en d5, o bien f3 y e4 con un centro grande. Shaw lo considera una de las variantes más amenazantes del Gambito de Dama porque las blancas dirigen la partida hacia terreno conocido. Tiene curso propio."
+    },
+    {
+      "nombre": "Tarrasch (3.Cc3 c5)",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5",
+      "texto": "El negro libera el alfil con ...c5. Para lograr algo, las blancas deben cambiar los peones del centro con cxd5, y el negro obtiene a cambio de un peón aislado en d5 actividad, presión sobre e4 y una columna c semiabierta. Panczyk e Ilczuk señalan que esta es la manera más enérgica de resolver el problema del alfil. Tiene curso propio."
+    },
+    {
+      "nombre": "Noteboom (3.Cc3 c6 4.Cf3 dxc4)",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c6 g1f3 d5c4 e2e3 b7b5 a2a4 f8b4 c1d2 a7a5 a4b5 b4c3 d2c3 c6b5 b2b3 c8b7 b3c4 b5b4 c3b2 g8f6",
+      "texto": "FCO la ubica entre las variantes con complicaciones tremendas: el negro toma el peón y lo sostiene con ...b5 y ...Ab4, y llega a una estructura muy asimétrica en la que deja dos peones pasados conectados en el flanco de dama, detrás de las líneas enemigas. Un jugador pesimista se asusta; uno optimista mira los peones centrales blancos y juzga la posición de otro modo. Es teoría muy afilada para cualquier color."
+    },
+    {
+      "nombre": "Aceptado 3.e4",
+      "jugadas": "d2d4 d7d5 c2c4 d5c4 e2e4 e7e5",
+      "texto": "Con 3.e4 las blancas ocupan el centro, y el negro tiene cuatro respuestas respetables (3...e5, 3...Cf6, 3...Cc6, 3...c5) que comparten una idea: no permitir que el centro blanco quede intacto. Shaw lo considera lo más principista y dice que después de 3.e4 las blancas suelen tener varias jugadas razonables al comienzo, sin tanta teoría forzada."
+    },
+    {
+      "nombre": "Aceptado 3.Cf3 / 3.e3",
+      "jugadas": "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6",
+      "texto": "Las blancas buscan más control que ambición: recuperan el peón con Axc4 y desarrollan sin apuro. La línea principal sigue con 6...a6, y la decisión es si impedir ...b5 con 7.a4 o seguir desarrollándose y dejar al negro la libertad del peón de b, lo que da dos familias de líneas teóricas. El negro tiene además la alternativa de 3.e3 e5, que lleva a posiciones de peón aislado."
+    },
+    {
+      "nombre": "Chigorin (2...Cc6)",
+      "jugadas": "d2d4 d7d5 c2c4 b8c6",
+      "texto": "El negro cambia el estilo de la partida enseguida: renuncia a un centro bien armado y juega con piezas activas contra el centro blanco. Para las blancas hay tres caminos que llevan a posiciones de tipos muy distintos: 3.cxd5, 3.Cf3 y 3.Cc3, este último el más agresivo y también el más peligroso contra un especialista. Es popular entre jugadores de club por su agresividad. Tiene curso propio."
+    }
+  ],
+  "historia": "Shaw cuenta que el Gambito de Dama aceptado fue rechazado durante mucho tiempo, cuando se pensaba que ceder el centro era sospechoso, y que ganó respeto cuando se vio que el tiempo ahorrado en no apoyar d5 servía para preparar ...e5 o ...c5. Sobre la Chigorin, dice que lleva el nombre del ruso Mijaíl Chigorin, uno de los jugadores más fuertes del siglo XIX, y que recuperó prestigio en los últimos años gracias a las partidas de Morozévich.",
   "planesBlancas": [
     "Presión sobre d5 con Cc3, Ag5 (clavando el caballo de f6) y la columna c.",
     "En la variante del Cambio, el ataque de minorías: b4-b5 contra la cadena negra c6-d5 para dejar un peón débil.",
@@ -66,7 +105,7 @@
       "porQue": "Clava el caballo que defiende d5: la presión sobre el centro aumenta."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7": {
-      "porQue": "Rompe la clavada y prepara el enroque.",
+      "porQue": "Sólida y natural: el negro no tiene apuro por tomar la iniciativa y simplemente desarrolla (Shaw, FCO). De acá salen los tres sistemas clásicos del rehusado: Lasker, Tartakower y Capablanca.",
       "porQueNo": [
         {
           "uci": "h7h6",
@@ -91,7 +130,7 @@
       ]
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7": {
-      "porQue": "Desarrolla y prepara ...c6; deja armada la trampa del elefante."
+      "porQue": "Prepara ...c6 y ...Da5. No deja colgar nada: si 5.cxd5 exd5 6.Cxd5??, 6...Cxd5! 7.Axd8 Ab4+ y el negro gana una pieza (Shaw). Con 5.e3 c6 6.Cf3 Da5 se llega a la Cambridge Springs (FCO)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 c4d5": {
       "porQue": "Las blancas aclaran el centro."
@@ -109,7 +148,7 @@
       ]
     },
     "d2d4 d7d5 c2c4 d5c4": {
-      "porQue": "Gambito de Dama aceptado: toma el peón, sin intención de conservarlo, para desarrollarse con libertad."
+      "porQue": "Gambito de Dama aceptado: toma el peón, sin intención de conservarlo, para desarrollarse con libertad. Se ahorra el tiempo de apoyar d5 y lo usa para preparar ...e5 o ...c5 contra el centro blanco (Shaw)."
     },
     "d2d4 d7d5 c2c4 d5c4 e2e3": {
       "porQue": "Abre el alfil de f1 para recuperar el peón con Axc4."
@@ -124,10 +163,10 @@
       "porQue": "La línea principal: prepara ...b5 y ...Ab7, y espera un mejor momento para cambiar en d4."
     },
     "d2d4 d7d5 c2c4 d5c4 e2e4": {
-      "porQue": "Toma el centro con los dos peones; el negro lo ataca con ...e5, ...c5 o ...Cf6."
+      "porQue": "Toma el centro con los dos peones. Shaw la considera la más principista y la que más le costó cuando jugaba el lado negro; a diferencia de otras líneas del Gambito de Dama, las blancas suelen tener varias jugadas razonables al comienzo y no necesitan aprender volúmenes de teoría forzada. El negro tiene cuatro respuestas respetables (...e5, ...Cf6, ...Cc6, ...c5) con planes muy distintos, pero con una idea en común: no dejar el centro blanco intacto."
     },
     "d2d4 d7d5 c2c4 d5c4 e2e4 e7e5": {
-      "porQue": "Contraataca el centro enseguida."
+      "porQue": "La respuesta más frecuente a nivel de gran maestro; a nivel de club, según Shaw, 3...Cc6 es más popular."
     },
     "d2d4 d7d5 c2c4 d5c4 e2e3 e7e5 f1c4": {
       "porQue": "Lo correcto: tras ...exd4 exd4, el peón aislado de d4 está bien apoyado por las piezas blancas.",
@@ -1073,7 +1112,7 @@
       "porQue": "Cambia caballos."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6": {
-      "porQue": "Refuerza d5 y prepara ...Da5."
+      "porQue": "Sostiene d5 y le abre a la dama la casilla a5. FCO apunta que el mismo juego se alcanza por 4...c6 5.e3 Cbd7 6.Cf3 Da5."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3": {
       "porQue": "Desarrolla."
@@ -1449,7 +1488,7 @@
       "porQue": "Defiende el caballo de e5."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 f3e5 e7e6 f2f3 f8b4 e2e4 f5e4": {
-      "porQue": "Sacrifica el alfil por peones y ataque."
+      "porQue": "Sacrifica una pieza por tres peones. Shaw dice que la pregunta es si la pieza de más de las blancas podrá más que los peones del negro, y que el rey blanco expuesto es un problema menos frecuente de lo que parece, porque al negro le quedan pocas piezas para aprovecharlo."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 f3e5 e7e6 f2f3 f8b4 e2e4 f5e4 f3e4": {
       "porQue": "Toma el alfil."
@@ -1770,7 +1809,13 @@
       "porQue": "Desarrolla y desafía a la dama."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 d5c4 g5f6": {
-      "porQue": "Cambia el alfil."
+      "porQue": "Primero se elimina el alfil clavado, porque con 8.Cxc4?? 8...Dxg5 el negro gana una pieza.",
+      "porQueNo": [
+        {
+          "uci": "d2c4",
+          "texto": "Cxc4?? Dxg5: el alfil de g5 quedó sin defensa y el negro gana una pieza (Shaw)."
+        }
+      ]
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 d5c4 g5f6 d7f6": {
       "porQue": "Recaptura."
@@ -1779,7 +1824,7 @@
       "porQue": "Recupera el peón."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 d5c4 g5f6 d7f6 d2c4 a5c7": {
-      "porQue": "Retira la dama."
+      "porQue": "FCO indica que el negro suele retirar la dama; según Shaw, las blancas quedan algo mejor por su mayor espacio."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 d5c4 g5f6 d7f6 d2c4 a5c7 a1c1": {
       "porQue": "La torre va a la columna c."
@@ -3317,6 +3362,27 @@
     },
     "d2d4 d7d5 c2c4 e7e6 g1f3 g8f6 e2e3 c7c6 b1c3 b8d7 b2b3 f8d6 c1b2 e8g8 f1d3 e6e5 c4d5 c6d5 d4e5 d7e5 d3e2 e5f3": {
       "porQue": "Cambia caballos con jaque."
+    },
+    "d2d4 d7d5 c2c4 d5c4 e2e3 e7e5": {
+      "porQue": "La respuesta que evita el desarrollo flexible de las blancas y suele llevar a posiciones de peón aislado en d4 (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6": {
+      "porQue": "La línea principal de las blancas con e3. Ahora la decisión es si impedir ...b5 con 7.a4, lo que lleva a un grupo de líneas teóricas, o seguir desarrollándose y dejarle la libertad al peón de b, que lleva a otro grupo (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6 a2a4": {
+      "porQue": "Impide ...b5 y deja al negro sin su expansión en el flanco de dama. Es el camino de las blancas que prefieren control y poco riesgo (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2": {
+      "porQue": "La jugada crítica, aunque 8.cxd5 es razonable y evita mucha teoría pesada (Shaw). La dama defiende c4 y prepara el desarrollo del flanco de dama."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1a1": {
+      "porQue": "Una línea con mucha teoría. Es poco habitual enrocar largo cuando al negro le resulta tan fácil abrir líneas por ese flanco, pero las blancas apuestan a que su ataque llega primero (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1a1 c5e7 h2h4": {
+      "porQue": "Con enroques opuestos las blancas tienen que jugar con mucha energía, o el ataque negro llega primero. h4 apoya Cg5 y convierte g5 en un puesto de avanzada por razones tácticas; una alternativa igual de agresiva es 11.g4 (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 c4d5 f6d5 c3d5 e6d5 a2a3": {
+      "porQue": "Una variante mucho más tranquila: el negro queda con un peón aislado en d5, pero como ...d4 es fácil de lograr, la posición tiende a liquidarse a una igualdad estéril. Las blancas empujan su mayoría de peones del flanco de rey (cuatro contra tres) con h3, g4 y f4 (Shaw)."
     }
   },
   "fuentes": [
@@ -3362,7 +3428,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "d2d4 d7d5 c2c4": {
         "ok": true,
@@ -5500,6 +5566,10 @@
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
       },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 d5c4 d2c4 (por qué no)": {
+        "ok": true,
+        "detalle": "Pierde 41 puntos de chances: +0,2 → −5,7. Refutación: Dxg5 h4 Dg4 Dc2 Cd5 a3"
+      },
       "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 d5c4 g5f6 d7f6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
@@ -7547,6 +7617,34 @@
       "d2d4 d7d5 c2c4 e7e6 g1f3 g8f6 e2e3 c7c6 b1c3 b8d7 b2b3 f8d6 c1b2 e8g8 f1d3 e6e5 c4d5 c6d5 d4e5 d7e5 d3e2 e5f3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 d5c4 e2e3 e7e5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6 a2a4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1a1": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1a1 c5e7 h2h4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 c4d5 f6d5 c3d5 e6d5 a2a3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
       }
     }
   }
