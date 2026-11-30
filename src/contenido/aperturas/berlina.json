@@ -3,6 +3,40 @@
   "nombre": "Defensa Berlinesa",
   "raiz": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6",
   "resumen": "La defensa que popularizó Kramnik en 2000. Tras 4.O-O Cxe4 5.d4 Cd6 6.Axc6 dxc6 7.dxe5 Cf5 8.Dxd8+ Rxd8 se llega al famoso final de la Berlina: sin damas, el rey negro perdió el enroque, pero tiene la pareja de alfiles y una estructura sin debilidades. Las blancas tienen una mayoría de peones sana en el flanco de rey.",
+  "organizacion": "La Berlinesa (3...Cf6) es la respuesta más directa a 3.Ab5: el negro no echa al alfil con ...a6, sino que contraataca e4 y deja que las blancas decidan qué hacer. Con 4.O-O Cxe4 5.d4 Cd6 6.Axc6 dxc6 7.dxe5 Cf5 8.Dxd8+ Rxd8 se llega al final que dio nombre a la variante: sin damas, con el rey negro sin enroque  y peones doblados en c, a cambio de la pareja de alfiles y de una estructura sin puntos débiles.\n\nEl árbol se parte por la cuarta jugada blanca. 4.O-O es la principal: el negro puede tomar en e4 (Berlinesa clásica) o desarrollar con 4...d6 (Steinitz) o 4...Ac5 (el alfil activo y el peón de e4 sin tomar). Con 4.d3 las blancas evitan el cambio de damas y juegan una partida posicional, y con 4.d4 abren el centro a la vez. Dentro de la línea principal las blancas pueden evitar el cambio de damas con 8.De2, y el negro puede evitar el final de entrada con 5...Ae7.\n\nLo que vale en esta rama es la estructura del final: la mayoría blanca de cuatro peones contra tres en el flanco de rey contra la mayoría negra de dama, doblada y difícil de convertir en un peón pasado. Las blancas avanzan f4, g4, f5 con las torres en la columna d; el negro lleva el rey a c8 o a e8 y usa la pareja de alfiles cuando el juego se abre. Por eso es una variante de paciencia, difícil de ganar para las blancas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Final de la Berlina (4.O-O Cxe4 5.d4 Cd6 6.Axc6)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 e4d6 b5c6 d7c6 d4e5 d6f5 d1d8 e8d8",
+      "texto": "La línea principal. Las damas se cambian de inmediato y el rey negro queda en d8 sin enroque. La ventaja blanca es la mayoría 4 contra 3 en el flanco de rey; la negra es la pareja de alfiles y la ausencia de debilidades. El negro suele seguir con ...Ad7, ...Rc8 y ...h6, y las blancas con h3, Cc3 y a veces b3 y Ab2."
+    },
+    {
+      "nombre": "5...Ae7 (sin final de damas)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4 d2d4 f8e7 d1e2 e4d6 b5c6 b7c6 d4e5 d6b7",
+      "texto": "El negro evita el cambio de damas de la línea principal. Tras 6.De2 Cd6 7.Axc6 bxc6 8.dxe5 el caballo se retira a b7 rumbo a c5, y el negro queda con los peones doblados en c pero con la columna b abierta y las damas en el tablero. Es una partida más viva que el final."
+    },
+    {
+      "nombre": "4.d3",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 d2d3 d7d6",
+      "texto": "Las blancas defienden e4 de forma tranquila, sin ofrecer cambios de entrada. El negro refuerza e5 con ...d6 y la partida se juega con maniobras de piezas, en una estructura parecida a la de una Steinitz."
+    },
+    {
+      "nombre": "4.d4 inmediato",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 d2d4 e5d4",
+      "texto": "Abre el centro de entrada, antes de enrocar, y el negro toma el peón de d4. El carácter es más abierto que en la línea principal, con juego de piezas y menos maniobra posicional."
+    },
+    {
+      "nombre": "Steinitz moderna (4.O-O d6)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 d7d6",
+      "texto": "El negro evita el final de la Berlina y lleva la partida a una Defensa Steinitz. Es un orden más preciso que 3...d6 directo, porque las blancas ya enrocaron corto y no pueden elegir el enroque largo; por ejemplo 5.d4 Ad7 6.Cc3 exd4 7.Cxd4 Ae7."
+    },
+    {
+      "nombre": "Alfil activo (4.O-O Ac5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f8c5",
+      "texto": "El negro pone el alfil en su mejor diagonal en lugar de tomar en e4. La posición crítica sigue con 5.c3 O-O 6.d4 Ab6, con el alfil retirado a b6 y siempre presionando d4 desde atrás; la partida se juega alrededor de ese peón de d4."
+    }
+  ],
+  "historia": "Según Fundamental Chess Openings, la Berlinesa es mucho más antigua que 3...a6, pero casi desapareció en el siglo XX, cuando se pensaba que insertar 3...a6 4.Aa4 solo podía favorecer al negro; hacia el año 2000 recuperó una popularidad enorme.",
   "planesBlancas": [
     "Avanzar la mayoría del flanco de rey (f4, g4, f5).",
     "Torres en la columna d y el rey hacia el centro."

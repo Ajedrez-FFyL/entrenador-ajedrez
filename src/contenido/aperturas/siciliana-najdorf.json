@@ -3,6 +3,40 @@
   "nombre": "Siciliana Najdorf",
   "raiz": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6",
   "resumen": "Con 5...a6 el negro le quita b5 a los caballos y al alfil blanco y prepara ...b5. La idea original de Najdorf era responder al tranquilo 6.Ae2 con 6...e5: gana espacio y el caballo de d4 tiene que retroceder, porque Cf5 se responde con ...d5. Sin haber jugado ...Cc6, el caballo de dama puede ir a d7, muchas veces mejor casilla. Hoy las blancas eligen entre el Ataque Inglés (Ae3, f3, Dd2, enroque largo y g4: la idea del Ataque Keres adaptada), la línea aguda 6.Ag5 con f4, la variante Fischer 6.Ac4 y el juego posicional con 6.Ae2.",
+  "organizacion": "La Najdorf nace de 5...a6, una jugada que parece una pérdida de tiempo pero tiene dos puntos: hace inaccesible la casilla b5 a las piezas blancas y prepara el avance ...b5. Fue ese segundo punto, junto con la idea de jugar ...e5 sin necesidad del caballo en c6, lo que le dio su forma moderna: según FCO, a partir de la variante Boleslavsky de los años cuarenta se entendió que un plan con ...e5 podía funcionar sin ...Cc6, y de hecho el negro queda más flexible, porque muchas veces d7 es mejor casilla para el caballo que c6.\n\nEl árbol se parte por la sexta jugada blanca, que decide si el negro puede jugar ...e5 con ventaja de espacio o tiene que elegir otra estructura. 6.Ae2 (Clásica) permite 6...e5 y pone a prueba lo esencial del plan negro: el caballo retrocede a b3 y el juego se vuelve posicional. 6.f4 también lo permite pero con una orientación agresiva contra el rey. 6.Ac4 hace menos atractiva ...e5 y plantea la pregunta de si el alfil queda mal puesto si el negro cambia a una estructura de Scheveningen. 6.Ag5 fue considerado por décadas la prueba definitiva de la Najdorf y es la fuente de las variantes más ricas en sacrificios; el negro suele responder 6...e6, y tras 7.f4 se llega a líneas muy teóricas. 6.Ae3 (Ataque Inglés) prepara f3, Dd2, O-O-O y g4, y es, según FCO, la estrella más reciente de la Siciliana.\n\nLo común a todas las ramas es la tensión entre el ataque blanco en el flanco de rey y el contrajuego negro en el flanco de dama (...b5, ...Ab7) y en el centro (...e5, ...d5). FCO observa que en algunas subvariantes el negro camina muy cerca del abismo y necesita conocimiento memorizado; para las blancas ocurre lo mismo.",
+  "caracterVariantes": [
+    {
+      "nombre": "Ataque Inglés (6.Ae3)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3 e7e5 d4b3 c8e6",
+      "texto": "Las blancas preparan f3, Dd2, O-O-O y g4, y el avance de peones en el flanco de rey. FCO cuenta que la jugada fue resucitada en los años ochenta y noventa por un grupo de jugadores ingleses. Contra 6...Cg4 las blancas pueden elegir 7.Ag5 (el alfil se aparta y mantiene presión sobre e7) o jugar antes 6.f3 para evitarlo. Si el negro responde 6...e5, 7.Cb3 retira el caballo, y el negro mueve ...Ae6 con una estructura sólida."
+    },
+    {
+      "nombre": "Clásica (6.Ae2)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1e2 e7e5 d4b3 f8e7",
+      "texto": "Sistema posicional: las blancas permiten ...e5 y enrocan, buscando presionar la casilla d5. FCO destaca la cantidad de sutilezas posicionales de la línea. El caballo retrocede a b3 y el negro tiene una estructura con peón de d6 retrasado y e5, a cambio de la casilla d5 débil."
+    },
+    {
+      "nombre": "Ataque con Ag5 (6.Ag5)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1g5 e7e6 f2f4",
+      "texto": "La línea más aguda: clava el caballo de f6 y prepara f4 y el ataque. FCO la llama el test definitivo de la Najdorf durante décadas y destaca su riqueza en sacrificios, contrasacrificios y escapes milagrosos. El negro tiene varias vías (...Dc7, ...Cbd7, ...b5 y otras) y la teoría llega muy profundo."
+    },
+    {
+      "nombre": "6.f4",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f2f4 e7e6 f1e2",
+      "texto": "Gana espacio y prepara e5, con un plan de ataque en el flanco de rey. El negro puede ir a ...e5 o al sistema con ...e6 que lleva a posiciones tipo Scheveningen, con ...Ae7 y ...Dc7."
+    },
+    {
+      "nombre": "Fischer (6.Ac4)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4 e7e6 c4b3",
+      "texto": "Como en el Sozin, el alfil apunta a d5 y f7 y vuelve a b3 para no ser echado por ...b5. FCO plantea la cuestión crítica: si el negro cambia a una estructura de Scheveningen, ¿está mal puesto el alfil de c4? Contra el alfil, ...e5 es menos atractivo."
+    },
+    {
+      "nombre": "Otras sextas jugadas (6.g3, 6.h3, 6.Tg1, 6.a4)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 g2g3 e7e5 d4e2 f8e7 f1g2",
+      "texto": "6.g3 es de las más sólidas: tras 6...e5 7.Cde2 Ae7 8.Ag2 las blancas tienen un firme control de d5 pero sin demasiado que hacer. 6.h3 y 6.Tg1 preparan el avance g4. FCO observa que prácticamente toda jugada legal ha sido probada, pero que dentro de las enormes dimensiones de la Najdorf estas siguen siendo relativamente «pequeñas»."
+    }
+  ],
+  "historia": "Según Fundamental Chess Openings, la idea de jugar ...e5 sin ...Cc6 apareció con la variante Boleslavsky de los años cuarenta, y bajo la dirección del gran maestro polaco-argentino Miguel Najdorf (1910-1997) se la puso a prueba y se halló excelente. Durante los años cincuenta y sesenta «la Najdorf» fue muy popular incluso al más alto nivel, y su teoría se expandió hasta que, según el libro, las refutaciones y las refutaciones de las refutaciones parecían llegar cada vez más rápido.",
   "planesBlancas": [
     "Ataque Inglés: Ae3, f3, Dd2, enroque largo y avance g4-g5.",
     "Con Ag5 y f4: presión central y ataque rápido.",

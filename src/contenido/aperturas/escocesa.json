@@ -3,6 +3,35 @@
   "nombre": "Apertura Escocesa",
   "raiz": "e2e4 e7e5 g1f3 b8c6 d2d4",
   "resumen": "Las blancas abren el centro enseguida con 3.d4: tras ...exd4 y Cxd4 quedan con el peón de e4 contra el de d7 y un desarrollo libre. Es más directa que la Española: menos presión a largo plazo, pero juego claro y activo. El negro responde atacando el caballo de d4 o e4 (...Ac5, ...Cf6).",
+  "organizacion": "Con 3.d4 las blancas eligen un camino directo: abrir el centro y contar con espacio y desarrollo fácil, sin las maniobras lentas de la Española o la Italiana. FCO resume la elección: las blancas determinan el carácter de la partida, a diferencia de la Española, donde tienen que prepararse para una gran cantidad de variantes. El precio es que el negro también desarrolla con facilidad y puede adaptar su plan a la posición que las blancas hayan creado.\n\nEl árbol se parte por la cuarta jugada blanca. Con 3...exd4 4.Cxd4 las blancas ocupan el centro y el negro elige cómo atacarlo: 4...Cf6 (ataca e4 y obliga a decidir si se juega Cc3 o Cxc6 con e5), 4...Ac5 (la Clásica, con presión sobre d4 y f2) o 4...Dh4 (Steinitz, que ataca e4 desde el comienzo). Con 4.Ac4 las blancas juegan el Gambito Escocés, que recupera el peón después de desarrollar y apunta a f7; con 4.c3 es el Gambito Göring, que entrega uno o dos peones a cambio de desarrollo rápido, y que el negro suele enfrentar con 4...d5 devolviendo el peón.\n\nEn todas las ramas el eje es el mismo: las blancas dominan el centro con d4 y e4, y el negro lucha por e5 y por la actividad de las piezas, con ...Cf6 o ...Ac5. El carácter es abierto, con jugadas de caballo y enroques tempranos, y el juego depende más de la táctica y la iniciativa que de maniobras posicionales.",
+  "caracterVariantes": [
+    {
+      "nombre": "4...Cf6 (con 5.Cxc6 bxc6 6.e5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6",
+      "texto": "El caballo ataca e4 y obliga a las blancas a decidir. Con 5.Cxc6 bxc6 6.e5 De7 las blancas ganan espacio pero el negro tiene piezas activas y un centro móvil; con 5.Cc3 se llega a una estructura más tranquila."
+    },
+    {
+      "nombre": "Clásica (4...Ac5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 f8c5",
+      "texto": "El alfil ataca el caballo de d4 y apunta a f2. Las blancas pueden responder con 5.Ae3 o con 5.Cb3. Es una partida clara y de desarrollo rápido, con presión sobre el caballo central."
+    },
+    {
+      "nombre": "Steinitz (4...Dh4)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 d8h4",
+      "texto": "La dama ataca e4 desde el comienzo. Es una jugada que exige exactitud de ambos lados y que el negro suele elegir para evitar teoría más conocida; las blancas pueden defender con Cc3 o Cb5."
+    },
+    {
+      "nombre": "Gambito Escocés (4.Ac4)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f1c4 g8f6",
+      "texto": "Las blancas desarrollan antes de recuperar el peón y apuntan a f7. Con 4...Cf6 se pasa, por transposición, a la línea 4.d4 de los Dos Caballos; con 4...Ac5, el negro defiende d4 con el alfil."
+    },
+    {
+      "nombre": "Gambito Göring (4.c3)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 c2c3 d7d5",
+      "texto": "Un gambito de verdad: las blancas entregan uno o dos peones a cambio de desarrollo rápido, como en el Danés. La respuesta más simple es 4...d5, que devuelve el peón y abre el juego antes de que las blancas se desarrollen; con 4...dxc3 5.Cxc3 el negro gana material y tiene que defenderse."
+    }
+  ],
+  "historia": "Según Fundamental Chess Openings, la Escocesa se hizo popular a partir de la partida por correspondencia entre los clubes de Edimburgo y Londres (1824-1828), que le dio su nombre, aunque en aquella época se jugaba con 4.Ac4. Recapturar simplemente en d4 se consideraba inofensivo y hasta un «arma de tablas», hasta que en 1990 Kaspárov la usó con éxito en el match por el título contra Kárpov y la convirtió en una apertura moderna y dinámica.",
   "planesBlancas": [
     "Centralizar el caballo en d4 y desarrollar rápido (Ae3, Cc3, Ad3, enroque).",
     "Contra 4...Cf6, Cxc6 seguido de e5 para ganar espacio y echar al caballo.",

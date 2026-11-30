@@ -3,6 +3,45 @@
   "nombre": "Apertura Española (Ruy López)",
   "raiz": "e2e4 e7e5 g1f3 b8c6 f1b5",
   "resumen": "Tras 1.e4 e5 2.Cf3 Cc6, 3.Ab5 aumenta la presión sobre el caballo que defiende e5. El plan blanco es sostener esa presión, enrocar, jugar Te1, preparar d4 con c3 y maniobrar con el caballo (Cbd2-f1-g3); el negro suele echar al alfil con ...a6 y ...b5, se desarrolla con ...Ae7, ...d6 y enroque, y busca contrajuego en el flanco de dama con ...Ca5 y ...c5.",
+  "organizacion": "La Española (3.Ab5) no ataca el peón de e5: aumenta la presión sobre el caballo que lo defiende. La amenaza no es inmediata (si 4.Axc6 dxc6 5.Cxe5, la dama negra salta a d4 y recupera el peón), pero esa tensión latente es la que define la apertura: el negro tiene que cuidar e5 durante toda la partida y las blancas pueden elegir cuándo cambiar los tiempos.\n\nEl árbol se parte por la tercera jugada negra, porque es la que decide qué pasa con el alfil de b5. Con 3...a6 (Morphy) se le pregunta al alfil qué quiere hacer: si cambia en c6 es la variante del Cambio, que cede la pareja de alfiles a cambio de una estructura de peones mejor para el final; si se retira a a4, el negro conserva la posibilidad de romper la clavada con ...b5 cuando le convenga, y de ahí nacen las grandes líneas principales (la Cerrada con 5.O-O Ae7 y la Abierta con 5...Cxe4), con teoría de veinte jugadas y más. Con 3...Cf6 (Berlinesa) no se gasta la jugada ...a6 y la lucha pasa por e4; con 3...d6 (Steinitz) y 3...Ac5 (Clásica) el negro refuerza e5 o desarrolla antes el alfil, y con 3...f5 (Schliemann) contraataca de entrada a costa de debilitar su flanco de rey.\n\nDentro de cada rama, lo que cambia es la estructura que sale del centro: cadena blanca c3-d4-e4 contra cadena negra c5-d6-e5 en las Cerradas, peón de e5 avanzado contra piezas activas en la Abierta, mayoría de peones en el final de la Berlinesa. La Cerrada y la Berlinesa tienen cursos propios, porque cada una es un mundo; este curso cubre el resto y la transición hacia ellas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Morphy cerrada (3...a6 4.Aa4 Cf6 5.O-O Ae7)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7",
+      "texto": "La línea principal de la Española. El negro desarrolla con calma y deja a las blancas decidir cómo defender e4; después de 6.Te1 b5 7.Ab3 d6 8.c3 se llega a la estructura clásica, con centro tenso y maniobras de caballo. Es una partida de planes lentos y de mucha teoría; el curso «Española Cerrada y Ataque Marshall» la sigue en detalle."
+    },
+    {
+      "nombre": "Abierta (5...Cxe4)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f6e4",
+      "texto": "El negro captura e4 y las blancas, en lugar de recuperarlo enseguida, juegan 6.d4 b5 7.Ab3 d5 8.dxe5 Ae6. FCO cuenta que Tarrasch, Lasker y Euwe la consideraban la línea principal de la Española, y que en tiempos más recientes la sostuvieron Korchnoi y Yusupov. El negro tiene un punto de apoyo sólido en d5, diagonales abiertas para los dos alfiles y un caballo activo en e4; las blancas, un peón fuerte en e5 con posibilidades de ataque en el flanco de rey. Jugarla bien exige saber bastante teoría concreta."
+    },
+    {
+      "nombre": "Berlinesa (3...Cf6)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6",
+      "texto": "El negro contraataca e4 en vez de echar al alfil. Tras 4.O-O Cxe4 5.d4 Cd6 6.Axc6 dxc6 7.dxe5 Cf5 8.Dxd8+ Rxd8 se llega al final de la Berlina: sin damas, con el rey negro sin enroque pero con la pareja de alfiles y sin debilidades, contra una mayoría sana de las blancas en el flanco de rey. Ganarla cuesta mucho y por eso se volvió un arma de empate frente a blancas fuertes."
+    },
+    {
+      "nombre": "Cambio (4.Axc6)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6",
+      "texto": "Las blancas entregan la pareja de alfiles para dejar al negro con peones doblados en c. A cambio de esa ventaja estructural, el negro tiene los dos alfiles y desarrollo rápido para los suyos. FCO la presenta como una variante donde el blanco juega por una mayoría 4 contra 3 en el flanco de rey, que en un final puede dar un peón pasado; el negro responde con 5...f6 (sólido) o con 5...Dd6, mucho más táctica."
+    },
+    {
+      "nombre": "Steinitz diferida (3...a6 4.Aa4 d6)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 d7d6",
+      "texto": "El negro refuerza e5 con un peón y se queda con una estructura sin puntos débiles, pero algo pasiva: el alfil de f8 queda tapado y las blancas se desarrollan con comodidad. FCO la ve como una Steinitz mejorada, porque al insertar 3...a6 4.Aa4 el negro neutralizó la amenaza de 5.d4. Suele acabar en posiciones del tipo Steinitz, donde el negro juega con paciencia."
+    },
+    {
+      "nombre": "Clásica (3...Ac5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 f8c5",
+      "texto": "El negro desarrolla el alfil a su mejor diagonal en vez de cuidar de entrada la clavada. Con 4.c3 las blancas preparan d4 con ganancia de tiempo sobre el alfil, y la respuesta ...f5 es una de las ideas más conocidas del negro; el negro también puede aliviar la posición cambiando caballos con ...Cd4. Es una línea de estructura clara y con menos teoría que las principales."
+    },
+    {
+      "nombre": "Schliemann (3...f5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5",
+      "texto": "Un gambito del tipo del Gambito de Rey: el negro ataca e4 con el peón de f sin preocuparse por su flanco de rey. FCO la recomienda solo a quien le gusten las variantes agudas y concretas y no tema asumir riesgos. Es la línea más complicada y arriesgada de las que se tratan en este curso."
+    }
+  ],
+  "historia": "Según Fundamental Chess Openings, la apertura lleva el nombre del español Ruy López de Segura (hacia 1530-1580), que recomendó 3.Ab5 en un libro de 1561, pero la Italiana (3.Ac4) siguió siendo mucho más popular durante largo tiempo, y recién en la década de 1840 se la valoró en serio. Desde entonces fue desplazando a la Italiana y a las alternativas a 2.Cf3, en particular al Gambito de Rey, hasta convertirse en la apertura contra 1...e5, un lugar que mantiene hace más de siglo y medio.",
   "planesBlancas": [
     "Presión sostenida sobre e5 (el alfil de b5 amenaza cambiar el defensor), enroque, Te1, c3 y d4; maniobra típica del caballo Cbd2-f1-g3.",
     "Aprovechar cualquier descuido sobre el peón de e5."

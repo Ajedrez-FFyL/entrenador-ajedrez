@@ -3,6 +3,45 @@
   "nombre": "Defensa de los Dos Caballos",
   "raiz": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6",
   "resumen": "Con 3...Cf6 el negro contraataca e4 y permite 4.Cg5, que ataca f7. La respuesta correcta es 4...d5 5.exd5 Ca5: el negro entrega un peón a cambio de desarrollo y tiempos sobre el alfil blanco. Retomar en d5 con el caballo permite el famoso ataque Fried Liver (Cxf7). La alternativa aguda es el Contraataque Traxler (4...Ac5), que Stockfish no aprueba.",
+  "organizacion": "La Defensa de los Dos Caballos (3...Cf6) es más agresiva que 3...Ac5, porque el caballo ataca e4 de inmediato. Es también una provocación: ¿por qué no iban a responder las blancas con 4.Cg5, atacando f7 con dos piezas? FCO la describe como un sacrificio de peón por parte del negro, con mucha complicación.\n\nEl árbol se parte por la cuarta jugada blanca, que define el carácter. 4.Cg5 es la más peligrosa: el negro tiene que jugar 4...d5 (la única defensa correcta, porque el peón tapa la diagonal del alfil sobre f7), y después de 5.exd5 se abren las ramas importantes: ...Ca5 (la clásica, que gana tiempo sobre el alfil), ...Cd4 (Fritz), ...b5 (Ulvestad) y la jugada ...Cxd5?, que permite el sacrificio en f7 (Hígado Frito). Con 4...Ac5 se entra al Traxler, un gambito que da juego a ambos bandos. 4.d4 es la jugada «normal», que combina motivos de la Italiana y de la Escocesa, y lleva a un duelo central inmediato. 4.d3 es el enfoque moderno: lucha posicional lenta. 4.O-O invita a tomar en e4, y 4.Cc3 invita al negro a capturar con la combinación ...Cxe4 y ...d5.\n\nCasi todas las líneas del curso tienen un tema: el negro sacrifica un peón (o en algunos casos una pieza) a cambio de iniciativa y desarrollo, y la teoría decide hasta cuándo es sano. Por eso el material de esta rama es especialmente útil como entrenamiento táctico, y conviene saber las trampas.",
+  "caracterVariantes": [
+    {
+      "nombre": "4.Cg5 d5 5.exd5 Ca5 (clásica)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6a5",
+      "texto": "La línea principal. El caballo de a5 ataca al alfil de c4 y el negro recupera el peón de d5 con tiempo; a cambio, el caballo queda en el borde y las blancas tienen la pareja de alfiles. Después de 6.Ab5+ c6 7.dxc6 bxc6 8.Ae2 h6 9.Cf3 e4 el juego es táctico;"
+    },
+    {
+      "nombre": "Fritz (5...Cd4)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6d4",
+      "texto": "El caballo salta al centro y amenaza ...b5 y ...Cxd5, lo que obliga a las blancas a responder con precisión; Estrin defiende 6.c3. El curso la marca como algo inferior: el motor la considera ligeramente peor que 5...Ca5."
+    },
+    {
+      "nombre": "Ulvestad (5...b5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 b7b5",
+      "texto": "El negro sacrifica un peón más para ganar tiempo sobre el alfil. Estrin recomienda la retirada 6.Af1!, que deja al negro con un peón menos y poca compensación, mejor que las capturas 6.Axb5 y 6.dxc6."
+    },
+    {
+      "nombre": "Traxler (4...Ac5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 f8c5",
+      "texto": "Un gambito con sacrificios por ambos lados. Según Alterman, la respuesta más fuerte para el blanco es 5.Axf7+, con jaque, que deja al rey negro sin enroque y quita fuerza al ...Axf2+. La valoración de 5.Cxf7 depende de la profundidad de análisis, por lo que no se afirma aquí un veredicto."
+    },
+    {
+      "nombre": "4.d4 exd4",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 d2d4 e5d4",
+      "texto": "El centro se abre enseguida. Después de 5.O-O las blancas entregan el peón de e4 a cambio de abrir la columna e, y con 5.e5 avanzan con tiempo contra el caballo de f6. FCO dice que la variante se analizó mucho y que en algunas líneas el juego se simplifica pronto hacia un medio juego sin tensión."
+    },
+    {
+      "nombre": "4.d3 (moderna)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 d2d3 f8c5",
+      "texto": "Las blancas evitan las líneas teóricas y buscan una partida posicional y lenta, parecida a la Española con d3. El negro desarrolla el alfil a c5 y se prepara con ...d6 y el enroque. FCO la llama el enfoque moderno."
+    },
+    {
+      "nombre": "4.Cc3 Cxe4",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 b1c3 f6e4",
+      "texto": "Una trampa que revela un defecto de 3.Ac4: la jugada 4.Cc3 no defiende e4 sino que invita a tomarlo. Tras 5.Cxe4 d5 el negro recupera la pieza y queda con buen centro y desarrollo libre."
+    }
+  ],
+  "historia": "Fundamental Chess Openings cuenta que los nombres Giuoco Piano y Defensa de los Dos Caballos se dieron después de 3.Ac4, para distinguir las dos respuestas principales del negro.",
   "planesBlancas": [
     "Conservar el peón de más y completar el desarrollo.",
     "Contra errores del negro, atacar f7 (Fried Liver)."

@@ -13,6 +13,40 @@
     }
   ],
   "resumen": "La línea principal de la Española. Tras ...b5 y Ab3, las blancas preparan d4 con c3 y h3 (que impide ...Ag4), y llevan el caballo de b1 por d2, f1 y g3. El negro elige entre varios sistemas: Chigorin (...Ca5), Breyer (...Cb8) y Zaitsev (...Ab7). Si el negro enroca antes de jugar ...d6, aparece el Ataque Marshall: ...d5, entregando un peón por un ataque contra el rey blanco.",
+  "organizacion": "Esta es la posición madre de la Española: tras 5.O-O Ae7 6.Te1 b5 7.Ab3, el negro tiene el centro tenso (e5 contra e4), las blancas ya enrocaron y el negro ganó espacio en el flanco de dama con ...b5. El alfil de b3 queda apuntando a f7 y el plan clásico es c3 y d4, con h3 para que ...Ag4 no clave el caballo de f3.\n\nEl árbol se parte por la decisión del negro en su jugada 7: o juega 7...d6 y entra en las grandes defensas posicionales, o juega 7...O-O y habilita el Ataque Marshall (8.c3 d5), que entrega un peón por un ataque contra el rey blanco. Las defensas posicionales se distinguen por lo que hace el caballo de c6 en la jugada 9: Chigorin (...Ca5, para jugar ...c5), Breyer (...Cb8-d7, que libera el peón de c y mantiene e5) y Zaitsev (...Ab7 y ...Te8, para presionar e4 desde el comienzo). Las blancas también pueden evitar el Marshall con las jugadas «anti», como 8.h3 o 8.a4.\n\nEl eje común: el blanco juega a imponer su centro con d4 y a reagrupar el caballo (Cbd2-f1-g3), el negro a quitarle tiempos a esa maniobra con presión sobre e4 o con contrajuego en el flanco de dama. Casi todo depende de si la ruptura de turno (d5, c3-d4, ...c5, ...d5) llega antes o después de que el rival complete su desarrollo.",
+  "caracterVariantes": [
+    {
+      "nombre": "Chigorin (9...Ca5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5",
+      "texto": "La más antigua de las defensas. El caballo ataca al alfil y se queda en el borde para dejar libre el peón de c: el negro busca ...c5 y juego en el flanco de dama, y las blancas retiran el alfil a c2 y arman el centro. FCO la presenta como la jugada más antigua del negro en esta posición."
+    },
+    {
+      "nombre": "Breyer (9...Cb8)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6b8",
+      "texto": "El caballo vuelve a casa para ir a d7, desde donde apoya e5 y deja libre el peón de c. FCO cuenta que tuvo enorme popularidad en los años sesenta y setenta y que sigue siendo crítica hoy. Parece una pérdida de tiempo, pero el caballo en d7 es mejor que en c6, y el negro prepara ...c5 o ...Ab7 con comodidad."
+    },
+    {
+      "nombre": "Zaitsev (9...Ab7)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c8b7",
+      "texto": "El negro mantiene el caballo en c6 y aumenta desde ya la presión sobre e4, con ...Te8 y ...Af8 a continuación. FCO cuenta que Karpov la heredó de su entrenador Igor Zaitsev a fines de los setenta y ganó con ella partidas notables. El esquema es típico: el alfil retrocede a f8 para defender el enroque y dejar la columna e a la torre."
+    },
+    {
+      "nombre": "Ataque Marshall (7...O-O 8.c3 d5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 c2c3 d7d5",
+      "texto": "El negro entrega el peón de e5 a cambio de piezas activas y un ataque contra el enroque blanco (...Ad6, ...Dh4). FCO atribuye a Frank Marshall el mérito de descubrir su fuerza, y observa que no se popularizó hasta después de la Segunda Guerra. Hoy es una de las líneas más analizadas de toda la teoría: el negro juega con un peón menos pero con iniciativa, y el blanco debe defenderse con precisión."
+    },
+    {
+      "nombre": "Anti-Marshall 8.h3",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 h2h3",
+      "texto": "Las blancas evitan el gambito y preparan d4 sin que ...d5 sea una amenaza. Prepara d4 sin que ...d5 sea cómodo: el negro vuelve a las líneas posicionales con ...Ab7 (Bologan lo recomienda) o ...d6 y las jugadas de siempre."
+    },
+    {
+      "nombre": "Anti-Marshall 8.a4",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 a2a4",
+      "texto": "La otra manera de evitar el Marshall: se presiona b5 de inmediato y el negro suele responder 8...Ab7. Las blancas ganan tiempo en el flanco de dama y el gambito ...d5 deja de ser una opción cómoda."
+    }
+  ],
+  "historia": "Fundamental Chess Openings atribuye a Frank Marshall (1877-1944) el mérito de haber descubierto lo poderoso que resultaba ese gambito, que no se hizo realmente popular hasta después de la Segunda Guerra Mundial. De la defensa Breyer dice que fue muy popular en los años sesenta y setenta, y de la Zaitsev, que Karpov la heredó de su entrenador Igor Zaitsev a fines de los setenta.",
   "planesBlancas": [
     "c3, h3 y d4; maniobra Cbd2-f1-g3.",
     "Contra el Marshall, aceptar el peón y defenderse con cuidado, o evitarlo con a4 o h3."

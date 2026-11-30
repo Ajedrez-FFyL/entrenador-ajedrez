@@ -3,6 +3,35 @@
   "nombre": "Defensa Petrov",
   "raiz": "e2e4 e7e5 g1f3 g8f6",
   "resumen": "En vez de defender e5, el negro contraataca e4. La posición suele quedar simétrica y muy sólida. El detalle clave: tras 3.Cxe5 el negro no recupera el peón enseguida, sino que primero echa al caballo con ...d6; recién después toma en e4.",
+  "organizacion": "La Petrov (2...Cf6) es lo opuesto a 2...Cc6: en vez de defender e5, el negro copia a las blancas y ataca e4. Parece más agresivo, pero la idea es mantener la partida simple y simétrica. FCO nota que, si los dos peones de e se cambian, queda una estructura simétrica, y que quien busca ventaja desde ahí tiene que apostar a dos cosas: desarrollar las piezas rápido y con agresividad (a menudo con sacrificios de peón) y tener técnica y paciencia para aprovechar cualquier ventaja posicional por pequeña que sea.\n\nEl árbol se parte por la tercera jugada blanca. 3.Cxe5 es la principal: el negro no debe tomar en seguida e4 sino empezar con 3...d6, que echa al caballo, y después de 4.Cf3 Cxe4 las blancas tienen que decidir cómo organizarse (5.d4 d5 6.Ad3 es la forma clásica). 3.d4 es la otra gran línea: abre el centro enseguida y el negro puede tomar en e4 o en d4. 3.Cc3 transpone a los Cuatro Caballos si el negro juega 3...Cc6, y con 3...Ab4 sigue el espíritu de la Petrov. Hay también líneas inferiores para las blancas (3.Ac4, 3.De2) y un gambito inferior para el negro (el Stafford, 3...Cc6).\n\nLas posiciones son estratégicamente simples, pero eso no las hace fáciles: FCO advierte que justamente las posiciones «simples» son las más difíciles, porque un solo error puede condenar a una defensa penosa.",
+  "caracterVariantes": [
+    {
+      "nombre": "Clásica (3.Cxe5 d6 4.Cf3 Cxe4)",
+      "jugadas": "e2e4 e7e5 g1f3 g8f6 f3e5 d7d6 e5f3 f6e4 d2d4 d6d5 f1d3",
+      "texto": "La línea de principio de la Petrov. Después de 5.d4 d5 6.Ad3 las blancas desarrollan con tiempo, el negro tiene un centro simétrico y los cambios de piezas dominan. El negro sigue con ...Ae7 y ...Cc6, y el equilibrio depende de que nadie se descuide con el caballo de e4."
+    },
+    {
+      "nombre": "3.d4 (ataque central)",
+      "jugadas": "e2e4 e7e5 g1f3 g8f6 d2d4 f6e4 f1d3 d7d5",
+      "texto": "Las blancas abren el centro de inmediato en vez de mover el caballo. El negro toma en e4 y el caballo se sostiene con ...d5; es una partida más abierta y de desarrollo rápido. Según el curso, 3...exd4 también es jugable y era considerada tan buena como 3...Cxe4 hasta 1970."
+    },
+    {
+      "nombre": "3.Cc3 Ab4",
+      "jugadas": "e2e4 e7e5 g1f3 g8f6 b1c3 f8b4",
+      "texto": "Más en el espíritu de la Petrov que 3...Cc6, que lleva a los Cuatro Caballos. Si 4.Cxe5, el negro enroca y recupera el peón más tarde. FCO observa que 5.d3 permitiría 5...d5! con fuerte iniciativa, y que la línea principal es 5.Ae2 Te8 6.Cd3 Axc3 7.dxc3 Cxe4 8.O-O."
+    },
+    {
+      "nombre": "Cuatro Caballos (3.Cc3 Cc6)",
+      "jugadas": "e2e4 e7e5 g1f3 g8f6 b1c3 b8c6",
+      "texto": "La Petrov se transforma en la Partida de los Cuatro Caballos. Es una opción de las blancas que evita la teoría de la Petrov principal; los dos bandos desarrollan con simetría."
+    },
+    {
+      "nombre": "Stafford (3.Cxe5 Cc6?!)",
+      "jugadas": "e2e4 e7e5 g1f3 g8f6 f3e5 b8c6",
+      "texto": "Un gambito del negro que busca una trampa rápida, pero que según el motor es un error claro: era mejor 3...d6. Se incluye para que se reconozca la idea, pero no es una línea de repertorio."
+    }
+  ],
+  "historia": "Fundamental Chess Openings dice que la Petrov fue popular en el siglo XIX y después cayó en desgracia, estigmatizada como una apertura de tablas, hasta que resucitó hacia 1980. Lleva el nombre de Alexander Petroff (1794-1867), que la analizó junto con Carl Jaenisch en la primera mitad del siglo XIX. Hoy casi ningún gran maestro de élite deja de jugarla de vez en cuando, algo que FCO considera paradójico: es más popular entre los mejores que en el nivel de club.",
   "planesBlancas": [
     "Aprovechar el tiempo de más: d4, Ad3, enroque y c4 para presionar el centro negro.",
     "Buscar pequeñas ventajas en posiciones simétricas, o el enroque largo con Cc3 en las líneas más agudas."
