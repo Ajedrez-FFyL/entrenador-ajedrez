@@ -84,6 +84,17 @@
   </div>
 
   <div class="item">
+    <h3>Estrategia</h3>
+    <p class="suave">
+      Temas de estrategia posicional (por ahora, el peón aislado) con posiciones sacadas de libros de la biblioteca.
+      En cada posición primero elegís entre tres planes; después ves cuál es el plan, por qué los otros no funcionan
+      (con la respuesta de Stockfish), la jugada clave en el tablero y de qué libro y capítulo sale. Las explicaciones
+      están escritas con palabras propias y cada jugada se verificó con el motor a profundidad 20 o más. Los temas sin
+      posiciones figuran como «Próximamente». Cada tema tiene su link con «Copiar link».
+    </p>
+  </div>
+
+  <div class="item">
     <h3>Editor</h3>
     <p class="suave">
       Armá cualquier posición a mano (paleta de piezas, FEN editable, pegar un PGN) y después analizala con Stockfish,
@@ -112,7 +123,7 @@
   <div class="item">
     <h3>Links directos</h3>
     <p class="suave">
-      Cada tema de Táctica o de Finales, curso de Aperturas y ficha de la Biblioteca se puede abrir con un link: tocá
+      Cada tema de Táctica, Finales o Estrategia, curso de Aperturas y ficha de la Biblioteca se puede abrir con un link: tocá
       «Copiar link» dentro de ese tema, curso o ficha y pegalo donde quieras (por ejemplo, en el sitio de un curso).
       La lista completa está en <code>docs/links-directos.md</code> del repositorio.
     </p>

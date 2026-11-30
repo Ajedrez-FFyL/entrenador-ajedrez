@@ -2,6 +2,15 @@
 
 Resumen para retomar el trabajo en cualquier sesión. El detalle de métodos y herramientas está en `CLAUDE.md`.
 
+## Fase A4 — Módulo «Estrategia» (2026-11-30, PR en borrador)
+
+- Sección nueva «Estrategia» (`src/pantallas/Estrategia.svelte`, `src/lib/estrategia/tipos.ts`). Link directo: `#/estrategia/tema/<id>` (`hashEstrategia` en `enlaces.ts`).
+- `src/contenido/estrategia/temario.json`: 11 temas con sus libros y capítulos (índices de la biblioteca). Solo el **peón aislado** está desarrollado (`peon-aislado.json`, 7 posiciones de Sokolov, Sakaev y Hansen); los demás figuran como «Próximamente». Cada posición: FEN, partida, idea y plan clave en palabras propias, cita (libro y capítulo) y un «¿cuál es el plan?» con tres opciones y por qué no las otras.
+- Verificación: `node scripts/verificar-estrategia.ts 20 [tema]` (Stockfish a profundidad 20 como mínimo). La correcta pierde a lo sumo 0,03; cada incorrecta, al menos 0,08. Reescribe el JSON con `verificacion`. Si el motor no confirma lo que dice un libro, la posición no entra y queda en `noConfirmadas` del tema (7 casos).
+- Cómo se leyeron los libros: partidas reproducidas desde el inicio con las jugadas del libro (Sokolov); diagramas de Sakaev vol. 2 decodificados de la capa de texto (tipografía de diagramas) y revisados a ojo; diagramas de Hansen leídos de la imagen.
+- Biblioteca: cada ficha muestra los temas de Estrategia en «En la app» (`scripts/preparar-biblioteca.ts`, `estrategia` en `enApp`); equivalencias de Sokolov (L122), Sakaev vol. 2 (L121) y Hansen (L029).
+- Para sumar otro tema: copiar el molde de `peon-aislado.json`, pasar `estado` a `desarrollado` en el temario, verificar y regenerar `docs/links-directos.md` y la Biblioteca.
+
 ## Biblioteca: títulos corregidos (2026-11-29)
 
 - Títulos a pedido de Mati: L204 en castellano (*Bobby Fischer se fue a la guerra*, Edmonds y Eidinow; el libro está en castellano, solo el nombre del archivo está en ruso), L257 (*Micro-biografías*, tomo II, Morgado) y los fragmentos L126, L236, L238 y L239 dicen «fragmento» en el título. CSV nuevo: `Catalogo biblioteca completo 2026-11-29.csv` (en `Claude outputs` de la PC).

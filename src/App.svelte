@@ -11,6 +11,7 @@
   import Aperturas from './pantallas/Aperturas.svelte'
   import Editor from './pantallas/Editor.svelte'
   import Finales from './pantallas/Finales.svelte'
+  import Estrategia from './pantallas/Estrategia.svelte'
   import Progreso from './pantallas/Progreso.svelte'
   import MisPartidas from './pantallas/MisPartidas.svelte'
   import Tactica from './pantallas/Tactica.svelte'
@@ -90,6 +91,8 @@
       <Aperturas {resto} />
     {:else if actual === 'finales'}
       <Finales {resto} />
+    {:else if actual === 'estrategia'}
+      <Estrategia {resto} />
     {:else if actual === 'editor'}
       <Editor />
     {:else if actual === 'progreso'}

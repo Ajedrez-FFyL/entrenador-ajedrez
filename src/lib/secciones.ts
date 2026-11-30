@@ -1,4 +1,4 @@
-export type IdSeccion = 'partidas' | 'aperturas' | 'tactica' | 'finales' | 'editor' | 'progreso' | 'biblioteca' | 'tutoriales' | 'ajustes'
+export type IdSeccion = 'partidas' | 'aperturas' | 'tactica' | 'finales' | 'estrategia' | 'editor' | 'progreso' | 'biblioteca' | 'tutoriales' | 'ajustes'
 
 export interface Seccion {
   id: IdSeccion
@@ -36,6 +36,12 @@ export const SECCIONES: Seccion[] = [
     icono: '♚',
     pieza: 'rey',
     descripcion: 'Finales por temas y de tus propias partidas, con repaso espaciado.',
+  },
+  {
+    id: 'estrategia',
+    titulo: 'Estrategia',
+    icono: '♜',
+    descripcion: 'Temas de estrategia posicional con posiciones de los libros de la biblioteca, verificadas con Stockfish.',
   },
   {
     id: 'editor',

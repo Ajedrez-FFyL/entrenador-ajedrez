@@ -1,6 +1,6 @@
 # Links directos del Entrenador de ajedrez
 
-Generado con `node scripts/listar-links.ts`: no editar a mano. Hay **421 links** (Táctica 26, Aperturas 96, Finales 57, Biblioteca 242).
+Generado con `node scripts/listar-links.ts`: no editar a mano. Hay **432 links** (Táctica 26, Aperturas 96, Finales 57, Estrategia 11, Biblioteca 242).
 
 Cada link abre la app en ese tema, curso o ficha; el botón "Copiar link" de la app arma el mismo link. Un id que no existe abre la pestaña normal con el aviso "No encontré…".
 
@@ -205,6 +205,24 @@ Forma: `#/finales/tema/<tema>`. Abre ese tema del temario, con su explicación y
 | Alfil contra peones (nivel 3) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/finales/tema/alfil-contra-peones` |
 | Finales de torres: torre detrás del peón y lado largo (nivel 4) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/finales/tema/kling-horwitz` |
 | Finales de peones: el hombro y el péndulo (nivel 3) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/finales/tema/hombro-y-pendulo` |
+
+## Estrategia (11)
+
+Forma: `#/estrategia/tema/<tema>`. Abre ese tema con sus posiciones; los que figuran como próximamente avisan que todavía no están desarrollados.
+
+| Tema | Link |
+|---|---|
+| Peón aislado | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/peon-aislado` |
+| Peones colgantes (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/peones-colgantes` |
+| Peones doblados (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/peones-doblados` |
+| Peón retrasado (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/peon-retrasado` |
+| Casillas débiles y puestos avanzados (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/casillas-debiles` |
+| Columnas abiertas y semiabiertas (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/columnas-abiertas` |
+| Pareja de alfiles (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/pareja-de-alfiles` |
+| Alfil bueno, alfil malo y alfil contra caballo (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/alfil-bueno-y-malo` |
+| Rey activo (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/rey-activo` |
+| Ataque de minorías y mayorías (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/ataque-de-minorias` |
+| Rupturas de peones y sacrificios de peón (próximamente) | `https://ajedrez-ffyl.github.io/entrenador-ajedrez/#/estrategia/tema/rupturas-de-peones` |
 
 ## Biblioteca (242)
 

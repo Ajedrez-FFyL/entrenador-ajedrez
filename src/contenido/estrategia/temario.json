@@ -1,0 +1,241 @@
+{
+  "nota": "Armado a partir de los índices de los libros de la biblioteca con destino «Estrategia (módulo nuevo)». Los capítulos citados salen de los índices (Sokolov, Sakaev, Hansen, Franco, Marović) o de las fichas de la Biblioteca (el resto). Un tema «próximamente» todavía no tiene posiciones.",
+  "temas": [
+    {
+      "id": "peon-aislado",
+      "titulo": "Peón aislado",
+      "resumen": "Cómo se juega con un peón sin compañeros en las columnas vecinas (casi siempre el de dama) y cómo se juega contra él: bloqueo, cambios de piezas, rupturas y el peón que se convierte en pasado.",
+      "estado": "desarrollado",
+      "fuentes": [
+        {
+          "libro": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+          "capitulos": "cap. 2, «Isolated Pawns» (10 estructuras)"
+        },
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+          "capitulos": "cap. 10, «Isolated pawns»"
+        },
+        {
+          "libro": "Carsten Hansen — Mejore su ajedrez posicional (trad. Antonio Gude, La Casa del Ajedrez, 2008)",
+          "capitulos": "cap. 8, «Debilidades estructurales», sección «Peones aislados»"
+        },
+        {
+          "libro": "Dražen Marović — Comprender el juego de peones en ajedrez, vol. 1 (La Casa del Ajedrez)",
+          "capitulos": "cap. 1, «Peones aislados»"
+        },
+        {
+          "libro": "Sergiu Samarian — Entrenamiento sistemático en ajedrez",
+          "capitulos": "peón de dama aislado, como virtud y como debilidad"
+        },
+        {
+          "libro": "Ángel Martín — Las mil y una lecciones de ajedrez (EDAMI)",
+          "capitulos": "lecciones de peones aislados"
+        }
+      ]
+    },
+    {
+      "id": "peones-colgantes",
+      "titulo": "Peones colgantes",
+      "resumen": "Dos peones centrales juntos sin peones vecinos: la fuerza dinámica de ...d4 o c4-c5 y el riesgo de quedar bloqueados.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+          "capitulos": "cap. 3, «Hanging Pawns» (4 estructuras)"
+        },
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+          "capitulos": "cap. 12, «Hanging pawns»"
+        },
+        {
+          "libro": "Dražen Marović — Comprender el juego de peones en ajedrez, vol. 1 (La Casa del Ajedrez)",
+          "capitulos": "cap. 2, «Pares de peones colgantes y semicolgantes»"
+        }
+      ]
+    },
+    {
+      "id": "peones-doblados",
+      "titulo": "Peones doblados",
+      "resumen": "Cuándo los peones doblados son una debilidad y cuándo compensan con columnas abiertas o con la pareja de alfiles.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+          "capitulos": "cap. 1, «Doubled Pawns» (12 estructuras)"
+        },
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+          "capitulos": "cap. 9, «Doubled pawns»"
+        },
+        {
+          "libro": "Dražen Marović — Comprender el juego de peones en ajedrez, vol. 1 (La Casa del Ajedrez)",
+          "capitulos": "cap. 4, «Peones doblados»"
+        },
+        {
+          "libro": "Sergei Tiviakov y Yulia Gökbulut — Rock Solid Chess, tomo 1: estructuras de peones (New In Chess)",
+          "capitulos": "caps. 2 y 3 (peones doblados)"
+        }
+      ]
+    },
+    {
+      "id": "peon-retrasado",
+      "titulo": "Peón retrasado",
+      "resumen": "El peón que no puede avanzar ni ser defendido por otro peón, y la casilla de adelante como punto de apoyo para el rival.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+          "capitulos": "cap. 8, «Backward pawns»"
+        },
+        {
+          "libro": "Dražen Marović — Comprender el juego de peones en ajedrez, vol. 1 (La Casa del Ajedrez)",
+          "capitulos": "cap. 5, «Peones retrasados»"
+        }
+      ]
+    },
+    {
+      "id": "casillas-debiles",
+      "titulo": "Casillas débiles y puestos avanzados",
+      "resumen": "Reconocer las casillas que el rival ya no puede atacar con peones y ocuparlas con una pieza.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 1: Opening and Middlegame (New In Chess, 2016)",
+          "capitulos": "cap. 18, «Weak squares»; cap. 24, «Secure points, outposts»"
+        },
+        {
+          "libro": "Carsten Hansen — Mejore su ajedrez posicional (trad. Antonio Gude, La Casa del Ajedrez, 2008)",
+          "capitulos": "cap. 3, «La búsqueda de debilidades»"
+        },
+        {
+          "libro": "Zenón Franco — Ajedrez posicional explicado (Zenonchess Ediciones, 2022)",
+          "capitulos": "cap. 4.1, «Cesión de casillas fuertes al adversario»"
+        },
+        {
+          "libro": "Jacob Aagaard — Grandmaster Preparation: Positional Play (Quality Chess, 2012)",
+          "capitulos": "cap. 1, «Debilidades»"
+        }
+      ]
+    },
+    {
+      "id": "columnas-abiertas",
+      "titulo": "Columnas abiertas y semiabiertas",
+      "resumen": "Cómo disputar y ocupar una columna, y cuándo la penetración en la séptima o la segunda fila vale más que el material.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 1: Opening and Middlegame (New In Chess, 2016)",
+          "capitulos": "cap. 19, «Open and half-open files»"
+        },
+        {
+          "libro": "Carsten Hansen — Mejore su ajedrez posicional (trad. Antonio Gude, La Casa del Ajedrez, 2008)",
+          "capitulos": "cap. 5, «No sólo columnas abiertas. Torres en acción»"
+        },
+        {
+          "libro": "Sergei Tiviakov y Yulia Gökbulut — Rock Solid Chess, tomo 1: estructuras de peones (New In Chess)",
+          "capitulos": "caps. 4 a 6 (columnas semiabiertas y abiertas)"
+        }
+      ]
+    },
+    {
+      "id": "pareja-de-alfiles",
+      "titulo": "Pareja de alfiles",
+      "resumen": "Cuándo vale la pena ceder estructura para quedarse con los dos alfiles y cómo se contrarresta la pareja.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 1: Opening and Middlegame (New In Chess, 2016)",
+          "capitulos": "cap. 20, «The advantage of two bishops»"
+        },
+        {
+          "libro": "Sergei Tiviakov y Yulia Gökbulut — Rock Solid Chess, tomo 2: juego de piezas (New In Chess, 2024)",
+          "capitulos": "cap. 4, pareja de alfiles"
+        },
+        {
+          "libro": "Carsten Hansen — Mejore su ajedrez posicional (trad. Antonio Gude, La Casa del Ajedrez, 2008)",
+          "capitulos": "cap. 4, «Como perros y gatos: caballos y alfiles»"
+        }
+      ]
+    },
+    {
+      "id": "alfil-bueno-y-malo",
+      "titulo": "Alfil bueno, alfil malo y alfil contra caballo",
+      "resumen": "Qué hace buena o mala a una pieza menor según la estructura de peones, y cuándo conviene el alfil y cuándo el caballo.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 1: Opening and Middlegame (New In Chess, 2016)",
+          "capitulos": "cap. 21, «‘Good’ and ‘bad’ bishops»; cap. 22, «Knight or bishop?»"
+        },
+        {
+          "libro": "Carsten Hansen — Mejore su ajedrez posicional (trad. Antonio Gude, La Casa del Ajedrez, 2008)",
+          "capitulos": "cap. 4, «Como perros y gatos: caballos y alfiles»"
+        },
+        {
+          "libro": "Jeremy Silman — The Amateur's Mind",
+          "capitulos": "capítulo de alfiles contra caballos"
+        },
+        {
+          "libro": "Sergei Tiviakov y Yulia Gökbulut — Rock Solid Chess, tomo 2: juego de piezas (New In Chess, 2024)",
+          "capitulos": "cap. 3, valor relativo de las piezas"
+        }
+      ]
+    },
+    {
+      "id": "rey-activo",
+      "titulo": "Rey activo",
+      "resumen": "El rey como pieza de ataque y de defensa en el final y en el medio juego sin damas.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Edmar Mednis — El poder del rey en el ajedrez (1999)",
+          "capitulos": "cap. 6, el rey activo; cap. 24, finales en que el rey activo gana"
+        }
+      ]
+    },
+    {
+      "id": "ataque-de-minorias",
+      "titulo": "Ataque de minorías y mayorías",
+      "resumen": "Atacar con menos peones que el rival en un flanco para dejarle un peón débil, y cómo valorar una mayoría de peones.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+          "capitulos": "cap. 13, «A pawn majority/minority in a certain area of the board. The Minority Attack»"
+        },
+        {
+          "libro": "John Watson — Los secretos de la estrategia moderna en ajedrez",
+          "capitulos": "primera parte, capítulos sobre minorías y mayorías"
+        },
+        {
+          "libro": "Ángel Martín — Las mil y una lecciones de ajedrez (EDAMI)",
+          "capitulos": "lecciones de mayoría de flanco de dama"
+        }
+      ]
+    },
+    {
+      "id": "rupturas-de-peones",
+      "titulo": "Rupturas de peones y sacrificios de peón",
+      "resumen": "El avance de peón que abre líneas o destruye el centro rival, y el peón que se ofrece a cambio de iniciativa.",
+      "estado": "proximamente",
+      "fuentes": [
+        {
+          "libro": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+          "capitulos": "cap. 15, «Pawn breaks»; cap. 16, «Destroying the enemy pawn centre»"
+        },
+        {
+          "libro": "Zenón Franco — Ajedrez posicional explicado (Zenonchess Ediciones, 2022)",
+          "capitulos": "cap. 4.3, «La ruptura central»"
+        },
+        {
+          "libro": "Carsten Hansen — Mejore su ajedrez posicional (trad. Antonio Gude, La Casa del Ajedrez, 2008)",
+          "capitulos": "cap. 9, «Sacrificios de peón»"
+        },
+        {
+          "libro": "Boris Gelfand — La toma de decisiones en el ajedrez posicional",
+          "capitulos": "cap. 4, transformación de la estructura de peones"
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
   import { hashFicha, idFichaDeResto } from '../lib/enlaces.ts'
   import BotonCopiarLink from '../lib/ui/BotonCopiarLink.svelte'
   import { avisar } from '../lib/ui/avisos.svelte.ts'
+  import { hashEstrategia } from '../lib/enlaces.ts'
   import { cargarBiblioteca, citaLibro, hayEnApp, type LibroBiblioteca } from '../lib/biblioteca/biblioteca.ts'
 
   const POR_PAGINA = 40
@@ -127,6 +128,12 @@
             <li>
               <a href="#/finales">Fuente de {plural(l.enApp.finales.length, 'tema', 'temas')} de Finales</a>
               <span class="suave">: {l.enApp.finales.map((t) => t.titulo).join('; ')}</span>
+            </li>
+          {/if}
+          {#if l.enApp.estrategia.length}
+            <li>
+              {#each l.enApp.estrategia as t, i (t.id)}{i ? ', ' : ''}<a href={hashEstrategia(t.id)}>{t.titulo}</a>{/each}
+              <span class="suave"> (Estrategia: {l.enApp.estrategia.length === 1 ? 'tema' : 'temas'} con posiciones de este libro)</span>
             </li>
           {/if}
           {#if l.enApp.aperturas.length}
