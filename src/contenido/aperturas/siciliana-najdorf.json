@@ -3,22 +3,22 @@
   "nombre": "Siciliana Najdorf",
   "raiz": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6",
   "resumen": "Con 5...a6 el negro le quita b5 a los caballos y al alfil blanco y prepara ...b5. La idea original de Najdorf era responder al tranquilo 6.Ae2 con 6...e5: gana espacio y el caballo de d4 tiene que retroceder, porque Cf5 se responde con ...d5. Sin haber jugado ...Cc6, el caballo de dama puede ir a d7, muchas veces mejor casilla. Hoy las blancas eligen entre el Ataque Inglés (Ae3, f3, Dd2, enroque largo y g4: la idea del Ataque Keres adaptada), la línea aguda 6.Ag5 con f4, la variante Fischer 6.Ac4 y el juego posicional con 6.Ae2.",
-  "organizacion": "La Najdorf nace de 5...a6, una jugada que parece una pérdida de tiempo pero tiene dos puntos: hace inaccesible la casilla b5 a las piezas blancas y prepara el avance ...b5. Fue ese segundo punto, junto con la idea de jugar ...e5 sin necesidad del caballo en c6, lo que le dio su forma moderna: según FCO, a partir de la variante Boleslavsky de los años cuarenta se entendió que un plan con ...e5 podía funcionar sin ...Cc6, y de hecho el negro queda más flexible, porque muchas veces d7 es mejor casilla para el caballo que c6.\n\nEl árbol se parte por la sexta jugada blanca, que decide si el negro puede jugar ...e5 con ventaja de espacio o tiene que elegir otra estructura. 6.Ae2 (Clásica) permite 6...e5 y pone a prueba lo esencial del plan negro: el caballo retrocede a b3 y el juego se vuelve posicional. 6.f4 también lo permite pero con una orientación agresiva contra el rey. 6.Ac4 hace menos atractiva ...e5 y plantea la pregunta de si el alfil queda mal puesto si el negro cambia a una estructura de Scheveningen. 6.Ag5 fue considerado por décadas la prueba definitiva de la Najdorf y es la fuente de las variantes más ricas en sacrificios; el negro suele responder 6...e6, y tras 7.f4 se llega a líneas muy teóricas. 6.Ae3 (Ataque Inglés) prepara f3, Dd2, O-O-O y g4, y es, según FCO, la estrella más reciente de la Siciliana.\n\nLo común a todas las ramas es la tensión entre el ataque blanco en el flanco de rey y el contrajuego negro en el flanco de dama (...b5, ...Ab7) y en el centro (...e5, ...d5). FCO observa que en algunas subvariantes el negro camina muy cerca del abismo y necesita conocimiento memorizado; para las blancas ocurre lo mismo.",
+  "organizacion": "La Najdorf nace de 5...a6, una jugada que no desarrolla nada pero cumple dos funciones: les quita la casilla b5 a las piezas blancas y prepara ...b5. Su lógica de fondo, según FCO, es contestar el viejo 6.Ae2 con 6...e5: después de la Boleslavsky, en los años cuarenta, se entendió que ese plan podía funcionar sin el caballo en c6, que además suele estar mejor en d7.\n\nEl árbol se parte por la sexta jugada blanca, que decide si el negro puede jugar ...e5 o tiene que elegir otra estructura. Con 6.Ae2 (Clásica) las blancas aceptan ...e5 y el caballo vuelve a b3, con un juego más posicional; con 6.f4 también lo aceptan, pero con la mira puesta en el rey negro. 6.Ac4 le quita atractivo a ...e5, aunque si el negro pasa a una estructura de Scheveningen el alfil puede quedar fuera de lugar. 6.Ag5, durante décadas la línea más exigente, lleva tras 6...e6 7.f4 a posiciones muy teóricas y llenas de sacrificios. Y 6.Ae3, el Ataque Inglés (f3, Dd2, O-O-O y g4), es para FCO la novedad más importante de las últimas décadas en la Siciliana.\n\nLo común a todas las ramas es la tensión entre el ataque blanco en el flanco de rey y el contrajuego negro en el flanco de dama (...b5, ...Ab7) y en el centro (...e5, ...d5). FCO advierte que en ciertas líneas el negro está tan al límite que no puede prescindir de la teoría memorizada, y que a las blancas les pasa lo mismo.",
   "caracterVariantes": [
     {
       "nombre": "Ataque Inglés (6.Ae3)",
       "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3 e7e5 d4b3 c8e6",
-      "texto": "Las blancas preparan f3, Dd2, O-O-O y g4, y el avance de peones en el flanco de rey. FCO cuenta que la jugada fue resucitada en los años ochenta y noventa por un grupo de jugadores ingleses. Contra 6...Cg4 las blancas pueden elegir 7.Ag5 (el alfil se aparta y mantiene presión sobre e7) o jugar antes 6.f3 para evitarlo. Si el negro responde 6...e5, 7.Cb3 retira el caballo, y el negro mueve ...Ae6 con una estructura sólida."
+      "texto": "Las blancas preparan f3, Dd2, O-O-O y g4, y el avance de peones en el flanco de rey. El nombre se debe a los jugadores ingleses que, según FCO, la sacaron del olvido en los años ochenta y noventa. Contra 6...Cg4 las blancas pueden elegir 7.Ag5 (el alfil se aparta y mantiene presión sobre e7) o jugar antes 6.f3 para evitarlo. Si el negro responde 6...e5, 7.Cb3 retira el caballo, y el negro mueve ...Ae6 con una estructura sólida."
     },
     {
       "nombre": "Clásica (6.Ae2)",
       "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1e2 e7e5 d4b3 f8e7",
-      "texto": "Sistema posicional: las blancas permiten ...e5 y enrocan, buscando presionar la casilla d5. FCO destaca la cantidad de sutilezas posicionales de la línea. El caballo retrocede a b3 y el negro tiene una estructura con peón de d6 retrasado y e5, a cambio de la casilla d5 débil."
+      "texto": "Sistema posicional: las blancas permiten ...e5 y enrocan, buscando presionar la casilla d5. Es una línea de matices posicionales, según FCO. El caballo retrocede a b3 y el negro tiene una estructura con peón de d6 retrasado y e5, a cambio de la casilla d5 débil."
     },
     {
       "nombre": "Ataque con Ag5 (6.Ag5)",
       "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1g5 e7e6 f2f4",
-      "texto": "La línea más aguda: clava el caballo de f6 y prepara f4 y el ataque. FCO la llama el test definitivo de la Najdorf durante décadas y destaca su riqueza en sacrificios, contrasacrificios y escapes milagrosos. El negro tiene varias vías (...Dc7, ...Cbd7, ...b5 y otras) y la teoría llega muy profundo."
+      "texto": "La línea más aguda: clava el caballo de f6 y prepara f4 y el ataque. Durante décadas se la tuvo por la prueba más dura para la Najdorf (FCO), y ninguna otra rama dio tantas partidas de ataque y defensa al límite. El negro tiene varias vías (...Dc7, ...Cbd7, ...b5 y otras) y la teoría llega muy profundo."
     },
     {
       "nombre": "6.f4",
@@ -28,15 +28,15 @@
     {
       "nombre": "Fischer (6.Ac4)",
       "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4 e7e6 c4b3",
-      "texto": "Como en el Sozin, el alfil apunta a d5 y f7 y vuelve a b3 para no ser echado por ...b5. FCO plantea la cuestión crítica: si el negro cambia a una estructura de Scheveningen, ¿está mal puesto el alfil de c4? Contra el alfil, ...e5 es menos atractivo."
+      "texto": "Como en el Sozin, el alfil apunta a d5 y f7 y vuelve a b3 para no ser echado por ...b5. Hace menos atractivo ...e5; lo que se discute, según FCO, es si el alfil sigue bien ubicado cuando el negro elige una estructura de Scheveningen."
     },
     {
       "nombre": "Otras sextas jugadas (6.g3, 6.h3, 6.Tg1, 6.a4)",
       "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 g2g3 e7e5 d4e2 f8e7 f1g2",
-      "texto": "6.g3 es de las más sólidas: tras 6...e5 7.Cde2 Ae7 8.Ag2 las blancas tienen un firme control de d5 pero sin demasiado que hacer. 6.h3 y 6.Tg1 preparan el avance g4. FCO observa que prácticamente toda jugada legal ha sido probada, pero que dentro de las enormes dimensiones de la Najdorf estas siguen siendo relativamente «pequeñas»."
+      "texto": "6.g3 es de las más sólidas: tras 6...e5 7.Cde2 Ae7 8.Ag2 las blancas dominan d5, aunque no les resulta fácil aprovecharlo. 6.h3 y 6.Tg1 preparan el avance g4. Según FCO, en esta posición se probó casi cualquier jugada legal, pero al lado de las líneas principales estas alternativas ocupan un lugar menor."
     }
   ],
-  "historia": "Según Fundamental Chess Openings, la idea de jugar ...e5 sin ...Cc6 apareció con la variante Boleslavsky de los años cuarenta, y bajo la dirección del gran maestro polaco-argentino Miguel Najdorf (1910-1997) se la puso a prueba y se halló excelente. Durante los años cincuenta y sesenta «la Najdorf» fue muy popular incluso al más alto nivel, y su teoría se expandió hasta que, según el libro, las refutaciones y las refutaciones de las refutaciones parecían llegar cada vez más rápido.",
+  "historia": "La variante lleva el nombre del gran maestro polaco-argentino Miguel Najdorf (1910-1997), que impulsó la idea de jugar ...e5 sin ...Cc6, surgida a partir de la Boleslavsky en los años cuarenta. Según FCO, en los cincuenta y sesenta ya era una línea habitual en la élite, y desde entonces su teoría no dejó de crecer y de volverse más filosa, con evaluaciones que se dan vuelta una y otra vez.",
   "planesBlancas": [
     "Ataque Inglés: Ae3, f3, Dd2, enroque largo y avance g4-g5.",
     "Con Ag5 y f4: presión central y ataque rápido.",
@@ -58,7 +58,7 @@
   "trampas": [],
   "notas": {
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3": {
-      "porQue": "Ataque Inglés: Ae3, f3, Dd2 y enroque largo, para avanzar con los peones del flanco de rey. FCO lo llama la nueva estrella de la Najdorf: hace unos treinta años pasó de nota al pie («una jugada lentísima») a posible nueva línea principal. Se apoya en el plan f3, Dd2, O-O-O y g4, una adaptación del Ataque Keres, con el peón de g como ariete. El negro tiene tres reacciones de principio: 6...e6, 6...e5 y 6...Cg4.",
+      "porQue": "Ataque Inglés: Ae3, f3, Dd2 y enroque largo, para avanzar con los peones del flanco de rey. Según FCO, en pocas décadas pasó de ser una nota marginal a disputar el lugar de línea principal. El plan f3, Dd2, O-O-O y g4 adapta el del Ataque Keres, con el peón de g como punta de lanza, y el negro tiene tres respuestas de fondo: 6...e6, 6...e5 y 6...Cg4.",
       "porQueNo": [
         {
           "uci": "g2g4",
@@ -106,7 +106,7 @@
       ]
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3 e7e5 d4b3 c8e6 f2f3": {
-      "porQue": "Sostiene e4 y prepara Dd2, enroque largo y g4. Es el éxito real de 6.Ae3: igual que en la línea con 6...e6, las blancas quieren jugar f3 y g4. Si logran echar al caballo de f6, el salto Cd5 puede ser muy fuerte, por eso al negro le conviene tener el alfil de dama en e6. Sus jugadas «normales» son 8...Cbd7 y 8...Ae7."
+      "porQue": "Sostiene e4 y prepara Dd2, enroque largo y g4. Acá se ve por qué 6.Ae3 tuvo tanto éxito: igual que contra 6...e6, las blancas apuntan a f3 y g4, y si echan al caballo de f6, el salto a d5 puede ser muy fuerte; por eso el alfil negro está bien en e6. Lo habitual ahora es 8...Cbd7 u 8...Ae7."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3 e7e5 d4b3 c8e6 f2f3 f8e7": {
       "porQue": "Desarrolla y prepara el enroque; después vendrá ...b5.",
@@ -151,7 +151,7 @@
       ]
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1e2 e7e5": {
-      "porQue": "La idea original de la Najdorf: gana espacio y obliga al caballo a retroceder. Según FCO, con el peón en e5 el negro tiene más espacio del que suele tener en una Siciliana, y por eso al blanco le cuesta organizar un ataque en el flanco de rey. A cambio, d5 es una casilla potencialmente fuerte para las blancas, pero su control no es tan firme: a diferencia de la Sveshnikov, no pueden instalarse allí con Axf6 y Cd5, porque el negro repone el caballo con ...Cbd7xf6."
+      "porQue": "La idea original de la Najdorf: gana espacio y obliga al caballo a retroceder. FCO lo analiza así: el peón de e5 le da al negro más espacio que en otras Sicilianas y le complica a las blancas el ataque en el flanco de rey; la contracara es la casilla d5, aunque las blancas no la dominan del todo, porque si cambian en f6 para instalar un caballo en d5 (como en la Sveshnikov), el negro vuelve a cubrirla con el otro caballo (...Cbd7xf6)."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1e2 e7e5 d4b3": {
       "porQue": "Retrocede a b3.",
@@ -163,7 +163,7 @@
       ]
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4": {
-      "porQue": "Variante Fischer: el alfil apunta a d5 y f7, como en el Ataque Sozin. FCO cuenta que este camino se hizo popular gracias a los excelentes resultados de Fischer hacia 1960 y por eso se la llama variante Fischer; cuando él pasó al otro lado del tablero y volvió a ganar con ella, su reputación decayó, pero a fines de los ochenta resurgió y hoy es una línea principal. Como en el Sozin, hace poco atractivo 6...e5: con el control extra de d5 las blancas pueden jugar 7.Cf5 y hasta 7.Cde2, algo más favorable que en 6.Ae2 e5 7.Cb3 o 6.g3 e5 7.Cde2."
+      "porQue": "Variante Fischer: el alfil apunta a d5 y f7, como en el Ataque Sozin. FCO cuenta que el nombre viene de los grandes resultados de Fischer con ella hacia 1960; su prestigio cayó cuando el propio Fischer empezó a vencerla con negras, y volvió a fines de los ochenta, hasta ser hoy una de las líneas principales. Igual que en el Sozin, desalienta 6...e5: con más control sobre d5, las blancas pueden responder 7.Cf5 o incluso 7.Cde2, en mejores condiciones que en 6.Ae2 e5 7.Cb3 o 6.g3 e5 7.Cde2."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4 e7e6": {
       "porQue": "Cierra la diagonal hacia f7. Contra Ac4, ...e5 es menos atractivo porque el alfil controla d5."
@@ -181,7 +181,7 @@
       "porQue": "Un eco de 5...a6, con una idea: cubre b4 contra ...b5-b4 y, si el negro juega la típica ...e5, el blanco pelea por d5 con Ac4 y Ag5 sin haber gastado un tiempo en Ae2 o Ae3. La jugaron Short y Dvoiris (Bosch)."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1g5 e7e6 f2f4 f8e7 d1f3 d8c7 e1c1 b8d7 g2g4": {
-      "porQue": "La línea principal contra la defensa clásica: si 10...b5, las blancas atacan el puesto central de e6 con Axf6, g5 y f5, y no les importa entregar el peón de g5 si así abren la columna g. Según FCO, desde los años cincuenta se supo que las blancas solo pueden presionar de verdad el centro negro avanzando el peón de f, y esta es la posición de partida de una enorme cantidad de variantes. 10.g4 se volvió la línea principal: si 10...b5, las blancas juegan 11.Axf6 Cxf6 12.g5 Cd7 13.f5 y no les importa que el negro gane un peón en g5 con jaque, porque cuentan con la columna g abierta como base de ataque."
+      "porQue": "La línea principal contra la defensa clásica: si 10...b5, las blancas atacan el puesto central de e6 con Axf6, g5 y f5, y no les importa entregar el peón de g5 si así abren la columna g. FCO recuerda que ya en los años cincuenta quedó claro que la única forma real de presionar el centro negro era con el avance del peón de f, y esta posición es el punto de partida de muchísimas variantes. La secuencia concreta es 11.Axf6 Cxf6 12.g5 Cd7 13.f5: el peón de g5 que el negro puede ganar con jaque no les preocupa, porque la columna g abierta les sirve para atacar."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1g5 e7e6 f2f4 f8e7 d1f3 h7h6 g5h4 g7g5": {
       "porQue": "La Variante de Gotemburgo: el negro abre él mismo el flanco de rey, rompe la clavada y, después de 10.fxg5 Cfd7, busca la casilla e5. Arriesgadísima, pero hasta hoy no refutada."
@@ -309,13 +309,13 @@
       "porQue": "Desarrolla y controla d5."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4 e7e6 c4b3": {
-      "porQue": "Retira el alfil antes de que ...b5 lo eche. Este retroceso aparente introduce un plan agresivo, o varios: romper el bastión de e6 con f4-f5, echar al caballo de f6 con f4 y e5 (abriendo la columna con ...dxe5 y fxe5), o montar Ae3, De2, O-O-O y g4. Para desalentar el último, lo natural es 7...b5, que amenaza ...b4 y ...Cxe4. La cuestión crítica es si el alfil está bien o mal colocado en b3 frente a un negro que juega al estilo Scheveningen."
+      "porQue": "Retira el alfil antes de que ...b5 lo eche. Aunque parezca un paso atrás, abre la puerta a varios planes de ataque: f4-f5 contra e6, f4 y e5 para echar al caballo de f6 (si ...dxe5 fxe5, se abre la columna f), o Ae3, De2, O-O-O y g4. Contra este último, lo lógico es 7...b5, con la amenaza de ...b4 y ...Cxe4. Lo que está en discusión es cuánto vale el alfil en b3 contra un esquema de Scheveningen."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4 e7e6 c4b3 b7b5": {
       "porQue": "Gana espacio en el flanco de dama."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f2f4": {
-      "porQue": "Gana espacio y prepara e5. FCO lo presenta como más agresivo que 6.Ae2: las blancas preparan Cf3, Ae3 y O-O-O, como en la Scheveningen, y pueden retirar el caballo a f3 sin tapar el peón de f. Además, el alfil de rey puede ir a d3 o a c4 en vez de e2. El negro tiene tres esquemas principales: ...e6, ...e5 y ...g6 (los dos últimos, a menudo combinados)."
+      "porQue": "Gana espacio y prepara e5. Para FCO es una versión más agresiva de 6.Ae2: el caballo puede retirarse a f3 sin tapar el peón de f, el alfil de rey tiene d3 o c4 además de e2, y el plan Cf3, Ae3 y O-O-O recuerda a la Scheveningen. El negro elige entre tres estructuras, ...e6, ...e5 o ...g6, y las dos últimas suelen combinarse."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f2f4 e7e6": {
       "porQue": "Controla d5 y abre el alfil de f8."
@@ -866,7 +866,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4 e7e6 c4b3 b7b5 e1g1 f8e7 d1f3": {
-      "porQue": "La dama apunta al flanco de rey. Durante los años sesenta y setenta toda la 6.Ac4 giró alrededor de 8.O-O y 9.f4, y pese a los esfuerzos de análisis no se pudo probar una victoria forzada. Hacia 1990 la variante volvió a la moda con la idea más contenida de 9.Df3, que amenaza 10.e5 y prepara la maniobra Dg3 para presionar el flanco de rey negro."
+      "porQue": "La dama apunta al flanco de rey. En los años sesenta y setenta la discusión sobre 6.Ac4 pasaba por 8.O-O y 9.f4, sin que nadie demostrara una victoria blanca forzada. Alrededor de 1990 la variante volvió con 9.Df3, una idea más moderada: amenaza 10.e5 y prepara Dg3 contra el enroque negro."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4 e7e6 c4b3 b7b5 e1g1 f8e7 d1f3 d8c7": {
       "porQue": "Desarrolla la dama."
@@ -1253,32 +1253,32 @@
       "error": true
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1e2 e7e5 d4b3 c8e6 f2f4 d8c7 g2g4": {
-      "porQue": "Contra 7...Ae6, la más antigua, las blancas tienen la reacción aguda 8.f4: si 8...Dc7 (para contestar 9.f5 con 9...Ac4), sigue 9.g4. FCO la cita para mostrar que en la Najdorf una explosión táctica nunca está lejos, incluso en la Clásica."
+      "porQue": "Contra 7...Ae6, la jugada más antigua en esta posición, las blancas pueden reaccionar con 8.f4: si 8...Dc7 (para contestar 9.f5 con 9...Ac4), sigue 9.g4. FCO la usa como ejemplo de que, incluso en la Clásica, la Najdorf puede volverse táctica de golpe."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1e2 e7e5 d4b3 f8e7 e1g1 e8g8 a2a4": {
-      "porQue": "Al principio las blancas pusieron la atención en el flanco de dama con 9.a4, para evitar el contrajuego con ...b5. FCO resume la historia de esta posición en tres planes: 9.a4 con f4, 9.Ae3 con Dd2 y maniobras sobre d5 (de moda en los años ochenta), y 9.Rh1 con f4 (rehabilitado en los noventa)."
+      "porQue": "Fue el primer plan de las blancas: 9.a4, para frenar ...b5. FCO repasa tres etapas en esta posición: 9.a4 con f4; en los ochenta, 9.Ae3 con Dd2 y maniobras alrededor de d5; y en los noventa, el regreso de f4 preparado con 9.Rh1."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1e2 e7e5 d4b3 f8e7 e1g1 e8g8 a2a4 c8e6 f2f4 d8c7": {
-      "porQue": "La idea de 10.f4 no es tanto atacar el rey como ganar control de d5 con f5, echando al alfil. La respuesta habitual es 10...Dc7, para poder contestar 11.f5 con 11...Ac4. Después de 12.a5 Cbd7 13.Ae3 el blanco parece mandar sobre d5, pero 13...b5 14.axb6 Cxb6 llega justo a tiempo para el contrajuego en el flanco de dama. Stockfish prefiere 10...Cbd7 (10...Dc7 pierde 0,09).",
+      "porQue": "Con 10.f4 las blancas no buscan tanto el rey como la casilla d5: quieren jugar f5 y echar al alfil de e6. Por eso lo normal es 10...Dc7, que permite contestar 11.f5 con 11...Ac4. Tras 12.a5 Cbd7 13.Ae3 parece que las blancas ganan la pelea por d5, pero 13...b5 14.axb6 Cxb6 les da a las negras contrajuego en el flanco de dama en el momento justo. Stockfish prefiere 10...Cbd7 (10...Dc7 pierde 0,09).",
       "inferior": true
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1e2 e7e5 d4b3 f8e7 e1g1 e8g8 c1e3 c8e6 d1d2": {
-      "porQue": "En los años ochenta este plan lento se puso de moda cuando algunos dudaron de f4: el medio juego es de maniobras profundas alrededor de d5, sin ataque directo. FCO lo contrapone a la línea con f4, más agresiva."
+      "porQue": "Un plan más lento, de moda en los ochenta, cuando algunos jugadores dejaron de confiar en f4: no hay ataque directo y el medio juego gira en torno a maniobras por la casilla d5 (FCO)."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f2f4 e7e5 d4f3 d8c7 a2a4": {
       "porQue": "Al principio se pensaba que el negro tenía que impedir Ac4 con 7...Dc7, y 8.a4 frena el contrajuego con ...b5. Después de 8...Cbd7 9.Ad3 g6 10.O-O Ag7, el blanco tiene 11.De1, el esquema de ataque típico de las variantes con ...g6: 11...O-O 12.fxe5 dxe5 13.Dh4 y Ah6."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f1c4 e7e6 c4b3 b8d7 f2f4 d7c5": {
-      "porQue": "Con 7...Cbd7 el negro dejó la línea clásica 7...b5: coloca el caballo en c5 y obliga a las blancas a actuar con energía. Se probó 9.f5, 9.e5 dxe5 10.fxe5 Cfd7 11.Af4, 9.Df3 y 9.O-O, y FCO observa que un sacrificio de peón es moneda corriente en esta variante."
+      "porQue": "Con 7...Cbd7 el negro se aparta de 7...b5 y lleva el caballo a c5, lo que obliga a las blancas a actuar rápido. Se probaron 9.f5, 9.e5 dxe5 10.fxe5 Cfd7 11.Af4, 9.Df3 y 9.O-O; según FCO, en esta línea los sacrificios de peón son cosa de todos los días."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3 e7e6 g2g4": {
-      "porQue": "Esta jugada, todavía más afilada, muestra que las blancas están dispuestas a sacrificar una pieza para pasar a un terreno de tipo Keres: tras 7...e5 8.Cf5 g6, el caballo no tiene casillas, y las blancas esperan compensación con 9.g5 gxf5 10.exf5."
+      "porQue": "Todavía más filosa: las blancas llevan la partida a un terreno de tipo Keres y aceptan dar una pieza; tras 7...e5 8.Cf5 g6 el caballo se queda sin casillas, y la compensación llega con 9.g5 gxf5 10.exf5."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3 e7e6 f2f3 b7b5 d1d2 b8d7 g2g4 h7h6 e1c1 c8b7 h2h4 b5b4": {
-      "porQue": "Una de las posiciones críticas de la línea: el negro tiene que decidir cómo capear la tormenta de g4-g5. Después de 11.h4 b4 las blancas eligen entre 12.Ca4 Da5 13.b3 Cc5, o la alternativa ultra afilada 12.Cce2 d5 13.Ah3."
+      "porQue": "Una de las posiciones críticas de la línea: el negro tiene que encontrar cómo frenar el avance g4-g5. Después de 11.h4 b4 las blancas eligen entre 12.Ca4 Da5 13.b3 Cc5 y la muy filosa 12.Cce2 d5 13.Ah3."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3 e7e5 d4b3 c8e6 f2f3 h7h5": {
-      "porQue": "Una respuesta radical y poco ortodoxa: parar el avance g4-g5 antes de que empiece. Se puso de moda en los noventa, cuando quedó claro que era algo más que un reflejo impulsivo, porque después de la respuesta natural del blanco el negro tiene un plan de acción claro."
+      "porQue": "Una respuesta drástica y poco ortodoxa: frenar g4-g5 antes de que empiece. Ganó adeptos en los noventa, cuando se vio que tenía fundamento: ante la continuación natural de las blancas, el negro dispone de un plan claro."
     }
   },
   "fuentes": [
@@ -1308,7 +1308,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "resultados": {
       "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1e3": {
         "ok": true,

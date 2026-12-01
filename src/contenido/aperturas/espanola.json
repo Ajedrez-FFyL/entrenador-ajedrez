@@ -3,7 +3,7 @@
   "nombre": "Apertura Española (Ruy López)",
   "raiz": "e2e4 e7e5 g1f3 b8c6 f1b5",
   "resumen": "Tras 1.e4 e5 2.Cf3 Cc6, 3.Ab5 aumenta la presión sobre el caballo que defiende e5. El plan blanco es sostener esa presión, enrocar, jugar Te1, preparar d4 con c3 y maniobrar con el caballo (Cbd2-f1-g3); el negro suele echar al alfil con ...a6 y ...b5, se desarrolla con ...Ae7, ...d6 y enroque, y busca contrajuego en el flanco de dama con ...Ca5 y ...c5.",
-  "organizacion": "La Española (3.Ab5) no ataca el peón de e5: aumenta la presión sobre el caballo que lo defiende. La amenaza no es inmediata (si 4.Axc6 dxc6 5.Cxe5, la dama negra salta a d4 y recupera el peón), pero esa tensión latente es la que define la apertura: el negro tiene que cuidar e5 durante toda la partida y las blancas pueden elegir cuándo cambiar los tiempos.\n\nEl árbol se parte por la tercera jugada negra, porque es la que decide qué pasa con el alfil de b5. Con 3...a6 (Morphy) se le pregunta al alfil qué quiere hacer: si cambia en c6 es la variante del Cambio, que cede la pareja de alfiles a cambio de una estructura de peones mejor para el final; si se retira a a4, el negro conserva la posibilidad de romper la clavada con ...b5 cuando le convenga, y de ahí nacen las grandes líneas principales (la Cerrada con 5.O-O Ae7 y la Abierta con 5...Cxe4), con teoría de veinte jugadas y más. Con 3...Cf6 (Berlinesa) no se gasta la jugada ...a6 y la lucha pasa por e4; con 3...d6 (Steinitz) y 3...Ac5 (Clásica) el negro refuerza e5 o desarrolla antes el alfil, y con 3...f5 (Schliemann) contraataca de entrada a costa de debilitar su flanco de rey.\n\nDentro de cada rama, lo que cambia es la estructura que sale del centro: cadena blanca c3-d4-e4 contra cadena negra c5-d6-e5 en las Cerradas, peón de e5 avanzado contra piezas activas en la Abierta, mayoría de peones en el final de la Berlinesa. La Cerrada y la Berlinesa tienen cursos propios, porque cada una es un mundo; este curso cubre el resto y la transición hacia ellas.",
+  "organizacion": "La Española (3.Ab5) no ataca el peón de e5: aumenta la presión sobre el caballo que lo defiende. La amenaza no es inmediata (si 4.Axc6 dxc6 5.Cxe5, la dama negra salta a d4 y recupera el peón), pero esa tensión latente es la que define la apertura: el negro tiene que cuidar e5 durante toda la partida y las blancas pueden elegir cuándo cambiar los tiempos.\n\nEl árbol se parte por la tercera jugada negra, porque es la que decide qué pasa con el alfil de b5. Con 3...a6 (Morphy) se le pregunta al alfil qué quiere hacer: si cambia en c6 es la variante del Cambio, que cede la pareja de alfiles a cambio de una estructura de peones mejor para el final; si se retira a a4, el negro tiene a mano ...b5 para sacarse la clavada en el momento que elija, y de esa posición salen las líneas principales (la Cerrada con 5.O-O Ae7 y la Abierta con 5...Cxe4), algunas analizadas más allá de la jugada veinte. Con 3...Cf6 (Berlinesa) no se gasta la jugada ...a6 y la lucha pasa por e4; con 3...d6 (Steinitz) y 3...Ac5 (Clásica) el negro refuerza e5 o desarrolla antes el alfil, y con 3...f5 (Schliemann) contraataca de entrada a costa de debilitar su flanco de rey.\n\nDentro de cada rama, lo que cambia es la estructura que sale del centro: cadena blanca c3-d4-e4 contra cadena negra c5-d6-e5 en las Cerradas, peón de e5 avanzado contra piezas activas en la Abierta, mayoría de peones en el final de la Berlinesa. La Cerrada y la Berlinesa tienen cursos propios, porque cada una es un mundo; este curso cubre el resto y la transición hacia ellas.",
   "caracterVariantes": [
     {
       "nombre": "Morphy cerrada (3...a6 4.Aa4 Cf6 5.O-O Ae7)",
@@ -13,7 +13,7 @@
     {
       "nombre": "Abierta (5...Cxe4)",
       "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f6e4",
-      "texto": "El negro captura e4 y las blancas, en lugar de recuperarlo enseguida, juegan 6.d4 b5 7.Ab3 d5 8.dxe5 Ae6. FCO cuenta que Tarrasch, Lasker y Euwe la consideraban la línea principal de la Española, y que en tiempos más recientes la sostuvieron Korchnoi y Yusupov. El negro tiene un punto de apoyo sólido en d5, diagonales abiertas para los dos alfiles y un caballo activo en e4; las blancas, un peón fuerte en e5 con posibilidades de ataque en el flanco de rey. Jugarla bien exige saber bastante teoría concreta."
+      "texto": "El negro captura e4 y las blancas, en lugar de recuperarlo enseguida, juegan 6.d4 b5 7.Ab3 d5 8.dxe5 Ae6. El negro se apoya en d5, tiene buenas diagonales para los dos alfiles y un caballo activo en e4; las blancas tienen el peón de e5, que les da chances en el flanco de rey. Tuvo defensores de peso: según FCO, Tarrasch, Lasker y Euwe la consideraban la línea principal de la Española, y más tarde Korchnoi y Yusupov hicieron de ella su especialidad. Requiere conocer bastante teoría concreta."
     },
     {
       "nombre": "Berlinesa (3...Cf6)",
@@ -38,10 +38,10 @@
     {
       "nombre": "Schliemann (3...f5)",
       "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5",
-      "texto": "Un gambito del tipo del Gambito de Rey: el negro ataca e4 con el peón de f sin preocuparse por su flanco de rey. FCO la recomienda solo a quien le gusten las variantes agudas y concretas y no tema asumir riesgos. Es la línea más complicada y arriesgada de las que se tratan en este curso."
+      "texto": "Un gambito del tipo del Gambito de Rey: el negro ataca e4 con el peón de f sin preocuparse por su flanco de rey. Según FCO, es una elección para quien disfruta del riesgo y del cálculo concreto. Es la línea más complicada y arriesgada de las que se tratan en este curso."
     }
   ],
-  "historia": "Según Fundamental Chess Openings, la apertura lleva el nombre del español Ruy López de Segura (hacia 1530-1580), que recomendó 3.Ab5 en un libro de 1561, pero la Italiana (3.Ac4) siguió siendo mucho más popular durante largo tiempo, y recién en la década de 1840 se la valoró en serio. Desde entonces fue desplazando a la Italiana y a las alternativas a 2.Cf3, en particular al Gambito de Rey, hasta convertirse en la apertura contra 1...e5, un lugar que mantiene hace más de siglo y medio.",
+  "historia": "El nombre recuerda al español Ruy López de Segura (hacia 1530-1580), que en un libro de 1561 recomendó 3.Ab5. FCO cuenta que la jugada tardó casi tres siglos en imponerse: la Italiana fue la preferida hasta que, en la década de 1840, se empezó a apreciar la Española, que luego desplazó a la Italiana y a las otras segundas jugadas blancas, como el Gambito de Rey. Desde entonces es la apertura de referencia contra 1...e5.",
   "planesBlancas": [
     "Presión sostenida sobre e5 (el alfil de b5 amenaza cambiar el defensor), enroque, Te1, c3 y d4; maniobra típica del caballo Cbd2-f1-g3.",
     "Aprovechar cualquier descuido sobre el peón de e5."
@@ -175,13 +175,13 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6": {
-      "porQue": "Variante del Cambio: entrega la pareja de alfiles a cambio de una mejor estructura de peones para el final. FCO explica por qué el cambio no es tan malo para el negro como parece: su atraso de desarrollo es menor de lo que aparenta, porque al recapturar con el peón de d abre una diagonal para el alfil de dama y varias piezas ya están medio desarrolladas. Para las blancas la baza es la mayoría 4 contra 3 en el flanco de rey, que a largo plazo produce un peón pasado; para el negro, la pareja de alfiles."
+      "porQue": "Variante del Cambio: entrega la pareja de alfiles a cambio de una mejor estructura de peones para el final. FCO matiza el costo para el negro: al retomar con el peón de d se le abren la diagonal del alfil de c8 y la columna de la dama, así que su atraso en el desarrollo es más aparente que real. Las blancas cuentan con su mayoría de cuatro contra tres en el flanco de rey, que a la larga puede dar un peón pasado; el negro, con los dos alfiles."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6": {
-      "porQue": "Retoma hacia el centro y abre la diagonal del alfil de c8 y la columna d. Para Bologan, con 4...dxc6 el negro busca un campo de batalla abierto para sus alfiles, mientras que las blancas apuntan a d4, el cambio de damas y de una pareja de torres, y a neutralizar el alfil de casillas oscuras con su alfil restante. En el final con torre y tres piezas menores, el negro ataca la mayoría blanca (normalmente con ...f5), gana influencia en las casillas claras y puede usar los alfiles contra el flanco de dama blanco."
+      "porQue": "Retoma hacia el centro y abre la diagonal del alfil de c8 y la columna d. Bologan resume los planes de cada lado: el negro quiere el tablero abierto para sus alfiles; las blancas, jugar d4, cambiar damas y un par de torres y neutralizar con su alfil al alfil negro de casillas oscuras. En el final con torre y tres piezas menores, el negro suele atacar la mayoría blanca con ...f5, ganar terreno en las casillas claras y llevar sus alfiles contra el flanco de dama blanco."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 e1g1": {
-      "porQue": "Enroca y recién después amenaza Cxe5: hoy el peón está defendido indirectamente. Contra 5.O-O (la línea de Fischer), la más usada en libros y videos, Bologan prepara dos enfoques completamente distintos: 5...Ce7!? (Böök) y 5...Ae7!? (Reshevsky). En el nivel de club es obligatorio conocer 5.d4, y en el nivel de maestros es más probable enfrentar 5.Cc3.",
+      "porQue": "Enroca y recién después amenaza Cxe5: hoy el peón está defendido indirectamente. Es la línea de Fischer, la más difundida en libros y videos; Bologan le opone dos sistemas muy distintos, 5...Ce7!? (Böök) y 5...Ae7!? (Reshevsky). También advierte que en los clubes hay que saber responder a 5.d4, mientras que entre maestros aparece más 5.Cc3.",
       "porQueNo": [
         {
           "uci": "f3e5",
@@ -205,7 +205,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 e1g1 f7f6": {
-      "porQue": "La defensa más simple y sólida de e5. FCO ve en 5...f6 la defensa más sencilla y de buena reputación: protege e5 con un peón, aunque la jugada extra ...f6 sirve de muy poco en el tipo de posición que sigue a 6.d4 exd4 7.Cxd4 c5 8.Cb3 (o 8.Ce2) Dxd1. Aun así es una posición de partida importante. Bologan, por su parte, observa que sin el alfil blanco de casillas claras ...f6 no puede ser malo, pero que si el blanco recaptura con 7.Dxd4 resulta bastante difícil superarlo."
+      "porQue": "La defensa más simple y sólida de e5. FCO la considera la respuesta más directa y bien vista, aunque señala que, tras 6.d4 exd4 7.Cxd4 c5 8.Cb3 (o 8.Ce2) Dxd1, el peón de f6 aporta poco; aun así, esa posición es un punto de partida importante. Bologan piensa que ...f6 no puede ser mala si las blancas ya no tienen su alfil de casillas claras, pero reconoce que contra 7.Dxd4 al negro le cuesta igualar."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f6e4": {
       "porQue": "Variante Abierta: toma e4. Las blancas lo recuperan, pero el negro obtiene juego activo con ...b5, ...d5 y ...Ae6."
@@ -2281,13 +2281,13 @@
       "inferior": true
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 e1g1 d8d6 b1a3": {
-      "porQue": "Con 5...Dd6 6.Ca3, muy popular desde los noventa según FCO, el Cambio muestra su costado táctico y explosivo, muy distinto de las posiciones secas y técnicas de 5...f6: la lucha pasa por jugadas concretas y no por la estructura."
+      "porQue": "Con 5...Dd6 6.Ca3, de moda desde los años noventa según FCO, la variante del Cambio deja de ser técnica: frente a las posiciones de estructura de 5...f6, acá deciden las jugadas concretas."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 c2c3 d8d3": {
       "porQue": "Bologan aprovecha en este orden el «agujero de Paulsen» en d3: tras 5.c3 la dama negra entra con 5...Dd3!, y después de 6.De2 Dxe2+ 7.Rxe2 f6 8.d4 exd4 9.cxd4 f5! el negro queda mejor."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 f3e5 d8d4": {
-      "porQue": "Bologan apunta que 5.Cxe5, la línea más popular entre aficionados, no gana el peón: 5...Dd4! es un doble ataque más fuerte que el «pinchazo» desde e7. Si 6.Cf3, sigue 6...Dxe4+ y el negro recupera el peón con una posición cómoda."
+      "porQue": "Bologan apunta que 5.Cxe5, la más jugada entre aficionados, no gana el peón: 5...Dd4! ataca a la vez el caballo y e4, y funciona mejor que ...De7 por la columna e. Si 6.Cf3, 6...Dxe4+ y el negro recupera el peón con una posición cómoda."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6 d2d3 f8d6 e1g1 g8e7 b1d2 f7f6 d2c4 c8e6 c1d2 d8d7": {
       "porQue": "Según Bologan, las blancas puntúan por debajo del 50 % con 5.d3. El esquema del negro (...Ad6, ...Ce7, ...f6, ...Ae6 y ...Dd7) es el de un desarrollo armónico sin tocar el centro, apuntando al final."
@@ -2296,7 +2296,7 @@
       "porQue": "El primer punto de 3...f5, según FCO: si 4.exf5, el negro responde 4...e4 y las blancas no tienen una buena casilla para el caballo de f3."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d4 f5e4 f3e5 c6e5 d4e5 c7c6": {
-      "porQue": "El segundo punto de la Schliemann, mucho más traicionero: si las blancas juegan la enérgica 4.d4, la defensa 4...fxe4 5.Cxe5 Cxe5 6.dxe5 c6! pone en aprietos al alfil de b5."
+      "porQue": "La otra idea de la Schliemann, menos visible: si las blancas eligen la enérgica 4.d4, después de 4...fxe4 5.Cxe5 Cxe5 6.dxe5 c6! el alfil de b5 queda en problemas."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d3 f5e4 d3e4 g8f6 e1g1 f8c5": {
       "porQue": "FCO dice que 4.d3 es una respuesta lógica pero que no alcanza para preocupar al negro. Antes se jugaba 6...d6 para proteger c5; hoy la línea principal es la agresiva 6...Ac5."
@@ -2348,7 +2348,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "resultados": {
       "e2e4 e7e5": {
         "ok": true,

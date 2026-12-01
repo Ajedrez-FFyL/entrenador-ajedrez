@@ -23,22 +23,22 @@
     {
       "nombre": "Breyer (9...Cb8)",
       "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6b8",
-      "texto": "El caballo vuelve a casa para ir a d7, desde donde apoya e5 y deja libre el peón de c. FCO cuenta que tuvo enorme popularidad en los años sesenta y setenta y que sigue siendo crítica hoy. Parece una pérdida de tiempo, pero el caballo en d7 es mejor que en c6, y el negro prepara ...c5 o ...Ab7 con comodidad."
+      "texto": "El caballo vuelve a casa para ir a d7, desde donde apoya e5 y deja libre el peón de c. Su gran época, según FCO, fueron los años sesenta y setenta, y la teoría la sigue contando entre las líneas críticas. Parece una pérdida de tiempo, pero el caballo en d7 es mejor que en c6, y el negro prepara ...c5 o ...Ab7 con comodidad."
     },
     {
       "nombre": "Zaitsev (9...Ab7)",
       "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c8b7",
-      "texto": "El negro mantiene el caballo en c6 y aumenta desde ya la presión sobre e4, con ...Te8 y ...Af8 a continuación. FCO cuenta que Karpov la heredó de su entrenador Igor Zaitsev a fines de los setenta y ganó con ella partidas notables. El esquema es típico: el alfil retrocede a f8 para defender el enroque y dejar la columna e a la torre."
+      "texto": "El negro mantiene el caballo en c6 y aumenta desde ya la presión sobre e4, con ...Te8 y ...Af8 a continuación. Karpov la adoptó a fines de los setenta por influencia de su entrenador, Igor Zaitsev, y ganó con ella partidas célebres (FCO). El esquema es típico: el alfil retrocede a f8 para defender el enroque y dejar la columna e a la torre."
     },
     {
       "nombre": "Ataque Marshall (7...O-O 8.c3 d5)",
       "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 c2c3 d7d5",
-      "texto": "El negro entrega el peón de e5 a cambio de piezas activas y un ataque contra el enroque blanco (...Ad6, ...Dh4). FCO atribuye a Frank Marshall el mérito de descubrir su fuerza, y observa que no se popularizó hasta después de la Segunda Guerra. Hoy es una de las líneas más analizadas de toda la teoría: el negro juega con un peón menos pero con iniciativa, y el blanco debe defenderse con precisión."
+      "texto": "El negro entrega el peón de e5 a cambio de piezas activas y un ataque contra el enroque blanco (...Ad6, ...Dh4). El gambito fue un descubrimiento de Frank Marshall, pero según FCO tardó hasta la segunda posguerra en ponerse de moda. Hoy es una de las líneas más analizadas de toda la teoría: el negro juega con un peón menos pero con iniciativa, y el blanco debe defenderse con precisión."
     },
     {
       "nombre": "Anti-Marshall 8.h3",
       "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 h2h3",
-      "texto": "Las blancas evitan el gambito y preparan d4 sin que ...d5 sea una amenaza. Prepara d4 sin que ...d5 sea cómodo: el negro vuelve a las líneas posicionales con ...Ab7 (Bologan lo recomienda) o ...d6 y las jugadas de siempre."
+      "texto": "Las blancas evitan el gambito y preparan d4 sin que ...d5 sea una amenaza: el negro vuelve a las líneas posicionales con ...Ab7 (la recomendación de Bologan) o con ...d6 y las jugadas de siempre."
     },
     {
       "nombre": "Anti-Marshall 8.a4",
@@ -46,7 +46,7 @@
       "texto": "La otra manera de evitar el Marshall: se presiona b5 de inmediato y el negro suele responder 8...Ab7. Las blancas ganan tiempo en el flanco de dama y el gambito ...d5 deja de ser una opción cómoda."
     }
   ],
-  "historia": "Fundamental Chess Openings atribuye a Frank Marshall (1877-1944) el mérito de haber descubierto lo poderoso que resultaba ese gambito, que no se hizo realmente popular hasta después de la Segunda Guerra Mundial. De la defensa Breyer dice que fue muy popular en los años sesenta y setenta, y de la Zaitsev, que Karpov la heredó de su entrenador Igor Zaitsev a fines de los setenta.",
+  "historia": "Según FCO, el gambito que lleva el nombre de Frank Marshall (1877-1944) fue un hallazgo suyo, aunque recién ganó popularidad después de la Segunda Guerra Mundial. El mismo libro ubica el auge de la Breyer en los años sesenta y setenta, y cuenta que la Zaitsev llegó a Karpov por su entrenador, Igor Zaitsev, a fines de los setenta.",
   "planesBlancas": [
     "c3, h3 y d4; maniobra Cbd2-f1-g3.",
     "Contra el Marshall, aceptar el peón y defenderse con cuidado, o evitarlo con a4 o h3."
@@ -167,10 +167,10 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5": {
-      "porQue": "Chigorin: el caballo deja libre el peón de c para jugar ...c5; el alfil blanco se retira a c2. Marin reconoce que 9...Ca5 parece una pequeña desviación del desarrollo lógico: mueve por segunda vez una pieza ya desarrollada y el alfil de c8 sigue en casa. Lo natural sería 9...Ab7 (Zaitsev), pero ninguna de las novenas jugadas negras es claramente la mejor, y para él la elección es cuestión de gusto, estilo e incluso del humor del día. Elige la Chigorin porque es la más antigua y tiene detrás una historia con campeones del mundo."
+      "porQue": "Chigorin: el caballo deja libre el peón de c para jugar ...c5; el alfil blanco se retira a c2. Marin admite que 9...Ca5 parece ir contra el desarrollo lógico, porque mueve otra vez una pieza ya desarrollada mientras el alfil de c8 sigue en casa, y que 9...Ab7 (Zaitsev) sería lo más natural. Pero, a su juicio, ninguna novena jugada es claramente superior y la elección depende del gusto y del estilo de cada jugador; él se quedó con la Chigorin por ser la más antigua y por la historia de campeones mundiales que la respalda."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7": {
-      "porQue": "La jugada clásica: refuerza e5 y prepara la columna c. Marin la llama la posición principal de la Chigorin y observa que el negro defiende e5 con la dama en aproximadamente tres cuartos de las partidas, para mantener la máxima flexibilidad. El caballo de c6 está atado a la defensa de e5 y por eso no se puede usar el peón de c para minar d4; y 10.d4 no se puede impedir, así que el negro busca la manera óptima de recibirlo."
+      "porQue": "La jugada clásica: refuerza e5 y prepara la columna c. Marin la toma como posición principal de la Chigorin; según su recuento, en unas tres cuartas partes de las partidas el negro defiende e5 con la dama, para no comprometer nada. Como el caballo de c6 tiene que cuidar e5, el peón de c no puede usarse contra d4; y como 10.d4 no se puede evitar, el negro tiene que preparar la mejor forma de recibirlo."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6b8 d2d4 b8d7": {
       "porQue": "El caballo llega a d7, desde donde apoya e5. Si las blancas cierran con d5, el negro responde ...c6."
@@ -179,7 +179,7 @@
       "porQue": "Zaitsev: presiona e4 y prepara ...Af8."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 d2d4 c6d4": {
-      "porQue": "Contra 8.d4, el negro cambia en d4 con el caballo y mantiene la tensión. Es la primera de las ideas estratégicas de Bologan: cuando d4 no está apoyado por c3, el negro debe capturar sin piedad. Las dos excepciones son el Anti-Marshall de Judd (con ...b5 ya insertado), donde la captura obligada es con el caballo, y el de Matulovic (con a4 y ...b4), donde conviene ...d6.",
+      "porQue": "Contra 8.d4, el negro cambia en d4 con el caballo y mantiene la tensión. Bologan abre su lista de ideas estratégicas con una regla: si d4 llega sin el apoyo de c3, el negro lo captura con el peón de e. Tiene dos excepciones, y esta es una: en el Anti-Marshall de Judd, con ...b5 ya jugado, hay que tomar con el caballo; la otra es el Anti-Marshall de Matulovic (a4 y ...b4), donde conviene ...d6.",
       "porQueNo": [
         {
           "uci": "e5d4",
@@ -203,7 +203,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7 d4d5": {
-      "porQue": "El Sistema Petrosian: el blanco cierra el centro y le quita al caballo de a5 su retirada natural a c6. Marin dedica su primer capítulo a este problema: el caballo queda fuera de juego en a5 o b7, y si el blanco frena su regreso por c5 con b4 (o b3), el negro puede quedar con una desventaja duradera. El problema de la Chigorin es el destino del caballo de a5. Marin cita la advertencia de Tarrasch («si una pieza está mal, toda la posición está mal») y muestra partidas donde el caballo, encerrado en b7 por b4 y d5, decidió el resultado aunque casi todas las piezas ya estuvieran cambiadas. La medicina es el contrajuego rápido en el flanco de dama (...a5) o, si hace falta, un sacrificio del caballo en a5 para que las piezas negras puedan colaborar."
+      "porQue": "El Sistema Petrosian: el blanco cierra el centro y le quita al caballo de a5 su retirada natural a c6. Marin dedica su primer capítulo a este problema: el caballo queda fuera de juego en a5 o b7, y si el blanco frena su regreso por c5 con b4 (o b3), el negro puede quedar con una desventaja duradera. Para mostrar cuánto pesa, Marin recuerda la máxima de Tarrasch («si una pieza está mal, toda la posición está mal») y analiza partidas en las que el caballo, atrapado en b7 por b4 y d5, decidió el resultado aunque ya se hubieran cambiado casi todas las demás piezas. Para evitarlo, el negro necesita contrajuego rápido en el flanco de dama (...a5) y, en casos extremos, sacrificar el caballo de a5 para que el resto de sus piezas pueda coordinarse."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7 d4d5 a5c4": {
       "porQue": "Lo más activo y la preferida de Stockfish: el caballo salta a c4 antes de que b3 le quite la casilla, en lugar de retirarse a b7, donde quedaría encerrado."
@@ -305,7 +305,7 @@
       "porQue": "Arma el centro de peones."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7 b1d2": {
-      "porQue": "Desarrolla el caballo hacia f1 y g3. Desarrolla el caballo hacia f1 y g3, y de paso deja claro el centro de la partida: según Marin, a las blancas les falta un paso para su objetivo principal, la ocupación estable del centro, pero eso no significa que el negro ya haya ganado la batalla estratégica."
+      "porQue": "Desarrolla el caballo hacia f1 y g3. Marin advierte que, aunque las blancas parezcan cerca de asentar su centro de manera definitiva, la lucha estratégica todavía no está decidida."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3 e8g8 h2h3 c6a5 b3c2 c7c5 d2d4 d8c7 b1d2 a5c6": {
       "porQue": "Vuelve con el caballo al centro para presionar d4.",
@@ -644,7 +644,7 @@
       "porQue": "Retira el alfil a c2."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 a2a3": {
-      "porQue": "Contra 8.a3 (Suetin) Bologan propone la simple 8...d6, que acorta la preparación. Para él, la idea de dejar libre la casilla c3 para disuadir el Marshall está sobrevalorada."
+      "porQue": "Contra 8.a3 (Suetin), Bologan elige la simple 8...d6, que le ahorra preparación. La jugada busca que el negro no entre al Marshall dejando libre la casilla c3, pero Bologan cree que esa ventaja vale menos de lo que se suele pensar."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 e8g8 b3d5 f6d5 e4d5 c6b4": {
       "porQue": "Bologan advierte contra 8.Ad5!? que, aunque tiene un buen puntaje práctico, la respuesta del negro es lógica: tomar y contraatacar d5 con el caballo. Después de 10.Cxe5 Cxd5 11.d4 Ab7 el desarrollo es sencillo."
@@ -656,7 +656,7 @@
       "porQue": "Bologan observa que, cuando las blancas postergan d3 hasta que el alfil negro está en e7, el negro puede usar el esquema de Chigorin (...Ca5 y después ...c5), como en la variante Pilnik. El plan ...c5 puede combinarse luego con una cadena de peones en el flanco de dama."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6": {
-      "porQue": "Marin elige este orden (7...d6 antes de enrocar) en lugar de 7...O-O: según su análisis, enrocar en la jugada 7 dejaría algunos problemas menores tras 8.a4, y además el Ataque Marshall no forma parte de su repertorio. Con 7...d6 el negro sobreprotege e5 y amenaza ...Ca5, y abre la diagonal c8-h3 para el alfil."
+      "porQue": "Marin prefiere este orden, 7...d6 antes de enrocar: con 7...O-O, dice, el negro tendría pequeñas dificultades contra 8.a4, y además el Marshall no entra en su repertorio. Con 7...d6 el negro sobreprotege e5, amenaza ...Ca5 y abre la diagonal c8-h3 para el alfil."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 a2a4 c8g4": {
       "porQue": "Para Marin, 8.a4 es menos eficaz que 8.c3 por 8...Ag4, con amenaza de ...Cd4 o de ...Axf3 seguido de ...Cd4. Si después 9.c3 O-O, el negro cuestiona la estrategia blanca con ...Ca5 y ...b4: el avance temprano del peón de a deja expuesto al alfil español."
@@ -697,7 +697,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 f1e1 b7b5 a4b3 d7d6 c2c3": {
         "ok": true,

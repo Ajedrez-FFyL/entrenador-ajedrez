@@ -3,7 +3,7 @@
   "nombre": "Apertura Escocesa",
   "raiz": "e2e4 e7e5 g1f3 b8c6 d2d4",
   "resumen": "Las blancas abren el centro enseguida con 3.d4: tras ...exd4 y Cxd4 quedan con el peón de e4 contra el de d7 y un desarrollo libre. Es más directa que la Española: menos presión a largo plazo, pero juego claro y activo. El negro responde atacando el caballo de d4 o e4 (...Ac5, ...Cf6).",
-  "organizacion": "Con 3.d4 las blancas eligen un camino directo: abrir el centro y contar con espacio y desarrollo fácil, sin las maniobras lentas de la Española o la Italiana. FCO resume la elección: las blancas determinan el carácter de la partida, a diferencia de la Española, donde tienen que prepararse para una gran cantidad de variantes. El precio es que el negro también desarrolla con facilidad y puede adaptar su plan a la posición que las blancas hayan creado.\n\nEl árbol se parte por la cuarta jugada blanca. Con 3...exd4 4.Cxd4 las blancas ocupan el centro y el negro elige cómo atacarlo: 4...Cf6 (ataca e4 y obliga a decidir si se juega Cc3 o Cxc6 con e5), 4...Ac5 (la Clásica, con presión sobre d4 y f2) o 4...Dh4 (Steinitz, que ataca e4 desde el comienzo). Con 4.Ac4 las blancas juegan el Gambito Escocés, que recupera el peón después de desarrollar y apunta a f7; con 4.c3 es el Gambito Göring, que entrega uno o dos peones a cambio de desarrollo rápido, y que el negro suele enfrentar con 4...d5 devolviendo el peón.\n\nEn todas las ramas el eje es el mismo: las blancas dominan el centro con d4 y e4, y el negro lucha por e5 y por la actividad de las piezas, con ...Cf6 o ...Ac5. El carácter es abierto, con jugadas de caballo y enroques tempranos, y el juego depende más de la táctica y la iniciativa que de maniobras posicionales.",
+  "organizacion": "Con 3.d4 las blancas eligen un camino directo: abrir el centro y contar con espacio y desarrollo fácil, sin las maniobras lentas de la Española o la Italiana. FCO destaca una ventaja práctica: el tipo de partida lo elige el blanco, mientras que en la Española tiene que estar preparado para una enorme variedad de sistemas. La contracara es que el negro también se desarrolla sin problemas y puede acomodar su plan a la posición que eligieron las blancas.\n\nEl árbol se parte por la cuarta jugada blanca. Con 3...exd4 4.Cxd4 las blancas ocupan el centro y el negro elige cómo atacarlo: 4...Cf6 (ataca e4 y obliga a decidir si se juega Cc3 o Cxc6 con e5), 4...Ac5 (la Clásica, con presión sobre d4 y f2) o 4...Dh4 (Steinitz, que ataca e4 desde el comienzo). Con 4.Ac4 las blancas juegan el Gambito Escocés, que recupera el peón después de desarrollar y apunta a f7; con 4.c3 es el Gambito Göring, que entrega uno o dos peones a cambio de desarrollo rápido, y que el negro suele enfrentar con 4...d5 devolviendo el peón.\n\nEn todas las ramas el eje es el mismo: las blancas dominan el centro con d4 y e4, y el negro lucha por e5 y por la actividad de las piezas, con ...Cf6 o ...Ac5. El carácter es abierto, con jugadas de caballo y enroques tempranos, y el juego depende más de la táctica y la iniciativa que de maniobras posicionales.",
   "caracterVariantes": [
     {
       "nombre": "4...Cf6 (con 5.Cxc6 bxc6 6.e5)",
@@ -31,7 +31,7 @@
       "texto": "Un gambito de verdad: las blancas entregan uno o dos peones a cambio de desarrollo rápido, como en el Danés. La respuesta más simple es 4...d5, que devuelve el peón y abre el juego antes de que las blancas se desarrollen; con 4...dxc3 5.Cxc3 el negro gana material y tiene que defenderse."
     }
   ],
-  "historia": "Según Fundamental Chess Openings, la Escocesa se hizo popular a partir de la partida por correspondencia entre los clubes de Edimburgo y Londres (1824-1828), que le dio su nombre, aunque en aquella época se jugaba con 4.Ac4. Recapturar simplemente en d4 se consideraba inofensivo y hasta un «arma de tablas», hasta que en 1990 Kaspárov la usó con éxito en el match por el título contra Kárpov y la convirtió en una apertura moderna y dinámica.",
+  "historia": "FCO cuenta que el nombre viene de un match por correspondencia entre clubes de Edimburgo y Londres (1824-1828), que la puso de moda, aunque entonces se jugaba 4.Ac4. La recaptura simple en d4 pasó mucho tiempo por inofensiva, con fama de «arma de tablas», hasta que Kaspárov la usó con buenos resultados en el match por el título de 1990 contra Kárpov y la devolvió a la primera línea.",
   "planesBlancas": [
     "Centralizar el caballo en d4 y desarrollar rápido (Ae3, Cc3, Ad3, enroque).",
     "Contra 4...Cf6, Cxc6 seguido de e5 para ganar espacio y echar al caballo.",
@@ -84,7 +84,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4": {
-      "porQue": "El caballo retoma centralizado. Emms llama a la estructura que aparece acá el «centro escocés puro»: con el peón de e4 sin oposición, las blancas tienen más influencia en el centro y más espacio para sus piezas. Por eso es inherentemente buena para el blanco."
+      "porQue": "El caballo retoma centralizado. Emms llama a esta estructura el «centro escocés puro» y la considera favorable para las blancas por naturaleza: el peón de e4 no tiene enfrente un peón negro, y eso les da más influencia en el centro y más espacio para las piezas."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6": {
       "porQue": "Ataca e4: obliga a las blancas a decidir cómo defenderlo (Cc3, o Cxc6 y e5).",
@@ -363,7 +363,7 @@
       "porQue": "Desarrolla y defiende e4 de forma indirecta: si ...Dxe4, Cb5."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 e4e5": {
-      "porQue": "Según Stockfish es un error: era mejor 5.Cxc6 (+0,1 contra −0,8, para el bando que juega). Emms lo muestra así: 5.e5? sería bonito si funcionara, pero el negro simplemente se come el peón: 5...Cxe5. Las blancas pueden clavar el caballo con 6.De2, pero 6...De7 alcanza para quedar bien.",
+      "porQue": "Según Stockfish es un error: era mejor 5.Cxc6 (+0,1 contra −0,8, para el bando que juega). Emms lo descarta porque el peón simplemente se pierde: 5...Cxe5, y aunque las blancas claven el caballo con 6.De2, 6...De7 le alcanza al negro.",
       "error": true
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 d4c6 b7c6 b1d2": {
@@ -723,74 +723,74 @@
       "porQue": "Toma el alfil."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 f2f3 f8c5": {
-      "porQue": "Emms advierte que 5.f3?! defiende e4 a costa de debilitar la posición del rey (se abren las diagonales e1-h4 y g1-a7). Contra ella el negro puede golpear en el centro con 5...d5 o probar 5...Ac5!?: si el caballo se aparta, las blancas no podrán enrocar corto por el control del alfil sobre g1."
+      "porQue": "Emms no aprueba 5.f3?!: defiende e4, pero abre las diagonales e1-h4 y g1-a7 contra el rey blanco. El negro puede golpear en el centro con 5...d5 o elegir 5...Ac5!?, porque si el caballo se aparta, el alfil controla g1 y las blancas ya no pueden enrocar corto."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 f2f3 f8c5 c1e3 f6e4 f3e4 c6d4 e3d4 d8h4": {
-      "porQue": "Si las blancas tratan de sostener el caballo con 6.Ae3?, el negro expone la debilidad de f3 con la combinación 6...Cxe4! 7.fxe4 Cxd4 8.Axd4 Dh4+ y recupera la pieza con intereses. Es la advertencia general de Emms: mucho cuidado con jugadas como f2-f3 (o ...f7-f6) tempranas, porque sus aspectos negativos suelen pesar más que los positivos."
+      "porQue": "Si las blancas sostienen el caballo con 6.Ae3?, la debilidad de f3 se hace sentir: 6...Cxe4! 7.fxe4 Cxd4 8.Axd4 Dh4+ y el negro recupera la pieza ganando material. Emms saca de acá una advertencia general: jugadas tempranas como f2-f3 (o ...f7-f6) suelen traer más problemas que beneficios."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 c1g5 h7h6": {
-      "porQue": "Con 5.Ag5?! las blancas quieren resolver el ataque sobre e4 clavando el caballo, pero la clavada se rompe con facilidad: tras 5...h6! las blancas tienen que permitir que el negro rompa la clavada y gane el peón de e4, o cambiar en f6, cediendo un alfil y acelerando el desarrollo del negro. Ninguna de las dos opciones es apetecible."
+      "porQue": "Con 5.Ag5?! las blancas quieren frenar el ataque a e4 clavando el caballo, pero la clavada dura poco: después de 5...h6! tienen que elegir entre dejar que el negro se libere y gane el peón de e4, o cambiar en f6, que regala un alfil y acelera el desarrollo negro. Ninguna de las dos cosas les conviene (Emms)."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 c1g5 h7h6 g5f6 d8f6 d4b5 f8c5 f2f3 f6b2 b5c7 e8d8 c7a8 b2a1": {
-      "porQue": "Una de las líneas que muestra por qué 5.Ag5?! trae problemas: tras 6.Axf6 Dxf6 el caballo de d4 está atacado y, si se mueve, el peón de b2 queda vulnerable. En la partida Wedlock-Ledger (Londres 1995) terminó abruptamente después de 11.Cd2?? Af2+!!, que gana la dama por 12.Re2 Cd4+."
+      "porQue": "Muestra por qué 5.Ag5?! les trae problemas a las blancas: después de 6.Axf6 Dxf6 el caballo de d4 queda atacado, y si se va, b2 cae. En Wedlock-Ledger (Londres 1995), 11.Cd2?? permitió 11...Af2+!!, y tras 12.Re2 Cd4+ el negro ganó la dama."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 f1c4 f6e4 e1g1 d7d5 c4b5 c8d7 b5c6 b7c6 f1e1 f8e7 f2f3 e4d6 d1e2": {
-      "porQue": "Emms observa que 5.Ac4!? es la única manera realista de castigar la «osadía» del negro de atacar e4. Aunque el negro no está obligado a tomar el peón, tras 5...Cxe4 6.O-O d5! (defiende el caballo y gana tiempo contra el alfil) las blancas impiden por un momento el enroque negro, pero él igual preferiría quedarse con el peón de más."
+      "porQue": "Para Emms, 5.Ac4!? es el único intento serio de hacerle pagar al negro su ataque temprano a e4. El negro no está obligado a tomar, pero si juega 5...Cxe4 6.O-O d5! (que cubre el caballo y gana un tiempo sobre el alfil), las blancas solo consiguen demorar un poco su enroque, y el negro conserva con gusto el peón de más."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 f1c4 f6e4 c4f7 e8f7 d1h5 g7g6 h5d5 f7g7": {
-      "porQue": "Emms describe 6.Axf7+!? como una sorpresa para quien no conoce esta táctica: las blancas aprovechan el punto débil de f7 y el caballo en e4 para recuperar el peón. Pero la posición engaña: el rey negro parece expuesto en g7, y sin embargo es el blanco quien sufre; 9.Dxe4? se contesta con 9...Ab4+! y 9.Cxc6 con 9...De8!, que amenaza el caballo y un jaque descubierto."
+      "porQue": "Emms menciona 6.Axf7+!? como recurso de sorpresa: aprovecha f7 y el caballo de e4 para recuperar el peón. La apariencia engaña, porque aunque el rey negro parezca expuesto en g7, el que pasa apuros es el blanco: 9.Dxe4? choca con 9...Ab4+! y 9.Cxc6 con 9...De8!, que ataca el caballo y amenaza un jaque descubierto."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4": {
-      "porQue": "Emms compara las posibilidades del negro en la Escocesa de los Cuatro Caballos: 5...Ab4! desarrolla el alfil, prepara el enroque y clava el caballo de c3, renovando el ataque a e4."
+      "porQue": "En la Escocesa de los Cuatro Caballos, Emms se queda con 5...Ab4!: desarrolla, deja listo el enroque y clava el caballo de c3, con lo que e4 vuelve a estar atacado."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6": {
-      "porQue": "Con 6.Cxc6! las blancas renuncian a proteger al mismo tiempo e4 y d4, y despejan el camino para Ad3. Emms señala que las alternativas muestran lo difícil que es para el blanco mantener la tensión en el centro."
+      "porQue": "6.Cxc6! resuelve el problema de cuidar e4 y d4 a la vez y deja libre el camino para Ad3. Según Emms, las otras jugadas dejan ver cuánto les cuesta a las blancas sostener la tensión central."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4f5 e8g8": {
-      "porQue": "Emms critica 6.Cf5?!: con tres movimientos de la misma pieza en las primeras seis jugadas, 6...O-O! deja a las blancas en dificultades, por ejemplo tras 7.Ag5 d5."
+      "porQue": "Emms reprueba 6.Cf5?!: es la tercera jugada del mismo caballo en seis movimientos, y después de 6...O-O! las blancas ya están en problemas, por ejemplo tras 7.Ag5 d5."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 c1g5 h7h6": {
-      "porQue": "6.Ag5!? es aquí más fuerte que en la jugada anterior: las blancas quieren mover la dama y poner el rey a salvo del lado de dama. Pero el negro puede forzar al alfil a decidirse con 6...h6!, y entonces 7.Axf6 Dxf6 es otra vez incómodo para las blancas."
+      "porQue": "6.Ag5!? tiene más sentido que en la jugada anterior, porque las blancas quieren sacar la dama y enrocar largo. Aun así, 6...h6! obliga al alfil a decidir, y 7.Axf6 Dxf6 vuelve a ser incómodo para las blancas (Emms)."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 f1d3": {
-      "porQue": "Ya no hay un caballo en d4 que cuidar, así que este movimiento, que protege e4 y prepara el enroque, se impone solo. Emms enumera otras posibilidades blancas y por qué no alcanzan: 7.e5?! no funciona acá porque el alfil negro ya escapó a b4, y tras 7...De7! 8.De2 Cd5 el desarrollo negro es mucho más armonioso."
+      "porQue": "Ya no hay un caballo en d4 que cuidar, así que este movimiento, que protege e4 y prepara el enroque, es el lógico. Emms repasa las alternativas y por qué fallan; por ejemplo, 7.e5?! no funciona porque el alfil negro ya salió a b4, y tras 7...De7! 8.De2 Cd5 las piezas negras quedan mucho mejor coordinadas."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 c1d2 e8g8 d1f3 b4c3 d2c3 f6e4": {
-      "porQue": "7.Ad2?! intenta de nuevo el enroque largo pero llega una jugada tarde: 7...O-O! 8.Df3? (lo correcto era volver a 8.Ad3) 8...Axc3 9.Axc3 Cxe4! y, después de 10.Dxe4 Te8 (otra vez la clavada en la columna e), el negro recupera la pieza con interés."
+      "porQue": "7.Ad2?! vuelve a apuntar al enroque largo, pero llega tarde: 7...O-O! 8.Df3? (había que volver a 8.Ad3) 8...Axc3 9.Axc3 Cxe4!, y tras 10.Dxe4 Te8, otra vez con la clavada en la columna e, el negro recupera la pieza y gana material."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 f1d3 d7d5": {
-      "porQue": "7...d5, el golpe que el negro viene preparando, es de lejos la elección más popular, aunque 7...d6!? y 7...O-O son alternativas razonables. Emms cuenta que, tras la décima jugada del negro, en más de 2600 partidas de su base las blancas puntúan solo 49 % (el promedio es de 54 %), y que la mitad terminan en tablas."
+      "porQue": "7...d5, la ruptura que el negro venía preparando, es por lejos la más jugada, aunque 7...d6!? y 7...O-O también son razonables. Emms da un dato: tras la décima jugada negra encontró más de 2600 partidas en su base, con apenas un 49 % para las blancas (frente a un promedio de 54 %) y la mitad terminadas en tablas."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 f1d3 d7d5 e4d5 c6d5 e1g1 e8g8 c1g5": {
-      "porQue": "Emms la llama una jugada crucial y el único intento real de ventaja del blanco: ahora que el negro enrocó, tiene más reparos en romper la clavada con ...h6 y ...g5, porque eso debilitaría su propio rey. Una opción que el negro debe considerar en algún momento es gastar un tiempo para desclavar con ...Ae7."
+      "porQue": "Para Emms es la jugada clave y la única con la que las blancas pueden pretender ventaja: con el rey negro ya enrocado, romper la clavada con ...h6 y ...g5 debilitaría el propio enroque, y el negro lo piensa dos veces. En algún momento tendrá que considerar gastar un tiempo en ...Ae7 para desclavar."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 f1d3 d7d5 e4d5 c6d5 e1g1 e8g8 c1g5 c7c6": {
-      "porQue": "Refuerza sensatamente el peón de d5; la otra manera es 10...Ae6. Emms avisa que 10...h6? no tiene en cuenta la amenaza: 11.Axf6 Dxf6 12.Cxd5 y el negro no puede recuperar con 12...Dxb2? por 13.Tb1, que gana el alfil de b4."
+      "porQue": "Sostiene d5 de manera sensata; la otra opción es 10...Ae6. Emms marca 10...h6? como un descuido: 11.Axf6 Dxf6 12.Cxd5 y el negro no puede recuperar el peón con 12...Dxb2? por 13.Tb1, que gana el alfil de b4."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 f1d3 d7d5 e4d5 c6d5 e1g1 e8g8 c1g5 c7c6 d1f3": {
-      "porQue": "La línea principal tradicional: la dama pasa al flanco de rey y presiona más al caballo clavado. Las piezas blancas están por ahora más activas, pero el negro tiene potencial gracias al agarre del complejo de peones d5/c6 y a las líneas abiertas para sus torres. Emms advierte que no hay que tomarse a la ligera la clavada en f6: por ejemplo, 11...Ag4?? pierde material por 12.Axf6 Axf3 13.Axd8."
+      "porQue": "La línea principal tradicional: la dama pasa al flanco de rey y aumenta la presión sobre el caballo clavado. Por ahora las piezas blancas están más activas, pero el negro cuenta con su pareja de peones c6-d5 y con columnas abiertas para las torres. Emms avisa que la clavada en f6 es seria: por ejemplo, 11...Ag4?? pierde material por 12.Axf6 Axf3 13.Axd8."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 f1d3 d7d6": {
-      "porQue": "Mover el peón de d solo un paso es una alternativa atractiva y subestimada de 7...d5: ofrece más campo para el juego original, aunque estadísticamente las blancas puntúan mejor (61 %). Emms nota que la clavada con Ag5 es menos eficaz cuando el negro todavía no enrocó, porque tiene más licencia para romperla con ...h6 y ...g5."
+      "porQue": "Para Emms, adelantar el peón de d una sola casilla es una alternativa interesante y poco valorada frente a 7...d5, con más espacio para la creatividad, aunque las estadísticas favorecen a las blancas (61 %). Agrega que la clavada Ag5 pierde fuerza mientras el negro no enroque, porque así puede romperla con ...h6 y ...g5 sin tanto riesgo."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 f1d3 d7d6 e1g1 f6g4 d3e2 d8h4 h2h3 g4e5 f2f4 e5g6": {
-      "porQue": "El negro evita la situación de 8...O-O 9.Ag5! con una reubicación favorable de piezas: 8...Cg4! Si 9.Ae2!? Dh4! 10.h3 Ce5 11.f4 Cg6, el negro tiene buen contrajuego. Ojo: la captura inmediata 11...Axh3? sería incorrecta por 12.De1! Ac5+ 13.Rh1. Stockfish prefiere 11...Dg3 (11...Cg6 pierde 0,12), por eso se marca como algo inferior.",
+      "porQue": "Con 8...Cg4! el negro esquiva 8...O-O 9.Ag5! y reacomoda sus piezas con ventaja. Si 9.Ae2!? Dh4! 10.h3 Ce5 11.f4 Cg6, tiene buen contrajuego; en cambio, tomar enseguida con 11...Axh3? falla por 12.De1! Ac5+ 13.Rh1. Stockfish prefiere 11...Dg3 (11...Cg6 pierde 0,12), por eso se marca como algo inferior.",
       "inferior": true
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 f8b4 d4c6 b7c6 f1d3 e8g8 e1g1 f8e8 c1g5 h7h6 g5h4 a8b8": {
-      "porQue": "Con 7...O-O el negro compromete su rey pero deja abierta la decisión entre ...d5 y ...d6. 8...Te8!? mantiene ese carácter independiente; después de 9.Ag5! h6 10.Ah4 Tb8 el negro aprovecha las dos columnas semiabiertas con las torres."
+      "porQue": "Con 7...O-O el negro ya decidió dónde va su rey, pero todavía no si juega ...d5 o ...d6. 8...Te8!? sigue sin comprometer el peón de d; después de 9.Ag5! h6 10.Ah4 Tb8 las dos torres ocupan las columnas semiabiertas."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 d4c6 b7c6 f1d3 d7d5 b1c3 f8b4 e4e5 f6g4": {
-      "porQue": "Con 8.e5!? las blancas mantienen presencia de peones en el centro y obligan al caballo a moverse; en cierto modo es su jugada más ambiciosa. Pero 8...Cg4! lo pone en una casilla activa, desde donde golpea e5, f2 y h2."
+      "porQue": "Con 8.e5!? las blancas conservan un peón en el centro y echan al caballo; quizás sea su opción más ambiciosa. Pero 8...Cg4! lleva el caballo a una buena casilla, desde la que ataca e5, f2 y h2."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 d4c6 b7c6 f1d3 d7d5 b1c3 f8b4 e4e5 f6g4 e1g1 e8g8 c1f4 f7f6": {
-      "porQue": "Es crucial sumar presión a e5: las blancas amenazaban con h3 y luego Axh6 para destrozar los peones negros. Emms avisa que 10.f4?? (para defender e5) es un error que permite la combinación 10...Ac5+! 11.Rh1 Dh4 12.h3 Dg3!! 13.hxg4 Dh4 mate."
+      "porQue": "Había que presionar e5 cuanto antes: las blancas amenazaban h3 y después Axh6, rompiendo los peones negros. Emms advierte que defender e5 con 10.f4?? pierde por 10...Ac5+! 11.Rh1 Dh4 12.h3 Dg3!! 13.hxg4 Dh4 mate."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 d4c6 b7c6 f1d3 d7d5 b1c3 f8b4 e4e5 f6g4 c1f4": {
-      "porQue": "Contra 9.Af4, tentadora para el negro es 9...d4, pero 10.Df3! dxc3 11.O-O-O!, que ocurrió en bastantes partidas, da al blanco un fuerte ataque. Emms prefiere 9...f6!, que transpone a la partida de ejemplo."
+      "porQue": "Contra 9.Af4 parece natural 9...d4, pero 10.Df3! dxc3 11.O-O-O!, que se vio en varias partidas, les da a las blancas un ataque fuerte. Emms recomienda 9...f6!, que lleva a la partida modelo."
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 f1d3": {
-      "porQue": "Emms usa esta jugada para mostrar el tipo de problema que crea el negro al atacar el centro tan rápido: 5.Ad3?? sería un buen desarrollo si no dejara una pieza en prise a 5...Cxd4.",
+      "porQue": "Emms la usa como ejemplo de los problemas que el negro le crea al centro blanco atacándolo tan temprano: 5.Ad3?? sería una jugada de desarrollo normal, pero deja una pieza colgada por 5...Cxd4.",
       "error": true
     },
     "e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 e4e5 c6e5 d1e2 d8e7 d4f5 e7b4": {
@@ -828,7 +828,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 d2d4": {
         "ok": true,

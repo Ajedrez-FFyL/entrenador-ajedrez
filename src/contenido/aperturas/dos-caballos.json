@@ -3,12 +3,12 @@
   "nombre": "Defensa de los Dos Caballos",
   "raiz": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6",
   "resumen": "Con 3...Cf6 el negro contraataca e4 y permite 4.Cg5, que ataca f7. La respuesta correcta es 4...d5 5.exd5 Ca5: el negro entrega un peón a cambio de desarrollo y tiempos sobre el alfil blanco. Retomar en d5 con el caballo permite el famoso ataque Fried Liver (Cxf7). La alternativa aguda es el Contraataque Traxler (4...Ac5), que Stockfish no aprueba.",
-  "organizacion": "La Defensa de los Dos Caballos (3...Cf6) es más agresiva que 3...Ac5, porque el caballo ataca e4 de inmediato. Es también una provocación: ¿por qué no iban a responder las blancas con 4.Cg5, atacando f7 con dos piezas? FCO la describe como un sacrificio de peón por parte del negro, con mucha complicación.\n\nEl árbol se parte por la cuarta jugada blanca, que define el carácter. 4.Cg5 es la más peligrosa: el negro tiene que jugar 4...d5 (la única defensa correcta, porque el peón tapa la diagonal del alfil sobre f7), y después de 5.exd5 se abren las ramas importantes: ...Ca5 (la clásica, que gana tiempo sobre el alfil), ...Cd4 (Fritz), ...b5 (Ulvestad) y la jugada ...Cxd5?, que permite el sacrificio en f7 (Hígado Frito). Con 4...Ac5 se entra al Traxler, un gambito que da juego a ambos bandos. 4.d4 es la jugada «normal», que combina motivos de la Italiana y de la Escocesa, y lleva a un duelo central inmediato. 4.d3 es el enfoque moderno: lucha posicional lenta. 4.O-O invita a tomar en e4, y 4.Cc3 invita al negro a capturar con la combinación ...Cxe4 y ...d5.\n\nCasi todas las líneas del curso tienen un tema: el negro sacrifica un peón (o en algunos casos una pieza) a cambio de iniciativa y desarrollo, y la teoría decide hasta cuándo es sano. Por eso el material de esta rama es especialmente útil como entrenamiento táctico, y conviene saber las trampas.",
+  "organizacion": "La Defensa de los Dos Caballos (3...Cf6) es más agresiva que 3...Ac5: el caballo ataca e4 enseguida y, al mismo tiempo, le permite a las blancas atacar f7 con dos piezas mediante 4.Cg5. Para FCO, en el fondo el negro está ofreciendo un peón, con muchas complicaciones de por medio.\n\nEl árbol se parte por la cuarta jugada blanca, que define el carácter. 4.Cg5 es la más peligrosa: el negro tiene que jugar 4...d5 (la única defensa correcta, porque el peón tapa la diagonal del alfil sobre f7), y después de 5.exd5 se abren las ramas importantes: ...Ca5 (la clásica, que gana tiempo sobre el alfil), ...Cd4 (Fritz), ...b5 (Ulvestad) y la jugada ...Cxd5?, que permite el sacrificio en f7 (Hígado Frito). Con 4...Ac5 se entra al Traxler, un gambito que da juego a ambos bandos. 4.d4, la opción más corriente para quien evita 4.Cg5, mezcla ideas de la Italiana y de la Escocesa y lleva a un choque central inmediato. 4.d3 es el enfoque moderno: lucha posicional lenta. 4.O-O invita a tomar en e4, y 4.Cc3 invita al negro a capturar con la combinación ...Cxe4 y ...d5.\n\nCasi todas las líneas del curso tienen un tema: el negro sacrifica un peón (o en algunos casos una pieza) a cambio de iniciativa y desarrollo, y la teoría decide hasta cuándo es sano. Por eso el material de esta rama es especialmente útil como entrenamiento táctico, y conviene saber las trampas.",
   "caracterVariantes": [
     {
       "nombre": "4.Cg5 d5 5.exd5 Ca5 (clásica)",
       "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6a5",
-      "texto": "La línea principal. El caballo de a5 ataca al alfil de c4 y el negro recupera el peón de d5 con tiempo; a cambio, el caballo queda en el borde y las blancas tienen la pareja de alfiles. Después de 6.Ab5+ c6 7.dxc6 bxc6 8.Ae2 h6 9.Cf3 e4 el juego es táctico;"
+      "texto": "La línea principal. El caballo de a5 ataca al alfil de c4 y el negro recupera el peón de d5 con tiempo; a cambio, el caballo queda en el borde y las blancas tienen la pareja de alfiles. Después de 6.Ab5+ c6 7.dxc6 bxc6 8.Ae2 h6 9.Cf3 e4 el juego es táctico."
     },
     {
       "nombre": "Fritz (5...Cd4)",
@@ -38,10 +38,10 @@
     {
       "nombre": "4.Cc3 Cxe4",
       "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 b1c3 f6e4",
-      "texto": "Una trampa que revela un defecto de 3.Ac4: la jugada 4.Cc3 no defiende e4 sino que invita a tomarlo. Tras 5.Cxe4 d5 el negro recupera la pieza y queda con buen centro y desarrollo libre."
+      "texto": "La jugada natural 4.Cc3 no protege e4: el negro puede tomarlo, y tras 5.Cxe4 d5 recupera la pieza y se queda con buen centro y desarrollo cómodo."
     }
   ],
-  "historia": "Fundamental Chess Openings cuenta que los nombres Giuoco Piano y Defensa de los Dos Caballos se dieron después de 3.Ac4, para distinguir las dos respuestas principales del negro.",
+  "historia": "Según FCO, 3.Ac4 nunca tuvo nombre propio: los que sí se acuñaron fueron los de las respuestas negras, Giuoco Piano para 3...Ac5 y Defensa de los Dos Caballos para 3...Cf6.",
   "planesBlancas": [
     "Conservar el peón de más y completar el desarrollo.",
     "Contra errores del negro, atacar f7 (Fried Liver)."
@@ -134,7 +134,7 @@
       "porQue": "Echa otra vez al caballo con tiempo."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6a5 c4b5 c7c6 d5c6 b7c6 b5e2 h7h6 g5f3 e5e4 f3e5": {
-      "porQue": "El caballo se instala en e5. FCO considera 9.Cf3 la jugada clásica: el negro seguirá hostigando al caballo con 9...e4 10.Ce5. 9.Ch3 deja al caballo bastante afuera de juego, pero tiene la ventaja de dejar que las blancas desarrollen más rápido el flanco de dama.",
+      "porQue": "El caballo se instala en e5. Según FCO, 9.Cf3 es la retirada clásica, y el negro sigue echándolo con 9...e4 10.Ce5; la alternativa 9.Ch3 aleja al caballo del centro, pero acelera el desarrollo del flanco de dama blanco.",
       "porQueNo": [
         {
           "uci": "f3g1",
@@ -237,7 +237,7 @@
       "porQue": "Variante Ulvestad: ofrece un peón para desviar al alfil de la diagonal a2-g8 y recuperar d5."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 b7b5 c4f1": {
-      "porQue": "La retirada que recomienda Estrin, y la mejor según Stockfish: el alfil no se deja desviar. FCO nota la paradoja de la Ulvestad: 6.Axb5 Dxd5 da la iniciativa al negro, mientras que la retirada 6.Af1, que parece poco probable, es la opción de lucha real: si 6...Dxd5 las blancas tienen la poderosa 7.Cc3 (y solo después 8.Axb5), y 6...Cxd5 se contesta con 7.Axb5, tras lo cual el negro ya no puede responder ...Dd5.",
+      "porQue": "La retirada que recomienda Estrin, y la mejor según Stockfish: el alfil no se deja desviar. FCO lo explica así: tomar con 6.Axb5 permite 6...Dxd5 y la iniciativa pasa al negro; en cambio, con el alfil en f1, si 6...Dxd5 llega 7.Cc3 con tiempo (y recién después 8.Axb5), y si 6...Cxd5, 7.Axb5 ya no admite ...Dd5.",
       "porQueNo": [
         {
           "uci": "c4b5",
@@ -269,7 +269,7 @@
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5 d2d4": {
       "inferior": true,
-      "porQue": "Ataque Lolli: abre el centro antes de sacrificar en f7. Si el negro toma con el peón, 0-0, Te1 y el sacrificio en f7 llegan con mucha fuerza; pero según Stockfish es algo menos fuerte que 6.Cxf7, porque el negro tiene 6...Cxd4. FCO señala que 6.d4! es todavía más fuerte que 6.Cxf7!?: si 6...Cxd4 7.c3 el negro simplemente pierde una pieza, y con 6...exd4 7.O-O las blancas consiguen un ataque tremendo por la columna e. Un ejemplo: 7...Ae7 8.Cxf7 Rxf7 9.Dh5+ Re6?, que pierde por 10.Te1+."
+      "porQue": "Ataque Lolli: abre el centro antes de sacrificar en f7. Si el negro toma con el peón, 0-0, Te1 y el sacrificio en f7 llegan con mucha fuerza; pero según Stockfish es algo menos fuerte que 6.Cxf7, porque el negro tiene 6...Cxd4. Para FCO, en cambio, 6.d4! es aún más fuerte que 6.Cxf7!?: contra 6...Cxd4 sigue 7.c3 y el negro pierde una pieza, y contra 6...exd4 7.O-O la columna e abierta les da a las blancas un ataque muy fuerte; por ejemplo, 7...Ae7 8.Cxf7 Rxf7 9.Dh5+ Re6?, que pierde por 10.Te1+."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5 d2d4 c6d4": {
       "porQue": "Lo mejor según Stockfish: el caballo se instala en d4 y, si c3, ...b5 echa al alfil de la diagonal hacia f7.",
@@ -366,7 +366,7 @@
       "porQue": "Defiende e4 y desarrolla."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 b1c3 f6e4 c3e4 d7d5": {
-      "porQue": "Horquilla de peón: ataca el alfil y el caballo para recuperar la pieza. FCO destaca que 4.Cc3 muestra un lado negativo de 3.Ac4: lejos de defender e4, la jugada es una invitación a tomarlo. Con la combinación estándar 4...Cxe4! 5.Cxe4 d5, y por ejemplo 6.Ad3 dxe4 7.Axe4 Ad6, el negro puede estar muy conforme: desarrolla libremente y, con el peón en e5, tiene una posición central sólida."
+      "porQue": "Horquilla de peón: ataca el alfil y el caballo para recuperar la pieza. FCO usa esta línea para mostrar un punto flojo de 3.Ac4: 4.Cc3 no defiende e4, al contrario, lo deja a merced de la combinación 4...Cxe4! 5.Cxe4 d5. Tras, por ejemplo, 6.Ad3 dxe4 7.Axe4 Ad6, el negro está muy bien: se desarrolla sin trabas y su peón de e5 le da un centro firme."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 d2d3 f8c5": {
       "porQue": "Desarrolla el alfil a su mejor diagonal."
@@ -699,13 +699,13 @@
       "inferior": true
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5": {
-      "porQue": "Según FCO, 3...Cf6 es en realidad un sacrificio de peón, y 4.Cg5 es la manera de aceptarlo, con grandes complicaciones. Como alternativa «normal», las blancas pueden jugar 4.d4, que combina motivos de la Italiana y de la Escocesa."
+      "porQue": "Para FCO, con 3...Cf6 el negro en realidad ofrece un peón, y 4.Cg5 es la forma de tomarle la palabra, a costa de entrar en complicaciones. Quien prefiera algo más corriente tiene 4.d4, que mezcla ideas de la Italiana y de la Escocesa."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 e1g1 f6e4 d2d4 d7d5": {
       "porQue": "A diferencia de la Española (donde 4.O-O es la réplica más peligrosa a 3...Cf6), aquí el negro simplemente captura en e4: tanto 5.d4 como 5.Te1 (o 5.De2) se contestan con 5...d5, que protege al caballo y ataca al alfil."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 f8c5 c4f7 e8e7 f7d5 h8f8": {
-      "porQue": "Según FCO, si 5.Axf7+ el negro responde con calma 5...Re7: juzga (o espera) que tras 6.Ad5 Tf8, por ejemplo, su ventaja de desarrollo compense el peón perdido. Es una muestra de optimismo y audacia que palidece frente a lo que pasa tras 5.Cxf7 Axf2+!, de donde nacen algunas de las variantes más misteriosas de la apertura."
+      "porQue": "Contra 5.Axf7+, FCO muestra la respuesta tranquila 5...Re7: el negro confía en que, tras 6.Ad5 Tf8 por ejemplo, el desarrollo compense el peón. La línea realmente salvaje es otra, 5.Cxf7 Axf2+!, que da lugar a algunas de las posiciones más oscuras de la apertura."
     }
   },
   "fuentes": [
@@ -739,7 +739,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 c6a5 c4b5": {
         "ok": true,
