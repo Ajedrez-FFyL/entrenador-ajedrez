@@ -86,8 +86,10 @@ Contexto del jugador: `docs/contexto/analisis-partidas-avatargs.md` y `docs/cont
 - `src/lib/repaso/repaso.ts` — FSRS para la tabla `repasos`, compartida por mis errores, problemas (`lichess-problema:`) y finales (`final:`, `final-propio:`); cada grupo tiene su límite diario.
 - `src/lib/aperturas/` — catálogo (dataset CC0 en `public/datos/aperturas.json`), árbol de teoría, explicaciones, repertorio, práctica/niveles, Masters en línea.
 - `src/lib/estadisticas/`, `src/lib/problemas/`, `src/lib/finales/`, `src/lib/progreso.ts`.
+- `src/lib/estrategia/tipos.ts` + `src/pantallas/Estrategia.svelte` — módulo de Estrategia (fase A4): temas de estrategia posicional con posiciones de libros verificadas con Stockfish (`#/estrategia/tema/<id>`).
 - `src/contenido/aperturas/*.json`, `src/contenido/finales/temario.json` — contenido escrito y verificado.
-- `scripts/` — `preparar-analisis-previo.ts`, `completar-relojes.ts`, `preparar-aperturas.ts`, `preparar-problemas.ts`, `verificar-explicaciones.ts`, `verificar-finales.ts`, `explorar-posicion.ts`, `lib-motor.ts` (Stockfish del paquete npm `stockfish`, WASM corriendo adentro del proceso de Node; **ya no usa la variable `STOCKFISH`** ni un binario externo), `lib-motor-proceso.ts` (Stockfish nativo de verdad, como proceso hijo — lo usa el barrido completo, ver "Datos previos"), `copiar-motor.mjs`.
+- `src/contenido/estrategia/temario.json` (11 temas) y `src/contenido/estrategia/<tema>.json` (temas desarrollados; hoy `peon-aislado`) — contenido de Estrategia; se verifica con `node scripts/verificar-estrategia.ts 20 [tema]`.
+- `scripts/` — `preparar-analisis-previo.ts`, `completar-relojes.ts`, `preparar-aperturas.ts`, `preparar-problemas.ts`, `verificar-explicaciones.ts`, `verificar-finales.ts`, `verificar-estrategia.ts`, `explorar-posicion.ts`, `lib-motor.ts` (Stockfish del paquete npm `stockfish`, WASM corriendo adentro del proceso de Node; **ya no usa la variable `STOCKFISH`** ni un binario externo), `lib-motor-proceso.ts` (Stockfish nativo de verdad, como proceso hijo — lo usa el barrido completo, ver "Datos previos"), `copiar-motor.mjs`.
 
 ## Hallazgos verificados
 

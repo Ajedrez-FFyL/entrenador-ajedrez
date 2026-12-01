@@ -19,6 +19,7 @@ export interface LibroBiblioteca {
     partidas: number
     finales: { id: string; titulo: string }[]
     aperturas: { id: string; nombre: string }[]
+    estrategia: { id: string; titulo: string }[]
   }
 }
 
@@ -36,4 +37,4 @@ export function citaLibro(l: LibroBiblioteca): string {
 }
 
 export const hayEnApp = (l: LibroBiblioteca): boolean =>
-  l.enApp.problemas > 0 || l.enApp.partidas > 0 || l.enApp.finales.length > 0 || l.enApp.aperturas.length > 0
+  l.enApp.problemas > 0 || l.enApp.partidas > 0 || l.enApp.finales.length > 0 || l.enApp.aperturas.length > 0 || l.enApp.estrategia.length > 0

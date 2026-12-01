@@ -1,0 +1,816 @@
+{
+  "id": "peon-aislado",
+  "titulo": "Peón aislado",
+  "intro": [
+    "Un peón aislado es el que no tiene peones propios en las columnas vecinas. El caso típico es el peón de dama, que queda así cuando se cambian los peones de c y e, y aparece en el Gambito de Dama, la Nimzoindia, la Siciliana y muchas otras aperturas.",
+    "Tiene dos caras. Del lado bueno, da espacio, casillas activas para las piezas y juego de ataque en el medio juego. Del lado malo, ningún peón puede proteger al aislado ni la casilla de enfrente, así que tiene que defenderlo una pieza, y esa debilidad pesa más a medida que se cambian piezas.",
+    "Por eso el bando que lo tiene busca piezas activas, ataque y, cuando conviene, la ruptura d4-d5; y el bando contrario apunta a cambiar piezas, bloquear la casilla de enfrente con un caballo y presionar el peón sin apuro."
+  ],
+  "ideas": [
+    "Contra el aislado, cada cambio de piezas menores ayuda a quien lo enfrenta (posición 1).",
+    "No toda captura es buena: a veces cambiar le da compañía al peón y le arregla la estructura al rival (posición 2).",
+    "Con el aislado, el avance d4-d5 es una herramienta para cambiar la debilidad por actividad, sobre todo si las piezas rivales están mal puestas o clavadas (posiciones 3 y 4).",
+    "Echar o cambiar a las piezas que defienden o bloquean es parte del plan contra el aislado (posiciones 5 y 6).",
+    "Quien lo tiene compensa con actividad: torres y alfiles al ataque, sin soltar la defensa de d5 (posición 7).",
+    "Stockfish suele ver planes casi equivalentes en estas posiciones: los ejercicios solo muestran las opciones que el motor confirma como claramente peores."
+  ],
+  "posiciones": [
+    {
+      "id": "korchnoi-karpov-1981",
+      "titulo": "Contra el aislado: cambiar piezas",
+      "fen": "r1bq1rk1/pp2bpp1/2n1pn1p/8/2BP3B/2N2N2/PP3PPP/2RQ1RK1 b - - 0 11",
+      "juegan": "black",
+      "partida": "Korchnoi – Karpov, match por el título mundial, Merano 1981, partida 9. Las blancas tienen el peón de d4 aislado y las negras piensan en simplificar.",
+      "procedencia": "Diagrama del libro leído de la capa de texto (tipografía de diagramas) y comprobado a ojo contra la página. No se reprodujo la partida desde el inicio.",
+      "idea": "Contra un peón aislado, cada cambio de piezas menores juega a favor de quien lo enfrenta: desaparecen las piezas activas que lo apoyan y, con menos material, el peón se vuelve un punto débil. Acá el alfil blanco de h4 clava al caballo de f6 contra el alfil de e7. En lugar de aguantar la clavada, las negras desafían al alfil y buscan cambiarlo.",
+      "planClave": "Romper la clavada con ...Ch5 y cambiar los alfiles, sin apurarse a atacar el peón.",
+      "clave": "f6h5",
+      "continuacion": [
+        "f6h5",
+        "h4e7",
+        "c6e7",
+        "f3e5",
+        "h5f6",
+        "d1d3"
+      ],
+      "fuente": {
+        "titulo": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+        "capitulo": "cap. 10, ejercicio 54 (Korchnoi – Karpov, 1981), p. 74"
+      },
+      "ejercicio": {
+        "pregunta": "¿Cuál es el plan de las negras?",
+        "opciones": [
+          {
+            "texto": "Ofrecer el cambio del alfil de h4 con ...Ch5.",
+            "jugada": "f6h5",
+            "correcta": true,
+            "explicacion": "Ch5 ataca al alfil de h4 y lo obliga a definirse. Si cambia en e7, las negras recapturan con el caballo y se sacaron de encima la pieza más activa de las blancas. El motor ve igual de bien la jugada tranquila ...b6, pero la idea de cambiar piezas es la que enseña el libro."
+          },
+          {
+            "texto": "Saltar al centro con ...Ce4.",
+            "jugada": "f6e4",
+            "explicacion": "Parece natural porque cambia caballos, pero el caballo blanco que recaptura en e4 queda muy centralizado y las negras pierden un tiempo con el alfil (Cxe4 Axh4 a3 Af6). Stockfish lo ve claramente mejor para las blancas."
+          },
+          {
+            "texto": "Reacomodar el alfil con ...Ad6.",
+            "jugada": "e7d6",
+            "explicacion": "El alfil va y vuelve: después de De2 tiene que regresar a e7, y mientras tanto las blancas mejoraron la dama y pusieron la torre en d1 con tiempo. Dos tiempos regalados contra el bando que tiene la iniciativa."
+          }
+        ]
+      },
+      "verificacion": {
+        "profundidad": 20,
+        "mejor": "b7b6",
+        "evalMejor": "+0,0",
+        "opciones": {
+          "f6h5": {
+            "perdida": 0.006,
+            "eval": "0,0",
+            "linea": [
+              "h4e7",
+              "c6e7",
+              "f3e5",
+              "h5f6",
+              "f1e1",
+              "a7a6"
+            ]
+          },
+          "f6e4": {
+            "perdida": 0.097,
+            "eval": "−0,5",
+            "linea": [
+              "c3e4",
+              "e7h4",
+              "a2a3",
+              "h4f6",
+              "b2b4",
+              "a7a6"
+            ]
+          },
+          "e7d6": {
+            "perdida": 0.155,
+            "eval": "−0,8",
+            "linea": [
+              "d1e2",
+              "d6e7",
+              "f1d1",
+              "c8d7",
+              "a2a3",
+              "a8c8"
+            ]
+          }
+        },
+        "evalFinal": "0,0"
+      }
+    },
+    {
+      "id": "ivanchuk-aronian-2007",
+      "titulo": "Contra el aislado: no cambiar la torre en c5",
+      "fen": "5rk1/pb1n1pp1/1p5p/2rp4/8/P1R1PN2/1P2BPPP/R5K1 w - - 0 17",
+      "juegan": "white",
+      "linea": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "d7d5",
+        "b1c3",
+        "f8b4",
+        "c1g5",
+        "b8d7",
+        "c4d5",
+        "e6d5",
+        "d1c2",
+        "c7c5",
+        "a2a3",
+        "b4c3",
+        "c2c3",
+        "h7h6",
+        "g5f6",
+        "d8f6",
+        "e2e3",
+        "e8g8",
+        "f1e2",
+        "b7b6",
+        "e1g1",
+        "c8b7",
+        "f1c1",
+        "a8c8",
+        "d4c5",
+        "f6c3",
+        "c1c3",
+        "c8c5"
+      ],
+      "partida": "Ivanchuk – Aronian, Morelia/Linares 2007, ronda 7. Las negras quedaron con el peón de d5 aislado después de varios cambios; las blancas tienen la columna c.",
+      "procedencia": "Partida reproducida desde el inicio a partir de las jugadas del libro; la posición sale de ahí.",
+      "idea": "El peón de d5 negro está aislado, pero la estructura cambia de golpe si las blancas cambian en c5: tras Txc5 bxc5 las negras tienen un peón en c5 al lado del de d5 y el aislado deja de serlo. Las blancas no tienen apuro: mantienen las piezas, esperan y llevan el caballo a d4, delante del peón.",
+      "planClave": "Retirar la torre a c1 en vez de cambiar en c5, y seguir con Cd4 para bloquear.",
+      "clave": "c3c1",
+      "continuacion": [
+        "c3c1",
+        "f8c8",
+        "c1b1",
+        "a7a6",
+        "f3d4",
+        "g8f8"
+      ],
+      "fuente": {
+        "titulo": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+        "capitulo": "cap. 2, partida 20 (Ivanchuk – Aronian), pp. 89-91"
+      },
+      "ejercicio": {
+        "pregunta": "¿Qué plan conviene a las blancas?",
+        "opciones": [
+          {
+            "texto": "Llevar la torre a la columna c por detrás: Tc3-c1.",
+            "jugada": "c3c1",
+            "correcta": true,
+            "explicacion": "Evita el cambio que le arregla la estructura a las negras y deja las dos torres libres para ir a b1 o d1. Después de ...Tfc8, las blancas siguen con Tb1 y Cd4, con el caballo bloqueando el peón. Cambiar en c5 también es jugable (el motor lo ve apenas peor, a 0,05), pero cede la ventaja estructural."
+          },
+          {
+            "texto": "Sacar el alfil a b5.",
+            "jugada": "e2b5",
+            "explicacion": "Con el alfil en b5 las negras cambian torres en c3: tras bxc3 los peones blancos de a y de c quedan débiles, y el de d5 no sufrió nada. Se pierde la ventaja estructural."
+          },
+          {
+            "texto": "Sacar el alfil a d3.",
+            "jugada": "e2d3",
+            "explicacion": "El alfil en d3 falla por lo mismo que Ab5: ...Txc3 y bxc3 dejan debilidades en el flanco de dama blanco, y el aislado negro se mantiene firme."
+          }
+        ]
+      },
+      "verificacion": {
+        "profundidad": 20,
+        "mejor": "c3c1",
+        "evalMejor": "+0,5",
+        "opciones": {
+          "c3c1": {
+            "perdida": 0,
+            "eval": "+0,3",
+            "linea": [
+              "f8c8",
+              "c1b1",
+              "g7g6",
+              "f3d4",
+              "a7a6",
+              "e2g4"
+            ]
+          },
+          "e2b5": {
+            "perdida": 0.142,
+            "eval": "−0,3",
+            "linea": [
+              "c5c3",
+              "b2c3",
+              "d7f6",
+              "a3a4",
+              "f8c8",
+              "f3d4"
+            ]
+          },
+          "e2d3": {
+            "perdida": 0.143,
+            "eval": "−0,3",
+            "linea": [
+              "c5c3",
+              "b2c3",
+              "d7c5",
+              "d3c2",
+              "f8c8",
+              "a3a4"
+            ]
+          }
+        },
+        "evalFinal": "+0,5"
+      }
+    },
+    {
+      "id": "vyzhmanavin-beliavsky-1995",
+      "titulo": "Con el aislado: romper con d4-d5",
+      "fen": "r2q1rk1/1b1n1pp1/pp2p2p/7n/PbBP4/2N2NB1/1P2QPPP/2R2RK1 w - - 3 16",
+      "juegan": "white",
+      "linea": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "d7d5",
+        "b1c3",
+        "f8e7",
+        "c1g5",
+        "h7h6",
+        "g5h4",
+        "e8g8",
+        "e2e3",
+        "b7b6",
+        "f1d3",
+        "c8b7",
+        "e1g1",
+        "b8d7",
+        "d1e2",
+        "c7c5",
+        "h4g3",
+        "c5d4",
+        "e3d4",
+        "d5c4",
+        "d3c4",
+        "a7a6",
+        "a2a4",
+        "e7b4",
+        "a1c1",
+        "f6h5"
+      ],
+      "partida": "Vyzhmanavin – Beliavsky, Novosibirsk 1995, ronda 7. Las blancas tienen el peón de d4 aislado y sus piezas miran al lado de rey.",
+      "procedencia": "Partida reproducida desde el inicio a partir de las jugadas del libro; la posición sale de ahí.",
+      "idea": "El peón aislado da juego de piezas, pero conviene aprovecharlo antes de que el rival lo bloquee. Acá el caballo negro está en h5, lejos del centro, y las negras no pueden evitar el avance: después de d5 exd5 Axd5 el peón aislado desapareció cambiado por uno negro y las piezas blancas dominan el centro.",
+      "planClave": "Avanzar d4-d5 mientras el caballo negro está fuera de juego.",
+      "clave": "d4d5",
+      "continuacion": [
+        "d4d5",
+        "h5g3",
+        "h2g3",
+        "e6d5",
+        "c4d5",
+        "d8b8"
+      ],
+      "fuente": {
+        "titulo": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+        "capitulo": "cap. 2, partida 28 (Vyzhmanavin – Beliavsky), pp. 125-129"
+      },
+      "ejercicio": {
+        "pregunta": "¿Cuál es el plan de las blancas?",
+        "opciones": [
+          {
+            "texto": "Avanzar el peón: d4-d5.",
+            "jugada": "d4d5",
+            "correcta": true,
+            "explicacion": "El avance cambia la debilidad por actividad: después de ...Cxg3 hxg3 exd5 Axd5 el peón aislado se cambió por el de e6 y el alfil blanco queda dominante en d5."
+          },
+          {
+            "texto": "Sacar el caballo a h4.",
+            "jugada": "f3h4",
+            "explicacion": "El caballo se aleja del centro y las negras responden ...Dg5: las blancas tienen que reacomodar piezas y el momento del avance se desperdicia (Stockfish ve a las negras mejor)."
+          },
+          {
+            "texto": "Fijar el flanco de dama con a4-a5.",
+            "jugada": "a4a5",
+            "explicacion": "La idea de fijar el flanco de dama falla por una táctica: ...b5 y las blancas pierden un peón (...Dxa5). El avance del peón de a no ayuda contra el aislado."
+          }
+        ]
+      },
+      "verificacion": {
+        "profundidad": 20,
+        "mejor": "d4d5",
+        "evalMejor": "+0,2",
+        "opciones": {
+          "d4d5": {
+            "perdida": 0,
+            "eval": "+0,2",
+            "linea": [
+              "e6d5",
+              "c4d5",
+              "h5g3",
+              "h2g3",
+              "d8b8",
+              "f1d1"
+            ]
+          },
+          "f3h4": {
+            "perdida": 0.085,
+            "eval": "−0,3",
+            "linea": [
+              "d8g5",
+              "c3a2",
+              "b4e7",
+              "h4f3",
+              "g5a5",
+              "c4b3"
+            ]
+          },
+          "a4a5": {
+            "perdida": 0.379,
+            "eval": "−2,0",
+            "linea": [
+              "b6b5",
+              "c4d3",
+              "d8a5",
+              "c3e4",
+              "a8c8",
+              "e2e3"
+            ]
+          }
+        },
+        "evalFinal": "+0,3"
+      }
+    },
+    {
+      "id": "kasparov-timman-1994",
+      "titulo": "Con el aislado: d4-d5 contra el alfil clavador",
+      "fen": "r2q1rk1/ppp1bppp/2n2n2/8/2BP2b1/2N2N2/PP3PPP/R1BQR1K1 w - - 1 12",
+      "juegan": "white",
+      "linea": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "g8f6",
+        "f3e5",
+        "d7d6",
+        "e5f3",
+        "f6e4",
+        "d2d4",
+        "d6d5",
+        "f1d3",
+        "b8c6",
+        "e1g1",
+        "f8e7",
+        "f1e1",
+        "c8g4",
+        "c2c4",
+        "e4f6",
+        "b1c3",
+        "d5c4",
+        "d3c4",
+        "e8g8"
+      ],
+      "partida": "Kasparov – Timman, Amsterdam 1994, ronda 5. Peón de d4 aislado para las blancas, con el alfil negro clavando el caballo de f3.",
+      "procedencia": "Partida reproducida desde el inicio a partir de las jugadas del libro; la posición sale de ahí.",
+      "idea": "El caballo de f3 está clavado por el alfil de g4 contra la dama, y es el único que defiende el peón de d4: si las blancas se descuidan, ...Cxd4 lo gana. La respuesta es adelantarlo. Con d5 el peón deja de ser un blanco, ataca al caballo de c6 y lo manda a la banda.",
+      "planClave": "Adelantar el peón con d4-d5 antes de que las negras ataquen d4.",
+      "clave": "d4d5",
+      "continuacion": [
+        "d4d5",
+        "c6b4",
+        "a2a3",
+        "g4f3",
+        "g2f3",
+        "b4a6"
+      ],
+      "fuente": {
+        "titulo": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+        "capitulo": "cap. 2, partida 31 (Kasparov – Timman), pp. 140-143"
+      },
+      "ejercicio": {
+        "pregunta": "¿Qué plan eligen las blancas?",
+        "opciones": [
+          {
+            "texto": "Avanzar el peón: d4-d5.",
+            "jugada": "d4d5",
+            "correcta": true,
+            "explicacion": "Empuja al caballo y resuelve el problema de d4: ahora el peón no es un blanco, sino una cuña. Aunque las negras cambien en f3 y dupliquen los peones blancos, a cambio las blancas obtienen espacio y la ventaja es de 0,4."
+          },
+          {
+            "texto": "Retirar el alfil a d3.",
+            "jugada": "c4d3",
+            "explicacion": "Con el alfil en d3, el peón de d4 queda atacado por el caballo de c6 y defendido solo por el de f3, que está clavado: ...Cxd4 le gana un peón a las blancas."
+          },
+          {
+            "texto": "Ir a d3 con la dama.",
+            "jugada": "d1d3",
+            "explicacion": "La dama en d3 deja el peón sin el apoyo que necesita: ...Axf3 Dxf3 Cxd4 y las negras se quedan con un peón."
+          }
+        ]
+      },
+      "verificacion": {
+        "profundidad": 20,
+        "mejor": "d4d5",
+        "evalMejor": "+0,4",
+        "opciones": {
+          "d4d5": {
+            "perdida": 0,
+            "eval": "+0,4",
+            "linea": [
+              "g4f3",
+              "d1f3",
+              "c6d4",
+              "f3d3",
+              "c7c5",
+              "c1e3"
+            ]
+          },
+          "c4d3": {
+            "perdida": 0.125,
+            "eval": "−0,3",
+            "linea": [
+              "c6d4",
+              "d3h7",
+              "f6h7",
+              "d1d4",
+              "g4f3",
+              "d4d8"
+            ]
+          },
+          "d1d3": {
+            "perdida": 0.143,
+            "eval": "−0,3",
+            "linea": [
+              "g4f3",
+              "d3f3",
+              "c6d4",
+              "f3d3",
+              "d4c6",
+              "d3f5"
+            ]
+          }
+        },
+        "evalFinal": "+0,5"
+      }
+    },
+    {
+      "id": "tkachiev-sokolov-2001",
+      "titulo": "Contra el aislado: desalojar al caballo",
+      "fen": "r2r2k1/p4pp1/bp2q2p/2np4/4n3/1PN2NP1/PQR1PPBP/3R2K1 w - - 0 23",
+      "juegan": "white",
+      "partida": "Tkachiev – I. Sokolov, Shanghai 2001. Las negras tienen el peón de d5 aislado y dos caballos centralizados que lo protegen.",
+      "procedencia": "Diagrama del libro leído a ojo en la página y copiado como FEN; no se reprodujo la partida desde el inicio.",
+      "idea": "El caballo negro de c5 es una de las piezas que más hacen por el peón aislado de d5: lo protege y bloquea. Atacarlo con un peón gana un tiempo que ninguna pieza daría. Si el caballo cambia en c3, la dama recaptura bien; si se retira, el aislado queda con un defensor menos.",
+      "planClave": "Echar al caballo de c5 con b3-b4.",
+      "clave": "b3b4",
+      "continuacion": [
+        "b3b4",
+        "e4c3",
+        "b2c3",
+        "c5e4",
+        "c3e3",
+        "e6e8"
+      ],
+      "fuente": {
+        "titulo": "Carsten Hansen — Mejore su ajedrez posicional (trad. Antonio Gude, La Casa del Ajedrez, 2008)",
+        "capitulo": "cap. 8, «Peones aislados», Tkachiev – I. Sokolov, p. 126"
+      },
+      "ejercicio": {
+        "pregunta": "¿Cuál es el plan de las blancas?",
+        "opciones": [
+          {
+            "texto": "Atacar al caballo con b3-b4.",
+            "jugada": "b3b4",
+            "correcta": true,
+            "explicacion": "El avance de peón gana tiempo contra el caballo y debilita la defensa del aislado. Si las negras cambian en c3, la dama recaptura y el caballo de c5 tiene que ir a e4; Stockfish ve una ventaja blanca de 0,3."
+          },
+          {
+            "texto": "Mandar el caballo al borde: Ca4.",
+            "jugada": "c3a4",
+            "explicacion": "Mandar un caballo a la banda para ofrecerlo en cambio no obtiene nada: ...Cxa4 y bxa4 deja peones doblados en la columna a. Se cambia una pieza activa por una debilidad."
+          },
+          {
+            "texto": "Preparar Ad4 con e2-e3.",
+            "jugada": "e2e3",
+            "explicacion": "Con e3 las blancas debilitan d3: el caballo negro encuentra una casilla excelente en d3 y las blancas pierden la iniciativa."
+          }
+        ]
+      },
+      "verificacion": {
+        "profundidad": 20,
+        "mejor": "b3b4",
+        "evalMejor": "+0,4",
+        "opciones": {
+          "b3b4": {
+            "perdida": 0,
+            "eval": "+0,3",
+            "linea": [
+              "e4c3",
+              "b2c3",
+              "c5e4",
+              "c3e3",
+              "e6e8",
+              "f3d4"
+            ]
+          },
+          "c3a4": {
+            "perdida": 0.147,
+            "eval": "−0,4",
+            "linea": [
+              "c5a4",
+              "b3a4",
+              "a8c8",
+              "c2c8",
+              "d8c8",
+              "f3d4"
+            ]
+          },
+          "e2e3": {
+            "perdida": 0.085,
+            "eval": "−0,1",
+            "linea": [
+              "c5d3",
+              "b2a3",
+              "e4f2",
+              "c2f2",
+              "e6e3",
+              "d1d3"
+            ]
+          }
+        },
+        "evalFinal": "+0,4"
+      }
+    },
+    {
+      "id": "karpov-beliavsky-1981",
+      "titulo": "Contra el aislado: la torre sobre su columna",
+      "fen": "r2q1rk1/pp1b1ppp/1bn2n2/3p4/Q4B2/2N1PN2/PP2BPPP/2R2RK1 w - - 0 13",
+      "juegan": "white",
+      "partida": "Karpov – Beliavsky, Moscú 1981. El peón de d5 negro está aislado; las piezas blancas ya miran el centro.",
+      "procedencia": "Diagrama del libro leído a ojo en la página y copiado como FEN; no se reprodujo la partida desde el inicio.",
+      "idea": "El peón de d5 no tiene peones vecinos, así que sus defensores tienen que ser piezas. Poner una torre en su columna aumenta la presión y mantiene atadas a las piezas negras a su defensa. Las blancas no se apuran: mejoran de a poco y buscan cambios que dejen más expuesto al peón.",
+      "planClave": "Ubicar la torre en d1 y seguir mejorando con Da3 y Ce5.",
+      "clave": "f1d1",
+      "continuacion": [
+        "f1d1",
+        "h7h6",
+        "a4a3",
+        "d7e6",
+        "h2h3",
+        "a8c8"
+      ],
+      "fuente": {
+        "titulo": "Carsten Hansen — Mejore su ajedrez posicional (trad. Antonio Gude, La Casa del Ajedrez, 2008)",
+        "capitulo": "cap. 8, «Peones aislados», Karpov – Beliavsky, pp. 124-125"
+      },
+      "ejercicio": {
+        "pregunta": "¿Qué plan sigue Karpov?",
+        "opciones": [
+          {
+            "texto": "Poner la torre en d1, sobre el peón.",
+            "jugada": "f1d1",
+            "correcta": true,
+            "explicacion": "La torre en d1 mantiene la presión sobre el peón. Después de ...Tac8 las blancas siguen con Da3, cambiando damas en condiciones favorables."
+          },
+          {
+            "texto": "Clavar el caballo con Ag5.",
+            "jugada": "f4g5",
+            "explicacion": "El alfil clava un caballo, pero ...d4 es la ruptura natural: las negras cambian el aislado por un peón blanco y se liberan. Se pierde parte de la ventaja."
+          },
+          {
+            "texto": "Saltar a b5 con el caballo.",
+            "jugada": "c3b5",
+            "explicacion": "El caballo ya presiona d5 desde c3; sacarlo del centro suelta esa presión. Después de ...a6 el caballo tiene que seguir mudándose y no logra nada contra el aislado."
+          }
+        ]
+      },
+      "verificacion": {
+        "profundidad": 20,
+        "mejor": "f1d1",
+        "evalMejor": "+0,7",
+        "opciones": {
+          "f1d1": {
+            "perdida": 0,
+            "eval": "+0,6",
+            "linea": [
+              "a8c8",
+              "a4a3",
+              "d7e6",
+              "f3e5",
+              "d8e7",
+              "a3e7"
+            ]
+          },
+          "f4g5": {
+            "perdida": 0.088,
+            "eval": "+0,2",
+            "linea": [
+              "d5d4",
+              "g5f6",
+              "d8f6",
+              "e3d4",
+              "b6d4",
+              "f3d4"
+            ]
+          },
+          "c3b5": {
+            "perdida": 0.088,
+            "eval": "+0,2",
+            "linea": [
+              "a7a6",
+              "b5d6",
+              "d8e7",
+              "a4c2",
+              "b6c7",
+              "d6f5"
+            ]
+          }
+        },
+        "evalFinal": "+0,6"
+      }
+    },
+    {
+      "id": "beliavsky-illescas-1990",
+      "titulo": "Con el aislado: actividad de las torres",
+      "fen": "r1q1rbk1/pp1b1pp1/2n2n1p/3p4/3N4/2N1B1PP/PPQ1PPBK/3RR3 b - - 6 16",
+      "juegan": "black",
+      "linea": [
+        "d2d4",
+        "e7e6",
+        "c2c4",
+        "d7d5",
+        "b1c3",
+        "c7c5",
+        "c4d5",
+        "e6d5",
+        "g1f3",
+        "b8c6",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "f8e7",
+        "e1g1",
+        "e8g8",
+        "c1g5",
+        "c5d4",
+        "f3d4",
+        "h7h6",
+        "g5e3",
+        "f8e8",
+        "d1c2",
+        "c8g4",
+        "h2h3",
+        "g4d7",
+        "a1d1",
+        "d8c8",
+        "g1h2",
+        "e7f8",
+        "f1e1"
+      ],
+      "partida": "Beliavsky – Illescas Córdoba, Linares 1990, ronda 2. Las negras tienen el peón de d5 aislado, pero con piezas bien puestas.",
+      "procedencia": "Partida reproducida desde el inicio a partir de las jugadas del libro; la posición sale de ahí.",
+      "idea": "Quien tiene el aislado tiene que compensar la debilidad con actividad. Las negras ponen la torre en la quinta fila: desde e5 sube a h5 y, con el alfil de d7, presiona el peón de h3. Para eso es esencial que el caballo de f6 siga defendiendo a d5, que no puede ser defendido por peones.",
+      "planClave": "Activar la torre con ...Te5 y ...Th5 sin soltar la defensa de d5.",
+      "clave": "e8e5",
+      "continuacion": [
+        "e8e5",
+        "e1h1",
+        "e5h5",
+        "h2g1",
+        "d7h3",
+        "h1h3"
+      ],
+      "fuente": {
+        "titulo": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+        "capitulo": "cap. 2, partida 27 (Beliavsky – Illescas Córdoba), pp. 120-123"
+      },
+      "ejercicio": {
+        "pregunta": "¿Qué plan eligen las negras?",
+        "opciones": [
+          {
+            "texto": "Lanzar la torre al ataque con ...Te5.",
+            "jugada": "e8e5",
+            "correcta": true,
+            "explicacion": "Con la torre en e5 las negras amenazan ...Th5 y presionan el peón de h3 con el alfil de d7. Las blancas tienen que defender y las negras ganan actividad a cambio del aislado."
+          },
+          {
+            "texto": "Avanzar el caballo con ...Ch5.",
+            "jugada": "f6h5",
+            "explicacion": "El caballo de f6 es el que defiende al peón de d5. Si se va, Cxd5 gana un peón y ya hay más tácticas en el aire (Stockfish da −3,5)."
+          },
+          {
+            "texto": "Reforzar el centro con ...Cce5.",
+            "jugada": "c6e5",
+            "explicacion": "...Cce5 abre la columna c y deja a la dama de c8 expuesta: Cxd5 Cxd5 Dxc8 Txc8 Axd5, y el peón aislado cae."
+          }
+        ]
+      },
+      "verificacion": {
+        "profundidad": 20,
+        "mejor": "e8e5",
+        "evalMejor": "+0,1",
+        "opciones": {
+          "e8e5": {
+            "perdida": 0,
+            "eval": "+0,1",
+            "linea": [
+              "e1h1",
+              "e5h5",
+              "h2g1",
+              "d7h3",
+              "h1h3",
+              "h5h3"
+            ]
+          },
+          "f6h5": {
+            "perdida": 0.578,
+            "eval": "−3,5",
+            "linea": [
+              "c3d5",
+              "c8d8",
+              "a2a3",
+              "a8c8",
+              "d4c6",
+              "d7c6"
+            ]
+          },
+          "c6e5": {
+            "perdida": 0.257,
+            "eval": "−1,3",
+            "linea": [
+              "c3d5",
+              "f6d5",
+              "c2c8",
+              "a8c8",
+              "g2d5",
+              "b7b6"
+            ]
+          }
+        },
+        "evalFinal": "+0,2"
+      }
+    }
+  ],
+  "noConfirmadas": [
+    {
+      "afirmacion": "Kramnik – Illescas Córdoba (partida 21): el libro defiende 13.Ca4 como plan contra el aislado.",
+      "fuente": {
+        "titulo": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+        "capitulo": "cap. 2, partida 21 (Kramnik – Illescas Córdoba)"
+      },
+      "motor": "Stockfish prefiere Db3, y los demás planes naturales pierden como mucho 0,07: no hay contraste suficiente para un ejercicio."
+    },
+    {
+      "afirmacion": "Petrosian – Spassky (partida 23): las negras, con el aislado, consiguen su juego con ...Ag4 o ...Ag6.",
+      "fuente": {
+        "titulo": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+        "capitulo": "cap. 2, partida 23 (Petrosian – Spassky, 1969)"
+      },
+      "motor": "Las dos ideas pierden solo 0,026 y 0,035 respecto de la mejor: posición equilibrada y ninguna jugada se distingue."
+    },
+    {
+      "afirmacion": "Euwe – Alekhine, 1937: el libro presenta 10...d4! como decisiva contra el aislado.",
+      "fuente": {
+        "titulo": "Dražen Marović — Comprender el juego de peones en ajedrez, vol. 1 (La Casa del Ajedrez)",
+        "capitulo": "cap. 1, «Peones aislados»"
+      },
+      "motor": "Stockfish la prefiere apenas, por 0,013 a 0,052 frente a las retiradas del alfil: no alcanza para mostrar un error claro."
+    },
+    {
+      "afirmacion": "Kasparov – Timman: el libro marca 15.Te5! como la jugada fuerte.",
+      "fuente": {
+        "titulo": "Ivan Sokolov — Winning Chess Middlegames: An Essential Guide to Pawn Structures (New In Chess, 2008)",
+        "capitulo": "cap. 2, partida 31 (Kasparov – Timman), pp. 140-143"
+      },
+      "motor": "Stockfish prefiere Da4: 15.Te5 pierde 0,124 respecto de ella."
+    },
+    {
+      "afirmacion": "Korchnoi – Karpov: el libro marca 16.Ce4? como error.",
+      "fuente": {
+        "titulo": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+        "capitulo": "cap. 10, ejercicio 54"
+      },
+      "motor": "Stockfish: pierde solo 0,022 frente a Tfd1, por debajo del mínimo de 0,08."
+    },
+    {
+      "afirmacion": "Kasparov – Kharitonov: 19.g4! como jugada clave.",
+      "fuente": {
+        "titulo": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+        "capitulo": "cap. 10, ejercicio 55"
+      },
+      "motor": "Es la segunda mejor del motor, a 0,024 de Cc2, y no hay alternativas naturales con una pérdida clara."
+    },
+    {
+      "afirmacion": "Kotov – Szabo: 24.Cb5! como mejor plan.",
+      "fuente": {
+        "titulo": "Konstantin Sakaev y Konstantin Landa — The Complete Manual of Positional Chess, vol. 2: Middlegame Structures and Dynamics (New In Chess, 2017)",
+        "capitulo": "cap. 10, ejercicio 52"
+      },
+      "motor": "Es la mejor del motor, pero las otras opciones naturales (Th1 con 0,044, a3 con 0,062) quedan por debajo de 0,08."
+    }
+  ]
+}

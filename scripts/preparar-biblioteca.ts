@@ -124,6 +124,18 @@ for (const curso of cursos) {
   }
 }
 
+// Estrategia: solo los temas desarrollados cuentan como «usados»; las fuentes de cada posición se citan con el título de `equivalencias`.
+const estrategiaPorLibro = new Map<string, { id: string; titulo: string }[]>()
+for (const f of readdirSync('src/contenido/estrategia').filter((f) => f.endsWith('.json') && f !== 'temario.json')) {
+  const tema = leerJson<{ id: string; titulo: string; posiciones: { fuente: FuenteApp }[] }>(`src/contenido/estrategia/${f}`)
+  for (const p of tema.posiciones) {
+    const id = equivalencias[p.fuente.titulo]
+    const lista = estrategiaPorLibro.get(id) ?? []
+    if (!id) sinAsignar.set(p.fuente.titulo, 'Estrategia')
+    else if (!lista.some((x) => x.id === tema.id)) estrategiaPorLibro.set(id, [...lista, { id: tema.id, titulo: tema.titulo }])
+  }
+}
+
 // ---------- Armado ----------
 const filas = leerCsv(readFileSync(ruta, 'utf8').replace(/^﻿/, ''))
 const cab = filas[0]
@@ -159,6 +171,7 @@ interface Libro {
     partidas: number
     finales: { id: string; titulo: string }[]
     aperturas: { id: string; nombre: string }[]
+    estrategia: { id: string; titulo: string }[]
   }
 }
 
@@ -194,6 +207,7 @@ for (const f of filas.slice(1)) {
       partidas: nPartidas.get(id) ?? 0,
       finales: finalesPorLibro.get(id) ?? [],
       aperturas: aperturasPorLibro.get(id) ?? [],
+      estrategia: estrategiaPorLibro.get(id) ?? [],
     },
   })
 }
@@ -204,7 +218,7 @@ writeFileSync('public/datos/biblioteca.json', JSON.stringify(libros, null, 1) + 
 
 console.log(`Libros publicados: ${libros.length} (excluidos por destino: ${excluidos})`)
 console.log(`Textos de «qué cubre» cortados a 400 y sin corrección escrita: ${cortadosSinCorregir}`)
-console.log(`Libros con algo en la app: ${libros.filter((l) => l.enApp.problemas || l.enApp.partidas || l.enApp.finales.length || l.enApp.aperturas.length).length}`)
+console.log(`Libros con algo en la app: ${libros.filter((l) => l.enApp.problemas || l.enApp.partidas || l.enApp.finales.length || l.enApp.aperturas.length || l.enApp.estrategia.length).length}`)
 if (equivalenciasHuerfanas.length) console.log('Equivalencias a libros que no están en la biblioteca publicada:', equivalenciasHuerfanas)
 console.log(`Fuentes de la app sin asignar a un libro (${sinAsignar.size}):`)
 for (const [t, donde] of [...sinAsignar].sort()) console.log(`  - [${donde}] ${t}`)

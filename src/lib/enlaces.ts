@@ -4,6 +4,7 @@
  *                                      o si el tema solo existe en libros)
  *   #/aperturas/curso/<curso>[/blancas|/negras]
  *   #/finales/tema/<tema>
+ *   #/estrategia/tema/<tema>
  *   #/biblioteca/<ID de ficha>
  * Sin dependencias de Svelte ni del navegador, para que lo use también `scripts/listar-links.ts`.
  */
@@ -85,3 +86,7 @@ export const idFinalDeResto = (resto: string[]) => (resto[0] === 'tema' ? resto[
 
 export const hashFicha = (id: string) => hashDe('biblioteca', id)
 export const idFichaDeResto = (resto: string[]) => resto[0]?.toUpperCase()
+
+// ── Estrategia ───────────────────────────────────────────────────────────────────────────────
+export const hashEstrategia = (id: string) => hashDe('estrategia', 'tema', id)
+export const idEstrategiaDeResto = (resto: string[]) => (resto[0] === 'tema' ? resto[1] : undefined)

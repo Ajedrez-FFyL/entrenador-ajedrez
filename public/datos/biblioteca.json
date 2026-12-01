@@ -15,7 +15,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -34,7 +35,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -58,7 +60,8 @@
      "id": "grunfeld-fianchetto",
      "nombre": "Grünfeld con fianchetto (Neo-Grünfeld)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -82,7 +85,8 @@
      "id": "trompowsky",
      "nombre": "Ataque Trompowsky"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -101,7 +105,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -120,7 +125,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -148,7 +154,8 @@
      "id": "nimzoindia",
      "nombre": "Defensa Nimzoindia"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -172,7 +179,8 @@
      "id": "benoni",
      "nombre": "Defensa Benoni Moderna"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -196,7 +204,8 @@
      "id": "nimzoindia",
      "nombre": "Defensa Nimzoindia"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -220,7 +229,8 @@
      "id": "mexicana",
      "nombre": "Defensa Mexicana (Tango)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -244,7 +254,8 @@
      "id": "india-de-rey",
      "nombre": "Defensa India de Rey"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -263,7 +274,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -287,7 +299,8 @@
      "id": "gambito-de-dama",
      "nombre": "Gambito de Dama"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -311,7 +324,8 @@
      "id": "veresov",
      "nombre": "Apertura Veresov"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -330,7 +344,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -354,7 +369,8 @@
      "id": "gambito-de-dama",
      "nombre": "Gambito de Dama"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -378,7 +394,8 @@
      "id": "catalana",
      "nombre": "Apertura Catalana"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -406,7 +423,8 @@
      "id": "peon-dama-cf3",
      "nombre": "Peón dama con 2.Cf3"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -434,7 +452,8 @@
      "id": "londres",
      "nombre": "Sistema Londres"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -458,7 +477,8 @@
      "id": "gdr-clasico",
      "nombre": "Gambito de Dama Rehusado: Clásico (Cambridge Springs y Lasker)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -510,7 +530,8 @@
      "id": "tarrasch",
      "nombre": "Defensa Tarrasch"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -534,7 +555,8 @@
      "id": "englund",
      "nombre": "Gambito Englund"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -558,7 +580,8 @@
      "id": "gdr-clasico",
      "nombre": "Gambito de Dama Rehusado: Clásico (Cambridge Springs y Lasker)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -577,7 +600,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -601,7 +625,8 @@
      "id": "espanola-cerrada",
      "nombre": "Española Cerrada y Ataque Marshall"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -625,7 +650,8 @@
      "id": "espanola",
      "nombre": "Apertura Española (Ruy López)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -653,7 +679,8 @@
      "id": "espanola",
      "nombre": "Apertura Española (Ruy López)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -677,7 +704,8 @@
      "id": "cuatro-caballos",
      "nombre": "Partida de los cuatro caballos"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -701,7 +729,8 @@
      "id": "dos-caballos",
      "nombre": "Defensa de los Dos Caballos"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -725,7 +754,8 @@
      "id": "philidor",
      "nombre": "Defensa Philidor"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -744,7 +774,8 @@
    "problemas": 0,
    "partidas": 335,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -763,7 +794,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -787,7 +819,8 @@
      "id": "dos-caballos",
      "nombre": "Defensa de los Dos Caballos"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -811,7 +844,8 @@
      "id": "abiertas-otras",
      "nombre": "Otras partidas abiertas (1.e4 e5)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -835,7 +869,8 @@
      "id": "escocesa",
      "nombre": "Apertura Escocesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -854,7 +889,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -878,7 +914,8 @@
      "id": "apertura-del-alfil",
      "nombre": "Apertura del Alfil"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -902,7 +939,8 @@
      "id": "cuatro-caballos",
      "nombre": "Partida de los cuatro caballos"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -926,7 +964,8 @@
      "id": "gambito-de-rey",
      "nombre": "Gambito de Rey"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -950,7 +989,8 @@
      "id": "leton",
      "nombre": "Gambito Letón"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -969,7 +1009,8 @@
    "problemas": 0,
    "partidas": 1,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -993,7 +1034,8 @@
      "id": "petrov",
      "nombre": "Defensa Petrov"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1021,7 +1063,8 @@
      "id": "espanola",
      "nombre": "Apertura Española (Ruy López)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1045,7 +1088,8 @@
      "id": "vienesa",
      "nombre": "Partida Vienesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1064,7 +1108,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -1088,7 +1133,8 @@
      "id": "inglesa",
      "nombre": "Apertura Inglesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1112,7 +1158,8 @@
      "id": "inglesa",
      "nombre": "Apertura Inglesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1136,7 +1183,8 @@
      "id": "bird",
      "nombre": "Apertura Bird"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1155,7 +1203,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -1179,7 +1228,8 @@
      "id": "caro-kann",
      "nombre": "Defensa Caro-Kann"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1203,7 +1253,8 @@
      "id": "caro-kann",
      "nombre": "Defensa Caro-Kann"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1227,7 +1278,8 @@
      "id": "caro-kann",
      "nombre": "Defensa Caro-Kann"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1255,7 +1307,8 @@
      "id": "francesa",
      "nombre": "Defensa Francesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1283,7 +1336,8 @@
      "id": "francesa",
      "nombre": "Defensa Francesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1315,7 +1369,8 @@
      "id": "francesa",
      "nombre": "Defensa Francesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1339,7 +1394,8 @@
      "id": "francesa-tarrasch",
      "nombre": "Francesa Tarrasch"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1363,7 +1419,8 @@
      "id": "holandesa",
      "nombre": "Defensa Holandesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1387,7 +1444,8 @@
      "id": "holandesa",
      "nombre": "Defensa Holandesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1406,7 +1464,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -1430,7 +1489,8 @@
      "id": "holandesa",
      "nombre": "Defensa Holandesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1449,7 +1509,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -1473,7 +1534,8 @@
      "id": "leton",
      "nombre": "Gambito Letón"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1797,7 +1859,8 @@
      "id": "vienesa",
      "nombre": "Partida Vienesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1821,7 +1884,8 @@
      "id": "espanola",
      "nombre": "Apertura Española (Ruy López)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1840,7 +1904,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -1859,7 +1924,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -1878,7 +1944,8 @@
    "problemas": 24,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -1897,7 +1964,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -1929,7 +1997,8 @@
      "id": "nimzoindia",
      "nombre": "Defensa Nimzoindia"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -1989,7 +2058,8 @@
      "id": "siciliana",
      "nombre": "Defensa Siciliana"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2017,7 +2087,8 @@
      "id": "gambito-vaganian",
      "nombre": "Gambito Vaganian"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2049,7 +2120,8 @@
      "id": "vienesa",
      "nombre": "Partida Vienesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2068,7 +2140,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2100,7 +2173,8 @@
      "id": "italiana",
      "nombre": "Apertura Italiana (Giuoco Piano)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2124,7 +2198,8 @@
      "id": "moderna",
      "nombre": "Defensa Moderna"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2148,7 +2223,8 @@
      "id": "escandinava",
      "nombre": "Defensa Escandinava"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2176,7 +2252,8 @@
      "id": "owen",
      "nombre": "Defensa Owen"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2200,7 +2277,8 @@
      "id": "owen",
      "nombre": "Defensa Owen"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2224,7 +2302,8 @@
      "id": "san-jorge",
      "nombre": "Defensa San Jorge"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2243,7 +2322,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2267,7 +2347,8 @@
      "id": "pirc",
      "nombre": "Defensa Pirc"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2291,7 +2372,8 @@
      "id": "moderna",
      "nombre": "Defensa Moderna"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2315,7 +2397,8 @@
      "id": "moderna",
      "nombre": "Defensa Moderna"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2334,7 +2417,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2358,7 +2442,8 @@
      "id": "ataque-indio-de-rey",
      "nombre": "Ataque Indio de Rey"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2382,7 +2467,8 @@
      "id": "moderna",
      "nombre": "Defensa Moderna"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2406,7 +2492,8 @@
      "id": "inglesa",
      "nombre": "Apertura Inglesa"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2430,7 +2517,8 @@
      "id": "pirc",
      "nombre": "Defensa Pirc"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2466,7 +2554,8 @@
      "id": "siciliana",
      "nombre": "Defensa Siciliana"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2490,7 +2579,8 @@
      "id": "siciliana",
      "nombre": "Defensa Siciliana"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2514,7 +2604,8 @@
      "id": "siciliana-alapin",
      "nombre": "Siciliana Alapin (2.c3)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2538,7 +2629,8 @@
      "id": "dragon-acelerado",
      "nombre": "Siciliana Dragón Acelerado"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2566,7 +2658,8 @@
      "id": "siciliana-rossolimo",
      "nombre": "Siciliana Rossolimo"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2590,7 +2683,8 @@
      "id": "siciliana-cerrada",
      "nombre": "Siciliana Cerrada"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2614,7 +2708,8 @@
      "id": "grand-prix",
      "nombre": "Siciliana Grand Prix (ataque con f4)"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2642,7 +2737,8 @@
      "id": "siciliana-cerrada",
      "nombre": "Siciliana Cerrada"
     }
-   ]
+   ],
+   "estrategia": []
   }
  },
  {
@@ -2661,7 +2757,8 @@
    "problemas": 208,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2680,7 +2777,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2699,7 +2797,8 @@
    "problemas": 49,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2718,7 +2817,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2737,7 +2837,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2756,7 +2857,8 @@
    "problemas": 5128,
    "partidas": 467,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2775,7 +2877,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2794,7 +2897,8 @@
    "problemas": 93,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2813,7 +2917,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2832,7 +2937,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2851,7 +2957,8 @@
    "problemas": 15,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2870,7 +2977,8 @@
    "problemas": 505,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2889,7 +2997,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2908,7 +3017,8 @@
    "problemas": 31,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2927,7 +3037,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2946,7 +3057,8 @@
    "problemas": 795,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2965,7 +3077,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -2984,7 +3097,8 @@
    "problemas": 844,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3003,7 +3117,8 @@
    "problemas": 255,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3022,7 +3137,8 @@
    "problemas": 485,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3041,7 +3157,8 @@
    "problemas": 348,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3060,7 +3177,8 @@
    "problemas": 2,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3079,7 +3197,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3098,7 +3217,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3117,7 +3237,8 @@
    "problemas": 80,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3136,7 +3257,8 @@
    "problemas": 20,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3155,7 +3277,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3174,7 +3297,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3193,7 +3317,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3212,7 +3337,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3231,7 +3357,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3250,7 +3377,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3269,7 +3397,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3288,7 +3417,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3307,7 +3437,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3326,7 +3457,13 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": [
+    {
+     "id": "peon-aislado",
+     "titulo": "Peón aislado"
+    }
+   ]
   }
  },
  {
@@ -3345,7 +3482,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3364,7 +3502,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3383,7 +3522,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3402,7 +3542,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3421,7 +3562,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3440,7 +3582,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3459,7 +3602,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3478,7 +3622,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3497,7 +3642,13 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": [
+    {
+     "id": "peon-aislado",
+     "titulo": "Peón aislado"
+    }
+   ]
   }
  },
  {
@@ -3516,7 +3667,13 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": [
+    {
+     "id": "peon-aislado",
+     "titulo": "Peón aislado"
+    }
+   ]
   }
  },
  {
@@ -3535,7 +3692,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3563,7 +3721,8 @@
      "titulo": "Caballo y peón contra alfil"
     }
    ],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3582,7 +3741,8 @@
    "problemas": 0,
    "partidas": 39,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3601,7 +3761,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3620,7 +3781,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3644,7 +3806,8 @@
      "titulo": "Finales de peones: el hombro y el péndulo"
     }
    ],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3768,7 +3931,8 @@
      "titulo": "Finales de torres: dos peones contra uno en el mismo flanco"
     }
    ],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3812,7 +3976,8 @@
      "titulo": "Alfil contra peones"
     }
    ],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3980,7 +4145,8 @@
      "titulo": "Finales de torres: torre detrás del peón y lado largo"
     }
    ],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -3999,7 +4165,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4027,7 +4194,8 @@
      "titulo": "Caballo y peón contra caballo"
     }
    ],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4071,7 +4239,8 @@
      "titulo": "Casillas conjugadas y oposición distante"
     }
    ],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4111,7 +4280,8 @@
      "titulo": "Cambiar o sacrificar para llegar a un final de peones ganado"
     }
    ],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4130,7 +4300,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4149,7 +4320,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4168,7 +4340,8 @@
    "problemas": 0,
    "partidas": 207,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4187,7 +4360,8 @@
    "problemas": 29,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4206,7 +4380,8 @@
    "problemas": 0,
    "partidas": 27,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4225,7 +4400,8 @@
    "problemas": 0,
    "partidas": 68,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4244,7 +4420,8 @@
    "problemas": 0,
    "partidas": 19,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4263,7 +4440,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4282,7 +4460,8 @@
    "problemas": 0,
    "partidas": 88,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4301,7 +4480,8 @@
    "problemas": 0,
    "partidas": 31,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4320,7 +4500,8 @@
    "problemas": 0,
    "partidas": 50,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4339,7 +4520,8 @@
    "problemas": 0,
    "partidas": 33,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4358,7 +4540,8 @@
    "problemas": 0,
    "partidas": 17,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4377,7 +4560,8 @@
    "problemas": 0,
    "partidas": 45,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4396,7 +4580,8 @@
    "problemas": 0,
    "partidas": 298,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4415,7 +4600,8 @@
    "problemas": 0,
    "partidas": 64,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4434,7 +4620,8 @@
    "problemas": 0,
    "partidas": 6,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4453,7 +4640,8 @@
    "problemas": 0,
    "partidas": 72,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4472,7 +4660,8 @@
    "problemas": 0,
    "partidas": 74,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4491,7 +4680,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4510,7 +4700,8 @@
    "problemas": 0,
    "partidas": 14,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4529,7 +4720,8 @@
    "problemas": 109,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4548,7 +4740,8 @@
    "problemas": 0,
    "partidas": 14,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4567,7 +4760,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4586,7 +4780,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4605,7 +4800,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4624,7 +4820,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4643,7 +4840,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4662,7 +4860,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4681,7 +4880,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4700,7 +4900,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4719,7 +4920,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4738,7 +4940,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4757,7 +4960,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4776,7 +4980,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4795,7 +5000,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4814,7 +5020,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4833,7 +5040,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4852,7 +5060,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4871,7 +5080,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4890,7 +5100,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4909,7 +5120,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4928,7 +5140,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4947,7 +5160,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4966,7 +5180,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -4985,7 +5200,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5004,7 +5220,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5023,7 +5240,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5042,7 +5260,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5061,7 +5280,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5080,7 +5300,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5099,7 +5320,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5118,7 +5340,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5137,7 +5360,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5156,7 +5380,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5175,7 +5400,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5194,7 +5420,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5213,7 +5440,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5232,7 +5460,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5251,7 +5480,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5270,7 +5500,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5289,7 +5520,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5308,7 +5540,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5327,7 +5560,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5346,7 +5580,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5365,7 +5600,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5384,7 +5620,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5403,7 +5640,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5422,7 +5660,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5441,7 +5680,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5460,7 +5700,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5479,7 +5720,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5498,7 +5740,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5517,7 +5760,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5536,7 +5780,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5555,7 +5800,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5574,7 +5820,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5593,7 +5840,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5612,7 +5860,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5631,7 +5880,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5650,7 +5900,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5669,7 +5920,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5688,7 +5940,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5707,7 +5960,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5726,7 +5980,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5745,7 +6000,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  },
  {
@@ -5764,7 +6020,8 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": []
+   "aperturas": [],
+   "estrategia": []
   }
  }
 ]
