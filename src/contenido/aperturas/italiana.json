@@ -3,6 +3,35 @@
   "nombre": "Apertura Italiana (Giuoco Piano)",
   "raiz": "e2e4 e7e5 g1f3 b8c6 f1c4",
   "resumen": "Tras 1.e4 e5 2.Cf3 Cc6, 3.Ac4 apunta a f7, el punto débil del enroque negro. El plan blanco es preparar d4 con c3 (la versión lenta, con d3, lleva a maniobras y a un ataque en el flanco de rey); el negro se desarrolla con ...Ac5, ...Cf6 y ...d6 y busca la ruptura ...d5 en el momento justo.",
+  "organizacion": "Con 3.Ac4 el alfil apunta a f7, el punto que al comienzo defiende solo el rey. La idea de las blancas es construir un centro con c3 y d4 (la versión clásica), o bien jugar lento con d3, enrocar y maniobrar (la versión moderna), y poner presión sobre f7 y e5 sin comprometerse. Con la Italiana las blancas no obligan al negro a nada concreto: la partida la decide el tipo de posición que elija cada bando.\n\nEl árbol se parte por la tercera jugada negra. Con 3...Ac5 (Giuoco Piano) el negro copia el desarrollo y apunta a f2; de ahí las blancas eligen entre 4.c3, que prepara d4 con tiempo, y 4.d3 (el «Giuoco Pianissimo»), que posterga la lucha y se volvió una de las líneas principales de 1.e4 e5 en el nivel más alto. Con 3...Cf6 (Dos Caballos) el negro contraataca e4 y obliga a las blancas a elegir entre el ataque con 4.Cg5, la apertura del centro con 4.d4 o el juego tranquilo con 4.d3; esta rama tiene curso propio. Con 3...Ae7 (Húngara) el negro opta por una estructura sólida con poca teoría.\n\nSegún FCO, la rama clásica 4.c3 perdió terreno, y el tratamiento moderno pasa por 5.d3 o por 5.b4 Ab6 6.d3. El Gambito Evans (4.b4) tiene su curso propio.",
+  "caracterVariantes": [
+    {
+      "nombre": "Giuoco Piano 4.c3",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6",
+      "texto": "La versión clásica: las blancas preparan d4 para ganar tiempo sobre el alfil de c5, y el negro contraataca e4 con ...Cf6. Si las blancas juegan d4 enseguida, el negro tiene recursos con ...exd4 y ...Cxe4. Es una posición de centro fluido donde se juega con tiempos y tácticas."
+    },
+    {
+      "nombre": "Giuoco Pianissimo 4.d3",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6",
+      "texto": "Las blancas defienden e4 con calma, enrocan y arman c3, Te1 y a veces a4. La partida se juega con maniobras de piezas (Cbd2-f1-g3, por ejemplo), la ruptura d4 llega cuando el rival se descuida, y el negro busca ...d5 en el momento justo. FCO la presenta como la forma moderna de jugar la Italiana."
+    },
+    {
+      "nombre": "Dos Caballos (3...Cf6 4.Cg5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5",
+      "texto": "Ataca f7 con dos piezas y obliga al negro a reaccionar con ...d5, la única defensa buena según el curso. Después de 5.exd5 hay que elegir entre ...Ca5, que gana tiempo sobre el alfil, y las líneas con sacrificio de peón. Es la rama más aguda de la Italiana; el curso «Defensa de los Dos Caballos» la desarrolla."
+    },
+    {
+      "nombre": "Cuatro Caballos italiana (4.Cc3)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b1c3 g8f6",
+      "texto": "Las blancas renuncian por ahora al plan con c3 y d4 y desarrollan el caballo de dama. El negro ataca e4 con ...Cf6 y las blancas defienden con calma, con d3."
+    },
+    {
+      "nombre": "Húngara (3...Ae7)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8e7 d2d4 d7d6",
+      "texto": "La defensa sólida y de poca teoría: tras 4.d4 d6 el negro cede algo de espacio pero queda con una posición firme. FCO la propone como alternativa para quien prefiera no meterse en las líneas agudas."
+    }
+  ],
+  "historia": "Según FCO, 3.Ac4 pareció durante siglos una jugada tan obvia que nunca recibió nombre; los nombres aparecieron después, para distinguir las respuestas negras (Giuoco Piano, Defensa de los Dos Caballos). Cuando la Española se impuso, en la segunda mitad del siglo XIX, mucha teoría de la Italiana dejó de revisarse y quedó congelada en el tiempo; recién en los noventa, con ayuda de las computadoras, se volvieron a estudiar líneas antiguas, y algunas recuperaron vigencia.",
   "planesBlancas": [
     "Alfil sobre f7, c3 para preparar d4; en la versión lenta (d3), maniobras y ataque en el flanco de rey.",
     "Aprovechar cualquier descuido sobre f7 o sobre el peón de e5."
@@ -84,7 +113,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 d2d3": {
-      "porQue": "Giuoco Pianissimo: defiende e4 y deja d4 para más adelante. Juego lento y de maniobras."
+      "porQue": "Giuoco Pianissimo: defiende e4 y deja d4 para más adelante. Juego lento y de maniobras. FCO recuerda que la continuación clásica de 4.c3 era 5.d4, ya pasada de moda; hoy se prefiere 5.d3, o bien 5.b4 Ab6 6.d3, y en ese caso queda por ver si el avance b4 le sirve a las blancas o solo le da al alfil negro una buena casilla en b6."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 d2d3 d7d6": {
       "porQue": "Sostiene e5 y abre el alfil de c8: estructura sólida y simétrica.",
@@ -149,7 +178,7 @@
       "porQue": "El Giuoco Pianissimo («juego muy tranquilo»): sólido, posterga la lucha. Con c3, O-O, Te1 y a veces a4 se volvió una de las líneas principales de 1.e4 e5."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6": {
-      "porQue": "Lo más natural: ataca e4 y obliga al blanco a sostenerlo."
+      "porQue": "Lo más natural: ataca e4 y obliga al blanco a sostenerlo. Para FCO, 4.d3 cumple acá la misma función que contra 3...Cf6: las blancas eligen una partida posicional y lenta antes que las líneas tácticas."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6 e1g1 d7d6 c2c3": {
       "porQue": "El plan moderno: c3 prepara d4 y le deja al alfil la retirada a c2 si lo atacan con ...Ca5."
@@ -277,7 +306,7 @@
       "inferior": true
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b1c3 g8f6 d2d3": {
-      "porQue": "Defiende e4 con un peón."
+      "porQue": "Defiende e4 con un peón. Para FCO, esta es la transposición moderna a una Italiana de cuatro caballos: las blancas juegan d3 y mantienen todas sus opciones, sin comprometerse todavía con c3 y d4. El esquema es el mismo que en la Española con d3."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b1c3 g8f6 d2d3 d7d6 c1g5 h7h6 g5f6": {
       "porQue": "Cambia el alfil por el caballo y dobla los peones negros."
@@ -567,7 +596,7 @@
       "porQue": "Retira el alfil."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 b2b4 c5b6 d2d3": {
-      "porQue": "Sostiene e4."
+      "porQue": "Sostiene e4. El alfil negro se retira a b6 y sigue apuntando a f2. FCO no da por resuelto si el avance b4 les conviene a las blancas."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 b2b4 c5b6 d2d3 d7d6": {
       "porQue": "Sostiene e5."
@@ -836,6 +865,12 @@
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6 e1g1 d7d6 c2c3 e8g8 h2h3 a7a5 f1e1": {
       "porQue": "La torre apoya e4."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1c4 f8e7 d2d4 d7d6": {
+      "porQue": "Es la vieja Defensa Húngara: sólida y con poca teoría. FCO la sugiere como salida para quien no quiera arriesgarse en las líneas agudas de 3...Ac5 y 3...Cf6, que considera las pruebas críticas de 3.Ac4."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 d2d3": {
+      "porQue": "Es el enfoque moderno, igual que contra 3...Ac5: las blancas optan por una lucha posicional lenta y no por líneas llamativas (según FCO)."
     }
   },
   "fuentes": [
@@ -865,7 +900,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-01",
     "resultados": {
       "e2e4 e7e5": {
         "ok": true,
@@ -1886,6 +1921,14 @@
       "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 d2d3 g8f6 e1g1 d7d6 c2c3 e8g8 h2h3 a7a5 f1e1": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1c4 f8e7 d2d4 d7d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 d2d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
       }
     }
   }

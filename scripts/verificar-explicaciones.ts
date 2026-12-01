@@ -52,6 +52,16 @@ for (const archivo of readdirSync(CARPETA).filter((f) => f.endsWith('.json') && 
     fallas++
   }
 
+  // Pestaña «Sobre la apertura»: cada variante tiene que ser una secuencia legal que empiece con la raíz del curso.
+  for (const v of e.caracterVariantes ?? []) {
+    const j = v.jugadas.split(' ').filter(Boolean)
+    const empiezaConRaiz = raiz.every((m, i) => j[i] === m)
+    if (!empiezaConRaiz || fensDeLinea(j).length !== j.length + 1) {
+      console.log(`✗ ${archivo}: la variante «${v.nombre}» no es una línea legal que empiece con la raíz`)
+      fallas++
+    }
+  }
+
   for (const [clave, nota] of Object.entries(e.notas)) {
     const ucis = clave.split(' ')
     const prefijo = ucis.slice(0, -1)
