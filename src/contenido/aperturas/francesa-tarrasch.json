@@ -13,7 +13,7 @@
     {
       "nombre": "3...c5 4.exd5 Dxd5",
       "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 d8d5",
-      "texto": "La dama retoma y deja una estructura sin debilidades. Watson explica que romper el centro blanco cuanto antes, aun a costa de tiempo, desbarata el plan de e5 y lleva a posiciones parecidas a la Siciliana: la mayoría central del negro compensa el mejor desarrollo de las blancas."
+      "texto": "La dama retoma y deja una estructura sin debilidades. Según Watson, el negro paga con tiempo el derribo inmediato del centro, pero evita que las blancas lo encierren con e5; la posición se parece a una Siciliana, con la mayoría central negra contra el desarrollo blanco."
     },
     {
       "nombre": "3...Cf6 4.e5 Cfd7",
@@ -23,7 +23,7 @@
     {
       "nombre": "3...Ae7",
       "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2 f8e7",
-      "texto": "Una jugada de espera que se volvió línea principal: el negro desarrolla y deja que las blancas se comprometan antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces juega ...c5. Se aprende más de las intenciones del rival haciendo menos, dice Watson."
+      "texto": "Una jugada de espera que se volvió línea principal: el negro desarrolla y deja que las blancas se comprometan antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces juega ...c5. Para Watson, mover poco es una forma de averiguar qué piensa hacer el rival."
     },
     {
       "nombre": "3...Cc6",
@@ -36,7 +36,7 @@
       "texto": "El alfil de c8 sale enseguida y el negro se arma una posición muy sólida y poco teórica. McDonald lo recomienda para quien quiere una defensa que sirva tanto contra 3.Cc3 como contra 3.Cd2."
     }
   ],
-  "historia": "Fundamental Chess Openings dice que la recomendó primero Siegbert Tarrasch (1862-1934), aunque más tarde la criticó; el nombre le quedó pegado igual, y la variante no prosperó hasta mucho después de su época.",
+  "historia": "El primero en recomendarla fue Siegbert Tarrasch (1862-1934), según FCO; con el tiempo él mismo la criticó, pero el nombre quedó. Su época llegó mucho después: en vida de Tarrasch casi no se jugó.",
   "planesBlancas": [
     "Contra ...c5, jugar contra el peón aislado del negro.",
     "Contra ...Cf6, centro c3-d4-e5 sostenido con f4."
@@ -75,7 +75,7 @@
       "porQue": "Gana espacio."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 g8f6 e4e5 f6d7": {
-      "porQue": "La retirada habitual: desde d7 apoya ...c5. Para Moskalenko (cap. 2, parte 1), con el caballo en d7 la posición es bastante pasiva (en el Avance, su casilla de origen g8 es más flexible): el negro necesita atacar el centro enseguida con las dos rupturas típicas, ...c5 y ...f6. Las blancas tienen hasta cinco planes interesantes."
+      "porQue": "La retirada habitual: desde d7 apoya ...c5. Moskalenko (cap. 2, parte 1) la considera más pasiva que la posición parecida del Avance, donde el caballo sigue en g8 y puede elegir casilla; por eso el negro tiene que atacar el centro sin demora, con ...c5 y ...f6. Las blancas, según él, tienen cinco planes que vale la pena conocer."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 g8f6 e4e5 f6d7 f1d3": {
       "porQue": "Desarrollo; después c3, Ce2 y f4, con un centro muy firme.",
@@ -93,7 +93,7 @@
       "porQue": "Acepta un peón aislado a cambio de piezas activas."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 d8d5": {
-      "porQue": "Retoma con la dama: estructura sin debilidades, como en la Rubinstein. Watson (cap. 6) explica la filosofía de la variante: romper el centro enseguida, aun a costa de algo de tiempo, desbarata el plan blanco de encerrar al negro con e5 y lleva a una posición parecida a la Siciliana, en la que la mayoría central negra compensa el mejor desarrollo blanco. Dice que todavía queda mucho por descubrir. Moskalenko (cap. 2, parte 2) la llama una defensa «híbrida», al estilo franco-escandinavo: se acepta una estructura sin debilidades a cambio de que la dama salga temprano."
+      "porQue": "Retoma con la dama: estructura sin debilidades, como en la Rubinstein. Watson (cap. 6) justifica la variante así: el negro gasta algún tiempo, pero deshace el centro antes de que las blancas lo encierren con e5, y llega a una posición de tipo Siciliana donde su mayoría central compensa el desarrollo blanco; para él, la línea todavía está lejos de agotarse. Moskalenko (cap. 2, parte 2) la ve como un cruce de Francesa y Escandinava: una estructura sana a cambio de sacar la dama temprano."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5 d8d5 g1f3 c5d4 f1c4": {
       "porQue": "Gana tiempo sobre la dama y recupera d4 después, con el desarrollo en marcha."
@@ -105,7 +105,7 @@
       "porQue": "Ataca la cadena por la cabeza: tras exf6 Cxf6 el negro tiene juego de piezas, aunque e6 queda retrasado."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 f8e7": {
-      "porQue": "Una jugada de espera: el negro desarrolla y deja que el blanco se comprometa antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces ...c5. Watson (cap. 7) subraya que parece pasiva, pero se volvió línea principal: es una espera con sentido profiláctico, porque cada jugada lógica de las blancas las compromete con una estructura frente a la cual el negro puede elegir un esquema que con otra tercera jugada no tendría. Se aprende más de las intenciones del rival haciendo menos. Moskalenko (cap. 2, parte 2) cuenta que la descubrió Romanishin en los años setenta, que Knaak la usó en los ochenta y que hoy es muy popular con jugadores como Morozevich y Nepomniashchy: una jugada de espera asimétrica, al estilo del póker, mediante la cual el negro deja que las blancas gasten tiempo."
+      "porQue": "Una jugada de espera: el negro desarrolla y deja que el blanco se comprometa antes de elegir entre ...c5 y ...Cf6. Si 4.e5, recién entonces ...c5. Watson (cap. 7) admite que parece una jugada de principiante, pero explica por qué funciona: cualquier plan razonable de las blancas fija una estructura, y frente a ella el negro elige un esquema que no habría podido conseguir con otra tercera jugada. Moskalenko (cap. 2, parte 2) le atribuye la idea a Romanishin, en los años setenta; después la jugó Knaak en los ochenta y hoy la usan, entre otros, Morozevich y Nepomniashchy."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 f8e7 e4e5 c7c5": {
       "porQue": "Contraataque inmediato contra la base de la cadena. Si 5.Dg4, Watson estudia 5...g6 y 5...Rf8."
@@ -617,7 +617,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6 f1d3 b8d7": {
-      "porQue": "Desarrolla sin apuro: en el Fort Knox el caballo de b8 sale a d7 y el de g8 a f6 recién después (McDonald, cap. 3, aconseja no apurarse con ...Cf6). Es una estructura sólida y poco teórica; si las blancas consiguen avanzar d4-d5 sin problemas, algo salió mal en el desarrollo negro."
+      "porQue": "Desarrolla sin apuro: en el Fort Knox el caballo de b8 sale a d7 y el de g8 a f6 recién después (McDonald, cap. 3: ...Cf6 enseguida permitiría Cxf6+ con peones rotos). Es una estructura sólida y poco teórica; si las blancas consiguen avanzar d4-d5 sin problemas, algo salió mal en el desarrollo negro."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6 f1d3 b8d7 e1g1": {
       "porQue": "Enroca."
@@ -788,7 +788,7 @@
       "inferior": true
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6": {
-      "porQue": "La posición básica del Fort Knox. McDonald (cap. 3) la presenta como el «ahorro de trabajo» de la Francesa: sirve contra 3.Cc3 y contra 3.Cd2, y solo hay un esquema de peones que estudiar. El alfil de c8 llega a c6 por un camino exprés y desde ahí discute el caballo de e4; el costo es que el negro gasta un par de tiempos en desarrollar piezas, pero con el centro fijo puede permitírselo."
+      "porQue": "La posición básica del Fort Knox. Lo que McDonald (cap. 3) valora es lo poco que hay que estudiar: el mismo esquema sirve contra 3.Cc3 y contra 3.Cd2, y la estructura de peones es siempre la misma. En dos jugadas el alfil de c8 llega a c6, donde enfrenta al caballo de e4; el negro se atrasa un poco en el desarrollo, pero con el centro bloqueado puede permitírselo."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 d5e4 d2e4 c8d7 g1f3 d7c6 e4g5 f8d6": {
       "porQue": "El antídoto contra 6.Ceg5, la alternativa agresiva a 6.Ad3 (McDonald, cap. 3): el alfil de d6 cubre e7 y el caballo de f3 deja de tener el sacrificio en f7 como argumento. Hay que conocer este recurso antes de jugar el Fort Knox.",
@@ -835,7 +835,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-29",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5 e4d5": {
         "ok": true,

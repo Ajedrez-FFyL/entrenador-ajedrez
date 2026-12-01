@@ -3,27 +3,27 @@
   "nombre": "Defensa India de Rey",
   "raiz": "d2d4 g8f6 c2c4 g7g6",
   "resumen": "Con 2...g6 el negro no hace nada para impedir e4: deja que las blancas armen un centro grande con la idea de convertirlo después en el blanco de su contraataque. No busca igualar con calma sino quitarle la iniciativa al rival. Las rupturas son siempre ...e5 (muchas veces preparada con ...Cbd7, ...Cc6 o ...Ca6) y ...c5. Las blancas eligen el sistema: la Clásica (Cf3 y Ae2), la Sämisch (f3), los Cuatro Peones (f4), la Averbakh (Ae2 y Ag5) o el fianchetto (g3). Cuando el centro se cierra con d5, el plan de cada bando queda claro: las blancas atacan en el flanco de dama con c5, el negro en el de rey con ...f5.",
-  "organizacion": "Con 1...Cf6 y 2...g6 el negro no se opone al centro blanco: deja que las blancas ocupen e4 con un centro de peones grande y lo convierte en el blanco de un contraataque. FCO lo describe como un intento violento de quitarle la iniciativa al rival, no de igualar con calma. Casi toda la teoría gira alrededor de dos rupturas del negro, ...e5 y ...c5.\n\nDespués de 3.Cc3 Ag7 4.e4 d6, el árbol se parte según cómo desarrolle las blancas: 5.f3 (Sämisch, que prepara Ae3), 5.f4 (Cuatro Peones), 5.Cf3 (Clásica, la línea principal flexible), 5.Ae2 con 6.Ag5 (Averbakh) y, apartándose, el fianchetto 3.g3 o la Makogonov con h3 antes de Cf3. Bronstein agrupa sus partidas según lo que pase en el centro: las blancas cambian en e5 (dxe5), las negras capturan en d4, las blancas cierran con d5 (con subtipos según lo que haga el negro) o la tensión se mantiene.\n\nCuando el centro se cierra con d5 el plan de cada bando es claro: las blancas atacan en el flanco de dama con c5 o con b4, el negro en el de rey con ...f5 y ...f4. Los bandos juegan en alas opuestas, así que cada tempo cuenta.",
+  "organizacion": "Con 1...Cf6 y 2...g6 el negro no disputa e4: deja que las blancas armen un centro grande de peones y prepara las rupturas con las que lo va a atacar después, ...e5 y ...c5, alrededor de las cuales gira casi toda la teoría. Para FCO, la ambición del negro no es igualar sino quitarles la iniciativa a las blancas.\n\nDespués de 3.Cc3 Ag7 4.e4 d6, el árbol se parte según cómo desarrolle las blancas: 5.f3 (Sämisch, que prepara Ae3), 5.f4 (Cuatro Peones), 5.Cf3 (Clásica, la línea principal flexible), 5.Ae2 con 6.Ag5 (Averbakh) y, apartándose, el fianchetto 3.g3 o la Makogonov con h3 antes de Cf3. Bronstein agrupa sus partidas según lo que pase en el centro: las blancas cambian en e5 (dxe5), las negras capturan en d4, las blancas cierran con d5 (con subtipos según lo que haga el negro) o la tensión se mantiene.\n\nCuando el centro se cierra con d5 el plan de cada bando es claro: las blancas atacan en el flanco de dama con c5 o con b4, el negro en el de rey con ...f5 y ...f4. Los bandos juegan en alas opuestas, así que cada tempo cuenta.",
   "caracterVariantes": [
     {
       "nombre": "Sämisch (5.f3)",
       "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 f2f3",
-      "texto": "Las blancas consolidan el centro y preparan Ae3. No es una jugada de desarrollo, así que el negro tiene tiempo para jugar ...c5, ...e5, ...Cc6 o ...a6 y ...b5. FCO cuenta que durante décadas se la consideró el arma definitiva y que recién en los años noventa el negro la domó."
+      "texto": "Las blancas refuerzan e4 con f3 y preparan Ae3. Como f3 no desarrolla ninguna pieza, el negro tiene tiempo para elegir entre ...c5, ...e5, ...Cc6 o ...a6 y ...b5. Según FCO, fue durante décadas la línea más temida por los jugadores de India de Rey, hasta que en los años noventa el negro encontró cómo enfrentarla."
     },
     {
       "nombre": "Cuatro Peones (5.f4)",
       "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 f2f4",
-      "texto": "FCO la describe como la más intimidante en apariencia, algo primitiva estratégicamente, pero una variante importante: las blancas arman un centro enorme de peones y el negro lo ataca con sus rupturas habituales."
+      "texto": "Las blancas ponen cuatro peones en el centro (c4, d4, e4 y f4) y el negro los ataca con sus rupturas habituales, sobre todo ...c5. FCO le reconoce importancia teórica, aunque le ve más impacto visual que profundidad estratégica."
     },
     {
       "nombre": "Clásica (5.Cf3 O-O 6.Ae2)",
       "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 g1f3 e8g8 f1e2 e7e5",
-      "texto": "La línea principal: flexible y clásica, ningún puente quemado todavía. FCO la considera la prueba más severa de la defensa. De ahí salen las ramas centrales: cambiar en e5, cerrar con d5 o mantener la tensión con 7.O-O."
+      "texto": "La línea principal. Las blancas se desarrollan sin comprometer todavía la estructura, y por eso FCO la considera la prueba más exigente para la India de Rey. Desde acá se elige el centro: cambiar en e5, cerrar con d5 o mantener la tensión con 7.O-O."
     },
     {
       "nombre": "Cambio (7.dxe5)",
       "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 g1f3 e8g8 f1e2 e7e5 d4e5 d6e5",
-      "texto": "Las blancas fijan la estructura central de inmediato; según FCO no es solo un cambio de peones. Si se cambian las damas queda un medio juego sin damas bastante parejo."
+      "texto": "Con 7.dxe5 las blancas fijan ya la estructura central y suelen buscar el cambio de damas; FCO advierte que en este cambio de peones hay más contenido del que parece. Sin damas, el medio juego es bastante parejo."
     },
     {
       "nombre": "Petrosian (7.d5)",
@@ -33,7 +33,7 @@
     {
       "nombre": "Averbakh (5.Ae2 y 6.Ag5)",
       "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 f1e2 e8g8 c1g5",
-      "texto": "El alfil clava el caballo desde g5 antes de que el negro haya decidido su plan. FCO la considera el enfoque más sutil y recuerda que, como en toda la India de Rey, una explosión táctica nunca está lejos."
+      "texto": "El alfil clava el caballo desde g5 antes de que el negro haya decidido su plan. Para FCO es la manera más refinada de enfrentar la India de Rey, aunque la posición puede volverse táctica en cualquier momento, como en toda esta defensa."
     },
     {
       "nombre": "Fianchetto (3.g3)",
@@ -46,7 +46,7 @@
       "texto": "Las blancas juegan h3 para preparar g4, que puede servir para atacar o, más a menudo, para frenar ...f5, y contestan a ...e5 y ...c5 con d5. Lakdawala y Hansen lo presentan como una línea de maniobra cerrada, parecida a la del Petrosian."
     }
   ],
-  "historia": "Según Fundamental Chess Openings, hacia 1920 algunos jóvenes jugadores empezaron a experimentar con esta forma de jugar contra 1.d4, entre ellos Max Euwe, y el impulso decisivo vino de la Unión Soviética después de la Segunda Guerra Mundial, con Bronstein y Boleslavsky a la cabeza. El libro de Bronstein y Neat abre con una partida de 1885 en la que Tarrasch juega la India de Rey contra Englisch.",
+  "historia": "FCO ubica los primeros experimentos serios alrededor de 1920, con jóvenes como Max Euwe, y el gran salto después de la Segunda Guerra Mundial, cuando la escuela soviética (Bronstein y Boleslavsky, sobre todo) la llevó a la élite. El libro de Bronstein y Neat empieza aún antes, con una partida de 1885 en la que Tarrasch la juega contra Englisch.",
   "planesBlancas": [
     "Ganar espacio con el centro de peones y, cuando el negro juega ...e5, cerrar con d5 o mantener la tensión.",
     "Con el centro cerrado, atacar en el flanco de dama con b4 y c5, para abrir la columna c.",
@@ -1568,7 +1568,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-29",
+    "fecha": "2026-11-30",
     "resultados": {
       "d2d4 g8f6": {
         "ok": true,

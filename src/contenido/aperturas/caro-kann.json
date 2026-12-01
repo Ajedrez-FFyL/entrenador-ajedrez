@@ -3,12 +3,12 @@
   "nombre": "Defensa Caro-Kann",
   "raiz": "e2e4 c7c6",
   "resumen": "Como en la Francesa, el negro ataca e4 con ...d5, pero lo apoya con el peón de c y no con el de e: así la diagonal c8-h3 queda libre y el alfil de dama puede salir antes de jugar ...e6. Esa pequeña diferencia lo cambia todo. Tras 3.Cc3 (o 3.Cd2) dxe4 4.Cxe4, el negro elige entre desarrollar enseguida el alfil (4...Af5, la Clásica, la base de toda la Caro-Kann) o prepararlo con 4...Cd7 (Karpov). Las blancas también tienen el Avance (3.e5), muy jugado desde los años ochenta, el Cambio y el Ataque Panov, que lleva a estructuras del Gambito de Dama.",
-  "organizacion": "La Caro-Kann tiene la misma idea que la Francesa (atacar e4 con ...d5), pero apoya el avance con el peón de c y no con el de e. Esa pequeña diferencia deja libre la diagonal c8-h3: el alfil de dama puede salir antes de jugar ...e6, y el negro no arrastra el problema del «alfil malo» de la Francesa.\n\nEl árbol se parte por la tercera jugada blanca. Con 3.Cc3 o 3.Cd2 las blancas mantienen la tensión; FCO señala que casi no hay diferencia entre las dos, porque en ambos casos sigue 3...dxe4 4.Cxe4 y se llega al mismo lugar (a diferencia de la Francesa, el negro no tiene alternativas a ...dxe4, salvo 3...g6). Desde esa posición el negro elige cómo resolver el desarrollo del alfil de c8: directamente con 4...Af5 (Clásica), preparándolo con 4...Cd7 (Smyslov, la de Karpov) o con 4...Cf6 y cambio de caballos en f6. Con 3.e5 (Avance) las blancas cierran el centro y ganan espacio; el negro saca el alfil a f5 afuera de la cadena y juega ...c5 en el flanco de dama. Con 3.exd5 cxd5 el negro pierde la simetría: la jugada 4.c4 es el Ataque Panov, que lleva a estructuras de Gambito de Dama con peón aislado, mientras que 4.Ad3 es el Cambio, con una estructura al estilo Carlsbad. Más allá, las blancas pueden evitar d4 con 2.Cc3 (Dos Caballos) o 2.c4, que mezclan la Caro-Kann con otras aperturas.\n\nEn todas las ramas el eje es el mismo: dónde va el alfil de casillas blancas, quién controla e4, e5 y d5, y si el negro consigue su ruptura ...c5 o ...e5.",
+  "organizacion": "La Caro-Kann tiene la misma idea que la Francesa (atacar e4 con ...d5), pero apoya el avance con el peón de c y no con el de e. Esa pequeña diferencia deja libre la diagonal c8-h3: el alfil de dama puede salir antes de jugar ...e6, y el negro no arrastra el problema del «alfil malo» de la Francesa.\n\nEl árbol se parte por la tercera jugada blanca. Con 3.Cc3 o 3.Cd2 las blancas mantienen la tensión, y acá, a diferencia de la Francesa, da casi lo mismo cuál de las dos se elija: el negro contesta casi siempre 3...dxe4 y tras 4.Cxe4 los caminos se juntan (la única desviación propia es 3...g6, según FCO). Desde esa posición el negro elige cómo resolver el desarrollo del alfil de c8: directamente con 4...Af5 (Clásica), preparándolo con 4...Cd7 (Smyslov, la de Karpov) o con 4...Cf6 y cambio de caballos en f6. Con 3.e5 (Avance) las blancas cierran el centro y ganan espacio; el negro saca el alfil a f5 afuera de la cadena y juega ...c5 en el flanco de dama. Con 3.exd5 cxd5 el negro pierde la simetría: la jugada 4.c4 es el Ataque Panov, que lleva a estructuras de Gambito de Dama con peón aislado, mientras que 4.Ad3 es el Cambio, con una estructura al estilo Carlsbad. Más allá, las blancas pueden evitar d4 con 2.Cc3 (Dos Caballos) o 2.c4, que mezclan la Caro-Kann con otras aperturas.\n\nEn todas las ramas el eje es el mismo: dónde va el alfil de casillas blancas, quién controla e4, e5 y d5, y si el negro consigue su ruptura ...c5 o ...e5.",
   "caracterVariantes": [
     {
       "nombre": "Avance (3.e5)",
       "jugadas": "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5",
-      "texto": "Las blancas cierran el centro y el alfil negro sale a f5, afuera de la cadena. FCO cuenta que hasta 1982 se la consideró inferior para las blancas y que luego la teoría la reconstruyó: hoy 4.Cc3 e6 5.g4 es la línea más aguda, y 4.Cf3 es sólida y de espacio. Kotronias recomienda dos temas para las blancas: debilitar el peón de d5 atacando el alfil con g4, Ch4 o f4-f5, y cambiar los alfiles cuando el negro debilita su flanco de rey."
+      "texto": "Las blancas cierran el centro y el alfil negro sale a f5, afuera de la cadena. Por eso se pensó durante mucho tiempo que esta variante no le planteaba problemas al negro; según FCO, la revisión teórica de 1982 cambió esa idea, y hoy 4.Cc3 e6 5.g4 es la línea más filosa y 4.Cf3 la más tranquila, de espacio. Kotronias propone a las blancas dos temas: perseguir al alfil con g4, Ch4 o f4-f5 para dejar flojo el peón de d5, y cambiar los alfiles si el negro debilita su flanco de rey."
     },
     {
       "nombre": "Clásica (4...Af5)",
@@ -23,7 +23,7 @@
     {
       "nombre": "4...Cf6 5.Cxf6+",
       "jugadas": "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6",
-      "texto": "Cambio de caballos con dos recapturas posibles. Con 5...exf6 (Korchnoi) el negro tiene una estructura simple y desarrollo libre, pero queda con peones doblados que pueden costarle un peón en el final; con 5...gxf6 (Larsen-Bronstein) el negro elige una estructura de peones de carácter muy distinto. Según FCO, las dos recapturas son sólidas, pero muy diferentes."
+      "texto": "Tras el cambio de caballos hay dos recapturas, y FCO da por buenas a las dos aunque llevan a partidas opuestas. Con 5...exf6 (Korchnoi) el negro se desarrolla con facilidad y su estructura es fácil de manejar, pero los peones doblados pueden costarle un peón en el final; con 5...gxf6 (Larsen-Bronstein) acepta una estructura rota a cambio de un juego mucho más dinámico."
     },
     {
       "nombre": "Ataque Panov (3.exd5 cxd5 4.c4)",
@@ -36,7 +36,7 @@
       "texto": "Estructura Carlsbad (la del Cambio del Gambito de Dama) con los colores invertidos. Las blancas desarrollan con calma (Ad3, c3, Af4, Cf3) y juegan en el flanco de rey."
     }
   ],
-  "historia": "Fundamental Chess Openings dice que 1...c6 es tan antigua como la Francesa pero tuvo que esperar hasta bien entrado el siglo XIX para ser reconocida, y que recién se aceptó como apertura seria cuando Capablanca y Nimzowitsch la jugaron en los años veinte y treinta; hasta los años ochenta se la tachó injustamente de «apertura de tablas». Kotronias (Beating the Caro-Kann) agrega que la introdujeron en la competencia seria los jugadores alemanes H. Caro y M. Kann en las últimas décadas del siglo XIX.",
+  "historia": "Según FCO, 1...c6 es casi tan vieja como 1...e6, pero fue ignorada hasta bien avanzado el siglo XIX y recién la tomaron en serio cuando Capablanca y Nimzowitsch la incorporaron, en los años veinte y treinta. Hasta los ochenta arrastró la fama de defensa «de tablas», que FCO considera injusta. Kotronias (Beating the Caro-Kann) atribuye su llegada a la competencia seria a los jugadores alemanes H. Caro y M. Kann, a fines del siglo XIX.",
   "planesBlancas": [
     "Avance: aprovechar el espacio que da el peón de e5. En el sistema Short (Cf3, Ae2, O-O) se desarrolla sin apuro y se juega c3 o Ae3 según cómo ataque el negro el centro con ...c5.",
     "Avance: el alfil negro de f5 es la pieza que justifica la defensa. Ideas típicas para molestarlo: Ch4 (cuando ya no se lo puede comer la dama), h4-h5, o g4 cuando la dama defiende la casilla (variante Van der Wiel, con Cc3 y Cge2).",
@@ -97,13 +97,13 @@
       "porQue": "Ocupa el centro con los dos peones: si el negro no juega ...d5, las blancas quedan con un centro ideal."
     },
     "e2e4 c7c6 d2d4 d7d5": {
-      "porQue": "La idea de la defensa: atacar e4 con un peón apoyado. Las blancas tienen que decidir: avanzar (e5), defender o cambiar (exd5). Para Reca (capítulo de consideraciones generales) este golpe es la razón de ser de la defensa: la «agresión lateral» contra el peón de rey. Un peón avanzado en el centro es muy fuerte mientras nadie lo ataca; cuando otro peón lo agrede, pierde elasticidad y potencia."
+      "porQue": "La idea de la defensa: atacar e4 con un peón apoyado. Las blancas tienen que decidir: avanzar (e5), defender o cambiar (exd5). Reca (consideraciones generales) ve en este golpe el motivo central de la Caro-Kann y lo llama «agresión lateral»: el peón de e4 domina el centro solo mientras ningún peón enemigo lo desafía; una vez atacado, queda más rígido y pierde valor."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5": {
-      "porQue": "Variante del Avance: gana espacio y le quita la casilla f6 al caballo negro. A cambio, el centro queda fijo y el negro puede atacar la base de la cadena con ...c5. Kotronias (sección «Ideas in the Advance Variation») propone mirar la variante por sus estructuras y no solo por las jugadas: el blanco gana espacio y tiempo, y el negro tiene que contestar con maniobras de piezas y no con una tormenta de peones."
+      "porQue": "Variante del Avance: gana espacio y le quita la casilla f6 al caballo negro. A cambio, el centro queda fijo y el negro puede atacar la base de la cadena con ...c5. Kotronias (sección «Ideas in the Advance Variation») estudia la variante a partir de sus estructuras: las blancas ganan espacio y tiempo, y frente a las rupturas centrales del negro la respuesta pasa más por maniobrar piezas que por avanzar peones."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5": {
-      "porQue": "El alfil sale de la cadena antes de ...e6, que es el objetivo de toda la Caro-Kann. Después vienen ...e6 y ...c5. Según Kotronias (sección «Ideas in the Advance Variation»), el negro ataca la base de la cadena con ...c5, y eso funciona mejor que en la Francesa porque el alfil ya está activo en g6 y el centro blanco no tiene la protección de c3 y e2. A cambio, ...c5 cuesta dos movimientos del peón c y deja a e6 sin el alfil bueno que lo cuide, lo que invita al blanco a atacar con f4-f5. Aun así, una cadena de peones blanca no necesita apoyar d4 con un peón: allí un caballo sería muy fuerte.",
+      "porQue": "El alfil sale de la cadena antes de ...e6, que es el objetivo de toda la Caro-Kann. Después vienen ...e6 y ...c5. Kotronias («Ideas in the Advance Variation») pone en la balanza la ruptura ...c5 contra la base de la cadena. A favor: el alfil negro ya está activo en g6 y las blancas no tienen c3 ni piezas en f3 y e2 que protejan el centro, así que funciona mejor que en la Francesa. En contra: el peón de c gasta dos jugadas en llegar a c5, e6 se queda sin el alfil que podría cuidarlo (lo que invita a f4-f5), y d4 tampoco necesita un peón: un caballo blanco ahí puede ser muy fuerte.",
       "porQueNo": [
         {
           "uci": "c8g4",
@@ -116,7 +116,7 @@
       ]
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 g1f3": {
-      "porQue": "Sistema Short: desarrollo tranquilo, sin debilitar nada. El caballo defiende d4 y prepara Ae2 y el enroque. Kotronias (sección «Ideas in the Advance Variation») reconoce que el sistema de Short es el más sólido, pero advierte que no pone al negro bajo presión desde el principio: sirve sobre todo a quien quiere evitar complicaciones, y por eso queda fuera de su propuesta contra la Caro-Kann.",
+      "porQue": "Sistema Short: desarrollo tranquilo, sin debilitar nada. El caballo defiende d4 y prepara Ae2 y el enroque. Kotronias («Ideas in the Advance Variation») lo considera la forma más sólida de jugar el Avance, pero lo deja fuera de su libro: como no presiona al negro desde el comienzo, sirve más que nada a quien prefiere esquivar complicaciones tempranas.",
       "porQueNo": [
         {
           "uci": "d1d3",
@@ -183,7 +183,7 @@
       "porQue": "El caballo va a e7 (f6 está controlada) y desde ahí a g6 o f5. Con las piezas fuera, ...c5 llega con más fuerza; jugarlo antes también es posible, pero da a las blancas la opción de abrir con c4."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3": {
-      "porQue": "El camino agresivo: el caballo defiende d5 indirectamente y deja libre g4 para avanzar el peón con la dama detrás. El eje del libro de Kotronias: desarrollar el caballo de dama en c3, aunque se renuncie a c2-c3. Lo que el blanco pierde en solidez lo recupera en desarrollo rápido y en chances de ataque (sección «Ideas in the Advance Variation»)."
+      "porQue": "El camino agresivo: el caballo defiende d5 indirectamente y deja libre g4 para avanzar el peón con la dama detrás. Todo el libro de Kotronias se construye sobre esta jugada: sin la opción c2-c3 el centro blanco es menos firme, pero se gana en velocidad de desarrollo y en posibilidades de ataque (sección «Ideas in the Advance Variation»)."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6": {
       "porQue": "Igual que contra el sistema Short: refuerza d5 y libera el alfil de f8."
@@ -220,7 +220,7 @@
       "porQue": "El caballo recupera el peón y queda centralizado; ahora el negro elige cómo desarrollarse (...Af5, ...Cd7 o ...Cf6)."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5": {
-      "porQue": "La línea Clásica: el alfil sale atacando el caballo de e4 y, otra vez, queda afuera antes de ...e6. Reca (capítulo de consideraciones generales) destaca la ganancia práctica: el «vilipendiado alfil dama» sale al juego sin perder tiempo y sin debilitar el flanco, a diferencia de la Francesa, donde ese alfil queda encerrado. De ahí sale una pequeña iniciativa que se vuelve ventaja estratégica si el blanco no la advierte.",
+      "porQue": "La línea Clásica: el alfil sale atacando el caballo de e4 y, otra vez, queda afuera antes de ...e6. Reca (consideraciones generales) subraya lo que gana la Caro-Kann frente a la Francesa: el alfil de dama entra en juego enseguida y sin debilitar nada, mientras que en la Francesa queda encerrado. Según él, de ahí sale una pequeña iniciativa que puede volverse una ventaja duradera si las blancas no reaccionan.",
       "porQueNo": [
         {
           "uci": "c8g4",
@@ -285,7 +285,7 @@
       "porQue": "El alfil apunta al flanco de rey negro y controla f5, para que el alfil de c8 no salga con comodidad."
     },
     "e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 c2c4": {
-      "porQue": "Ataque Panov: ataca d5 como en un Gambito de Dama. Suele quedar un peón aislado blanco en d4. Reca (capítulo «La variante Panov») la llama un plan «verdaderamente audaz» que desafía principios clásicos: con c4 las blancas desorganizan su propia estructura y se exponen a un peón dama aislado. La compensación sería sobre todo de espacio y desarrollo, y el negro debe responder con juicio: Reca pide mantener la tensión central y obstruir los planes liberadores del blanco con d5."
+      "porQue": "Ataque Panov: ataca d5 como en un Gambito de Dama. Suele quedar un peón aislado blanco en d4. Reca («La variante Panov») lo ve como un plan muy arriesgado, que va contra principios clásicos: con c4 las blancas desarman su propia estructura y aceptan un peón de dama aislado a cambio, sobre todo, de espacio y desarrollo. Su consejo para el negro es no apurar el cambio en el centro: mantener la tensión y bloquear los intentos blancos de liberarse con d5."
     },
     "e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 c2c4 g8f6": {
       "porQue": "Presiona d5 y e4 antes de decidir el resto del desarrollo. Reca (capítulo «La variante Panov») recomienda esta respuesta de desarrollo y sostener el centro, en lugar de capturar con ...dxc4. Stockfish ve la captura casi igual (pierde 0,02), así que no se confirma que sea errónea; la preferencia queda como criterio del autor."
@@ -321,7 +321,7 @@
       "porQue": "Sólido: desarrollo libre y rey seguro, a cambio de una mayoría de peones en el flanco de rey que no puede crear un peón pasado. McDonald (cap. 8) muestra que el negro compensa los peones doblados con un desarrollo libre, el control de e4 y la posibilidad de contraatacar con ...f5 cuando el blanco avanza en el flanco de rey."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6": {
-      "porQue": "Flexible y desequilibrado: el negro controla el centro con los peones de f y juega con mucha libertad, aunque su estructura queda dañada. McDonald (cap. 7) subraya su carácter de lucha: el negro no se conforma con un final algo peor, sino que busca el golpe en el medio juego colocando todas las piezas en buenas casillas, llevando el rey al flanco de dama y atacando por la columna g. La línea fue muy exitosa en los años setenta, hasta que Miles le ganó a Karpov y los teóricos empezaron a estudiarla en serio.",
+      "porQue": "Flexible y desequilibrado: el negro controla el centro con los peones de f y juega con mucha libertad, aunque su estructura queda dañada. Para McDonald (cap. 7) es una línea de lucha: el negro no se resigna a defender un final un poco peor, sino que busca decidir en el medio juego con todas sus piezas activas, el rey en el flanco de dama y las torres por la columna g. En los años setenta dio muy buenos resultados porque las blancas no conocían la mejor respuesta; la teoría se ocupó de ella en serio recién después de que Miles le ganara a Karpov.",
       "inferior": true
     },
     "e2e4 c7c6 b1c3 d7d5 g1f3": {
@@ -1997,7 +1997,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-29",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 c7c6": {
         "ok": true,
