@@ -3,6 +3,40 @@
   "nombre": "Gambito de Dama Rehusado: Clásico (Cambridge Springs y Lasker)",
   "raiz": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5",
   "resumen": "Con 4.Ag5 las blancas clavan el caballo de f6 y el negro elige entre dos sistemas. En la Cambridge Springs (4...Cbd7 5.e3 c6 6.Cf3 Da5) la dama negra va a a5 y clava el caballo de c3; en la Lasker (4...Ae7 5.e3 O-O 6.Cf3 h6 7.Ah4 Ce4) el negro busca cambios con ...Ce4 para aliviar la posición.",
+  "organizacion": "Esta rama nace de la cuarta jugada blanca, 4.Ag5: la clavada del caballo de f6, justamente el que sostiene el peón de d5. Shaw recuerda que a principios del siglo XX era la defensa más usada contra el Gambito de Dama, y explica su declive por un cambio de gusto y no por una refutación: el negro de hoy prefiere contraatacar antes que resistir y apuntar a las tablas.\n\nEl árbol se parte por cómo responde el negro a la clavada y por cómo piensa resolver el problema de siempre del Gambito de Dama rehusado, el alfil de c8. Con 4...Ae7, 5.e3 O-O y 6.Cf3 se llega al punto de partida de tres sistemas hermanos: Lasker (6...h6 7.Ah4 Ce4, cambiar piezas para respirar), Tartakower (7...b6, ...Ab7 y ...c5) y Capablanca (6...Cbd7, ...c6, ...dxc4 y ...Cd5, que busca lo mismo que la Lasker por otro camino). Con 4...Cbd7 y 6...Da5 aparece la Cambridge Springs, que en vez de aflojar la posición contraataca contra el caballo de c3. En todas las ramas las blancas juegan con el mismo esquema: e3, Cf3, Ad3, enroque y Tc1, y se preguntan cuándo cambiar en f6 y cuándo tomar en d5.\n\nLo que ordena las líneas, entonces, es la manera de liberar el juego negro: cambios de piezas (Lasker, Capablanca), ...b6 y ...c5 (Tartakower) o el golpe táctico sobre c3 (Cambridge Springs). Las blancas pueden evitar buena parte de esta rama cambiando en d5 y pasando a la variante del Cambio, que tiene curso propio.",
+  "caracterVariantes": [
+    {
+      "nombre": "Tartakower (7...b6)",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6",
+      "texto": "La jugada hace dos cosas a la vez: prepara ...Ab7 y también ...c5. Es la línea principal moderna del Gambito de Dama rehusado, con partidarios como Kasparov, Kramnik y Short; FCO señala que la usaron casi todos los jugadores de élite. Las blancas pueden desarrollarse sin apuro (Ad3, Ae2), atacar de frente o, con un plan más sutil, esperar a ...Ab7 y cambiar en f6 antes de tomar en d5 (Axf6, cxd5, b4) para dificultar ...c5. Si el negro no consigue esa ruptura, su posición es sólida pero algo pasiva."
+    },
+    {
+      "nombre": "Lasker (7...Ce4)",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4 h4e7 d8e7",
+      "texto": "El negro cambia un par de piezas menores para aliviar su falta de espacio. Shaw la considera correcta, pero le encuentra un problema práctico: las blancas apenas pueden aspirar a una ventaja mínima, y el negro tampoco tiene con qué jugar a ganar; por eso tiene pocos adeptos. Hay poca teoría: las blancas juegan Tc1, Ad3 y toman en c4, y el negro saca el alfil de c8 con ...b6 o con ...e5."
+    },
+    {
+      "nombre": "Capablanca (6...Cbd7)",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 f1d3 d5c4 d3c4 f6d5 g5e7 d8e7",
+      "texto": "Con ...dxc4 y ...Cd5 el negro cambia dos pares de piezas menores y después pone un peón en e5, sin debilidades. Según FCO, es uno de los pilares de la teoría del Gambito de Dama: casi no cambió desde los años veinte y sigue en uso. Después de 11.O-O Cxc3 12.Txc3 e5 las blancas buscan al menos un mínimo de iniciativa con 13.dxe5 o con 13.Dc2."
+    },
+    {
+      "nombre": "Cambridge Springs (6...Da5)",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5",
+      "texto": "La dama clava el caballo de c3 y detrás vienen ...Ab4 y ...Ce4. Shaw sospecha que en los clubes se la elige más por sus trampas que por su solidez (contra 7.Ad3 dxc4, la natural 8.Axc4?? Ce4 ataca a la vez g5 y c3 y es casi decisiva para el negro), aunque también la juegan grandes maestros como Yusupov y Gurevich; ellos no cuentan con ganar material, sino con ganar tiempo para desarrollarse y liberar su juego. Las blancas tienen dos caminos sensatos, 7.Cd2 y 7.cxd5."
+    },
+    {
+      "nombre": "Cambridge Springs, 7.Cd2",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 d5c4 g5f6 d7f6 d2c4 a5c7",
+      "texto": "La opción más cauta: el caballo bloquea la clavada y prepara Dc2 para echar a la dama. Con 7...dxc4 el negro obliga prácticamente al cambio en f6, y después de 9.Cxc4 las blancas quedan con algo más de espacio (según Shaw, ligeramente mejor para ellas). Con 7...Ab4 el juego se vuelve más agudo, porque el negro sigue con ...e5 o ...O-O."
+    },
+    {
+      "nombre": "Cambridge Springs, 7.cxd5",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 c4d5 f6d5 d1d2",
+      "texto": "Para FCO es la respuesta más temida hoy. Las blancas aceptan perder un peón (8...Ab4 9.Tc1 C7b6 con idea de ...Ca4) a cambio de la iniciativa. La alternativa de Panczyk e Ilczuk, 8...C7b6, trae un segundo caballo a presionar c3. Es un terreno muy teórico, más para estudiar que para improvisar."
+    }
+  ],
+  "historia": "Panczyk e Ilczuk registran la primera aparición de la Cambridge Springs en una simultánea de Lasker en Nueva York, en 1892, contra Hodges. El nombre viene del torneo de 1904 en Cambridge Springs, un balneario de Pensilvania, donde se jugó varias veces entre los mejores de la época; tuvo su apogeo en los años veinte y treinta, y Alekhine la usó contra Capablanca en 1927. Shaw recuerda que la Tartakower debe su nombre al gran maestro Savielly Tartakower.",
   "planesBlancas": [
     "Mantener la clavada y la presión en el centro sin perder el control de e4.",
     "Evitar la trampa de la dama negra en a5 en la Cambridge Springs."
@@ -23,7 +57,7 @@
   "trampas": [],
   "notas": {
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5": {
-      "porQue": "Cambridge Springs: la dama clava el caballo de c3 y amenaza ...Ce4 o ...dxc4.",
+      "porQue": "Cambridge Springs. McDonald la presenta como un intento de castigar a Ag5: la dama ataca el caballo de c3, que ya no se puede cubrir con Ad2, y de paso deshace la clavada sobre f6. Como el negro todavía no jugó ...Ae7, puede seguir con ...Ab4 y ...Ce4. Un detalle que remarca: no conviene intercalar 6...h6? 7.Ah4, porque al negro le interesa que el alfil siga en g5, expuesto a ...Ce4 o ...dxc4.",
       "porQueNo": [
         {
           "uci": "d8c7",
@@ -83,6 +117,84 @@
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 a7a6 e2e3 d5c4 f1c4 b7b5": {
       "porQue": "El avance que justifica 5...a6: gana tiempo sobre el alfil de c4 y abre la diagonal a8-h1 para ...Ab7."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8": {
+      "porQue": "Enroca: todas las variantes de 4...Ae7 pasan por acá. Las blancas siguen con Cf3, y recién con la sexta jugada el negro elige qué sistema jugar."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3": {
+      "porQue": "El punto de partida de todas las variantes con 4...Ae7. Según FCO, en más de un siglo se fueron fijando cuatro líneas principales: 6...Cbd7, 6...h6 7.Ah4 Ce4, 6...h6 7.Ah4 b6 y 6...h6 7.Axf6."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6": {
+      "porQue": "Para McDonald, ...h6 se justifica cuando sale sin costo, porque ataca al alfil de g5; jugada sin ese apoyo, es un tiempo perdido y una debilidad en el enroque. Además, aparta el peón de h7 de una futura batería de Ad3 y Dc2."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7": {
+      "porQue": "8.Ae2 es la línea tradicional contra la Tartakower, según Shaw, y 8...Ab7 la respuesta habitual. Ninguna de las otras opciones blancas (8.cxd5, 8.Tc1, 8.Ad3, 8.Db3) le hace mella a la defensa."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6": {
+      "porQue": "Cambiar en f6 después de haber retirado el alfil a h4 parece raro, pero es el plan moderno: las blancas sacan del tablero el caballo antes de tomar en d5 y así le cuesta más al negro jugar ...c5. Ceden la pareja de alfiles, pero el de b7 queda sin juego (Shaw, FCO)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6 e7f6 c4d5 e6d5 b2b4": {
+      "porQue": "Ahora b4 ya no está atacado por el alfil de e7, y la jugada desalienta ...c5, la única ruptura del negro (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6 e7f6 c4d5 e6d5 b2b4 c7c6": {
+      "porQue": "El enfoque sólido: la jugada 11.b4 desalienta ...c5 pero no lo impide, y Shaw agrega que el texto lo jugó varias veces Kasparov. Después de 12.bxc5 bxc5 13.Tb1 las blancas conservan una pequeña iniciativa."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6 e7f6 c4d5 e6d5 b2b4 c7c6 e1h1 a7a5": {
+      "porQue": "Sin ...c5 a mano, el negro tiene que encontrar juego activo en otro lado: ataca la cadena de peones blanca desde la columna a."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4 h4e7 d8e7 a1c1": {
+      "porQue": "La jugada normal, según Shaw. En la Lasker casi no hay líneas tácticas forzadas, y por eso las blancas pueden elegir su plan con libertad."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4 h4e7 d8e7 a1c1 c7c6 f1d3 e4c3 c1c3 d5c4 d3c4 b8d7 e1h1 e6e5": {
+      "porQue": "Es la misma posición de la Capablanca salvo por el peón de h6 (FCO): el negro llevó el alfil de c8 a la vida con ...e5, y la alternativa buena es 13...b6. En la Lasker hay dos maneras de mejorar ese alfil: ...e5 o ...b6 (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 f1d3 d5c4 d3c4 f6d5 g5e7 d8e7": {
+      "porQue": "Las blancas cambian el alfil antes de que el negro lo haga: dos pares de piezas menores cambiados dejan al negro mucho menos apretado (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 f1d3 d5c4 d3c4 f6d5 g5e7 d8e7 e1h1 d5c3 c1c3 e6e5": {
+      "porQue": "La posición clave de la Capablanca: el negro tiene un juego muy aceptable y sin debilidades. Las blancas probaron de todo para mantener al menos una mínima iniciativa (FCO)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 f1d3 d5c4 d3c4 f6d5 g5e7 d8e7 e1h1 d5c3 c1c3 e6e5 d1c2 e5d4 e3d4": {
+      "porQue": "La preferida de la teoría actual, según FCO: después de los cambios las blancas quedan con un peón central en d4 y el juego se decide por la actividad de las piezas. La vieja línea principal es 13.dxe5 Cxe5 14.Cxe5 Dxe5 15.f4, trabajada a fondo."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 f8b4": {
+      "porQue": "Sigue la clavada con la intención de ...e5 o ...O-O: contra 8.Dc2 el negro puede jugar 8...e5 o la sólida 8...O-O (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 c4d5 f6d5 d1d2 f8b4 a1c1 h7h6": {
+      "porQue": "La elección de los grandes maestros, según Shaw (también es respetable 9...O-O): la pregunta al alfil le hace elegir dónde ponerlo antes de que el negro siga con ...c5."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 c4d5 f6d5 d1d2 f8b4 a1c1 h7h6 g5h4 c6c5": {
+      "porQue": "Ataca el centro blanco y empieza a abrir la gran diagonal, de modo que ...b6 casi siempre sigue (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 c4d5 f6d5 d1d2 f8b4 a1c1 h7h6 g5h4 c6c5 a2a3 b4c3 b2c3 b7b6": {
+      "porQue": "Resuelve el problema del alfil de c8, que podrá salir a b7 (o cambiarse en a6 si las blancas gastaron un tiempo con el alfil de f1). Es la solución típica de la Cambridge Springs (Shaw)."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6": {
+      "porQue": "Tartakower: después de ...h6, el negro prepara ...Ab7, ...Cbd7 y ...c5 para desarmar el centro blanco con ...cxd4 y ...dxc4, que además abre la diagonal del alfil de b7. McDonald agrega que un buen jugador de blancas no impide ...c5, pero procura que el negro quede con uno o dos peones que se puedan atacar. De todos los sistemas, es el que mejor resuelve el problema del alfil de c8; el costo es aflojar los peones del flanco de dama."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4": {
+      "porQue": "Defensa Lasker. Según la explicación de Capablanca, la idea es cambiar un par de piezas y llegar a una posición con buenas perspectivas para el final, aunque mover tres veces el mismo caballo en la apertura vaya contra los principios; para él, el verdadero problema del negro en todo el Gambito de Dama es lo que tarda en desarrollar el alfil de c8. McDonald cuenta que Lasker la usó tres veces contra Marshall en el match de 1907 y que Capablanca la repitió siete veces en 1909."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7": {
+      "porQue": "La Defensa Clásica u Ortodoxa: el negro simplemente desarrolla el caballo y busca soltar su juego con ...c6, ...dxc4 y ...Cd5, o con ...c5. McDonald le pone una mala nota en el tema del alfil de c8: el caballo en d7 le quita a ...b6 y ...Ab7 el apoyo de c6 y a6, así que esa salida pierde atractivo. Tampoco hace falta ...h6, porque el caballo de d7 ya defiende h7."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 f1d3": {
+      "porQue": "McDonald la considera una jugada de rutina que no le crea problemas al negro: después de 7...dxc4 8.Axc4 c5 9.O-O a6 el negro se acomoda con ...b5 y ...Ab7, y si 10.a4 cxd4 11.exd4 Cb6 el peón aislado no les promete mucho a las blancas."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 d1c2": {
+      "porQue": "Prepara Ad3 o la toma en c4 con el alfil en una sola jugada. McDonald advierte para el negro un patrón que se repite: si la dama se alinea con el alfil sobre h7 y c7 o c6, hay que mirar siempre la columna c y el peón de h7 a la vez."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 d1c2 d5c4 f1c4 f6d5 g5e7 d8e7 e1h1 d5c3": {
+      "porQue": "Lo correcto: cambiar el caballo antes de pensar en el alfil. McDonald muestra cómo cae un buen jugador (Capablanca-Vidmar, Londres 1922) con 11...b6? 12.Cxd5! exd5 13.Ad3!, que ataca c6 y h7 a la vez.",
+      "porQueNo": [
+        {
+          "uci": "b7b6",
+          "texto": "b6? Cxd5! exd5 Ad3!: doble amenaza sobre c6 y h7, y el negro pierde un peón; es el error más común del Gambito de Dama cuando se abre la columna c (McDonald, Capablanca-Vidmar, Londres 1922)."
+        }
+      ]
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 c4d5 e6d5 e2e3 c7c6": {
+      "porQue": "Contra 5.cxd5 exd5 6.e3, que pasa al Cambio, conviene 6...c6: esta vez sí vale la pena impedir Cxd5, porque el caballo en d7 no deja protegida a la dama (McDonald)."
     }
   },
   "fuentes": [
@@ -111,12 +223,20 @@
     {
       "titulo": "Lars Schandorff — Playing the Queen's Gambit: A Grandmaster Guide (Quality Chess, 2009)",
       "capitulo": "cap. 1, «Queen's Gambit Declined»: «Follow the Patriarch», teoría y línea principal (partidas 1 a 6)"
+    },
+    {
+      "titulo": "John Shaw — Starting Out: The Queen's Gambit (Everyman, 2002)",
+      "capitulo": "cap. 1, «The Queen's Gambit Declined» (ortodoxa y variantes del 4.Ag5)"
+    },
+    {
+      "titulo": "Neil McDonald — Starting Out: Queen's Gambit Declined (Everyman Chess, 2006)",
+      "capitulo": "caps. 1 a 6, líneas con 4.Ag5"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5": {
         "ok": true,
@@ -185,6 +305,106 @@
       "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 a7a6 e2e3 d5c4 f1c4 b7b5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6 e7f6 c4d5 e6d5 b2b4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6 e7f6 c4d5 e6d5 b2b4 c7c6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6 e7f6 c4d5 e6d5 b2b4 c7c6 e1h1 a7a5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4 h4e7 d8e7 a1c1": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4 h4e7 d8e7 a1c1 c7c6 f1d3 e4c3 c1c3 d5c4 d3c4 b8d7 e1h1 e6e5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 f1d3 d5c4 d3c4 f6d5 g5e7 d8e7": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 f1d3 d5c4 d3c4 f6d5 g5e7 d8e7 e1h1 d5c3 c1c3 e6e5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,5 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 f1d3 d5c4 d3c4 f6d5 g5e7 d8e7 e1h1 d5c3 c1c3 e6e5 d1c2 e5d4 e3d4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 f3d2 f8b4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 c4d5 f6d5 d1d2 f8b4 a1c1 h7h6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 c4d5 f6d5 d1d2 f8b4 a1c1 h7h6 g5h4 c6c5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5 c4d5 f6d5 d1d2 f8b4 a1c1 h7h6 g5h4 c6c5 a2a3 b4c3 b2c3 b7b6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 f1d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 d1c2": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 d1c2 d5c4 f1c4 f6d5 g5e7 d8e7 e1h1 d5c3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 d1c2 d5c4 f1c4 f6d5 g5e7 d8e7 e1h1 b7b6 (por qué no)": {
+        "ok": true,
+        "detalle": "Pierde 10 puntos de chances: −0,3 → −1,4. Refutación: Cxd5 cxd5 Ab5 a6 Ad3 Cf6"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 c4d5 e6d5 e2e3 c7c6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
       }
     }
   }
