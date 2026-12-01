@@ -3,7 +3,7 @@
   "nombre": "Defensa Eslava",
   "raiz": "d2d4 d7d5 c2c4 c7c6",
   "resumen": "Respuesta sólida al Gambito de Dama: el negro sostiene d5 con el peón de c6 en vez de con ...e6, y así deja libre el alfil de c8, que en el Gambito de Dama rehusado suele quedar encerrado. La estructura queda equilibrada y sin debilidades. El precio: el peón de b7 queda más expuesto a Db3, un tema que aparece en casi todas las líneas.",
-  "organizacion": "La Eslava, 2...c6, sostiene el peón de d5 con el peón de c y no con ...e6, y así deja libre la diagonal del alfil de c8, el problema de toda la familia del Gambito de Dama rehusado. Shaw la llama una de las respuestas más confiables al Gambito de Dama y aclara que su fama de aburrida viene sobre todo de una variante, la del Cambio: si las blancas juegan algo más ambicioso, las posiciones pueden ser salvajes.\n\nEl árbol se parte por la tercera jugada blanca. Con 3.Cf3 Cf6 las blancas elegirán el momento de la gran decisión: 4.Cc3 es la jugada de principio, y el negro responde con ...dxc4 (Eslava aceptada), ...e6 (la Semieslava, que tiene curso propio) o ...a6 (Chebanenko). Con 4.e3 las blancas evitan teoría y el negro puede sacar el alfil a f5 o g4 antes de jugar ...e6. Con 3.cxd5 cxd5 (Cambio) la estructura es simétrica y la partida se juega tranquila; con 3.Cc3 se llega a las mismas estructuras por otro orden de jugadas, o al sistema Schlechter.\n\nDentro de la Eslava aceptada lo que ordena las líneas es una pregunta: ¿puede el negro sostener el peón con ...b5? Con 5.a4 las blancas lo impiden y recuperan c4 sin apuro; el negro desarrolla el alfil (5...Af5 es la línea principal, con 5...Ca6 o 5...Ag4 como alternativas) y las blancas eligen entre la jugada calma 6.e3 y la agresiva 6.Ce5, que prepara f3 y e4. El tema que se repite en todo el árbol es el peón de b7: sin el alfil de c8 para cubrirlo, Db3 puede ser una amenaza real, y por eso 4...Af5 enseguida se topa con 5.cxd5 cxd5 6.Db3, que obliga al negro a retroceder el alfil o a debilitar el flanco de dama (Shaw).",
+  "organizacion": "La Eslava, 2...c6, sostiene el peón de d5 con el peón de c y no con ...e6, y así deja libre la diagonal del alfil de c8, el problema de toda la familia del Gambito de Dama rehusado. Para Shaw es una de las defensas más confiables contra el Gambito de Dama; su fama de aburrida se debe sobre todo a la variante del Cambio, porque si las blancas eligen algo más ambicioso las posiciones pueden ser muy desordenadas.\n\nEl árbol se parte por la tercera jugada blanca. Con 3.Cf3 Cf6 las blancas elegirán el momento de la gran decisión: 4.Cc3 es la jugada de principio, y el negro responde con ...dxc4 (Eslava aceptada), ...e6 (la Semieslava, que tiene curso propio) o ...a6 (Chebanenko). Con 4.e3 las blancas evitan teoría y el negro puede sacar el alfil a f5 o g4 antes de jugar ...e6. Con 3.cxd5 cxd5 (Cambio) la estructura es simétrica y la partida se juega tranquila; con 3.Cc3 se llega a las mismas estructuras por otro orden de jugadas, o al sistema Schlechter.\n\nDentro de la Eslava aceptada lo que ordena las líneas es una pregunta: ¿puede el negro sostener el peón con ...b5? Con 5.a4 las blancas lo impiden y recuperan c4 sin apuro; el negro desarrolla el alfil (5...Af5 es la línea principal, con 5...Ca6 o 5...Ag4 como alternativas) y las blancas eligen entre la jugada calma 6.e3 y la agresiva 6.Ce5, que prepara f3 y e4. El tema que se repite en todo el árbol es el peón de b7: sin el alfil de c8 para cubrirlo, Db3 puede ser una amenaza real, y por eso 4...Af5 enseguida se topa con 5.cxd5 cxd5 6.Db3, que obliga al negro a retroceder el alfil o a debilitar el flanco de dama (Shaw).",
   "caracterVariantes": [
     {
       "nombre": "Eslava aceptada: 5.a4 Af5",
@@ -13,27 +13,27 @@
     {
       "nombre": "6.e3 (jugada calma)",
       "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1h1 e8h8 d1e2 f5g6",
-      "texto": "La opción segura y controlada, según Shaw: las blancas recuperan el peón antes de pensar en el centro ideal. Con 9.De2 amenazan e4, y el negro lo vigila con ...Ag6, porque 10.e4 Axc3 deja mejor al negro. El juego es de maniobras y cambios de piezas menores."
+      "texto": "Según Shaw, es el camino controlado: las blancas recuperan el peón antes de pensar en el centro ideal. Con 9.De2 amenazan e4, y el negro lo vigila con ...Ag6, porque 10.e4 Axc3 deja mejor al negro. El juego es de maniobras y cambios de piezas menores."
     },
     {
       "nombre": "6.Ce5 (centro con f3 y e4)",
       "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 f3e5 b8d7 e5c4 d8c7 g2g3 e7e5 d4e5 d7e5 c1f4",
-      "texto": "La opción ambiciosa: las blancas quieren armar f3 y e4, y si lo logran habrán ganado la batalla de la apertura. Contra 6...Cbd7 7.Cxc4 Dc7 el negro amenaza ...e5 con tiempo, y FCO da la respuesta 8.g3 e5 9.dxe5 Cxe5 10.Af4, que obliga a frenar un poco para neutralizar la clavada de e5. Es una línea muy teórica y difícil de valorar."
+      "texto": "La opción ambiciosa: las blancas quieren armar f3 y e4, y si lo consiguen la apertura les habrá salido bien. Contra 6...Cbd7 7.Cxc4 Dc7 el negro amenaza ...e5 con tiempo, y FCO da la respuesta 8.g3 e5 9.dxe5 Cxe5 10.Af4, que obliga a frenar un poco para neutralizar la clavada de e5. Es una línea muy teórica y difícil de valorar."
     },
     {
       "nombre": "4...a6 (Chebanenko)",
       "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 a7a6",
-      "texto": "Jugada flexible y provocadora: prepara ...b5 para que b7 no quede vulnerable cuando salga el alfil de c8, y evita el cambio en c4. Shaw dice que gana popularidad rápidamente y que quizá un día la actual línea principal pase a llamarse «vieja». FCO agrega que quien juega ...a6 en las líneas habituales de la Eslava queda comprometido con esta variante si las blancas cambian en d5."
+      "texto": "Jugada flexible y provocadora: prepara ...b5 para que b7 no quede vulnerable cuando salga el alfil de c8, y evita el cambio en c4. Shaw cuenta que se estaba poniendo de moda muy rápido, al punto de que la línea principal de entonces podría terminar llamándose «vieja». FCO agrega que, si las blancas cambian en d5, quien jugó ...a6 dentro de las líneas habituales de la Eslava queda atado a esta variante."
     },
     {
       "nombre": "Cambio (3.cxd5)",
       "jugadas": "d2d4 d7d5 c2c4 c7c6 c4d5 c6d5 b1c3 g8f6 c1f4",
-      "texto": "La estructura es simétrica y el alfil de c8 queda libre, pero la simetría limita las chances de juego interesante: el negro iguala con facilidad si no se apura, y un resultado decisivo todavía es posible. Las blancas se desarrollan con calma (Cc3, Af4, e3, Cf3) y usan la columna c. Es la variante que le dio a la Eslava su fama de aburrida."
+      "texto": "La estructura es simétrica y el alfil de c8 queda libre. La simetría reduce las posibilidades de juego interesante: el negro iguala con facilidad si no se apura, aunque la partida todavía puede tener un ganador. Las blancas se desarrollan con calma (Cc3, Af4, e3, Cf3) y usan la columna c. Es la variante que le dio a la Eslava su fama de aburrida."
     },
     {
       "nombre": "4.e3 (evitar la teoría)",
       "jugadas": "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 e2e3 c8f5",
-      "texto": "Las blancas sostienen c4 de antemano, así que ...dxc4 ya no es problema, pero el centro negro sufre menos presión. El alfil de c8 sale a f5 o g4 antes de que haya que apoyar d5 con ...e6. Según Shaw, es la elección de quien quiere limitar su trabajo teórico y llevar una vida más tranquila."
+      "texto": "Las blancas sostienen c4 de antemano, así que ...dxc4 ya no es problema, pero el centro negro sufre menos presión. El alfil de c8 sale a f5 o g4 antes de que haya que apoyar d5 con ...e6. Shaw la recomienda a quien quiera estudiar poca teoría."
     },
     {
       "nombre": "Schlechter (3.Cc3 Cf6 4.e3 g6)",
@@ -41,7 +41,7 @@
       "texto": "Fianchetto del alfil de rey: el negro sostiene d5 con piezas, a la manera de la Grünfeld, y mantiene libre el alfil de c8. FCO cuenta que con 4.Cf3 g6 (en vez de 4.e3) las blancas tienen opciones más agresivas, como 5.cxd5 cxd5 6.Af4, que no están disponibles contra la Schlechter propiamente dicha."
     }
   ],
-  "historia": "FCO cuenta que la Eslava aceptada (4...dxc4) fue la línea que llamó la atención seria sobre la defensa cuando se jugó en los matches por el campeonato mundial de 1935 y 1937 entre Alekhine y Euwe.",
+  "historia": "Según FCO, la Eslava aceptada (4...dxc4) empezó a tomarse en serio a partir de los matches por el título mundial entre Alekhine y Euwe de 1935 y 1937, donde se jugó.",
   "planesBlancas": [
     "Recuperar el peón de c4 cuando el negro lo toma (a4 para impedir ...b5, después e3 y Axc4) y ganar el centro con e4 si el negro se descuida.",
     "Atacar el peón de b7 con Db3 en cuanto el alfil de c8 se va del flanco de dama.",
@@ -132,7 +132,7 @@
       "porQue": "Impide ...b5, que sostendría el peón de c4. Debilita b4, pero las blancas recuperan el peón con e3 y Axc4."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5": {
-      "porQue": "La línea principal: el negro se concentra en desarrollarse con sencillez, con ...e6, ...Ab4, ...Cbd7 y ...O-O en algún orden. Las blancas tienen dos caminos, el controlado 6.e3 y el agresivo 6.Ce5 (Shaw).",
+      "porQue": "La línea principal: el negro se dedica a desarrollarse sin complicaciones, con ...e6, ...Ab4, ...Cbd7 y ...O-O en el orden que convenga. Las blancas eligen entre el controlado 6.e3 y el agresivo 6.Ce5 (Shaw).",
       "porQueNo": [
         {
           "uci": "b7b5",
@@ -177,7 +177,7 @@
       ]
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 e2e3": {
-      "porQue": "Para quien quiere limitar su trabajo teórico: ...dxc4 nunca será un problema, pero el centro negro sufre menos presión, y el alfil de c8 llega a f5 o g4 antes de que haya que sostener d5 con ...e6 (Shaw)."
+      "porQue": "Pensada para estudiar poca teoría: ...dxc4 deja de ser un problema, aunque el centro negro queda menos presionado, y el alfil de c8 sale a f5 o g4 antes de que haga falta sostener d5 con ...e6 (Shaw)."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 e2e3 c8f5": {
       "porQue": "Con c4 defendido, el alfil sale igual. Las blancas pueden intentar cxd5 y Db3 contra b7 (Stockfish prefiere Cc3, pero en la práctica aparece): la respuesta es ...Dc7 o ...Dc8, nunca ...e6 (ver las trampas)."
@@ -219,7 +219,7 @@
       "porQue": "Si Cxc4, ...Dc7 y ...e5 golpean el centro."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 a7a6": {
-      "porQue": "Jugada flexible que promete que el negro podrá sacar el alfil con actividad más adelante, con ...b5 preparado y sin que b7 sea un problema. Además, la clavada 5.Ag5 deja de molestar, porque el negro puede contestar 5...Ce4 (Shaw, FCO)."
+      "porQue": "Jugada flexible: el negro se reserva una salida activa del alfil para más adelante, con ...b5 preparado y sin que b7 se convierta en un problema. Además, la clavada 5.Ag5 pierde fuerza, porque el negro puede contestar 5...Ce4 (Shaw, FCO)."
     },
     "d2d4 d7d5 c2c4 c7c6 c4d5 c6d5 b1c3 g8f6 c1f4 b8c6 e2e3 c8f5": {
       "porQue": "Mantiene la simetría y desafía a las blancas a sacar algo de la jugada de ventaja."
@@ -320,7 +320,7 @@
       "inferior": true
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 c8f5 c4d5 c6d5 d1b3": {
-      "porQue": "Por eso 4...Af5 es dudosa, aunque parezca lógica: el negro debe elegir entre retroceder el alfil (6...Ac8) o debilitar su flanco de dama con 6...b6, a lo que sigue 7.e4! con ideas de Ce5 y Ab5+ (Shaw). Es una lección: una jugada «posicionalmente correcta» no vale si la táctica no la acompaña.",
+      "porQue": "Por eso 4...Af5 es dudosa aunque parezca lógica: el negro tiene que elegir entre volver con el alfil (6...Ac8) o debilitar el flanco de dama con 6...b6, y entonces 7.e4! con ideas de Ce5 y Ab5+ (Shaw). La lección: una jugada posicionalmente correcta no sirve si tácticamente no se sostiene.",
       "porQueNo": [
         {
           "uci": "c1f4",
@@ -342,11 +342,11 @@
       ]
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 b8a6": {
-      "porQue": "La Variante Smyslov, en honor al campeón mundial de los años cincuenta: todas las piezas menores del negro encuentran casillas razonables. Es respetable, pero mucho menos popular que 5...Af5 (Shaw).",
+      "porQue": "Lleva el nombre de Smyslov, campeón mundial en los años cincuenta. Las piezas menores del negro encuentran casillas razonables; Shaw la considera respetable, aunque mucho menos jugada que 5...Af5.",
       "inferior": true
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 b8a6 e2e4": {
-      "porQue": "Con la Smyslov algo pasiva, las blancas toman el centro. Schandorff explica que si el negro desarma la estructura con ...Axf3, después de gxf3 la torre llega rápido a la columna g y juega a atacar directamente: en conjunto, una variante muy agradable para las blancas.",
+      "porQue": "Con la Smyslov algo pasiva, las blancas toman el centro. Según Schandorff, si el negro rompe la estructura con ...Axf3, tras gxf3 la torre ocupa pronto la columna g y las blancas pasan al ataque directo; en conjunto, la variante les resulta muy cómoda.",
       "porQueNo": [
         {
           "uci": "c1g5",
@@ -1756,7 +1756,7 @@
       "porQue": "La continuación más popular contra 4...a6 (Shaw). A diferencia de la Eslava habitual, el alfil de c8 sale activo y el peón de d5 queda seguro, así que el negro resolvió el problema tradicional del Gambito de Dama."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8g4 f3e5 g4h5 f2f3 f6d7 e5c4 e7e5 e2e4": {
-      "porQue": "Según Schandorff, la antes popular 5...Ag4 entra en una crisis seria con esta línea: las blancas toman el centro con tiempo y el negro queda sin compensación clara por el alfil, que ya no tiene buena casilla."
+      "porQue": "Schandorff considera que esta línea pone en serios aprietos a 5...Ag4, que antes era popular: las blancas ganan el centro con tiempo y el negro se queda sin una buena casilla para el alfil y sin compensación clara."
     }
   },
   "fuentes": [

@@ -3,27 +3,27 @@
   "nombre": "Gambito de Dama Rehusado: Clásico (Cambridge Springs y Lasker)",
   "raiz": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5",
   "resumen": "Con 4.Ag5 las blancas clavan el caballo de f6 y el negro elige entre dos sistemas. En la Cambridge Springs (4...Cbd7 5.e3 c6 6.Cf3 Da5) la dama negra va a a5 y clava el caballo de c3; en la Lasker (4...Ae7 5.e3 O-O 6.Cf3 h6 7.Ah4 Ce4) el negro busca cambios con ...Ce4 para aliviar la posición.",
-  "organizacion": "Esta rama nace de la cuarta jugada blanca, 4.Ag5: la clavada del caballo de f6, justamente el que sostiene el peón de d5. Shaw cuenta que a principios del siglo XX era, por lejos, la manera más común de defender el Gambito de Dama, y que su caída en popularidad no se debe a ninguna refutación sino a un cambio de actitud: los jugadores modernos prefieren contraatacar a aguantar.\n\nEl árbol se parte por cómo responde el negro a la clavada y por cómo piensa resolver el problema de siempre del Gambito de Dama rehusado, el alfil de c8. Con 4...Ae7, 5.e3 O-O y 6.Cf3 se llega al punto de partida de tres sistemas hermanos: Lasker (6...h6 7.Ah4 Ce4, cambiar piezas para respirar), Tartakower (7...b6, ...Ab7 y ...c5) y Capablanca (6...Cbd7, ...c6, ...dxc4 y ...Cd5, que busca lo mismo que la Lasker por otro camino). Con 4...Cbd7 y 6...Da5 aparece la Cambridge Springs, que en vez de aflojar la posición contraataca contra el caballo de c3. En todas las ramas las blancas juegan con el mismo esquema: e3, Cf3, Ad3, enroque y Tc1, y se preguntan cuándo cambiar en f6 y cuándo tomar en d5.\n\nLo que ordena las líneas, entonces, es la manera de liberar el juego negro: cambios de piezas (Lasker, Capablanca), ...b6 y ...c5 (Tartakower) o el golpe táctico sobre c3 (Cambridge Springs). Las blancas pueden evitar buena parte de esta rama cambiando en d5 y pasando a la variante del Cambio, que tiene curso propio.",
+  "organizacion": "Esta rama nace de la cuarta jugada blanca, 4.Ag5: la clavada del caballo de f6, justamente el que sostiene el peón de d5. Shaw recuerda que a principios del siglo XX era la defensa más usada contra el Gambito de Dama, y explica su declive por un cambio de gusto y no por una refutación: el negro de hoy prefiere contraatacar antes que resistir y apuntar a las tablas.\n\nEl árbol se parte por cómo responde el negro a la clavada y por cómo piensa resolver el problema de siempre del Gambito de Dama rehusado, el alfil de c8. Con 4...Ae7, 5.e3 O-O y 6.Cf3 se llega al punto de partida de tres sistemas hermanos: Lasker (6...h6 7.Ah4 Ce4, cambiar piezas para respirar), Tartakower (7...b6, ...Ab7 y ...c5) y Capablanca (6...Cbd7, ...c6, ...dxc4 y ...Cd5, que busca lo mismo que la Lasker por otro camino). Con 4...Cbd7 y 6...Da5 aparece la Cambridge Springs, que en vez de aflojar la posición contraataca contra el caballo de c3. En todas las ramas las blancas juegan con el mismo esquema: e3, Cf3, Ad3, enroque y Tc1, y se preguntan cuándo cambiar en f6 y cuándo tomar en d5.\n\nLo que ordena las líneas, entonces, es la manera de liberar el juego negro: cambios de piezas (Lasker, Capablanca), ...b6 y ...c5 (Tartakower) o el golpe táctico sobre c3 (Cambridge Springs). Las blancas pueden evitar buena parte de esta rama cambiando en d5 y pasando a la variante del Cambio, que tiene curso propio.",
   "caracterVariantes": [
     {
       "nombre": "Tartakower (7...b6)",
       "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6",
-      "texto": "La jugada hace dos cosas a la vez: prepara ...Ab7 y también ...c5. Es la línea principal moderna del Gambito de Dama rehusado, con partidarios como Kasparov, Kramnik y Short, y según FCO casi no hay un jugador de elite que no la haya usado. Las blancas tienen tres planes: desarrollarse sin apuro (Ad3, Ae2), atacar de frente, o esperar a ...Ab7 y cambiar en f6 antes de tomar en d5 (Axf6, cxd5, b4), para que ...c5 sea difícil. El negro queda sólido pero, si no consigue ...c5, algo pasivo."
+      "texto": "La jugada hace dos cosas a la vez: prepara ...Ab7 y también ...c5. Es la línea principal moderna del Gambito de Dama rehusado, con partidarios como Kasparov, Kramnik y Short; FCO señala que la usaron casi todos los jugadores de élite. Las blancas pueden desarrollarse sin apuro (Ad3, Ae2), atacar de frente o, con un plan más sutil, esperar a ...Ab7 y cambiar en f6 antes de tomar en d5 (Axf6, cxd5, b4) para dificultar ...c5. Si el negro no consigue esa ruptura, su posición es sólida pero algo pasiva."
     },
     {
       "nombre": "Lasker (7...Ce4)",
       "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4 h4e7 d8e7",
-      "texto": "El negro cambia un par de piezas menores para aliviar su falta de espacio. Shaw la considera sana pero poco ambiciosa: las blancas pueden aspirar a una ventaja mínima y el negro tiene pocas chances de ganar, y por eso casi nadie la juega. Es una variante de poca teoría: las blancas juegan Tc1, Ad3 y toman en c4, y el negro saca el alfil de c8 con ...b6 o con ...e5 (Shaw)."
+      "texto": "El negro cambia un par de piezas menores para aliviar su falta de espacio. Shaw la considera correcta, pero le encuentra un problema práctico: las blancas apenas pueden aspirar a una ventaja mínima, y el negro tampoco tiene con qué jugar a ganar; por eso tiene pocos adeptos. Hay poca teoría: las blancas juegan Tc1, Ad3 y toman en c4, y el negro saca el alfil de c8 con ...b6 o con ...e5."
     },
     {
       "nombre": "Capablanca (6...Cbd7)",
       "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 f1d3 d5c4 d3c4 f6d5 g5e7 d8e7",
-      "texto": "Con ...dxc4 y ...Cd5 el negro cambia dos pares de piezas menores y después pone un peón en e5, sin debilidades. FCO la cuenta entre las bases de la teoría del Gambito de Dama: casi no cambió desde los años veinte y sigue vivo e interesante. Después de 11.O-O Cxc3 12.Txc3 e5 las blancas buscan al menos un mínimo de iniciativa con 13.dxe5 o con 13.Dc2."
+      "texto": "Con ...dxc4 y ...Cd5 el negro cambia dos pares de piezas menores y después pone un peón en e5, sin debilidades. Según FCO, es uno de los pilares de la teoría del Gambito de Dama: casi no cambió desde los años veinte y sigue en uso. Después de 11.O-O Cxc3 12.Txc3 e5 las blancas buscan al menos un mínimo de iniciativa con 13.dxe5 o con 13.Dc2."
     },
     {
       "nombre": "Cambridge Springs (6...Da5)",
       "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5",
-      "texto": "La dama clava el caballo de c3 y detrás vienen ...Ab4 y ...Ce4. Muchos jugadores de club la eligen por las trampas (contra 7.Ad3 dxc4, la natural 8.Axc4?? Ce4 ataca a la vez g5 y c3 y es casi decisiva para el negro), pero también la juegan grandes maestros como Yusupov y Gurevich, según Shaw: los GM no esperan ganar material, sino ganar tiempo para desarrollarse y liberar su juego. Las blancas tienen dos caminos sensatos, 7.Cd2 y 7.cxd5."
+      "texto": "La dama clava el caballo de c3 y detrás vienen ...Ab4 y ...Ce4. Shaw sospecha que en los clubes se la elige más por sus trampas que por su solidez (contra 7.Ad3 dxc4, la natural 8.Axc4?? Ce4 ataca a la vez g5 y c3 y es casi decisiva para el negro), aunque también la juegan grandes maestros como Yusupov y Gurevich; ellos no cuentan con ganar material, sino con ganar tiempo para desarrollarse y liberar su juego. Las blancas tienen dos caminos sensatos, 7.Cd2 y 7.cxd5."
     },
     {
       "nombre": "Cambridge Springs, 7.Cd2",
@@ -36,7 +36,7 @@
       "texto": "Para FCO es la respuesta más temida hoy. Las blancas aceptan perder un peón (8...Ab4 9.Tc1 C7b6 con idea de ...Ca4) a cambio de la iniciativa. La alternativa de Panczyk e Ilczuk, 8...C7b6, trae un segundo caballo a presionar c3. Es un terreno muy teórico, más para estudiar que para improvisar."
     }
   ],
-  "historia": "Según Panczyk e Ilczuk, la Cambridge Springs se vio por primera vez en una partida simultánea de Hodges contra Lasker en Nueva York en 1892 y tomó su nombre del torneo de 1904 en un balneario de Pensilvania, donde se jugó varias veces; su época de mayor popularidad fueron los años veinte y treinta, y Alekhine la usó contra Capablanca en 1927. La Tartakower lleva el nombre del gran maestro Savielly Tartakower (Shaw).",
+  "historia": "Panczyk e Ilczuk registran la primera aparición de la Cambridge Springs en una simultánea de Lasker en Nueva York, en 1892, contra Hodges. El nombre viene del torneo de 1904 en Cambridge Springs, un balneario de Pensilvania, donde se jugó varias veces entre los mejores de la época; tuvo su apogeo en los años veinte y treinta, y Alekhine la usó contra Capablanca en 1927. Shaw recuerda que la Tartakower debe su nombre al gran maestro Savielly Tartakower.",
   "planesBlancas": [
     "Mantener la clavada y la presión en el centro sin perder el control de e4.",
     "Evitar la trampa de la dama negra en a5 en la Cambridge Springs."
@@ -57,7 +57,7 @@
   "trampas": [],
   "notas": {
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5": {
-      "porQue": "Cambridge Springs. McDonald la ve como un intento de demostrar que Ag5 fue un error: la dama ataca el caballo de c3, que ya no puede defenderse con Ad2, y al mismo tiempo desclava el caballo de f6. Como el negro no se comprometió con ...Ae7, puede seguir con ...Ab4 y ...Ce4. Advierte que no hay que insertar 6...h6? 7.Ah4, porque se quiere el alfil en g5, blanco de ...Ce4 o ...dxc4.",
+      "porQue": "Cambridge Springs. McDonald la presenta como un intento de castigar a Ag5: la dama ataca el caballo de c3, que ya no se puede cubrir con Ad2, y de paso deshace la clavada sobre f6. Como el negro todavía no jugó ...Ae7, puede seguir con ...Ab4 y ...Ce4. Un detalle que remarca: no conviene intercalar 6...h6? 7.Ah4, porque al negro le interesa que el alfil siga en g5, expuesto a ...Ce4 o ...dxc4.",
       "porQueNo": [
         {
           "uci": "d8c7",
@@ -125,13 +125,13 @@
       "porQue": "El punto de partida de todas las variantes con 4...Ae7. Según FCO, en más de un siglo se fueron fijando cuatro líneas principales: 6...Cbd7, 6...h6 7.Ah4 Ce4, 6...h6 7.Ah4 b6 y 6...h6 7.Axf6."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6": {
-      "porQue": "McDonald explica que el negro solo juega ...h6 cuando lo hace «gratis», atacando el alfil de g5; si no, es una pérdida de tiempo y un debilitamiento. Además saca el peón de h7 de la mira de una futura batería de Ad3 y Dc2."
+      "porQue": "Para McDonald, ...h6 se justifica cuando sale sin costo, porque ataca al alfil de g5; jugada sin ese apoyo, es un tiempo perdido y una debilidad en el enroque. Además, aparta el peón de h7 de una futura batería de Ad3 y Dc2."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7": {
-      "porQue": "8.Ae2 es la línea tradicional contra la Tartakower, según Shaw, y 8...Ab7 la contesta de la manera habitual. Ninguna de las alternativas blancas (8.cxd5, 8.Tc1, 8.Ad3, 8.Db3) daña la solidez de la defensa."
+      "porQue": "8.Ae2 es la línea tradicional contra la Tartakower, según Shaw, y 8...Ab7 la respuesta habitual. Ninguna de las otras opciones blancas (8.cxd5, 8.Tc1, 8.Ad3, 8.Db3) le hace mella a la defensa."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6": {
-      "porQue": "Cambiar en f6 después de haber retirado el alfil a h4 parece raro, pero es el plan moderno: antes de tomar en d5, las blancas cambian el caballo para que ...c5 sea difícil de jugar. Se pierde la pareja de alfiles, pero el alfil de b7 queda pasivo (Shaw, FCO)."
+      "porQue": "Cambiar en f6 después de haber retirado el alfil a h4 parece raro, pero es el plan moderno: las blancas sacan del tablero el caballo antes de tomar en d5 y así le cuesta más al negro jugar ...c5. Ceden la pareja de alfiles, pero el de b7 queda sin juego (Shaw, FCO)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6 f1e2 c8b7 h4f6 e7f6 c4d5 e6d5 b2b4": {
       "porQue": "Ahora b4 ya no está atacado por el alfil de e7, y la jugada desalienta ...c5, la única ruptura del negro (Shaw)."
@@ -170,16 +170,16 @@
       "porQue": "Resuelve el problema del alfil de c8, que podrá salir a b7 (o cambiarse en a6 si las blancas gastaron un tiempo con el alfil de f1). Es la solución típica de la Cambridge Springs (Shaw)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 b7b6": {
-      "porQue": "Tartakower: después de ...h6, el negro prepara ...Ab7, ...Cbd7 y ...c5 para desarmar el centro blanco con ...cxd4 y ...dxc4, que además abre la diagonal del alfil de b7. McDonald agrega que un blanco hábil le deja jugar ...c5 pero trata de dejarle uno o dos peones atacables. Es la variante más «amable» con el alfil de c8: el costo es aflojar los peones del flanco de dama."
+      "porQue": "Tartakower: después de ...h6, el negro prepara ...Ab7, ...Cbd7 y ...c5 para desarmar el centro blanco con ...cxd4 y ...dxc4, que además abre la diagonal del alfil de b7. McDonald agrega que un buen jugador de blancas no impide ...c5, pero procura que el negro quede con uno o dos peones que se puedan atacar. De todos los sistemas, es el que mejor resuelve el problema del alfil de c8; el costo es aflojar los peones del flanco de dama."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6 g5h4 f6e4": {
-      "porQue": "Defensa Lasker. Capablanca explicaba su objetivo así: cambiar un par de piezas y llegar a una posición con buenas chances en el final, aunque en principio mover tres veces el mismo caballo en la apertura sería incorrecto; la dificultad real de todo el Gambito de Dama, decía, es el desarrollo lento del alfil de c8. McDonald cuenta que Lasker la jugó tres veces contra Marshall en el match de 1907 y que Capablanca la copió siete veces en 1909."
+      "porQue": "Defensa Lasker. Según la explicación de Capablanca, la idea es cambiar un par de piezas y llegar a una posición con buenas perspectivas para el final, aunque mover tres veces el mismo caballo en la apertura vaya contra los principios; para él, el verdadero problema del negro en todo el Gambito de Dama es lo que tarda en desarrollar el alfil de c8. McDonald cuenta que Lasker la usó tres veces contra Marshall en el match de 1907 y que Capablanca la repitió siete veces en 1909."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7": {
-      "porQue": "La Defensa Clásica u Ortodoxa: el negro simplemente desarrolla el caballo y busca soltar su juego con ...c6, ...dxc4 y ...Cd5, o con ...c5. McDonald aclara que no es muy «amable» con el alfil de c8: gasta un tiempo y le quita al caballo el apoyo de c6 y a6, por lo que ...b6 y ...Ab7 son menos atractivos. No se juega ...h6 porque el caballo de d7 ya defiende h7."
+      "porQue": "La Defensa Clásica u Ortodoxa: el negro simplemente desarrolla el caballo y busca soltar su juego con ...c6, ...dxc4 y ...Cd5, o con ...c5. McDonald le pone una mala nota en el tema del alfil de c8: el caballo en d7 le quita a ...b6 y ...Ab7 el apoyo de c6 y a6, así que esa salida pierde atractivo. Tampoco hace falta ...h6, porque el caballo de d7 ya defiende h7."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 f1d3": {
-      "porQue": "McDonald lo llama una jugada rutinaria, de club: después de 7...dxc4 8.Axc4 c5 9.O-O a6 el negro resuelve sus problemas con ...b5 y ...Ab7, y si 10.a4 cxd4 11.exd4 Cb6 el peón aislado no promete mucho a las blancas."
+      "porQue": "McDonald la considera una jugada de rutina que no le crea problemas al negro: después de 7...dxc4 8.Axc4 c5 9.O-O a6 el negro se acomoda con ...b5 y ...Ab7, y si 10.a4 cxd4 11.exd4 Cb6 el peón aislado no les promete mucho a las blancas."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 b8d7 a1c1 c7c6 d1c2": {
       "porQue": "Prepara Ad3 o la toma en c4 con el alfil en una sola jugada. McDonald advierte para el negro un patrón que se repite: si la dama se alinea con el alfil sobre h7 y c7 o c6, hay que mirar siempre la columna c y el peón de h7 a la vez."

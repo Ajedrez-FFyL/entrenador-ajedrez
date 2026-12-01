@@ -3,7 +3,7 @@
   "nombre": "Gambito de Dama Rehusado: Variante del Cambio",
   "raiz": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5",
   "resumen": "Con 4.cxd5 las blancas definen la estructura Carlsbad (peones blancos en d4 y e3 contra negros en c6 y d5, columna c semiabierta para las blancas y e para el negro). El plan típico es el ataque de minorías (Tb1, b4 y b5) para crear debilidades en el flanco de dama; el negro busca juego en el flanco de rey con ...Ce4 o ...f5.",
-  "organizacion": "Con 4.cxd5 las blancas aclaran el centro antes de que el negro pueda aflojar su posición con ...dxc4. Shaw advierte que, a pesar del nombre, el Cambio es una de las variantes más amenazantes del Gambito de Dama: las blancas dirigen la partida hacia posiciones que probablemente estudiaron, y el negro tiene que adivinar qué plan se viene.\n\nEl árbol se parte primero por la recaptura: con 4...exd5 aparece la estructura Carlsbad (peones blancos en d4 y e3 contra negros en c6 y d5), y con 4...Cxd5 el negro evita esa estructura a cambio de permitir un centro grande (5.e4 Cxc3 6.bxc3 c5). Dentro de la Carlsbad el eje es una sola decisión blanca: 5.Ag5, que clava el caballo, y qué hacer después. Con 6.Dc2 las blancas impiden ...Af5, el mejor plan del negro para liberar su alfil; con 6.e3 lo permiten, a veces a cambio de una compensación táctica. Más adelante se separan los dos planes de siempre: el ataque de minorías con Tab1 y b4-b5 contra c6 (Cf3) o el centro con f3 y e4 (Nge2); el negro, por su parte, juega en el flanco de rey con ...Ce4, ...f5 y las maniobras ...Cf8-e6 o ...Cf8-g6.\n\nShaw avisa, como tema de fondo, que el negro debe cuidar la cantidad de piezas de ataque en el flanco de rey: si una sola pieza blanca defiende contra dama, torre, alfil y caballo, el mate puede llegar rápido.",
+  "organizacion": "Con 4.cxd5 las blancas aclaran el centro antes de que el negro pueda aflojar su posición con ...dxc4. Shaw insiste en que el nombre engaña: en el Gambito de Dama, el Cambio es de las líneas que más problemas le plantean al negro, porque las blancas eligen el tipo de posición, probablemente ya estudiado, y el negro no sabe cuál de los planes clásicos le va a tocar.\n\nEl árbol se parte primero por la recaptura: con 4...exd5 aparece la estructura Carlsbad (peones blancos en d4 y e3 contra negros en c6 y d5), y con 4...Cxd5 el negro evita esa estructura a cambio de permitir un centro grande (5.e4 Cxc3 6.bxc3 c5). Dentro de la Carlsbad el eje es una sola decisión blanca: 5.Ag5, que clava el caballo, y qué hacer después. Con 6.Dc2 las blancas impiden ...Af5, el mejor plan del negro para liberar su alfil; con 6.e3 lo permiten, a veces a cambio de una compensación táctica. Más adelante se separan los dos planes de siempre: el ataque de minorías con Tab1 y b4-b5 contra c6 (Cf3) o el centro con f3 y e4 (Nge2); el negro, por su parte, juega en el flanco de rey con ...Ce4, ...f5 y las maniobras ...Cf8-e6 o ...Cf8-g6.\n\nUn tema de fondo que subraya Shaw: el negro tiene que contar cuántas piezas defienden su flanco de rey frente a cuántas lo atacan; si queda una sola defensora contra dama, torre, alfil y caballo, el mate puede llegar enseguida.",
   "caracterVariantes": [
     {
       "nombre": "Carlsbad con 6.Dc2",
@@ -13,7 +13,7 @@
     {
       "nombre": "Ataque de minorías (Cf3, Tab1)",
       "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 f8e7 e2e3 c7c6 f1d3 b8d7 d1c2 e8h8 g1f3 f8e8 e1h1 d7f8 a1b1",
-      "texto": "El plan clásico: b4 y b5 para obligar al negro a cambiar en c6 y dejar un peón débil en c6 o un peón aislado en d5. Shaw cuenta que esta posición se jugó tantas veces que hay una enorme teoría, pero que no tiene líneas tácticas filosas y se puede jugar con el plan en la cabeza. El negro responde con ...a5, ...Ce4 y ...Af5 apoyado por ...g6; en la partida modelo de Shaw el peón de c6 recién cae en la jugada 35."
+      "texto": "El plan clásico: b4 y b5 para obligar al negro a cambiar en c6 y dejar un peón débil en c6 o un peón aislado en d5. Según Shaw, la posición se repitió tanto que la teoría es enorme, pero como casi no hay líneas forzadas se puede jugar bien con solo conocer el plan. El negro responde con ...a5, ...Ce4 y ...Af5 apoyado por ...g6; en la partida modelo de Shaw el peón de c6 recién cae en la jugada 35."
     },
     {
       "nombre": "Centro y flanco de rey (Cge2, f3)",
@@ -55,7 +55,7 @@
   "trampas": [],
   "notas": {
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5": {
-      "porQue": "Variante del Cambio: define la estructura Carlsbad. Shaw advierte que acá «Cambio» no significa aburrido: las blancas llevan la partida a posiciones que probablemente estudiaron, y el negro no sabe si va a enfrentar el ataque de minorías o el avance central con f3 y e4.",
+      "porQue": "Variante del Cambio: define la estructura Carlsbad. Para Shaw, en esta apertura el nombre «Cambio» no anuncia una partida aburrida: las blancas eligen el terreno, probablemente estudiado de antemano, y el negro no sabe si le espera el ataque de minorías o el avance central con f3 y e4.",
       "porQueNo": [
         {
           "uci": "d1d3",
@@ -68,7 +68,7 @@
       ]
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5": {
-      "porQue": "La estructura queda permanentemente asimétrica: el negro ya no puede soltar su juego con ...dxc4 y ...e5, y ...c5 le deja un peón aislado. Las blancas tienen dos rupturas realistas (b4-b5 contra c6, y e4 con o sin f3) y el negro ninguna. Para McDonald la clave del negro es centralizar las piezas, aliviar con cambios y esperar el medio juego; también advierte que esas rupturas pueden arruinar a las blancas si las manejan mal."
+      "porQue": "La estructura queda permanentemente asimétrica: el negro ya no puede soltar su juego con ...dxc4 y ...e5, y ...c5 le deja un peón aislado. Las blancas tienen dos rupturas realistas (b4-b5 contra c6, y e4 con o sin f3) y el negro ninguna. McDonald le aconseja al negro centralizar las piezas, buscar cambios que lo descompriman y esperar su momento en el medio juego; también avisa que esas rupturas blancas, mal ejecutadas, pueden volverse en contra de quien las juega."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5": {
       "porQue": "Clava el caballo y amenaza 6.Axf6: el negro perdería el peón de d5 o tendría que aceptar la estructura fea de 6...gxf6 (McDonald). Las blancas eligen enseguida entre dos planes muy distintos: el ataque de minorías (b4-b5) o el avance central con f3 y e4. El negro, en cambio, juega normalmente en el flanco de rey (Shaw)."
@@ -574,10 +574,10 @@
       "porQue": "Acá se separan los dos sistemas principales de las blancas: Cf3, que prepara el ataque de minorías o el avance central, y Cge2, más directo y agresivo, aunque eso no significa que sea mejor (Shaw)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 c7c6 d1c2 f8e7 e2e3 e8h8 f1d3 b8d7 g1f3 f8e8 e1h1 d7f8": {
-      "porQue": "El caballo va a f8 para liberar la casilla d7, apoyar h7 y pasar a e6 o g6: son contorsiones necesarias para completar el desarrollo (Shaw). Las blancas tienen ahora tres jugadas principales: Tab1 (la tradicional), Tae1 (agresiva) y h3 (moderna y flexible)."
+      "porQue": "El caballo va a f8 para despejar d7, cuidar h7 y seguir a e6 o g6; Shaw admite que son maniobras incómodas, pero las necesita el negro para terminar de desarrollarse. Las blancas tienen ahora tres jugadas principales: Tab1 (la tradicional), Tae1 (agresiva) y h3 (moderna y flexible)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 c7c6 d1c2 f8e7 e2e3 e8h8 f1d3 b8d7 g1f3 f8e8 e1h1 d7f8 a1b1": {
-      "porQue": "Prepara directamente el ataque de minorías con b4. La posición se alcanzó tantas veces que hay mucha teoría, pero casi no hay líneas tácticas filosas: se puede jugar sabiendo los planes (Shaw)."
+      "porQue": "Prepara directamente el ataque de minorías con b4. La teoría de esta posición es enorme, pero casi no hay variantes tácticas forzadas, así que alcanza con conocer bien los planes (Shaw)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 c7c6 d1c2 f8e7 e2e3 e8h8 f1d3 b8d7 g1f3 f8e8 e1h1 d7f8 a1b1 a7a5": {
       "porQue": "No se puede impedir b2-b4 para siempre, pero al menos el negro se queda con la columna a abierta. Después de 12.a3 Ce4 13.Af4 Cd6, el negro prepara ...Af5 contra la batería de dama y alfil (Shaw)."
@@ -592,13 +592,13 @@
       "porQue": "Ataca el peón de e4 y abre el juego del flanco de rey. Con 14...b6, buscando ...Aa6, también se puede (Shaw). En contraste con los ataques de minorías, acá las blancas tienen la estructura más débil pero las piezas más fuertes."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 c7c6 d1c2 f8e7 e2e3 e8h8 f1d3 b8d7 g1f3 f8e8 e1h1 d7f8 h2h3": {
-      "porQue": "Popular por su flexibilidad: las blancas esperan antes de comprometer la torre de dama en b1 o en e1, así que el ataque de minorías y el avance central siguen disponibles. Además de ser una espera, h3 le quita una casilla útil a las piezas menores negras (Shaw, partida 13)."
+      "porQue": "Gusta por lo flexible: las blancas no deciden todavía si la torre de dama va a b1 o a e1, de modo que conservan tanto el ataque de minorías como el avance central. Aparte de esperar, h3 le saca una casilla útil a las piezas menores negras (Shaw, partida 13)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 c7c6 d1c2 f8e7 e2e3 e8h8 f1d3 b8d7 g1e2 f8e8 e1h1 d7f8 f2f3 f6h5": {
       "porQue": "Una de las respuestas principales del negro: fuerza el cambio de los alfiles de casillas negras para aliviar su juego (Shaw). La alternativa más seguida es 11...Ae6."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 c7c6 d1c2 f8e7 e2e3 e8h8 f1d3 b8d7 g1e2 f8e8 e1h1 d7f8 f2f3 f6h5 g5e7 e8e7 e3e4 d5e4 f3e4": {
-      "porQue": "Una estructura corriente en la variante del Cambio con Cge2. Las blancas tienen muchos planes; uno popular es e4-e5 seguido de Cc3-e4-d6. La columna f semiabierta sugiere duplicar torres en f1 y f2, con f7 como punto focal del ataque (Shaw, partida 14)."
+      "porQue": "Una estructura corriente en la variante del Cambio con Cge2. Las blancas tienen muchos planes; uno popular es e4-e5 seguido de Cc3-e4-d6. Con la columna f semiabierta, también tiene sentido doblar torres en f1 y f2 y apuntar a f7 (Shaw, partida 14)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 f8e7 e2e3 e8h8 g1f3 c7c6": {
       "porQue": "Primero ...c6, y después ...Af5: si el negro saca el alfil antes, 7...Af5? 8.Axf6 Axf6 9.Db3 ataca b7 y d5 a la vez y no se pueden defender los dos (McDonald). Por eso las blancas, con 6.Dc2, cuidan que el alfil no pueda salir.",
