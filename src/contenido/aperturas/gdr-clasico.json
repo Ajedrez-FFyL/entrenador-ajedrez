@@ -194,7 +194,7 @@
       ]
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 c4d5 e6d5 e2e3 c7c6": {
-      "porQue": "Contra 5.cxd5 exd5 6.e3, que pasa al Cambio, conviene 6...c6: esta vez sí vale la pena impedir Cxd5, porque el caballo en d7 no deja protegida a la dama (McDonald)."
+      "porQue": "Contra 5.cxd5 exd5 6.e3, que pasa al Cambio, McDonald recomienda 6...c6, que sostiene d5: con el caballo de f6 clavado, ese peón queda flojo. Por ejemplo, 6...Ad6? 7.Cxd5 gana un peón."
     }
   },
   "fuentes": [
@@ -236,7 +236,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-17",
     "resultados": {
       "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 b8d7 e2e3 c7c6 g1f3 d8a5": {
         "ok": true,
