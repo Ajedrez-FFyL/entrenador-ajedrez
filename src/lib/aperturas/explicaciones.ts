@@ -50,6 +50,14 @@ export interface ResultadoVerificacion {
   detalle: string
 }
 
+/** Una variante principal del curso y su carácter (pestaña «Sobre la apertura»). */
+export interface CaracterVariante {
+  nombre: string
+  /** UCI desde la posición inicial hasta la posición que define la variante (empieza con la raíz del curso). */
+  jugadas: string
+  texto: string
+}
+
 export interface Explicacion {
   id: string
   nombre: string
@@ -68,6 +76,15 @@ export interface Explicacion {
    */
   variantes?: { nombre: string; raiz: string }[]
   resumen: string
+  /**
+   * Cómo se organiza el árbol de la apertura y por qué (en la línea de las introducciones de *Fundamental
+   * Chess Openings*), en 150 a 300 palabras; los párrafos se separan con una línea en blanco.
+   */
+  organizacion?: string
+  /** Las variantes principales del curso, con su carácter: estructura, planes típicos y tipo de partida. */
+  caracterVariantes?: CaracterVariante[]
+  /** Origen del nombre y de la apertura: solo si un libro lo dice. */
+  historia?: string
   planesBlancas: string[]
   planesNegras: string[]
   estructura: string

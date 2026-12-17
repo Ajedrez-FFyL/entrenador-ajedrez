@@ -3,6 +3,45 @@
   "nombre": "Francesa Winawer",
   "raiz": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3",
   "resumen": "Como en la Nimzoindia, el negro cambia el alfil por el caballo y deja a las blancas con la pareja de alfiles y peones doblados en c. Es una posición muy difícil de evaluar: las blancas atacan las casillas negras que quedaron débiles (g7 con Dg4, el alfil de c1 por a3), y el negro presiona c3 y d4 y usa la columna c. Contra 7.Dg4, la respuesta moderna es enrocar \"hacia el ataque\" (7...O-O) y defenderse con precisión; la alternativa aguda, 7...Dc7, entrega el flanco de rey a cambio de presión sobre c3.",
+  "organizacion": "Este curso empieza después de 3.Cc3 Ab4 4.e5 c5 5.a3: con 5.a3 las blancas entran, según FCO, en el núcleo de la Winawer, un tipo de posición muy difícil de jugar y de comprender. Otras formas de plantear 4.e5 (con ...b6, ...Dd7 o ...Ce7) son más lentas y no se tratan acá.\n\nLas blancas preguntan al alfil y el negro tiene tres respuestas, que organizan el árbol. Con 5...Axc3+ 6.bxc3 cambia el alfil por el caballo: las blancas tienen la pareja de alfiles y la cadena c3-d4-e5, pero con peones doblados, lo que las vuelve más estáticas y deja débil el flanco de rey negro en las casillas oscuras. Con 5...cxd4 el negro mantiene el alfil, pero la teoría llegó a verlo con cautela, y con 5...Aa5 6.b4 cxd4 se llega, si siguen 7.Dg4 Ce7 8.bxa5, a posiciones tan agudas como las de la línea principal.\n\nDentro de la línea principal, la sexta jugada negra (casi siempre 6...Ce7, pero también 6...Dc7 y 6...Da5) determina el tipo de partida, y la séptima blanca define si se juega al ataque (7.Dg4, contra g7) o con un plan posicional (7.Cf3, con h4-h5-h6, a4 o dxc5). Todo gira alrededor de los mismos temas: el peón de h y la dama blanca contra el flanco de rey negro, y la presión negra sobre c3 y d4 y la columna c.",
+  "caracterVariantes": [
+    {
+      "nombre": "5...Axc3+ 6.bxc3 Ce7 (línea principal)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7",
+      "texto": "Las blancas tienen la pareja de alfiles, un centro firme (la casilla d4 está cubierta, como en el Avance) y peones doblados; el negro tiene casillas negras flojas pero juega contra c3 y d4 y dispone de la columna c. Hay peón blanco en e5, así que el flanco de rey es el terreno natural de las blancas, aunque los dos bandos suelen jugar en los dos flancos."
+    },
+    {
+      "nombre": "7.Dg4",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 d1g4",
+      "texto": "La variante central: la dama ataca g7 y el negro, que ya no tiene su alfil de casillas negras, tiene que decidir cómo defenderse. Con 7...O-O el negro enroca hacia el ataque y necesita hacer algo en el centro (...f6, ...f5 o ...cxd4); con 7...Dc7 8.Dxg7 Tg8 entrega el flanco de rey a cambio de presión sobre c3 y de la columna g."
+    },
+    {
+      "nombre": "7.Cf3",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 g1f3",
+      "texto": "El enfoque posicional: desarrollo y a4 más adelante, sin la salida de la dama. Las blancas tienen planes en los dos flancos (h4-h5-h6 contra el rey, a4 con Aa3 contra la torre de a8, o dxc5); el negro usa la columna c, cierra el flanco de dama llevando el alfil o la dama a a4 y, tarde o temprano, rompe con ...f6."
+    },
+    {
+      "nombre": "6...Dc7",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 d8c7",
+      "texto": "Una alternativa a ...Ce7 que evita la línea del ataque Dg4 y Dxg7. La dama presiona c3 y e5 y el negro gana tiempo para cambiar su alfil malo (con ...b6 y ...Aa6); el costo es que atrasa el desarrollo del caballo de g8."
+    },
+    {
+      "nombre": "6...Da5",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 d8a5 c1d2 a5a4",
+      "texto": "La dama va primero a a5, contra c3, y después a a4: desde ahí presiona d4 y c2, y si el negro cierra con ...c4, los alfiles blancos se quedan un buen rato sin juego. El rey negro suele ir al flanco de dama. Es una línea más rara que la principal, en la que el negro pelea por la iniciativa."
+    },
+    {
+      "nombre": "5...cxd4",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 c5d4",
+      "texto": "El negro mantiene el alfil y deja que las blancas decidan qué hacer con él. Según FCO, la evaluación dependía de 6.axb4 dxc3 7.bxc3 Dc7, y se derrumbó cuando se vio que las blancas podían dar un peón con 7.Cf3 o 7.Dg4."
+    },
+    {
+      "nombre": "5...Aa5",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4a5 b2b4 c5d4 d1g4",
+      "texto": "La retirada del alfil. FCO cuenta que estuvo mal vista desde 1924, cuando Alekhine mostró el ataque 6.b4 cxb4 7.Cb5, y que resucitó con 6...cxd4 en lugar de 6...cxb4: así el negro llega a posiciones tan filosas como las de la línea principal."
+    }
+  ],
+  "historia": "Para FCO, 3...Ab4 no es un invento moderno: se jugaba en el siglo XIX y se la asocia con Simon Winawer, que la usó contra Steinitz en 1867, aunque el sistema coherente lo construyó Nimzowitsch, y por eso en varios países lleva su nombre. Moskalenko agrega la historia de 6...Da5: surgió en los años cuarenta, la trabajaron jóvenes maestros como Botvinnik y Bronstein, y en 1956 apareció el bloqueo con 7...Da4.",
   "planesBlancas": [
     "Dg4 contra g7 y ataque en el flanco de rey.",
     "Usar la pareja de alfiles, sobre todo el de casillas negras."
@@ -51,7 +90,7 @@
       ]
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 d1g4": {
-      "porQue": "Ataca g7: el negro ya no tiene su alfil de casillas negras para defenderlo."
+      "porQue": "Ataca g7: el negro ya no tiene su alfil de casillas negras para defenderlo. Watson (cap. 10) la considera la Winawer por excelencia. Con los peones doblados, las blancas necesitan que los alfiles rindan, y el peón de e5 hace del flanco de rey su terreno natural, aunque los dos bandos terminan jugando en todo el tablero."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 d1g4 d8c7": {
       "porQue": "Contraataca c3 y e5: si Dxg7, ...Tg8 y ...cxd4 con juego.",
@@ -70,13 +109,13 @@
       "porQue": "Mantiene la clavada; si b4, lo consecuente es ...cxd4."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 d1g4 e8g8": {
-      "porQue": "La interpretación moderna: enroca hacia el ataque y confía en una defensa precisa."
+      "porQue": "La interpretación moderna: enroca hacia el ataque, protege g7 y confía en una defensa precisa. Watson (cap. 10, apoyado en análisis de Kindermann y Dirr) aconseja que el negro abra algo en el centro (...f6, ...f5 o ...cxd4) para darles líneas a sus piezas y casillas a sus caballos. Si en cambio bloquea todo con ...c4 y ...f5, los alfiles blancos se imponen: las blancas acomodan sus piezas sin apuro y después rompen con g4."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 g1f3": {
-      "porQue": "El enfoque posicional: desarrollo y a4 más adelante, sin la salida de la dama."
+      "porQue": "El enfoque posicional: desarrollo y a4 más adelante, sin la salida de la dama. Las piezas blancas se quedan cerca del centro y los planes posibles son varios, según Watson (cap. 11): avanzar el peón de h hasta h6, jugar a4 con Aa3 y a5, o cambiar en c5 y llevar el caballo a d4. El negro usa la columna c, bloquea el flanco de dama con el alfil o la dama en a4 y, en algún momento, ataca el centro con ...f6."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 d8a5": {
-      "porQue": "Los «caprichos de la dama negra» (Moskalenko): la dama ataca c3 y, después de Ad2, puede ir a a4 para frenar el juego blanco en el flanco de dama."
+      "porQue": "La dama ataca c3 y le complica a las blancas el desarrollo normal. Según Moskalenko (cap. 4, parte 2), la idea es de los años cuarenta y la desarrollaron Botvinnik y Bronstein, entre otros jóvenes maestros de la época. Moskalenko titula esta parte de su libro «Los caprichos de la Dama Negra»."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4a5 b2b4 c5d4": {
       "porQue": "Lo consecuente desde lo posicional: el negro no toma el peón de b4 sino que abre el centro, y el alfil de a5 se salva porque el caballo de c3 queda atacado."
@@ -477,6 +516,9 @@
     "e2e4 e7e6 b1c3 d7d5 d2d4 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 h2h4 d8c7 h4h5 h7h6 g1f3 b7b6 f1b5 c8d7 b5d3 d7a4 e1g1": {
       "porQue": "Enroca.",
       "inferior": true
+    },
+    "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 d8a5 c1d2 a5a4": {
+      "porQue": "Para Moskalenko (cap. 4, parte 2) es la jugada que define el sistema, encontrada en 1956. En a4 la dama apunta a d4 y c2; si además el negro juega ...c4, el flanco de dama queda trabado y los alfiles blancos pierden juego por un tiempo. El negro suele enrocar largo y buscar contrajuego en el centro."
     }
   },
   "fuentes": [
@@ -509,12 +551,20 @@
     {
       "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
       "capitulo": "caps. 11 y 12, «Winawer Variation: Positional Lines» y «Black Plays 6...Dc7»"
+    },
+    {
+      "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
+      "capitulo": "introducciones de los caps. 10 y 11, con las ideas estratégicas de 7.Dg4 y de las líneas posicionales"
+    },
+    {
+      "titulo": "Viktor Moskalenko — La Defensa Francesa: estrategia y armas sorpresa para jugadores inquietos (Esfera, 2008)",
+      "capitulo": "cap. 4, parte 2, «Historia» (6...Da5 y 7...Da4)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3": {
         "ok": true,
@@ -1079,6 +1129,10 @@
       "e2e4 e7e6 b1c3 d7d5 d2d4 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 h2h4 d8c7 h4h5 h7h6 g1f3 b7b6 f1b5 c8d7 b5d3 d7a4 e1g1": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) prefiere Ae3: +0,5 contra −0,3 (marcada como inferior pero jugable)"
+      },
+      "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 d8a5 c1d2 a5a4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
       }
     }
   }

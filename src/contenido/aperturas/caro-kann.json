@@ -3,6 +3,40 @@
   "nombre": "Defensa Caro-Kann",
   "raiz": "e2e4 c7c6",
   "resumen": "Como en la Francesa, el negro ataca e4 con ...d5, pero lo apoya con el peón de c y no con el de e: así la diagonal c8-h3 queda libre y el alfil de dama puede salir antes de jugar ...e6. Esa pequeña diferencia lo cambia todo. Tras 3.Cc3 (o 3.Cd2) dxe4 4.Cxe4, el negro elige entre desarrollar enseguida el alfil (4...Af5, la Clásica, la base de toda la Caro-Kann) o prepararlo con 4...Cd7 (Karpov). Las blancas también tienen el Avance (3.e5), muy jugado desde los años ochenta, el Cambio y el Ataque Panov, que lleva a estructuras del Gambito de Dama.",
+  "organizacion": "La Caro-Kann tiene la misma idea que la Francesa (atacar e4 con ...d5), pero apoya el avance con el peón de c y no con el de e. Esa pequeña diferencia deja libre la diagonal c8-h3: el alfil de dama puede salir antes de jugar ...e6, y el negro no arrastra el problema del «alfil malo» de la Francesa.\n\nEl árbol se parte por la tercera jugada blanca. Con 3.Cc3 o 3.Cd2 las blancas mantienen la tensión, y acá, a diferencia de la Francesa, da casi lo mismo cuál de las dos se elija: el negro contesta casi siempre 3...dxe4 y tras 4.Cxe4 los caminos se juntan (la única desviación propia es 3...g6, según FCO). Desde esa posición el negro elige cómo resolver el desarrollo del alfil de c8: directamente con 4...Af5 (Clásica), preparándolo con 4...Cd7 (Smyslov, la de Karpov) o con 4...Cf6 y cambio de caballos en f6. Con 3.e5 (Avance) las blancas cierran el centro y ganan espacio; el negro saca el alfil a f5 afuera de la cadena y juega ...c5 en el flanco de dama. Con 3.exd5 cxd5 el negro pierde la simetría: la jugada 4.c4 es el Ataque Panov, que lleva a estructuras de Gambito de Dama con peón aislado, mientras que 4.Ad3 es el Cambio, con una estructura al estilo Carlsbad. Más allá, las blancas pueden evitar d4 con 2.Cc3 (Dos Caballos) o 2.c4, que mezclan la Caro-Kann con otras aperturas.\n\nEn todas las ramas el eje es el mismo: dónde va el alfil de casillas blancas, quién controla e4, e5 y d5, y si el negro consigue su ruptura ...c5 o ...e5.",
+  "caracterVariantes": [
+    {
+      "nombre": "Avance (3.e5)",
+      "jugadas": "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5",
+      "texto": "Las blancas cierran el centro y el alfil negro sale a f5, afuera de la cadena. Por eso se pensó durante mucho tiempo que esta variante no le planteaba problemas al negro; según FCO, la revisión teórica de 1982 cambió esa idea, y hoy 4.Cc3 e6 5.g4 es la línea más filosa y 4.Cf3 la más tranquila, de espacio. Kotronias propone a las blancas dos temas: perseguir al alfil con g4, Ch4 o f4-f5 para dejar flojo el peón de d5, y cambiar los alfiles si el negro debilita su flanco de rey."
+    },
+    {
+      "nombre": "Clásica (4...Af5)",
+      "jugadas": "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5",
+      "texto": "El negro saca el alfil enseguida, y después de 5.Cg3 Ag6 6.h4 h6 7.Cf3 elige entre 7...Cf6 (hoy la línea moderna) y 7...Cd7. Según McDonald, el negro tiene una estructura sólida sin debilidades y busca el control de e4 y e5 con las piezas; las blancas avanzan h4-h5 para echar al alfil a h7."
+    },
+    {
+      "nombre": "Smyslov (4...Cd7)",
+      "jugadas": "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7",
+      "texto": "El negro prepara ...Cgf6 para poder tomar en f6 con un caballo y desarrolla el alfil después. McDonald la divide en la línea moderna con 5.Cg5 y la antigua con 5.Ac4."
+    },
+    {
+      "nombre": "4...Cf6 5.Cxf6+",
+      "jugadas": "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6",
+      "texto": "Tras el cambio de caballos hay dos recapturas, y FCO da por buenas a las dos aunque llevan a partidas opuestas. Con 5...exf6 (Korchnoi) el negro se desarrolla con facilidad y su estructura es fácil de manejar, pero los peones doblados pueden costarle un peón en el final; con 5...gxf6 (Larsen-Bronstein) acepta una estructura rota a cambio de un juego mucho más dinámico."
+    },
+    {
+      "nombre": "Ataque Panov (3.exd5 cxd5 4.c4)",
+      "jugadas": "e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 c2c4",
+      "texto": "Las blancas atacan el peón de d5 de inmediato y las estructuras resultantes son del Gambito de Dama (peón aislado o peones colgantes); por transposición se llega a líneas del Gambito de Dama Declinado y, en otras, a posiciones de la Nimzoindia. Es la rama que más se parece a otra apertura."
+    },
+    {
+      "nombre": "Cambio (4.Ad3)",
+      "jugadas": "e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 f1d3",
+      "texto": "Estructura Carlsbad (la del Cambio del Gambito de Dama) con los colores invertidos. Las blancas desarrollan con calma (Ad3, c3, Af4, Cf3) y juegan en el flanco de rey."
+    }
+  ],
+  "historia": "Según FCO, 1...c6 es casi tan vieja como 1...e6, pero fue ignorada hasta bien avanzado el siglo XIX y recién la tomaron en serio cuando Capablanca y Nimzowitsch la incorporaron, en los años veinte y treinta. Hasta los ochenta arrastró la fama de defensa «de tablas», que FCO considera injusta. Kotronias (Beating the Caro-Kann) atribuye su llegada a la competencia seria a los jugadores alemanes H. Caro y M. Kann, a fines del siglo XIX.",
   "planesBlancas": [
     "Avance: aprovechar el espacio que da el peón de e5. En el sistema Short (Cf3, Ae2, O-O) se desarrolla sin apuro y se juega c3 o Ae3 según cómo ataque el negro el centro con ...c5.",
     "Avance: el alfil negro de f5 es la pieza que justifica la defensa. Ideas típicas para molestarlo: Ch4 (cuando ya no se lo puede comer la dama), h4-h5, o g4 cuando la dama defiende la casilla (variante Van der Wiel, con Cc3 y Cge2).",
@@ -63,13 +97,13 @@
       "porQue": "Ocupa el centro con los dos peones: si el negro no juega ...d5, las blancas quedan con un centro ideal."
     },
     "e2e4 c7c6 d2d4 d7d5": {
-      "porQue": "La idea de la defensa: atacar e4 con un peón apoyado. Las blancas tienen que decidir: avanzar (e5), defender o cambiar (exd5)."
+      "porQue": "La idea de la defensa: atacar e4 con un peón apoyado. Las blancas tienen que decidir: avanzar (e5), defender o cambiar (exd5). Reca (consideraciones generales) ve en este golpe el motivo central de la Caro-Kann y lo llama «agresión lateral»: el peón de e4 domina el centro solo mientras ningún peón enemigo lo desafía; una vez atacado, queda más rígido y pierde valor."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5": {
-      "porQue": "Variante del Avance: gana espacio y le quita la casilla f6 al caballo negro. A cambio, el centro queda fijo y el negro puede atacar la base de la cadena con ...c5."
+      "porQue": "Variante del Avance: gana espacio y le quita la casilla f6 al caballo negro. A cambio, el centro queda fijo y el negro puede atacar la base de la cadena con ...c5. Kotronias (sección «Ideas in the Advance Variation») estudia la variante a partir de sus estructuras: las blancas ganan espacio y tiempo, y frente a las rupturas centrales del negro la respuesta pasa más por maniobrar piezas que por avanzar peones."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5": {
-      "porQue": "El alfil sale de la cadena antes de ...e6, que es el objetivo de toda la Caro-Kann. Después vienen ...e6 y ...c5.",
+      "porQue": "El alfil sale de la cadena antes de ...e6, que es el objetivo de toda la Caro-Kann. Después vienen ...e6 y ...c5. Kotronias («Ideas in the Advance Variation») pone en la balanza la ruptura ...c5 contra la base de la cadena. A favor: el alfil negro ya está activo en g6 y las blancas no tienen c3 ni piezas en f3 y e2 que protejan el centro, así que funciona mejor que en la Francesa. En contra: el peón de c gasta dos jugadas en llegar a c5, e6 se queda sin el alfil que podría cuidarlo (lo que invita a f4-f5), y d4 tampoco necesita un peón: un caballo blanco ahí puede ser muy fuerte.",
       "porQueNo": [
         {
           "uci": "c8g4",
@@ -82,7 +116,7 @@
       ]
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 g1f3": {
-      "porQue": "Sistema Short: desarrollo tranquilo, sin debilitar nada. El caballo defiende d4 y prepara Ae2 y el enroque.",
+      "porQue": "Sistema Short: desarrollo tranquilo, sin debilitar nada. El caballo defiende d4 y prepara Ae2 y el enroque. Kotronias («Ideas in the Advance Variation») lo considera la forma más sólida de jugar el Avance, pero lo deja fuera de su libro: como no presiona al negro desde el comienzo, sirve más que nada a quien prefiere esquivar complicaciones tempranas.",
       "porQueNo": [
         {
           "uci": "d1d3",
@@ -149,7 +183,7 @@
       "porQue": "El caballo va a e7 (f6 está controlada) y desde ahí a g6 o f5. Con las piezas fuera, ...c5 llega con más fuerza; jugarlo antes también es posible, pero da a las blancas la opción de abrir con c4."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3": {
-      "porQue": "El camino agresivo: el caballo defiende d5 indirectamente y deja libre g4 para avanzar el peón con la dama detrás."
+      "porQue": "El camino agresivo: el caballo defiende d5 indirectamente y deja libre g4 para avanzar el peón con la dama detrás. Todo el libro de Kotronias se construye sobre esta jugada: sin la opción c2-c3 el centro blanco es menos firme, pero se gana en velocidad de desarrollo y en posibilidades de ataque (sección «Ideas in the Advance Variation»)."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6": {
       "porQue": "Igual que contra el sistema Short: refuerza d5 y libera el alfil de f8."
@@ -161,10 +195,10 @@
       "porQue": "El alfil se retira pero sigue afuera de la cadena, mirando el flanco de rey blanco."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6 g2g4 f5g6 g1e2": {
-      "porQue": "El caballo va a e2 (no a f3) para no tapar la dama ni el peón de f, y amenaza Cf4 para atacar el alfil de g6."
+      "porQue": "El caballo va a e2 (no a f3) para no tapar la dama ni el peón de f, y amenaza Cf4 para atacar el alfil de g6. En el tratamiento de Kotronias (capítulo «The 4...e6 5.g4 Bg6 6.Nge2 Variation») esta es la línea madre: el blanco juega en el flanco de rey con g4, Nge2 y h4, y el negro tiene que contestar de inmediato en el centro o en el flanco de dama, porque el ataque blanco avanza con tiempo ganado."
     },
     "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6 g2g4 f5g6 g1e2 c6c5": {
-      "porQue": "La respuesta necesaria: contraataque inmediato en el centro mientras las blancas gastan jugadas en el flanco de rey. Casi todas las demás jugadas dejan al negro peor.",
+      "porQue": "La respuesta necesaria: contraataque inmediato en el centro mientras las blancas gastan jugadas en el flanco de rey. Casi todas las demás jugadas dejan al negro peor. Para Kotronias (capítulo «The 4...e6 5.g4 Bg6 6.Nge2 Variation») la respuesta correcta es el contraataque central inmediato: ...c5 aprovecha que el blanco gastó movimientos en el flanco de rey para atacar la base d4 y abrir el alfil de f8. Como idea general, el negro compensa la falta de espacio con actividad en el flanco de dama (...c4, ...b5).",
       "porQueNo": [
         {
           "uci": "g6e4",
@@ -186,7 +220,7 @@
       "porQue": "El caballo recupera el peón y queda centralizado; ahora el negro elige cómo desarrollarse (...Af5, ...Cd7 o ...Cf6)."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5": {
-      "porQue": "La línea Clásica: el alfil sale atacando el caballo de e4 y, otra vez, queda afuera antes de ...e6.",
+      "porQue": "La línea Clásica: el alfil sale atacando el caballo de e4 y, otra vez, queda afuera antes de ...e6. Reca (consideraciones generales) subraya lo que gana la Caro-Kann frente a la Francesa: el alfil de dama entra en juego enseguida y sin debilitar nada, mientras que en la Francesa queda encerrado. Según él, de ahí sale una pequeña iniciativa que puede volverse una ventaja duradera si las blancas no reaccionan.",
       "porQueNo": [
         {
           "uci": "c8g4",
@@ -251,10 +285,10 @@
       "porQue": "El alfil apunta al flanco de rey negro y controla f5, para que el alfil de c8 no salga con comodidad."
     },
     "e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 c2c4": {
-      "porQue": "Ataque Panov: ataca d5 como en un Gambito de Dama. Suele quedar un peón aislado blanco en d4."
+      "porQue": "Ataque Panov: ataca d5 como en un Gambito de Dama. Suele quedar un peón aislado blanco en d4. Reca («La variante Panov») lo ve como un plan muy arriesgado, que va contra principios clásicos: con c4 las blancas desarman su propia estructura y aceptan un peón de dama aislado a cambio, sobre todo, de espacio y desarrollo. Su consejo para el negro es no apurar el cambio en el centro: mantener la tensión y bloquear los intentos blancos de liberarse con d5."
     },
     "e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 c2c4 g8f6": {
-      "porQue": "Presiona d5 y e4 antes de decidir el resto del desarrollo."
+      "porQue": "Presiona d5 y e4 antes de decidir el resto del desarrollo. Reca (capítulo «La variante Panov») recomienda esta respuesta de desarrollo y sostener el centro, en lugar de capturar con ...dxc4. Stockfish ve la captura casi igual (pierde 0,02), así que no se confirma que sea errónea; la preferencia queda como criterio del autor."
     },
     "e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 c2c4 g8f6 b1c3 e7e6": {
       "porQue": "Refuerza d5 y prepara el desarrollo del alfil de f8: se llega a estructuras del Gambito de Dama."
@@ -284,10 +318,10 @@
       "porQue": "Lo habitual: cubre f7 y e6 y prepara ...Ad6. El precio es el alfil de c8, que queda encerrado: justo lo que buscaba 5.Cg5."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6": {
-      "porQue": "Sólido: desarrollo libre y rey seguro, a cambio de una mayoría de peones en el flanco de rey que no puede crear un peón pasado."
+      "porQue": "Sólido: desarrollo libre y rey seguro, a cambio de una mayoría de peones en el flanco de rey que no puede crear un peón pasado. McDonald (cap. 8) muestra que el negro compensa los peones doblados con un desarrollo libre, el control de e4 y la posibilidad de contraatacar con ...f5 cuando el blanco avanza en el flanco de rey."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6": {
-      "porQue": "Flexible y desequilibrado: el negro controla el centro con los peones de f y juega con mucha libertad, aunque su estructura queda dañada.",
+      "porQue": "Flexible y desequilibrado: el negro controla el centro con los peones de f y juega con mucha libertad, aunque su estructura queda dañada. Para McDonald (cap. 7) es una línea de lucha: el negro no se resigna a defender un final un poco peor, sino que busca decidir en el medio juego con todas sus piezas activas, el rey en el flanco de dama y las torres por la columna g. En los años setenta dio muy buenos resultados porque las blancas no conocían la mejor respuesta; la teoría se ocupó de ella en serio recién después de que Miles le ganara a Karpov.",
       "inferior": true
     },
     "e2e4 c7c6 b1c3 d7d5 g1f3": {
@@ -624,13 +658,13 @@
       "porQue": "Desarrolla."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6": {
-      "porQue": "Desarrolla y prepara el enroque."
+      "porQue": "Desarrolla y prepara el enroque. Según McDonald (cap. 1), el negro acepta encerrar el alfil de c8 a cambio de un centro firme: con ...e6 y ...Ad6 cubre f7 y el caballo de g5 no tiene blancos, y el resto del plan gira alrededor de la casilla e5."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2": {
-      "porQue": "Presiona e6 y prepara el enroque largo."
+      "porQue": "Presiona e6 y prepara el enroque largo. McDonald (cap. 1) la considera la línea principal moderna: la dama apunta a e6 y obliga al negro a decidir pronto cómo echar al caballo de g5."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 b8d7 h4h5 g6h7 f1d3 h7d3 d1d3 e7e6": {
-      "porQue": "Abre el alfil de f8."
+      "porQue": "Abre el alfil de f8. Según McDonald (cap. 5), con el alfil ya fuera de la cadena de peones al negro le es más fácil conseguir piezas dinámicas, y por eso se puede permitir jugar de manera provocativa: el blanco no logra imponer una ventaja posicional tranquila."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 b8d7 h4h5 g6h7 f1d3 h7d3 d1d3 e7e6 c1d2": {
       "porQue": "Desarrolla y prepara el enroque largo."
@@ -654,16 +688,16 @@
       "porQue": "Abre el alfil de f8."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6": {
-      "porQue": "Echa al caballo de g5."
+      "porQue": "Echa al caballo de g5 y fuerza una decisión. Después de 9.Ce4 Cxe4 10.Dxe4 el negro llega a la posición que McDonald (cap. 1) estudia en detalle: sin su alfil de c8 activo, pero con el control de e5 como bandera."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4": {
-      "porQue": "El caballo vuelve al centro."
+      "porQue": "El caballo vuelve a e4 para cambiar una de las piezas que defienden el centro negro. La alternativa, retirarlo a f3, deja al negro ejecutar ...c5 sin molestias."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4": {
       "porQue": "Cambia caballos."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4 e2e4": {
-      "porQue": "Retoma con la dama centralizada."
+      "porQue": "La dama retoma en el centro y ya domina e4. Aquí McDonald (cap. 1) destaca el cambio de enfoque moderno: antes se jugaba 10...Cf6 para pelear por e4, pero eso debilita el control de e5."
     },
     "e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 c2c4 g8f6 b1c3 b8c6 g1f3 e7e6 c4d5 e6d5 f1b5 f8d6": {
       "porQue": "Desarrolla y prepara el enroque."
@@ -782,7 +816,7 @@
       "porQue": "Enroca largo."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4 e2e4 d8c7": {
-      "porQue": "Desarrolla la dama."
+      "porQue": "La idea nueva: la dama refuerza e5 y deja al caballo de d7, para poder romper con ...c5 y desarmar a d4, que es el guardián de e5. McDonald (cap. 1) la presenta como la continuación que pasó a ser la principal. Con la dama apuntando a h2 y g3, el blanco no puede dormirse. Stockfish ve 10...Cf6 casi igual (diferencia de 0,03), así que la ventaja blanca que McDonald le atribuye a esa jugada no se confirma con el motor."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4 e2e4 d8c7 e1g1": {
       "porQue": "Enroca."
@@ -868,7 +902,13 @@
       "porQue": "Desarrolla."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 c2c3": {
-      "porQue": "Sostiene d4."
+      "porQue": "Sostiene d4. McDonald (cap. 7) la considera la mejor respuesta blanca, aunque hicieron falta varias partidas para demostrarlo: junto con g3 y Ag2, el alfil de rey queda en su diagonal ideal, bien ubicado para el ataque si el negro enroca largo y como barrera en la columna g.",
+      "porQueNo": [
+        {
+          "uci": "g1e2",
+          "texto": "6.Ce2 busca el peón de h (…Af5 7.Cg3 Ag6 8.h4), pero McDonald (cap. 7) lo considera poco convincente: Miles ganó con el negro en dos partidas de esta línea. El motor confirma una pequeña pérdida (0,096)."
+        }
+      ]
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 c2c3 c8f5": {
       "porQue": "Desarrolla."
@@ -958,13 +998,13 @@
       "porQue": "La dama se instala en c4 y frena el desarrollo blanco."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6 c2c3": {
-      "porQue": "Sostiene d4 y prepara Ad3."
+      "porQue": "Sostiene d4 y prepara Ad3 y De2 o Dc2, apuntando a h7. Es la manera más segura de jugar contra la Korchnoi: el blanco quiere un ataque con h4 y h5, mientras el negro prepara un contraataque en el centro."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6 c2c3 f8d6": {
-      "porQue": "Desarrolla."
+      "porQue": "El alfil se coloca en su diagonal natural para vigilar h2 y prepararse a enrocar. Se completan las piezas menores antes de decidir dónde se juega."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6 c2c3 f8d6 f1d3": {
-      "porQue": "Desarrolla."
+      "porQue": "El alfil se instala frente a h7 y al flanco de rey: con la dama en c2 amenazará h7 si el negro enroca."
     },
     "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6 c2c3 f8d6 f1d3 e8g8": {
       "porQue": "Enroca."
@@ -1867,6 +1907,42 @@
     },
     "e2e4 c7c6 b2b3 d7d5 e4d5": {
       "porQue": "Cambia en d5."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4 e2e4 d8c7 e4g4": {
+      "porQue": "La respuesta crítica: ataca g7 y busca que el negro pierda el enroque. McDonald (cap. 1) cuenta que los jugadores modernos de la Smyslov aceptan este precio sin problemas."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4 e2e4 d8c7 e4g4 e8f8": {
+      "porQue": "El rey renuncia al enroque para no abrir g7, pero conserva el control de e5 y la amenaza ...c5. Es el sacrificio posicional típico del sistema: se pierde el enroque a cambio de una pieza sólida en el centro.",
+      "porQueNo": [
+        {
+          "uci": "e8g8",
+          "texto": "11...O-O? entra en el ataque que la dama de g4 prepara contra g7: el motor ve una pérdida de más de 0,8, y por eso el rey tiene que quedarse en el centro y buscar f8."
+        }
+      ]
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 g8f6": {
+      "porQue": "La versión moderna de la Clásica: el negro deja e5 sin defensa e invita al blanco a poner allí el caballo. McDonald (cap. 4) explica la lógica: el alfil ya salió de la cadena de peones, y el negro apuesta a minar el caballo con ...e6, ...Cbd7 y ...c5."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 g8f6 f3e5": {
+      "porQue": "El caballo se instala en la casilla que el negro dejó libre. Es la jugada con la que el blanco prueba si la ausencia de ...Cd7 es un riesgo real."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 g8f6 f3e5 g6h7": {
+      "porQue": "El alfil se queda en la gran diagonal y mira al caballo blanco. Ahora el negro tiene tres movimientos de ventaja en el plan ...e6, ...Cbd7 y ...c5 para minar el caballo de e5."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 g8f6 f3e5 g6h7 f1d3": {
+      "porQue": "Ofrece cambiar el alfil que defiende el flanco de rey negro. McDonald (cap. 4) prefiere esta jugada tranquila a 9.Ac4, que parece más agresiva pero deja d5 como puesto ideal para el caballo negro (9...e6 10.De2 Cd5). Stockfish no ve una diferencia clara entre las dos, así que esta preferencia queda como criterio del autor."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6 c2c3 f8d6 f1d3 e8g8 g1e2 f8e8 d1c2": {
+      "porQue": "La batería dama-alfil apunta a h7 y obliga al negro a elegir cómo defender. El método tradicional es 9...h6, pero McDonald (cap. 8) se inclina por una respuesta más ambiciosa que invita al ataque con h4-h5."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6 c2c3 f8d6 f1d3 e8g8 g1e2 f8e8 d1c2 g7g6": {
+      "porQue": "McDonald (cap. 8) la recomienda por una razón de fondo: aunque parezca crear un blanco para h4-h5, después de 10.Ae3 f5! 11.O-O-O Ae6 12.Rb1 Ad5 el negro tiene el centro asegurado y una base sólida en e4 para contraatacar. Stockfish ve 9...h6 igual de bueno, así que no es la única respuesta, pero esta es la que mejor refleja la idea de poner las piezas donde el ataque blanco no llega."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 f1c4": {
+      "porQue": "La jugada natural de desarrollo, pero McDonald (cap. 7) la ve demasiado pasiva contra la estrategia negra de llevar todas las piezas a casillas activas. Stockfish solo ve una diferencia mínima (0,03), así que el defecto de fondo es de plan más que de evaluación."
+    },
+    "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 d1d3": {
+      "porQue": "Una idea poco conocida que McDonald (cap. 7) comenta: la dama impide ...Af5, la salida normal del alfil. Después de 6...Ag4 7.Ce2 Cd7 8.f3 Ah5 9.Db3 el blanco gana espacio y mantiene las piezas coordinadas, aunque el negro tiene sus recursos."
     }
   },
   "fuentes": [
@@ -1876,7 +1952,7 @@
     },
     {
       "titulo": "Neil McDonald — Main Line Caro-Kann (Everyman Chess)",
-      "capitulo": "cap. 1 «Modern Main Line with 5.Cg5» y cap. 3 «Other Variations» (5.De2)"
+      "capitulo": "cap. 1 «Modern Main Line with 5.Cg5», cap. 3 «Other Variations» (5.De2), cap. 4 «Modern Main Line» y cap. 5 «Old Main Line» de la Clásica (4...Af5), cap. 7 «Larsen-Bronstein System» y cap. 8 «Korchnoi System»"
     },
     {
       "titulo": "Eduard Gufeld y Oleg Stetsko — Caro-Kann: Smyslov System 4...Cd7 (trad. Ken Neat, Cadogan, 1998)",
@@ -1906,14 +1982,22 @@
       "capitulo": "Parte 1, «Caro-Kann Defence», cap. 1 (4...Cd7)"
     },
     {
-      "titulo": "Damián M. Reca — Defensa Caro-Kann (2.ª ed., Editorial Grabo, 1943)",
-      "capitulo": "la variante 3.P3AR de Tartakower"
+      "titulo": "Damián M. Reca — Defensa Caro-Kann (3.ª ed., Editorial Grabo, Buenos Aires, 1948)",
+      "capitulo": "la variante 3.P3AR de Tartakower; «La variante Panov»; consideraciones generales (agresión lateral)"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Caro-Kann Defence»: introducción y secciones de las variantes (Advance, Panov, Classical, 4...Nf6)"
+    },
+    {
+      "titulo": "Vassilios Kotronias — Beating the Caro-Kann (Batsford, 1994)",
+      "capitulo": "«A Brief History» y cap. 1 «Ideas in the Advance Variation»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 c7c6": {
         "ok": true,
@@ -2906,6 +2990,10 @@
       "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 c2c3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,8 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 g1e2 (por qué no)": {
+        "ok": true,
+        "detalle": "Pierde 5 puntos de chances: +0,9 → +0,4. Refutación: h5 Ae3 Db6 Tb1 Ah6 Axh6"
       },
       "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 c2c3 c8f5": {
         "ok": true,
@@ -4214,6 +4302,50 @@
       "e2e4 c7c6 b2b3 d7d5 e4d5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4 e2e4 d8c7 e4g4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4 e2e4 d8c7 e4g4 e8f8": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6 f1d3 e7e6 g1f3 f8d6 d1e2 h7h6 g5e4 f6e4 e2e4 d8c7 e4g4 e8g8 (por qué no)": {
+        "ok": true,
+        "detalle": "Pierde 43 puntos de chances: −0,3 → −8,5. Refutación: Axh6 Da5+ Rd1 g5 Axg5 f5"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 g8f6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,5 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 g8f6 f3e5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,5 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 g8f6 f3e5 g6h7": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,6 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4 h7h6 g1f3 g8f6 f3e5 g6h7 f1d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6 c2c3 f8d6 f1d3 e8g8 g1e2 f8e8 d1c2": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 e7f6 c2c3 f8d6 f1d3 e8g8 g1e2 f8e8 d1c2 g7g6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 f1c4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,7 para el bando que mueve"
+      },
+      "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4f6 g7f6 d1d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,6 para el bando que mueve"
       }
     }
   }

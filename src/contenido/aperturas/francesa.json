@@ -3,6 +3,50 @@
   "nombre": "Defensa Francesa",
   "raiz": "e2e4 e7e6",
   "resumen": "Con 1...e6 el negro acepta menos espacio que con 1...e5, pero no le da a las blancas ningún blanco: no hay peón en e5 que atacar y la diagonal a2-g8 queda cerrada, así que no habrá un alfil blanco apuntando a f7. El plan es atacar el centro con ...d5 y después con ...c5. Las blancas eligen entre cerrar con e5 (Avance), mantener la tensión con Cc3 o Cd2, o cambiar en d5. El precio de la Francesa es el alfil de c8, encerrado detrás de e6: muchos planes del negro buscan activarlo o cambiarlo (...b6 y ...Aa6, o ...Ad7 y ...Ab5).",
+  "organizacion": "La Francesa ataca e4 con 2...d5 desde una base firme: el peón de e6 sostiene a d5 y tapa la diagonal a2-g8, así que f7 no sufre como en 1.e4 e5, y como no hay peón negro en e5 las blancas tampoco encuentran un objetivo inmediato. A cambio, el negro acepta menos espacio y un alfil de c8 encerrado detrás de sus peones; buena parte de sus planes consiste en activarlo o cambiarlo. Es una apertura que se entiende mejor por sus estructuras de peones que por la memoria de jugadas.\n\nEl árbol se parte por la tercera jugada blanca, porque es la decisión que fija la estructura: qué hacer con la tensión sobre e4. Con 3.e5 (Avance) las blancas cierran el centro y ganan espacio en el flanco de rey; el negro responde con ...c5 contra la base de la cadena, d4, y las ramas siguientes se distinguen por cómo se presiona (la base con ...Db6, o la cabeza, e5, con ...f6). Con 3.exd5 (Cambio) la estructura es simétrica y se juega por la iniciativa y la técnica. Con 3.Cd2 (Tarrasch) las blancas evitan la clavada de ...Ab4 a costa de un caballo menos activo. Con 3.Cc3 mantienen la tensión y es el negro quien elige el carácter de la partida: ...Ab4 (Winawer), ...Cf6 (Clásica, con las ramas Steinitz, Burn y McCutcheon) o ...dxe4 (Rubinstein).\n\nDentro de cada rama, lo que ordena las líneas es la ruptura ...c5, que el negro busca casi siempre, y la reacción de las blancas. Por eso es frecuente llegar a la misma estructura por caminos distintos: la Clásica con 4.e5 reproduce la del Avance y la de la Tarrasch con ...Cf6.",
+  "caracterVariantes": [
+    {
+      "nombre": "Cambio (3.exd5)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 e4d5 e6d5",
+      "texto": "Con los peones simétricos el alfil de c8 queda libre, pero el negro también pierde las tensiones que le dan contrajuego en las otras ramas. La fama de variante de tablas cambió en 1991, cuando Kasparov volvió a usarla con éxito (FCO). El desarrollo suele ser tranquilo (Cf3, Ad3, enroque) y para sacar algo las blancas necesitan manejar bien la iniciativa y la técnica; el negro, por su parte, tiene medios para romper la simetría si quiere jugar a ganar."
+    },
+    {
+      "nombre": "Avance (3.e5)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3",
+      "texto": "Las blancas cierran el centro y juegan a largo plazo en el flanco de rey; el negro presiona d4 con ...c5, ...Cc6 y ...Db6 y juega en el flanco de dama. Es una partida de planes y de maniobras más que de tácticas inmediatas. Watson clasifica los planes negros según el punto de la cadena que se ataca: d4 (la base), e5 (la cabeza) o los dos a la vez."
+    },
+    {
+      "nombre": "Tarrasch (3.Cd2)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1d2",
+      "texto": "Con el caballo en d2 no hay clavada ...Ab4 y el peón de c puede ir a c3; el costo es que ese caballo presiona poco sobre d5 y tapa al alfil de c1. Contra 3...c5 la lucha gira en torno al peón aislado de d5 (si 4.exd5 exd5) o a una estructura sin debilidades (4...Dxd5); contra 3...Cf6 4.e5 las blancas arman la cadena y el negro la ataca con ...c5. Las blancas arriesgan poco con ella."
+    },
+    {
+      "nombre": "Winawer (3.Cc3 Ab4)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4",
+      "texto": "Clava el caballo y, después de 4.e5 c5 5.a3 Axc3+ 6.bxc3, deja a las blancas con la pareja de alfiles y peones doblados, y al negro con casillas negras flojas en el flanco de rey. No hay un solo tipo de partida: el carácter depende de cuándo y cómo se abra el centro. Es una variante para quien acepta el desequilibrio."
+    },
+    {
+      "nombre": "Clásica, Steinitz (3...Cf6 4.e5)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 e4e5 f6d7",
+      "texto": "El caballo retrocede a d7 desde donde apoya ...c5. La estructura se parece a la del Avance, con el negro más desarrollado. Las blancas sostienen e5 con f4 y juegan en el flanco de rey; el negro ataca d4 con ...c5, ...Cc6 y ...Db6, y más tarde puede romper con ...f6."
+    },
+    {
+      "nombre": "Burn (3...Cf6 4.Ag5 dxe4)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 d5e4",
+      "texto": "La captura en e4 llega una jugada más tarde que en la Rubinstein, con el alfil blanco ya en g5, y las dos variantes se cruzan seguido. Si 5.Axf6 gxf6, el negro acepta peones doblados a cambio de dinamismo; si 5.Cxe4 Ae7, las blancas se quedan con el espacio y el negro, en general, con los dos alfiles. Por eso da más juego del que parece."
+    },
+    {
+      "nombre": "Rubinstein (3.Cc3 dxe4)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 d5e4 c3e4",
+      "texto": "El negro entrega el centro a cambio de una estructura sin puntos débiles; las blancas ganan espacio y se desarrollan rápido, y el negro prepara ...c5. FCO cuenta que la variante pasó buena parte del siglo XX con fama de pasiva y casi sin estudio, y que cuando se la analizó de nuevo, en los años noventa, pasó en poco tiempo a estar entre las defensas más jugadas."
+    },
+    {
+      "nombre": "McCutcheon (3...Cf6 4.Ag5 Ab4)",
+      "jugadas": "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8b4",
+      "texto": "En vez de proteger el caballo de f6 contra e5, el negro clava el de c3 y acepta que lo echen: después de 5.e5 h6 se pelea en los dos flancos, las blancas contra el rey (h4-h5, la dama hacia f4 y f6) y el negro en el de dama (...c4, ...b5 o ...cxd4). Según FCO, su época de oro fue entre 1905 y 1925; quedó relegada durante décadas y desde 1990 volvió a jugarse como parte habitual del repertorio."
+    }
+  ],
+  "historia": "El nombre viene de un match por correspondencia de 1834 entre Londres y París: el equipo de París contestó 1.e4 con 1...e6, y de ahí salió «Defensa Francesa» (FCO). El Avance es todavía más viejo: Moskalenko lo rastrea hasta una partida de Greco de 1620, en la que Greco llevaba las blancas.",
   "planesBlancas": [
     "Avance: sostener la cadena d4-e5 con c3 y Cf3, desarrollar y aprovechar el espacio en el flanco de rey (ataque con f4-f5, Dg4 o el sacrificio en h7 si el caballo negro de f6 desaparece).",
     "Con Cc3 o Cd2: mantener la tensión en el centro y elegir el momento de e5.",
@@ -55,10 +99,10 @@
       "porQue": "Ataca e4. Las blancas eligen: avanzar (e5), defender con un caballo (Cc3 o Cd2) o cambiar (exd5)."
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5": {
-      "porQue": "Variante del Avance: gana espacio y le quita f6 al caballo negro. El centro queda cerrado y la pelea pasa a ser contra la base de la cadena, d4."
+      "porQue": "Variante del Avance: gana espacio, le quita f6 al caballo negro y cierra el centro. Según Watson (cap. 1), pasó mucho tiempo relegada y resurgió cuando a los grandes maestros les costaba sacar ventaja con 3.Cc3 y 3.Cd2: con 3.e5 buscaron otra forma de dominio central, apoyada en avances de peones en ambos flancos. La lucha pasa a ser contra d4, la base de la cadena. Para McDonald (cap. 1) es una cuestión de alfiles: con el centro bloqueado, el de casillas claras de las blancas se instala en d3 y mira hacia f5 y h7 (h7 es un punto flojo si el negro enroca, porque el caballo no puede ir a f6), mientras el de c8 queda sin futuro detrás de sus peones; de ahí que el negro dedique tantos esfuerzos a cambiarlo."
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5": {
-      "porQue": "La ruptura típica: ataca d4 enseguida, antes de que las blancas consoliden.",
+      "porQue": "La ruptura típica: ataca d4 enseguida, antes de que las blancas consoliden. McDonald la trata como la ruptura por excelencia de esta estructura (d4/e5 contra d5/e6): el negro puede retrasarla, pero difícilmente prescinda de ella. La segunda en frecuencia es ...f6, que elimina e5 para devolverle f6 al caballo o abrir la columna f; en la práctica, el negro casi siempre recurre a alguna de las dos.",
       "porQueNo": [
         {
           "uci": "g8f6",
@@ -67,7 +111,7 @@
       ]
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3": {
-      "porQue": "Sostiene d4 con otro peón: si el negro cambia, las blancas retoman con el peón y mantienen el centro."
+      "porQue": "Sostiene d4 con otro peón: si el negro cambia, las blancas retoman con el peón y mantienen el centro. Es la continuación principal: según Watson (cap. 2), se juega en más del 85 % de las partidas con 3.e5."
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6": {
       "porQue": "Suma presión sobre d4, que es el punto débil de la cadena blanca.",
@@ -83,10 +127,10 @@
       ]
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3": {
-      "porQue": "Tercera pieza que defiende d4. Si cae d4, la cadena entera pierde su base."
+      "porQue": "Refuerza d4, el punto que el negro va a presionar, antes de cualquier otra cosa. Watson (cap. 2) ordena los planes negros según el punto de la cadena que se ataque, d4 o e5 (o los dos), y propone dos sistemas: uno flexible, de espera, con ...Ad7, y otro más directo con ...Db6."
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 d8b6": {
-      "porQue": "La dama presiona d4 y b2 a la vez: las blancas tienen que dedicar tiempo a defenderlos."
+      "porQue": "La dama presiona d4 y b2 a la vez y obliga a las blancas a decidirse enseguida. Es el más directo de los dos sistemas que propone Watson (cap. 3), y los dos se unen por transposición: 5...Ad7 6.Ad3 cxd4 7.cxd4 Db6 y 5...Db6 6.Ad3 cxd4 7.cxd4 Ad7 llegan a la misma posición, la del gambito Milner-Barry."
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 d8b6 f1d3": {
       "porQue": "Desarrolla y apunta al enroque negro. Ojo: deja d4 con una defensa menos, y por eso hay que conocer la trampa de Ab5+ (y el gambito Milner-Barry si el negro toma con la dama tras Cxd4)."
@@ -124,7 +168,7 @@
       "porQue": "Defiende e4 desarrollando. Ahora el negro elige entre la Winawer (...Ab4), la Clásica (...Cf6) o la Rubinstein (...dxe4)."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4": {
-      "porQue": "Winawer: clava el caballo que defiende e4 y amenaza con cambiarlo para doblar los peones blancos.",
+      "porQue": "Winawer: clava el caballo que defiende e4 y amenaza con cambiarlo para doblar los peones blancos. Watson (cap. 8) la pone entre las aperturas más ricas del ajedrez, porque admite tanto partidas de maniobra como partidas de cálculo.",
       "porQueNo": [
         {
           "uci": "c7c5",
@@ -154,7 +198,7 @@
       ]
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5": {
-      "porQue": "La ruptura de siempre: ataca d4 mientras el caballo de c3 sigue clavado.",
+      "porQue": "La ruptura de siempre: ataca d4 mientras el caballo de c3 sigue clavado. Es la elección de repertorio de Watson (cap. 9). Lo habitual es 5.a3: tras ...Axc3+ y bxc3, el peón de c3 refuerza d4 y las blancas se quedan con los dos alfiles.",
       "porQueNo": [
         {
           "uci": "b4c3",
@@ -163,7 +207,7 @@
       ]
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2": {
-      "porQue": "Tarrasch: defiende e4 sin quedar expuesto a la clavada de ...Ab4, y deja libre el peón de c para jugar c3."
+      "porQue": "Tarrasch: defiende e4 sin quedar expuesto a la clavada de ...Ab4 y deja libre el peón de c para jugar c3. Su defecto, según Watson (cap. 6), es el caballo: desde d2 no presiona d5 y molesta al resto del desarrollo, y por eso la élite la usa bastante menos que 3.Cc3. Aun así, es una elección segura que, bien jugada, da alguna ventaja."
     },
     "e2e4 e7e6 d2d4 d7d5 b1d2 c7c5": {
       "porQue": "Contra la Tarrasch, ...c5 abre el centro enseguida: el caballo de d2 no presiona d5 y el negro aprovecha para activarse."
@@ -172,7 +216,7 @@
       "porQue": "Variante del Cambio: libera el alfil de c8 del negro y da una posición simétrica y tranquila."
     },
     "e2e4 e7e6 d2d4 d7d5 e4d5 e6d5": {
-      "porQue": "Estructura simétrica: la Francesa pierde su problema del alfil malo, pero también sus planes de contraataque."
+      "porQue": "Estructura simétrica: la Francesa pierde su problema del alfil malo, pero también parte de su contraataque. Watson (cap. 5) no cree en la fama de «tablas»: en la columna e, la única abierta, casi no hay casillas de entrada para las torres, así que acumular piezas pesadas ahí sirve de poco, y el negro puede desequilibrar cuando quiera, por ejemplo con un avance de peones en el flanco de rey. McDonald (cap. 2) pone los dos platillos de la balanza: el negro no tiene debilidades, no le falta espacio y su alfil de c8 sale sin problemas, pero en una posición simétrica la jugada de ventaja pesa, y Morphy en el siglo XIX y Kasparov más tarde le sacaron partido. Su consejo para el negro es no confiarse ni apurarse en busca de contrajuego."
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 d8b6 a2a3": {
       "porQue": "El plan más ambicioso: b4 para ganar espacio en el flanco de dama y darle una casilla al alfil de c1."
@@ -184,7 +228,7 @@
       "porQue": "Prepara ...Ab5 para cambiar el alfil malo de la Francesa."
     },
     "e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 g1f3": {
-      "porQue": "Desarrollo flexible: según lo que haga el negro, c4 puede abrir el juego."
+      "porQue": "Desarrollo flexible: según lo que haga el negro, c4 puede abrir el juego. Detrás está el plan que McDonald (cap. 2) bautiza con el nombre de Morphy: un caballo en e5 sostenido por f4. El negro podría echarlo con ...f6, pero casi nunca le conviene (quiere f6 para su caballo y no debilitar e6), así que e5 funciona casi como un puesto avanzado; y si el negro cambia el caballo, fxe5 abre la columna f y refuerza el centro blanco."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 d5e4": {
       "porQue": "Variante Rubinstein: cede el centro, pero no deja debilidades. El plan es ...Cd7, ...Cgf6 y ...c5."
@@ -238,11 +282,11 @@
       "porQue": "Ahora sí: el alfil malo se cambia y el negro se queda con un juego cómodo."
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 b7b6": {
-      "porQue": "Una idea poco común pero lógica en el Avance: preparar ...Aa6 para cambiar el alfil «malo» de la Francesa (McDonald). Stockfish prefiere el habitual 3...c5.",
+      "porQue": "Una idea poco común pero lógica en el Avance: preparar ...Aa6 para cambiar el alfil «malo» de la Francesa (McDonald). Stockfish prefiere el habitual 3...c5. La idea es cambiar el alfil de c8 por el de f1 con ...Aa6 y, además, poder recapturar con el peón (...bxc5) si las blancas toman en c5. McDonald (cap. 1) la llega a jugar por tres órdenes de jugadas: 3...b6, 3...Dd7 4.Cf3 b6 o 3...Ce7 4.Cf3 b6.",
       "inferior": true
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 b7b6 c2c3 d8d7": {
-      "porQue": "Impide Da4+ y deja todo listo para ...Aa6.",
+      "porQue": "Impide Da4+ y deja todo listo para ...Aa6. McDonald (cap. 1) da una regla práctica: el negro no apura ...Aa6; espera a que las blancas muevan el alfil de f1 y entonces ofrece el cambio, con lo que gana un tiempo (si 5.Cf3 Ce7 6.Ad3, el cambio ...Aa6 cuesta una jugada de más al blanco).",
       "porQueNo": [
         {
           "uci": "c8a6",
@@ -254,11 +298,11 @@
       "porQue": "Primero se cambia en d4. Si 6...Ab5 enseguida, 7.dxc5! Axc5 8.b4 incomoda al alfil: después de 8...Axf2+? 9.Re2 el alfil queda encerrado y se pierde (McDonald)."
     },
     "e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 g1f3 b8c6 f1b5 f8d6 c2c4 d5c4": {
-      "porQue": "Hay que reaccionar contra el ataque al peón de d5: después de ...dxc4 el negro conserva un juego activo con la pareja de alfiles.",
+      "porQue": "Cambia peones para que el alfil blanco no pueda mantener la presión. McDonald (cap. 2) explica que las blancas tienen poco tiempo: si no aprovechan enseguida la presión en el flanco de dama, el negro termina ...Ce7, ...O-O y ...Ag4 (o ...Af5) y queda muy cómodo. Después de 7.d5 a6 el negro tiene buen juego.",
       "porQueNo": [
         {
           "uci": "g8e7",
-          "texto": "6...Cge7?? 7.c5 y el alfil de d6 no tiene casilla: se pierde una pieza (McDonald)."
+          "texto": "6...Ce7?? 7.c5 y el alfil de d6 está perdido: con el caballo clavado en c6 no hay buena retirada."
         }
       ]
     },
@@ -363,7 +407,7 @@
       "porQue": "Toma en d4 y deja g7: el negro contraataca en el centro."
     },
     "e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 g1f3 b8c6": {
-      "porQue": "Desarrolla y presiona d4."
+      "porQue": "El negro pelea por e5 y presiona d4. McDonald (cap. 2) propone el esquema ...Cc6, ...Ad6, ...Cge7 y enroque: ...Ce7 es mejor que ...Cf6 porque deja libre el peón de f para guardar e5 con ...f6 y permite contestar Ad3 con ...Af5, cambiando el alfil blanco. Más adelante el alfil de c8 sale a g4 o f5."
     },
     "e2e4 e7e6 b1c3 d7d5 d2d4 f8b4 c1d2 d5e4 d1g4 d8d4": {
       "porQue": "Toma el peón central en lugar de defender g7."
@@ -426,7 +470,7 @@
       "porQue": "Toma el peón ofrecido."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 a2a3": {
-      "porQue": "Pregunta al alfil antes de decidir el centro.",
+      "porQue": "Pregunta al alfil antes de decidir el centro. Watson (cap. 8) recuerda que la usaron Alekhine, Smyslov y Fischer, convencidos de que las casillas negras débiles del flanco de rey negro valían más que los peones doblados blancos. Nunca fue popular en la élite porque regala un tiempo y el negro se desarrolla sin obstáculos, pero es difícil de enfrentar sin preparación.",
       "inferior": true
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 a2a3 b4c3": {
@@ -670,7 +714,7 @@
       "porQue": "Ataca g7."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 d5e4 c3e4 f8e7": {
-      "porQue": "Desarrolla y rompe la clavada."
+      "porQue": "Variante Burn: desarrolla y rompe la clavada. Frente a la Rubinstein (3...dxe4), la diferencia que señala Watson (cap. 14) es que acá los alfiles de g5 y e7 están enfrentados y casi seguro se cambian. Como en toda línea con ...dxe4, las blancas quedan con más espacio y más centro; el negro suele conseguir los dos alfiles y la posibilidad de igualar con ...c5 o ...e5, y eso le da a la variante más filo que a las otras con ...dxe4."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 d5e4 c3e4 f8e7 g5f6": {
       "porQue": "Cambia el alfil para llevar ventaja de desarrollo."
@@ -724,7 +768,7 @@
       "porQue": "Desarrolla en lugar de tomar en e5."
     },
     "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 d8b6 a2a3 g8h6": {
-      "porQue": "El caballo va hacia f5 para presionar d4."
+      "porQue": "El caballo va a f5, desde donde presiona d4 una vez que ...cxd4 abra la posición; contra una jugada lenta como 6.a3, el negro aprovecha para desarrollarse. Watson (cap. 3) cuenta que hoy la usan casi todos los especialistas de la Francesa. El plan es completar el desarrollo y recién después atacar e5 con ...f6; la partida puede decidirse en cualquiera de los dos flancos."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7 h2h4": {
       "porQue": "Gana espacio en el flanco de rey."
@@ -733,7 +777,7 @@
       "porQue": "Presiona e5 y c3."
     },
     "e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 g1f3 b8c6 f1b5": {
-      "porQue": "Clava el caballo de c6."
+      "porQue": "Un homenaje a la Española: la clavada sobre c6 le quita influencia al negro sobre e5. A diferencia de la Española, acá no hay peón negro en e5 que atacar. McDonald (cap. 2) la considera la respuesta natural y mejor."
     },
     "e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 g1f3 b8c6 f1b5 f8d6": {
       "porQue": "Desarrolla el alfil a su mejor diagonal."
@@ -1546,7 +1590,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 d8c7": {
-      "porQue": "Defiende c5 y vigila e5."
+      "porQue": "Alternativa a ...Ce7 que evita la línea crítica del ataque Dg4 y Dxg7. La dama presiona c3 y e5, y el negro gana tiempo para cambiar su alfil malo (con ...b6 y ...Aa6), lo que le quita a las blancas su mejor pieza de ataque. El costo, según Watson (cap. 12, con Hans Olav Lahlum), es que atrasa el desarrollo del caballo de g8 y renuncia al golpe ...f6."
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 d8c7 d1g4": {
       "porQue": "Ataca g7."
@@ -2243,6 +2287,12 @@
     },
     "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 d5e4 c3e4 f8e7 g5f6 g7f6 g1f3 f6f5 e4c3 a7a6 g2g3": {
       "porQue": "Prepara el fianchetto."
+    },
+    "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 c8d7": {
+      "porQue": "Jugada de espera con mucho contenido: casi cualquier esquema negro necesita el alfil en d7, y el negro deja que las blancas se comprometan primero. Para Watson (cap. 2) es hoy la línea principal. Contra 6.a3, que es lenta, sugiere atacar e5 con ...f6 o desarrollar el caballo de g8 por e7 (hacia f5 o g6); contra 6.Ad3, ...cxd4 y ...Db6 transponen al gambito Milner-Barry (cap. 3)."
+    },
+    "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 d5e4 c3e4 f8e7 g5f6 e7f6 g1f3 b8d7": {
+      "porQue": "La primera línea que propone Watson (cap. 14): prepara ...e5 y ...c5 sin demora. La alternativa, 7...O-O, es más popular y deja abierta la elección de las piezas menores. Es una posición sólida para el negro."
     }
   },
   "fuentes": [
@@ -2275,12 +2325,24 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "John Watson — Play the French (3.ª ed., Everyman Chess, 2003)",
+      "capitulo": "caps. 1 a 3 (Avance), 5 (Cambio), 6 (Tarrasch), 8 y 9 (Winawer: alternativas), 12 (6...Dc7) y 14 (Burn), con las ideas explicadas en la prosa de cada introducción"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«French Defence»: introducción y secciones de las variantes (Exchange, Advance, Tarrasch, Winawer, Classical, Rubinstein, Burn y McCutcheon)"
+    },
+    {
+      "titulo": "Viktor Moskalenko — La Defensa Francesa: estrategia y armas sorpresa para jugadores inquietos (Esfera, 2008)",
+      "capitulo": "cap. 1, sección «Historia» (el Avance)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "resultados": {
       "e2e4 e7e6": {
         "ok": true,
@@ -5069,6 +5131,14 @@
       "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 d5e4 c3e4 f8e7 g5f6 g7f6 g1f3 f6f5 e4c3 a7a6 g2g3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 c8d7": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 d5e4 c3e4 f8e7 g5f6 e7f6 g1f3 b8d7": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
       }
     }
   }

@@ -12,6 +12,7 @@
   import { hashCurso } from '../../lib/enlaces.ts'
   import BotonCopiarLink from '../../lib/ui/BotonCopiarLink.svelte'
   import LeccionPantalla from './Leccion.svelte'
+  import SobreLaApertura from './SobreLaApertura.svelte'
 
   interface Props {
     explicacion: Explicacion
@@ -25,7 +26,7 @@
 
   let curso = $state.raw<Curso>()
   let estado = $state.raw<EstadoCurso>()
-  let pestana = $state<'curso' | 'lineas' | 'partidas'>('curso')
+  let pestana = $state<'curso' | 'sobre' | 'lineas' | 'partidas'>('curso')
   let enPartidas = $state.raw<PartidasEnCurso>()
 
   async function cargarPartidas() {
@@ -197,6 +198,7 @@
 
     <div class="pestanas" role="tablist">
       <button role="tab" aria-selected={pestana === 'curso'} onclick={() => (pestana = 'curso')}>Curso</button>
+      <button role="tab" aria-selected={pestana === 'sobre'} onclick={() => (pestana = 'sobre')}>Sobre la apertura</button>
       <button role="tab" aria-selected={pestana === 'lineas'} onclick={() => (pestana = 'lineas')}>Líneas</button>
       <button role="tab" aria-selected={pestana === 'partidas'} onclick={() => ((pestana = 'partidas'), cargarPartidas())}>En tus partidas</button>
     </div>
@@ -226,6 +228,8 @@
           {/if}
         </section>
       {/each}
+    {:else if pestana === 'sobre'}
+      <SobreLaApertura {explicacion} {color} />
     {:else if pestana === 'partidas'}
       {#if !enPartidas}
         <p class="suave">Buscando tus partidas…</p>
