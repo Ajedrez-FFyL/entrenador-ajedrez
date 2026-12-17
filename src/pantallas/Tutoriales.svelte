@@ -54,7 +54,9 @@
       1…c5 Siciliana › Najdorf. Arriba tenés las migas de pan y «← Atrás», y el buscador (por nombre, en castellano o en inglés,
       o por jugadas como «Ab5» o «Bb5») te muestra todo en una lista con su ruta. Al terminar una línea en una lección, la
       posición queda quieta: podés recorrerla con las flechas, prender Stockfish, jugar desde ahí o tocar «Seguir». Si preferís
-      que pase sola a la siguiente, activalo en Ajustes («Pasar solo a la siguiente línea»).
+      que pase sola a la siguiente, activalo en Ajustes («Pasar solo a la siguiente línea»). En cada curso, la pestaña
+      <b>Partidas modelo</b> tiene partidas de maestros sacadas de los libros de la biblioteca que siguen esa apertura: el visor
+      arranca donde la partida deja la teoría del curso, para ver cómo sigue en el medio juego.
     </p>
   </div>
 
