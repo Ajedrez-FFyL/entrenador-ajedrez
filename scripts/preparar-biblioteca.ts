@@ -3,6 +3,9 @@
  * de ajedrez de Mati. El catálogo (CSV) es privado y NO va al repo: se pasa la ruta como argumento.
  *
  * Uso: node scripts/preparar-biblioteca.ts "<ruta al CSV>"
+ *      node scripts/preparar-biblioteca.ts --solo-en-app
+ *        (sin el CSV: conserva las fichas ya publicadas y recalcula solo «En la app»; sirve cuando cambia
+ *        el contenido de la app pero no el catálogo)
  *
  * Qué publica: solo campos públicos de cada libro (id, título, autor, tema, subtema, nivel, dificultad,
  * idioma, páginas, «qué cubre» y destino) más lo que hay en la app. Nunca copia la ruta del archivo, las
@@ -20,8 +23,9 @@ import { readFileSync, writeFileSync } from 'node:fs'
 const DESTINOS_EXCLUIDOS = new Set(['Descartar', 'Docencia (ficha + ideas)'])
 
 const ruta = process.argv[2]
+const soloEnApp = ruta === '--solo-en-app'
 if (!ruta) {
-  console.error('Uso: node scripts/preparar-biblioteca.ts "<ruta al CSV del catálogo>"')
+  console.error('Uso: node scripts/preparar-biblioteca.ts "<ruta al CSV del catálogo>" | --solo-en-app')
   process.exit(1)
 }
 
@@ -137,23 +141,6 @@ for (const f of readdirSync('src/contenido/estrategia').filter((f) => f.endsWith
 }
 
 // ---------- Armado ----------
-const filas = leerCsv(readFileSync(ruta, 'utf8').replace(/^﻿/, ''))
-const cab = filas[0]
-const col = (nombre: string) => {
-  const i = cab.indexOf(nombre)
-  if (i < 0) throw new Error(`Falta la columna «${nombre}» en el CSV`)
-  return i
-}
-const C = {
-  titulo: col('Título'), autor: col('Autor'), tema: col('Tema'), nivel: col('Nivel (propuesta)'),
-  dificultad: col('Dificultad 1-5 (propuesta)'), destino: col('Destino en la app (propuesta)'),
-  subtema: col('Subtema'), idioma: col('Idioma'), paginas: col('Páginas'), queCubre: col('Qué cubre'), id: col('ID'),
-}
-
-const queCubreFinal = leerJson<Record<string, string>>('scripts/biblioteca-que-cubre.json')
-const correcciones = leerJson<{ titulo?: Record<string, string>; autor?: Record<string, string>; paginas?: Record<string, number | null> }>('scripts/biblioteca-correcciones.json')
-const entero = (s: string) => (/^\d+$/.test(s.trim()) ? Number(s.trim()) : null)
-
 interface Libro {
   id: string
   titulo: string
@@ -175,41 +162,64 @@ interface Libro {
   }
 }
 
+const filas = soloEnApp ? [] : leerCsv(readFileSync(ruta!, 'utf8').replace(/^﻿/, ''))
+const cab = filas[0] ?? []
+const col = (nombre: string) => {
+  const i = cab.indexOf(nombre)
+  if (i < 0 && !soloEnApp) throw new Error(`Falta la columna «${nombre}» en el CSV`)
+  return i
+}
+const C = {
+  titulo: col('Título'), autor: col('Autor'), tema: col('Tema'), nivel: col('Nivel (propuesta)'),
+  dificultad: col('Dificultad 1-5 (propuesta)'), destino: col('Destino en la app (propuesta)'),
+  subtema: col('Subtema'), idioma: col('Idioma'), paginas: col('Páginas'), queCubre: col('Qué cubre'), id: col('ID'),
+}
+
+const queCubreFinal = leerJson<Record<string, string>>('scripts/biblioteca-que-cubre.json')
+const correcciones = leerJson<{ titulo?: Record<string, string>; autor?: Record<string, string>; paginas?: Record<string, number | null> }>('scripts/biblioteca-correcciones.json')
+const entero = (s: string) => (/^\d+$/.test(s.trim()) ? Number(s.trim()) : null)
+
+const enAppDe = (id: string): Libro['enApp'] => ({
+  problemas: nProblemas.get(id) ?? 0,
+  partidas: nPartidas.get(id) ?? 0,
+  finales: finalesPorLibro.get(id) ?? [],
+  aperturas: aperturasPorLibro.get(id) ?? [],
+  estrategia: estrategiaPorLibro.get(id) ?? [],
+})
+
 const libros: Libro[] = []
 let excluidos = 0
 let cortadosSinCorregir = 0
-for (const f of filas.slice(1)) {
-  const destino = f[C.destino].trim()
-  if (DESTINOS_EXCLUIDOS.has(destino)) { excluidos++; continue }
-  const id = f[C.id].trim()
-  const bruto = f[C.queCubre]
-  let queCubre = queCubreFinal[id] ?? limpiarQueCubre(bruto)
-  if (bruto.length === 400 && !(id in queCubreFinal)) {
-    // Texto cortado a mitad de palabra y sin corrección escrita: se corta en la última oración completa.
-    const hasta = Math.max(queCubre.lastIndexOf('. '), queCubre.endsWith('.') ? queCubre.length - 1 : -1)
-    queCubre = hasta > 40 ? queCubre.slice(0, hasta + 1) : ''
-    cortadosSinCorregir++
+if (soloEnApp) {
+  for (const l of leerJson<Libro[]>('public/datos/biblioteca.json')) libros.push({ ...l, enApp: enAppDe(l.id) })
+} else {
+  for (const f of filas.slice(1)) {
+    const destino = f[C.destino].trim()
+    if (DESTINOS_EXCLUIDOS.has(destino)) { excluidos++; continue }
+    const id = f[C.id].trim()
+    const bruto = f[C.queCubre]
+    let queCubre = queCubreFinal[id] ?? limpiarQueCubre(bruto)
+    if (bruto.length === 400 && !(id in queCubreFinal)) {
+      // Texto cortado a mitad de palabra y sin corrección escrita: se corta en la última oración completa.
+      const hasta = Math.max(queCubre.lastIndexOf('. '), queCubre.endsWith('.') ? queCubre.length - 1 : -1)
+      queCubre = hasta > 40 ? queCubre.slice(0, hasta + 1) : ''
+      cortadosSinCorregir++
+    }
+    libros.push({
+      id,
+      titulo: correcciones.titulo?.[id] ?? limpiarTitulo(f[C.titulo]),
+      autor: correcciones.autor?.[id] ?? f[C.autor].trim(),
+      tema: f[C.tema].trim(),
+      subtema: f[C.subtema].trim(),
+      nivel: f[C.nivel].trim(),
+      dificultad: entero(f[C.dificultad]),
+      idioma: f[C.idioma].trim(),
+      paginas: id in (correcciones.paginas ?? {}) ? correcciones.paginas![id] : entero(f[C.paginas]),
+      queCubre,
+      destino,
+      enApp: enAppDe(id),
+    })
   }
-  libros.push({
-    id,
-    titulo: correcciones.titulo?.[id] ?? limpiarTitulo(f[C.titulo]),
-    autor: correcciones.autor?.[id] ?? f[C.autor].trim(),
-    tema: f[C.tema].trim(),
-    subtema: f[C.subtema].trim(),
-    nivel: f[C.nivel].trim(),
-    dificultad: entero(f[C.dificultad]),
-    idioma: f[C.idioma].trim(),
-    paginas: id in (correcciones.paginas ?? {}) ? correcciones.paginas![id] : entero(f[C.paginas]),
-    queCubre,
-    destino,
-    enApp: {
-      problemas: nProblemas.get(id) ?? 0,
-      partidas: nPartidas.get(id) ?? 0,
-      finales: finalesPorLibro.get(id) ?? [],
-      aperturas: aperturasPorLibro.get(id) ?? [],
-      estrategia: estrategiaPorLibro.get(id) ?? [],
-    },
-  })
 }
 
 const idsLibros = new Set(libros.map((l) => l.id))

@@ -20,9 +20,11 @@
     comentarios?: Record<number, string>
     /** Si arranca reproduciendo sola (las partidas largas, mejor que no). */
     autoReproducir?: boolean
+    /** Media jugada en la que arranca el visor (0 = posición de partida). */
+    inicio?: number
   }
 
-  let { linea, alMover, comentarios, autoReproducir = true }: Props = $props()
+  let { linea, alMover, comentarios, autoReproducir = true, inicio = 0 }: Props = $props()
 
   let fens = $derived.by(() => {
     const lista = [linea.fen]
@@ -49,9 +51,8 @@
   $effect(() => {
     void linea
     untrack(() => {
-      idx = 0
       reproduciendo = autoReproducir
-      ir(0)
+      ir(inicio)
     })
   })
 
