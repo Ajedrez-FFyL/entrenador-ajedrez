@@ -99,6 +99,8 @@ const ADJETIVOS_ES: Record<string, string> = {
   Fianchetto: 'del Fianchetto',
   Central: 'Central',
   Rare: 'rara',
+  English: 'Inglés',
+  "King's Indian": 'Indio de Rey',
 }
 
 /** Traducción mecánica de las partes más comunes («X Variation» → «Variante X»); los nombres propios quedan igual. */
