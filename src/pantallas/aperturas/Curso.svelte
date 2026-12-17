@@ -14,6 +14,7 @@
   import LeccionPantalla from './Leccion.svelte'
   import SobreLaApertura from './SobreLaApertura.svelte'
   import PartidasModelo from './PartidasModelo.svelte'
+  import MapaApertura from './MapaApertura.svelte'
 
   interface Props {
     explicacion: Explicacion
@@ -27,7 +28,7 @@
 
   let curso = $state.raw<Curso>()
   let estado = $state.raw<EstadoCurso>()
-  let pestana = $state<'curso' | 'sobre' | 'modelo' | 'lineas' | 'partidas'>('curso')
+  let pestana = $state<'curso' | 'mapa' | 'sobre' | 'modelo' | 'lineas' | 'partidas'>('curso')
   let enPartidas = $state.raw<PartidasEnCurso>()
 
   async function cargarPartidas() {
@@ -199,6 +200,7 @@
 
     <div class="pestanas" role="tablist">
       <button role="tab" aria-selected={pestana === 'curso'} onclick={() => (pestana = 'curso')}>Curso</button>
+      <button role="tab" aria-selected={pestana === 'mapa'} onclick={() => (pestana = 'mapa')}>Mapa</button>
       <button role="tab" aria-selected={pestana === 'sobre'} onclick={() => (pestana = 'sobre')}>Sobre la apertura</button>
       <button role="tab" aria-selected={pestana === 'modelo'} onclick={() => (pestana = 'modelo')}>Partidas modelo</button>
       <button role="tab" aria-selected={pestana === 'lineas'} onclick={() => (pestana = 'lineas')}>Líneas</button>
@@ -230,6 +232,13 @@
           {/if}
         </section>
       {/each}
+    {:else if pestana === 'mapa'}
+      <MapaApertura
+        {curso}
+        {estado}
+        alAbrirLeccion={aprender}
+        alRepasar={(lineas, titulo) => (sesion = { lineas: lineas.slice(0, 10), modo: 'repasar', titulo: `${explicacion.nombre} · ${titulo}` })}
+      />
     {:else if pestana === 'sobre'}
       <SobreLaApertura {explicacion} {color} />
     {:else if pestana === 'modelo'}
