@@ -125,7 +125,12 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": [],
+   "aperturas": [
+    {
+     "id": "india-de-rey",
+     "nombre": "Defensa India de Rey"
+    }
+   ],
    "estrategia": []
   }
  },
@@ -344,7 +349,16 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": [],
+   "aperturas": [
+    {
+     "id": "gdr-cambio",
+     "nombre": "Gambito de Dama Rehusado: Variante del Cambio"
+    },
+    {
+     "id": "gdr-clasico",
+     "nombre": "Gambito de Dama Rehusado: Clásico (Cambridge Springs y Lasker)"
+    }
+   ],
    "estrategia": []
   }
  },
@@ -366,8 +380,24 @@
    "finales": [],
    "aperturas": [
     {
+     "id": "eslava",
+     "nombre": "Defensa Eslava"
+    },
+    {
      "id": "gambito-de-dama",
      "nombre": "Gambito de Dama"
+    },
+    {
+     "id": "gdr-cambio",
+     "nombre": "Gambito de Dama Rehusado: Variante del Cambio"
+    },
+    {
+     "id": "gdr-clasico",
+     "nombre": "Gambito de Dama Rehusado: Clásico (Cambridge Springs y Lasker)"
+    },
+    {
+     "id": "semieslava",
+     "nombre": "Defensa Semieslava"
     }
    ],
    "estrategia": []
@@ -1203,7 +1233,12 @@
    "problemas": 0,
    "partidas": 0,
    "finales": [],
-   "aperturas": [],
+   "aperturas": [
+    {
+     "id": "caro-kann",
+     "nombre": "Defensa Caro-Kann"
+    }
+   ],
    "estrategia": []
   }
  },
@@ -1304,6 +1339,10 @@
      "nombre": "Francesa Clásica y Steinitz"
     },
     {
+     "id": "francesa-tarrasch",
+     "nombre": "Francesa Tarrasch"
+    },
+    {
      "id": "francesa",
      "nombre": "Defensa Francesa"
     }
@@ -1357,6 +1396,10 @@
    "partidas": 0,
    "finales": [],
    "aperturas": [
+    {
+     "id": "francesa-clasica",
+     "nombre": "Francesa Clásica y Steinitz"
+    },
     {
      "id": "francesa-tarrasch",
      "nombre": "Francesa Tarrasch"
