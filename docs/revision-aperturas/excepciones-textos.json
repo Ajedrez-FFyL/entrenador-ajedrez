@@ -58,5 +58,20 @@
     "curso": "Peón dama con 2.Cf3",
     "campo": "notas[\"d2d4 d7d5 g1f3 c8f5 c2c4\"].porQue",
     "jugada": "Bg4"
+  },
+  {
+    "curso": "Gambito de Dama Rehusado: Variante del Cambio",
+    "campo": "notas[\"d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c4d5 e6d5 c1g5 c7c6 d1c2 f8e7 e2e3 e8h8\"].porQue",
+    "jugada": "Ne4"
+  },
+  {
+    "curso": "Gambito de Dama Rehusado: Clásico (Cambridge Springs y Lasker)",
+    "campo": "notas[\"d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 e2e3 e8h8 g1f3 h7h6\"].porQue",
+    "jugada": "Bd3"
+  },
+  {
+    "curso": "Apertura Escocesa",
+    "campo": "notas[\"e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 f1d3\"].porQue",
+    "jugada": "Bd3"
   }
 ]
