@@ -2,6 +2,13 @@
 
 Resumen para retomar el trabajo en cualquier sesión. El detalle de métodos y herramientas está en `CLAUDE.md`.
 
+## Fase A8 — «Sobre la apertura» en los cursos que faltan (2026-12-17, tanda chica)
+
+- Hechos: Alekhine, Escandinava, Pirc, Moderna y Nimzowitsch (textos de la pestaña y 14 notas de libros: 8 nuevas y 6 mejoradas). Faltan 72 cursos; la tanda grande espera la decisión de Mati.
+- Método: leer la sección de FCO y la introducción del libro de la familia, escribir con estructura y palabras propias, comparar cada texto con la fuente y reescribir lo que la siga de cerca, comprobar que las líneas citadas sean legales y correr `SOLO_NUEVAS=1 node scripts/verificar-explicaciones.ts 18 <cursos>`.
+- El control de copia de esta tanda lo hizo quien escribió los textos, no un revisor aparte.
+- Nimzowitsch no tiene `historia`: FCO no cuenta el origen del nombre.
+
 ## Fase A4 — Módulo «Estrategia» (2026-11-30, PR en borrador)
 
 - Sección nueva «Estrategia» (`src/pantallas/Estrategia.svelte`, `src/lib/estrategia/tipos.ts`). Link directo: `#/estrategia/tema/<id>` (`hashEstrategia` en `enlaces.ts`).
