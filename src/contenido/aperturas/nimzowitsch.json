@@ -3,6 +3,34 @@
   "nombre": "Defensa Nimzowitsch",
   "raiz": "e2e4 b8c6",
   "resumen": "El negro desarrolla el caballo de dama de entrada para presionar d4 y e5. A cambio tapa su peón de c y deja que las blancas ocupen el centro. Tras 2.d4 lo más enérgico es 2...d5, y si 3.e5 se llega a una estructura francesa en la que el caballo de c6 estorba al peón de c.",
+  "organizacion": "Con 1...Cc6 el negro desarrolla una pieza en lugar de mover un peón y espera a ver qué centro eligen las blancas. El curso se parte en la segunda jugada, porque 2.d4 y 2.Cf3 llevan a partidas muy distintas.\n\n2.d4 acepta la invitación. Lo más enérgico es 2...d5, una idea prestada de la Escandinava: si 3.exd5 Dxd5, la dama ataca d4 y las blancas no pueden echarla cómodamente con 4.Cc3, porque ese peón queda colgado. Por eso las líneas importantes son otras dos: 3.e5, que cierra el centro, y 3.Cc3, que permite 3...dxe4 4.d5 con un peón entregado a cambio de espacio y tiempo. La alternativa negra es 2...e5, todavía más provocadora.\n\n2.Cf3 es más prudente. El negro puede volver al terreno conocido con 2...e5, que ya es una partida abierta común, o mantener el espíritu de la defensa con 2...d6 y, tras 3.d4 Cf6 4.Cc3, la clavada 4...Ag4.\n\nHay un problema que se repite en todas las ramas y conviene tener presente al estudiar: el caballo de c6 tapa el peón de c. El negro casi nunca dispone de ...c5 y las blancas pueden molestar al caballo con d5. FCO la trata en pocas líneas y con desconfianza. Como arma sorpresa sirve; como defensa principal exige mucho trabajo propio.",
+  "caracterVariantes": [
+    {
+      "nombre": "2.d4 d5 3.e5",
+      "jugadas": "e2e4 b8c6 d2d4 d7d5 e4e5",
+      "texto": "Las blancas ganan espacio y la estructura se parece a una Francesa o a una Caro-Kann del Avance. La ventaja del negro es que el alfil de c8 puede salir a f5 antes de ...e6; la desventaja, que el caballo de c6 impide ...c5. Su ruptura pasa a ser ...f6."
+    },
+    {
+      "nombre": "2.d4 d5 3.Cc3",
+      "jugadas": "e2e4 b8c6 d2d4 d7d5 b1c3",
+      "texto": "Las blancas mantienen la tensión. Si 3...dxe4 4.d5, el caballo negro tiene que moverse y las blancas juegan con ventaja de espacio a cambio del peón. Si el negro no quiere esa lucha, 3...e6 lleva a una variante secundaria de la Francesa."
+    },
+    {
+      "nombre": "2.d4 d5 3.exd5",
+      "jugadas": "e2e4 b8c6 d2d4 d7d5 e4d5 d8d5",
+      "texto": "La dama negra queda activa en d5 y apunta a d4, así que las blancas tienen que defender antes de atacarla, en general con 4.Cf3. Juego abierto de piezas, con ...Ag4 y el enroque largo como ideas naturales del negro."
+    },
+    {
+      "nombre": "2.d4 e5",
+      "jugadas": "e2e4 b8c6 d2d4 e7e5",
+      "texto": "El negro discute el centro de frente. Las blancas pueden cambiar en e5, avanzar a d5 para echar al caballo o volver con 3.Cf3 a una Escocesa. Es la opción más arriesgada y la menos estudiada."
+    },
+    {
+      "nombre": "2.Cf3 d6",
+      "jugadas": "e2e4 b8c6 g1f3 d7d6",
+      "texto": "Un planteo cercano a la Pirc: después de 3.d4 Cf6 4.Cc3 Ag4 el negro presiona d4 con piezas. El avance d5 es el plan natural de las blancas y llega con ganancia de tiempo, porque ataca al caballo de c6."
+    }
+  ],
   "planesBlancas": [
     "Centro de peones con d4 y e4, o e5 para ganar espacio.",
     "Desarrollo normal; aprovechar que el negro no puede jugar ...c5 fácilmente."
@@ -71,13 +99,13 @@
       "porQue": "Defiende e4 desarrollando."
     },
     "e2e4 b8c6 g1f3 d7d6": {
-      "porQue": "Fiel al espíritu de 1...Cc6: contra d4, ...Cf6, Cc3 y ...Ag4."
+      "porQue": "Rechaza la oferta de pasar a 1.e4 e5 y sigue con su propio plan: ...Cf6 y ...Ag4 para presionar d4 con piezas."
     },
     "e2e4 b8c6 g1f3 e7e5": {
       "porQue": "Vuelve a 1.e4 e5: la forma de entrar en terreno conocido."
     },
     "e2e4 b8c6 d2d4 d7d5 b1c3 d5e4 d4d5": {
-      "porQue": "Gana espacio con tiempo y deja el peón de e4 como objetivo."
+      "porQue": "La idea de 3.Cc3: entrega el peón de e4 para echar al caballo y ganar espacio. El caballo negro tiene que elegir casilla enseguida."
     },
     "e2e4 b8c6 d2d4 e7e5 d4d5 c6e7": {
       "porQue": "El caballo se reacomoda: desde e7 irá a g6 y acompañará la ruptura ...f5. Las blancas ganaron espacio, pero el negro tiene un plan claro.",
@@ -405,7 +433,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 e4 Openings», 1...Cc6"
+      "capitulo": "«Other 1 e4 Openings», 1...Cc6 (p. 461)"
     },
     {
       "titulo": "Nimzowitsch Defence (Wikipedia en inglés)",
@@ -421,7 +449,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-17",
     "resultados": {
       "e2e4 b8c6": {
         "ok": true,

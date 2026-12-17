@@ -3,6 +3,40 @@
   "nombre": "Defensa Pirc",
   "raiz": "e2e4 d7d6",
   "resumen": "Defensa hipermoderna contra 1.e4: el negro deja que las blancas armen el centro con e4 y d4 y lo ataca después desde el costado, con el alfil en fianchetto en g7 y rupturas como ...c5, ...e5 o ...c6 y ...b5. A diferencia de la India de Rey, las blancas no jugaron c4, así que tienen más opciones de atacar.",
+  "organizacion": "En la Pirc el negro no discute el centro en las primeras jugadas: deja que las blancas pongan peones en e4 y d4, las obliga a defender e4 con ...Cf6 y recién entonces elige con qué ruptura atacar. El curso se organiza, entonces, por el esquema que eligen las blancas después de 1.e4 d6 2.d4 Cf6 3.Cc3 g6.\n\nLos esquemas van de lo más directo a lo más paciente. El Ataque Austriaco (4.f4) suma un tercer peón y amenaza con avanzar a e5. El sistema 4.Ae3, seguido de Dd2, es el más flexible: puede terminar en ataque al rey con Ah6 y enroque largo o en un desarrollo tranquilo. 4.Ag5 comparte esa idea con el alfil más activo y más expuesto. La Clásica (4.Cf3 y 5.Ae2) y el fianchetto (4.g3) no buscan atacar, sino dejar al negro sin contrajuego.\n\nDel lado negro hay tres rupturas para reconocer: ...c5, la más enérgica contra f4; ...e5, la natural contra los sistemas tranquilos; y ...c6 con ...b5, contra los planes con Ae3 y Dd2. Saber cuál corresponde a cada esquema es más útil que memorizar líneas largas.\n\nAntes de 3...g6 hay tres desvíos con vida propia: 3...e5 y 3...Cbd7, que buscan la Philidor por otro orden (el segundo es la Defensa León), y 3...c6, la Defensa Checa. Y las blancas pueden evitar 3.Cc3 con 3.Ad3 o con 3.f3, que apunta a una India de Rey Sämisch.",
+  "caracterVariantes": [
+    {
+      "nombre": "Ataque Austriaco, 5...c5",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 f2f4 f8g7 g1f3 c7c5",
+      "texto": "El negro golpea el centro antes de enrocar. Si las blancas toman en c5, ...Da5 recupera el peón y se llega a un tipo de juego siciliano. La prueba seria es 6.Ab5+ Ad7 7.e5 Cg4 8.e6, con posiciones tácticas en las que hay que conocer la teoría."
+    },
+    {
+      "nombre": "Ataque Austriaco, 5...O-O",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 f2f4 f8g7 g1f3 e8g8",
+      "texto": "El negro espera a ver dónde desarrollan las blancas. Contra 6.Ad3 juega 6...Cc6 (para ...e5) o 6...Ca6 (para ...c5); contra 6.Ae2 conviene 6...c5. Después de ...c5 y d5 aparece una estructura de Benoni: las blancas atacan por el flanco de rey y el negro, por el de dama."
+    },
+    {
+      "nombre": "4.Ae3 y Dd2",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 c1e3",
+      "texto": "Hoy es el sistema que más conviene preparar. Las blancas pueden cambiar el alfil de g7 con Ah6 y atacar, pero también elegir f4 o Cf3 según lo que haga el negro. La respuesta más usada es ...c6 con ...b5, muchas veces demorando ...Ag7 y el enroque para que Ah6 no gane tiempo."
+    },
+    {
+      "nombre": "Clásica (4.Cf3 y 5.Ae2)",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 g1f3 f8g7 f1e2 e8g8 e1g1",
+      "texto": "Las blancas no dan objetivos y el negro tiene que preparar ...e5 con cuidado. Las dos maneras principales son 6...Ag4, que presiona al defensor de d4 y e5, y 6...c6, que deja listas ...Cbd7, ...Dc7 o ...Da5. Es un juego de maniobras: pesa más entender la estructura que recordar variantes."
+    },
+    {
+      "nombre": "4.Ag5",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 c1g5",
+      "texto": "Las blancas preparan Dd2 y Ah6 o f4. Como el alfil puede ser molestado con ...h6 y ...g5, el negro tiene recursos concretos; también puede jugar 4...c6 para contestar 5.Dd2 con 5...b5. El cambio en f6 no lo asusta mientras pueda reabrir la diagonal de g7 con ...f5."
+    },
+    {
+      "nombre": "Fianchetto (4.g3)",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 g2g3",
+      "texto": "Con el alfil en g2, e4 queda muy firme. El negro llega a ...e5 sin dificultad, pero después tiene que decidir cuándo cambiar en d4, y ...c5 funciona peor que en otros sistemas. Partidas lentas, de tensión en el centro."
+    }
+  ],
+  "historia": "Lleva el nombre de Vasja Pirc (1909-1980), que la jugó en las décadas de 1940 y 1950; FCO señala que en Rusia también se la asocia con Anatoly Ufimtsev. El mismo libro cuenta que en 1941 Max Euwe la despachaba en pocas líneas, y que el auge de la India de Rey, después de la guerra, ayudó a que se la tomara en serio.",
   "planesBlancas": [
     "Ataque Austriaco (f4): ganar espacio y empujar e5 para echar al caballo de f6.",
     "Sistema 150 (Ae3, Dd2, Ah6): cambiar el alfil de g7 y atacar con h4-h5.",
@@ -269,7 +303,7 @@
       "porQue": "Avanza el peón g para echar al caballo de f6."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 g2g3": {
-      "porQue": "Prepara el fianchetto: esquema tranquilo."
+      "porQue": "El fianchetto refuerza e4 y apunta a una partida de maniobras. La idea es que el negro no encuentre un buen momento para cambiar en d4 ni pueda apoyarse en ...c5."
     },
     "e2e4 d7d6 d2d4 g8f6 g1f3": {
       "porQue": "Según Stockfish es un error: era mejor 3. Cc3 (+0,5 contra −0,7, para el bando que juega).",
@@ -282,7 +316,7 @@
       "porQue": "Avanza el peón g para echar al caballo de f6."
     },
     "e2e4 d7d6 d2d4 g8f6 f2f3": {
-      "porQue": "Sostiene e4: esquema de India de Rey con f3."
+      "porQue": "Sostiene e4 y deja libre el peón de c: con c4 y Cc3 se llega a una India de Rey Sämisch. Suele gustarles a jugadores de 1.d4. El negro puede aceptar el cambio de apertura o buscar otra cosa con 3...e5 o 3...d5."
     },
     "e2e4 d7d6 d2d4 g8f6 f2f3 e7e5": {
       "porQue": "Golpea el centro."
@@ -1025,6 +1059,9 @@
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 c1g5 f8g7 f2f4 e8g8 g1f3": {
       "porQue": "Desarrolla."
+    },
+    "e2e4 d7d6 d2d4 g8f6 f1d3": {
+      "porQue": "Defiende e4 sin tapar el peón de c, de modo que después puede venir c3 y un centro muy firme. No intenta refutar la Pirc: le quita al negro sus golpes habituales. 3...e5 es la respuesta con más carácter."
     }
   },
   "fuentes": [
@@ -1034,7 +1071,7 @@
     },
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Pirc Defence»"
+      "capitulo": "«Pirc Defence» (p. 453 a 460)"
     },
     {
       "titulo": "Pirc Defence (Wikipedia en inglés)",
@@ -1054,7 +1091,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-17",
     "resultados": {
       "e2e4 d7d6": {
         "ok": true,
@@ -2335,6 +2372,10 @@
       "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 c1g5 f8g7 f2f4 e8g8 g1f3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "e2e4 d7d6 d2d4 g8f6 f1d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
       }
     }
   }
