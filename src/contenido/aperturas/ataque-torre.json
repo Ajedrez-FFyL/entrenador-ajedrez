@@ -3,6 +3,40 @@
   "nombre": "Ataque Torre",
   "raiz": "d2d4 g8f6 g1f3 e7e6 c1g5",
   "resumen": "El sistema de Carlos Torre: d4, Cf3 y Ag5 sin jugar c4, seguido de e3, Cbd2, c3 y Ad3. Es sencillo de jugar y tiene potencial de ataque contra el enroque negro si el negro se desarrolla sin un plan claro, como le pasó a Lasker contra Torre en 1925. La respuesta más común es ...c5, y la más aguda ...c5 con ...Db6, que ataca b2.",
+  "organizacion": "El Ataque Torre es un esquema más que una lista de variantes. Son d4, Cf3 y Ag5, casi siempre seguidos de e3, Cbd2, c3 y Ad3, sin jugar c4. A diferencia del Londres, el alfil clava el caballo de f6, de modo que Axf6 está siempre en el aire. El árbol se parte por la respuesta del negro en la tercera jugada.\n\nLa más popular, según FCO, es 3...c5, que ataca d4. Contra ella el negro tiene tres caminos. La tranquila es ...Ae7, que deja abierta la elección entre ...d6 y ...d5. La arriesgada es ...Db6, que entrega b2 a cambio de complicaciones. El fianchetto inmediato ...b6 falla por d5. Con 3...d5 FCO admite que es difícil valorar la posición. Con 3...h6 el negro le pregunta al alfil.\n\nDos temas se repiten. El primero es la casilla b2, que queda sin alfil defensor. El segundo es qué hace el alfil ante ...h6. Puede cambiar en f6 y ocupar el centro con e4, o retirarse a h4 y aceptar que el negro lo eche con ...g5.\n\nConviene empezar por 3...c5 4.e3 Ae7 5.Cbd2 b6 6.Ad3, que muestra el esquema de siempre. Después se estudian 3...d5 con c3 y Ad3 y luego 3...h6. Por último queda la rama con ...Db6, que para FCO es una variante «para especialistas».",
+  "caracterVariantes": [
+    {
+      "nombre": "3...c5 y 4...Db6, el peón envenenado",
+      "jugadas": "d2d4 g8f6 g1f3 e7e6 c1g5 c7c5 e2e3 d8b6 b1d2 b6b2 f1d3",
+      "texto": "Es la rama más aguda. El negro ataca b2 con la dama y el blanco entrega el peón a cambio de desarrollo y ataque. FCO no se anima a decir si el peón da compensación suficiente, pero la línea se cobró tantas víctimas que quedó reservada a especialistas."
+    },
+    {
+      "nombre": "3...c5 con ...Ae7 y ...b6",
+      "jugadas": "d2d4 g8f6 g1f3 e7e6 c1g5 c7c5 e2e3 f8e7 b1d2 b7b6 f1d3",
+      "texto": "Es la posición de referencia del curso. El negro rompe la clavada de antemano y pospone la elección entre ...d6 y ...d5. El blanco sigue con Cbd2 y Ad3, y su plan es e4 o c4 según cómo se acomode el negro. Es una partida de maniobra, sin teoría concreta que memorizar."
+    },
+    {
+      "nombre": "3...d5 con c3 y Ad3",
+      "jugadas": "d2d4 g8f6 g1f3 e7e6 c1g5 d7d5 e2e3 c7c5 c2c3 b8c6 f1d3",
+      "texto": "El negro arma una posición parecida a la del Colle, pero con el alfil de dama del blanco fuera. El blanco sostiene d4 con c3 y desarrolla el alfil de f1 en su mejor diagonal. El negro presiona d4 con ...c5 y ...Cc6, y puede preparar ...Db6."
+    },
+    {
+      "nombre": "3...h6 4.Axf6 y e4",
+      "jugadas": "d2d4 g8f6 g1f3 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6",
+      "texto": "El negro obliga al alfil a decidir y se queda con la pareja de alfiles. El blanco tiene un centro perfecto con e4. Para FCO, cuesta decidir si pesa más el centro blanco o la pareja de alfiles. Cox, que escribe desde el lado negro, contesta con ...d6: así frena e5 y mantiene el centro cerrado."
+    },
+    {
+      "nombre": "3...c5 y 4...b6 contra d5",
+      "jugadas": "d2d4 g8f6 g1f3 e7e6 c1g5 c7c5 e2e3 b7b6 d4d5 e6d5 b1c3",
+      "texto": "FCO desaconseja el fianchetto inmediato con 4...b6 por la sorpresa 5.d5. El blanco gana espacio y corta la diagonal del alfil que iba a b7. Después de ...exd5, Cc3 desarrolla con tempo. Sirve como advertencia sobre el orden de jugadas."
+    },
+    {
+      "nombre": "3...Ae7 y ...d5 con Cbd2",
+      "jugadas": "d2d4 g8f6 g1f3 e7e6 c1g5 f8e7 b1d2 d7d5 e2e3 b8d7 f1d3",
+      "texto": "El negro rompe la clavada y juega ...d5, mientras el blanco desarrolla con Cbd2 y e3. Con ...Cbd7 el negro refuerza f6, y Ad3 completa el desarrollo del blanco. Queda una posición sólida, donde el blanco prepara e4 o c4 y el negro busca ...c5."
+    }
+  ],
+  "historia": "FCO atribuye el nombre a Carlos Torre, jugador mexicano. Con este esquema ganó muchas partidas en los años veinte, entre ellas su victoria sobre el campeón mundial Lasker en 1925.",
   "planesBlancas": [
     "e3, Cbd2, c3, Ad3 y enroque; después e4 para abrir el centro.",
     "Atacar en el flanco de rey si el negro enroca sin contrajuego."
@@ -106,7 +140,7 @@
       "porQue": "Toma el peón."
     },
     "d2d4 g8f6 g1f3 e7e6 c1g5 c7c5 e2e3 b7b6": {
-      "porQue": "Prepara ...Ab7.",
+      "porQue": "FCO desaconseja 4...b6, porque el blanco responde con la sorpresa 5.d5 y gana espacio.",
       "inferior": true
     },
     "d2d4 g8f6 g1f3 e7e6 c1g5 d7d5": {
@@ -503,12 +537,22 @@
     },
     "d2d4 g8f6 g1f3 e7e6 c1g5 f8e7 b1d2 d7d5 e2e3 e8g8 f1d3 c7c5 c2c3 b7b6 f3e5 c8b7": {
       "porQue": "Desarrolla."
+    },
+    "d2d4 g8f6 g1f3 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6": {
+      "porQue": "Cox propone clausurar el centro con ...d6 y ...Cd7. El blanco está más desarrollado, así que al principio hay que cuidar al rey. El alfil de casillas negras, sin oponente, es el activo del negro a largo plazo."
+    },
+    "d2d4 g8f6 g1f3 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6 b1c3 b8d7 d1d2 f6d8": {
+      "porQue": "Cox considera necesaria la retirada ...Dd8: sin ella, ...c5 se contesta con e5. Luego el negro sigue con ...a6, ...b5 y ...Ab7 y logra un juego parecido al de una Siciliana."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 Nf6 Openings», sección «Torre Attack»"
+      "capitulo": "«Other 1 d4 Nf6 Openings», pp. 166-167: sección «Torre Attack» (3...c5, 4...Db6, 4...b6 y 3...h6)"
+    },
+    {
+      "titulo": "John Cox — Dealing with d4 Deviations (Everyman Chess, 2005)",
+      "capitulo": "cap. 3 «The Torre Attack», línea A (3...h6 4.Axf6 Dxf6 5.e4 d6)"
     },
     {
       "titulo": "Torre Attack (Wikipedia en inglés)",
@@ -528,7 +572,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 g1f3 e7e6 c1g5": {
         "ok": true,
@@ -1149,6 +1193,14 @@
       "d2d4 g8f6 g1f3 e7e6 c1g5 f8e7 b1d2 d7d5 e2e3 e8g8 f1d3 c7c5 c2c3 b7b6 f3e5 c8b7": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,5 para el bando que mueve"
+      },
+      "d2d4 g8f6 g1f3 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,0 para el bando que mueve"
+      },
+      "d2d4 g8f6 g1f3 e7e6 c1g5 h7h6 g5f6 d8f6 e2e4 d7d6 b1c3 b8d7 d1d2 f6d8": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
       }
     }
   }

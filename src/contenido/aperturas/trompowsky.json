@@ -4,6 +4,40 @@
   "nombre": "Ataque Trompowsky",
   "raiz": "d2d4 g8f6 c1g5",
   "resumen": "Las blancas sacan el alfil a g5 enseguida y amenazan cambiarlo por el caballo para doblar los peones negros. Evita casi toda la teoría de las defensas indias. El negro suele responder ...Ce4 (mueve otra vez el caballo, pero ataca el alfil), ...e6 o ...d5.",
+  "organizacion": "El curso se organiza por la respuesta del negro a 2.Ag5. El blanco amenaza Axf6 para doblarle los peones. Cada defensa resuelve esa amenaza de un modo distinto. 2...d5 y 2...g6 la aceptan, 2...e6 la evita porque la dama retoma, y 2...Ce4 y 2...c5 contraatacan de inmediato.\n\nLas ramas se agrupan por carácter. Con 2...d5 y 2...g6 el blanco cambia en f6, juega e3 y se enfrenta a la pareja de alfiles negra con una estructura sana. Con 2...Ce4 3.Af4 todo depende de una decisión. Con f3 y e4 se llega a algo parecido a un Blackmar-Diemer. Sin ellas el camino es sereno. Con 2...c5 3.d5 Db6 el blanco ofrece b2 a cambio de desarrollo.\n\nFCO nombra como defensas principales 2...d5, 2...Ce4 y 2...e6. Cox recomienda 2...e6 desde el lado negro. Dembo prefiere 2...c5, pensando en la dama negra sobre b2.\n\nPara empezar conviene 2...d5 3.Axf6 exf6 4.e3, que muestra la estructura base de la apertura. Después se estudia 2...Ce4 3.Af4, y al final las ramas agudas con 2...c5 y 2...e6.",
+  "caracterVariantes": [
+    {
+      "nombre": "2...d5 y el cambio en f6",
+      "jugadas": "d2d4 g8f6 c1g5 d7d5 g5f6 e7f6 e2e3 f8d6",
+      "texto": "El negro acepta los peones doblados y se queda con la pareja de alfiles y la columna e abierta. El blanco responde con e3 y desarrolla con calma, mientras el negro coloca el alfil en d6 y enroca. Es la línea que ilustra la idea central de la apertura: ¿pesan más los alfiles negros o la estructura sana del blanco?"
+    },
+    {
+      "nombre": "2...Ce4 y 3.Af4 con f3",
+      "jugadas": "d2d4 g8f6 c1g5 f6e4 g5f4 d7d5 f2f3 e4f6",
+      "texto": "El negro mueve el caballo a e4 y lo sostiene con ...d5. El blanco lo echa con f3 y el caballo vuelve a f6. Si el blanco sigue con e4, FCO lo compara con un gambito Blackmar-Diemer que ya trae Af4 jugada: se entrega un peón por desarrollo."
+    },
+    {
+      "nombre": "2...Ce4 3.Af4 c5 con jaque en a5",
+      "jugadas": "d2d4 g8f6 c1g5 f6e4 g5f4 c7c5 f2f3 d8a5 c2c3 e4f6 d4d5",
+      "texto": "El negro ataca d4 con ...c5, y f3 echa al caballo. El jaque ...Da5+ lo mantiene un momento en e4, pero c3 lo tapa y el caballo vuelve a f6. Entonces d5 gana espacio en el centro y cierra la posición, con el alfil bien ubicado en f4."
+    },
+    {
+      "nombre": "2...e6 y 3.e4 h6",
+      "jugadas": "d2d4 g8f6 c1g5 e7e6 e2e4 h7h6 g5f6 d8f6",
+      "texto": "El negro evita los peones doblados porque la dama retoma en f6. Cox lo recomienda por su poca carga teórica. El blanco ocupa el centro con e4 y, tras ...h6, debe cambiar en f6. Queda un centro blanco fuerte contra la pareja de alfiles negra."
+    },
+    {
+      "nombre": "2...c5 y 3.d5 Db6",
+      "jugadas": "d2d4 g8f6 c1g5 c7c5 d4d5 d8b6 b1c3 b6b2",
+      "texto": "Es la línea más afilada. El negro ataca b2 con la dama y el blanco la entrega por desarrollo con Cc3. Dembo llama a 3.d5 el gambito de Vaganian y sugiere cerrar el centro con ...e5 para completar el desarrollo. Es una partida de iniciativa contra material."
+    },
+    {
+      "nombre": "2...g6 y el cambio en f6",
+      "jugadas": "d2d4 g8f6 c1g5 g7g6 g5f6 e7f6 e2e3 d7d5",
+      "texto": "Funciona como 2...d5: el blanco cambia en f6 y el negro retoma con el peón de e. Después de e3, el negro elige entre ...d5 y el fianchetto con ...Ag7. De nuevo se enfrentan la pareja de alfiles negra y la estructura sana del blanco. Sirve para ver que la idea es la misma contra distintas defensas."
+    }
+  ],
+  "historia": "El nombre viene del brasileño Octavio Trompowsky. Según FCO, la usó en los años treinta y cuarenta, y el auge llegó recién en los ochenta, empezando por Gran Bretaña. Rovedo agrega que Trompowsky la difundió entre 1935 y 1940 y la jugó en el Torneo de las Naciones de Buenos Aires, en 1939.",
   "planesBlancas": [
     "Cambiar en f6 cuando deje peones doblados.",
     "Contra ...Ce4, Af4 y f3 para echar al caballo y armar el centro."
@@ -64,7 +98,7 @@
       "porQue": "Las blancas ocupan el centro aprovechando la clavada."
     },
     "d2d4 g8f6 c1g5 e7e6 e2e4 h7h6": {
-      "porQue": "Pregunta al alfil antes de que e5 se vuelva una amenaza.",
+      "porQue": "Es el punto de 3...h6. Si el blanco juega 4.Ah4, ...g5 y ...Cxe4 le cuestan el peón, así que 4.Axf6 es casi forzada, según Cox. Con 5.Cf3 se llega a una posición del Ataque Torre.",
       "porQueNo": [
         {
           "uci": "d7d5",
@@ -149,7 +183,7 @@
       ]
     },
     "d2d4 g8f6 c1g5 f6e4 g5f4 d7d5 f2f3": {
-      "porQue": "Echa al caballo de e4 y prepara e4."
+      "porQue": "Con f3 y e4 el blanco ofrece un peón y obliga al negro a defenderse con precisión, según FCO. Si no juega f3, la partida baja de temperatura."
     },
     "d2d4 g8f6 c1g5 f6e4 g5f4 d7d5 f2f3 e4f6": {
       "porQue": "El caballo vuelve a f6."
@@ -531,6 +565,9 @@
     },
     "d2d4 g8f6 c1g5 g7g6 g5f6 e7f6 e2e3 f8g7 g2g3 e8g8 f1g2 d7d6 g1e2 f6f5 e1g1": {
       "porQue": "Enroca."
+    },
+    "d2d4 g8f6 c1g5 c7c5 e2e3": {
+      "porQue": "Para Dembo, 3.e3 deja b2 sin protección: tras 3...Db6, el blanco casi está obligado a dar un peón con 4.dxc5."
     }
   },
   "fuentes": [
@@ -541,6 +578,14 @@
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
       "capitulo": "«Other 1 d4 Nf6 Openings», sección «Trompowsky Attack»"
+    },
+    {
+      "titulo": "Salomão Rovedo — Apertura Trompowsky, una desconocida (Ajedrez 6000, 1977)",
+      "capitulo": "artículo completo (historia de la apertura)"
+    },
+    {
+      "titulo": "John Cox — Dealing with d4 Deviations (Everyman Chess, 2005)",
+      "capitulo": "cap. 1 «The Trompowsky» (2...e6 3.e4 h6 4.Axf6 Dxf6)"
     },
     {
       "titulo": "Trompowsky Attack (Wikipedia en inglés)",
@@ -560,7 +605,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c1g5": {
         "ok": true,
@@ -1205,6 +1250,10 @@
       "d2d4 g8f6 c1g5 g7g6 g5f6 e7f6 e2e3 f8g7 g2g3 e8g8 f1g2 d7d6 g1e2 f6f5 e1g1": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
+      },
+      "d2d4 g8f6 c1g5 c7c5 e2e3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,0 para el bando que mueve"
       }
     }
   }
