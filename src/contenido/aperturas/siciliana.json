@@ -3,6 +3,30 @@
   "nombre": "Defensa Siciliana",
   "raiz": "e2e4 c7c5",
   "resumen": "Con 1...c5 el negro impide el centro ideal (d4) igual que con 1...e5, pero sin ofrecer los blancos típicos de las aperturas abiertas: no hay peón en e5 que atacar ni un f7 expuesto en la diagonal a2-g8. Controla el centro desde el flanco y se guarda la ruptura ...d5 y el plan ...a6 y ...b5. Las blancas tienen tres caminos: cerrar el juego con d3 (Siciliana Cerrada), preparar d4 con c3 (Alapin) o jugar d4 y retomar con pieza (Siciliana Abierta). En la Abierta tienen espacio y desarrollo fácil; el negro, una mayoría central de dos peones contra uno, la columna c semiabierta y una posición compacta y elástica. Por eso casi siempre el juego es agudo.",
+  "organizacion": "La Siciliana parte de una idea simple: el negro deja el centro vacío y lo discute desde el borde del tablero. Con ...c5 le quita d4 a las blancas, y en el ala de dama gana un plan propio, con ...a6 y ...b5. La ruptura ...d5 queda guardada para cuando convenga.\n\nEste curso es la raíz de un árbol grande, y buena parte del material vive en cursos hijos. Según cómo plantean las blancas la segunda jugada, hay tres familias. Con 2.Cc3 o 2.d3 esperan y arman un ataque por el flanco de rey, y es la Siciliana Cerrada. Con 2.c3 preparan un centro de peones, y es la Alapin. Con 2.Cf3 y 3.d4 abren el juego y recapturan con una pieza, que es la Siciliana Abierta.\n\nLa Abierta concentra casi toda la teoría. El negro elige entre 2...d6, 2...Cc6 y 2...e6. Cada una lleva a variantes con curso propio: Najdorf, Dragón, Clásica, Scheveningen, Sveshnikov, Taimanov y Kan. También tienen curso aparte el Gambito Smith-Morra (2.d4) y el Gran Premio (2.f4). Acá quedan las desviaciones del negro en la segunda jugada: 2...a6, 2...Cf6 y 2...g6.\n\nConviene empezar por la posición tras 4.Cxd4. Casi todas las variantes se parecen y se cruzan por transposición, así que lo que se aprende en una sirve en las demás.",
+  "caracterVariantes": [
+    {
+      "nombre": "Siciliana Abierta (2.Cf3 d6 3.d4)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3",
+      "texto": "Es la posición central de la Siciliana: de acá salen la Najdorf, el Dragón y la Clásica. Las blancas cambian el peón de d a cambio de espacio y de un desarrollo cómodo. El negro se queda con dos peones centrales contra uno y con la columna c abierta, que le da contrajuego. Es un buen punto de partida para estudiar toda la apertura."
+    },
+    {
+      "nombre": "O'Kelly (2...a6)",
+      "jugadas": "e2e4 c7c5 g1f3 a7a6",
+      "texto": "Con 2...a6 el negro quiere que 3.d4 pierda atractivo. Tras 3...cxd4 4.Cxd4 Cf6 5.Cc3 e5 obtiene una Najdorf donde el alfil de rey aún puede salir a c5 o a b4. Pero las blancas no están obligadas a abrir el juego. Con 3.c3 entran en una Alapin donde ...a6 se parece mucho a un tiempo perdido."
+    },
+    {
+      "nombre": "Nimzowitsch (2...Cf6)",
+      "jugadas": "e2e4 c7c5 g1f3 g8f6",
+      "texto": "Se parece a la Alekhine, pero con ...c5 ya jugado. Tras 3.e5 Cd5 las blancas no pueden armar el gran centro de peones. El costo aparece con 4.Cc3. Si el negro cambia en c3, 5.dxc3 deja a las blancas mejor que en la Alekhine, porque ...d6 se vuelve poco atractivo. Por eso el negro prefiere 4...e6 y, después de 5.Cxd5 exd5 6.d4, llega a la posición básica de la variante."
+    },
+    {
+      "nombre": "Dragón Hiperacelerado (2...g6)",
+      "jugadas": "e2e4 c7c5 g1f3 g7g6",
+      "texto": "Con 2...g6 el negro hace el fianchetto sin mover todavía el caballo de b8. Así esquiva la Rossolimo, que aparece tras 2...Cc6 3.Ab5. A cambio debe prepararse para 3.c3, que se parece a la Alapin, y para 3.d4 cxd4 4.Dxd4. También es un camino hacia el Dragón Acelerado, si después de 3.d4 cxd4 4.Cxd4 sigue ...Cc6 o ...Ag7."
+    }
+  ],
+  "historia": "Según FCO, el nombre de la Siciliana se conoce desde el siglo XVII y los primeros análisis teóricos serios son del XIX. Su auge llegó en el siglo XX, cuando 1...c5 desplazó a 1...e5 y a la escuela clásica como la defensa más popular contra 1.e4.",
   "planesBlancas": [
     "Siciliana abierta (Cf3 y d4): desarrollo rápido, centralizar el caballo en d4 y atacar en el flanco de rey (f4, g4, a veces enroque largo).",
     "Usar la casilla d5 (Cd5) y los ataques al peón de d6.",
@@ -28,10 +52,10 @@
   "trampas": [],
   "notas": {
     "e2e4 c7c5": {
-      "porQue": "Controla d4 desde el costado y prepara cambiar un peón de flanco por uno central."
+      "porQue": "Es una jugada de flanco: el negro no ocupa el centro, lo vigila. Parece pasivo, pero para FCO de ahí sale su fuerza, y hoy 1...c5 es la prueba más seria para 1.e4. Además da un plan propio, con ...a6 y ...b5, sin depender de ...d5."
     },
     "e2e4 c7c5 g1f3": {
-      "porQue": "Prepara d4: es el camino a la Siciliana abierta."
+      "porQue": "Es la entrada lógica a la Siciliana Abierta: amenaza 3.d4 sin comprometerse. El negro debe decidir ya su plan, y para FCO las jugadas serias son 2...Cc6, 2...e6 y 2...d6, que abren las grandes variantes. Conviene que su elección también funcione si las blancas no juegan 3.d4."
     },
     "e2e4 c7c5 g1f3 d7d6": {
       "porQue": "Prepara ...Cf6 sin que e5 lo eche, y abre la diagonal del alfil de c8.",
@@ -43,7 +67,7 @@
       ]
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4": {
-      "porQue": "Abre el centro: las blancas ganan desarrollo a cambio de la mayoría central negra."
+      "porQue": "Con 3.d4 cxd4 las blancas recapturan con una pieza, lo que FCO clasifica como «Plan C». Consiguen espacio y desarrollo cómodo, pero el negro recibe la columna c y dos peones centrales contra uno. Según FCO, fue en posiciones así donde cambió la valoración de la apertura: de pasiva para el negro a dinámica para ambos."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4": {
       "porQue": "Toma el peón central con el de flanco: el negro queda con más peones en el centro.",
@@ -282,7 +306,7 @@
       "porQue": "Desarrolla y ataca e4."
     },
     "e2e4 c7c5 d2d4": {
-      "porQue": "Ofrece el cambio en d4 de inmediato: puede llevar al Gambito Smith-Morra con c3."
+      "porQue": "Este es el Gambito Smith-Morra, que tiene su propio curso. Las blancas cambian d4 para jugar c3 y conseguir piezas activas. No quieren recapturar con la dama, porque le regalaría a ...Cc6 una jugada de desarrollo. FCO lo considera una variante para especialistas."
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 e7e6 f1c4 d8c7": {
       "porQue": "Pone la dama en la columna c, frente a la torre que el blanco va a llevar a c1.",
@@ -1926,7 +1950,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence»: introducción, «2 Nf3», «Classical Variation», «Taimanov Variation» y «Scheveningen Variation»"
+      "capitulo": "pp. 389-391 «Sicilian Defence»: introducción (planes A, B y C), Gambito Morra y Gambito del Ala, inicio de «Closed Sicilian»; pp. 400-403, «2 Nf3» con 2...Cc6, 2...e6, 2...d6 y las variantes 2...g6, 2...a6 y 2...Cf6"
     },
     {
       "titulo": "Dorian Rogozenko — Anti-Sicilians: A Guide for Black (Gambit, 2003)",
@@ -1962,7 +1986,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5": {
         "ok": true,

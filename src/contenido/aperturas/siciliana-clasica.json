@@ -3,6 +3,35 @@
   "nombre": "Siciliana Clásica (Richter-Rauzer y Sozin)",
   "raiz": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6",
   "resumen": "La forma más clásica de jugar la Siciliana: ...d6, ...Cf6 y ...Cc6, desarrollo sano sin comprometer nada. Contra el tranquilo 6.Ae2, el negro elige entre ...e6 (Scheveningen), ...g6 (Dragón) o ...e5 (Boleslavsky). Por eso las blancas buscaron algo más incisivo: 6.Ag5, el Ataque Richter-Rauzer, con Dd2 y enroque largo; y 6.Ac4, el Ataque Sozin, con el alfil apuntando a f7 y la idea f4-f5 (o la versión de Velimirovic, con De2 y enroque largo).",
+  "organizacion": "Este curso parte de la posición tras 5...Cc6, a la que se llega tanto por 2...d6 como por 2...Cc6. Todo depende de la sexta jugada blanca, y hay dos estilos. 6.Ae2 es el desarrollo tranquilo y deja al negro elegir su estructura. 6.Ag5 y 6.Ac4 buscan limitar esa elección. Según FCO, hacen poco atractivos a ...g6 y ...e5, y el negro termina casi siempre con ...e6.\n\nFrente a 6.Ae2 el negro dispone de ...e6 (Scheveningen), ...g6 (Dragón) y ...e5 (Boleslavsky). Las dos primeras son cursos aparte. Acá se estudia la tercera: el negro admite un hueco en d5 a cambio de piezas activas y de la ruptura ...d5.\n\nEn el Richter-Rauzer las blancas se preparan para enrocar largo, con Dd2, y atacar por el flanco de rey. El negro elige entre ...a6 con ...b5, o ...Ae7 con enroque corto. El peón de d6 es el blanco, con Cdb5 o con un cambio en f6. En la Sozin el alfil de c4 mira hacia f7. Las blancas avanzan f4 y f5, o pasan al Velimirovic, con De2, enroque largo y g4.\n\nComo orden de estudio, primero el Richter-Rauzer con ...Ae7, que muestra los temas de d6 y de la clavada. Después la Sozin. La Boleslavsky es la más serena. El Velimirovic queda para el final: exige una preparación seria y improvisarlo es muy arriesgado.",
+  "caracterVariantes": [
+    {
+      "nombre": "Boleslavsky (6.Ae2 e5)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1e2 e7e5",
+      "texto": "Es la rama más calma del curso. Con ...e5 el negro admite un hueco en d5 y lo compensa con piezas bien ubicadas. Tras 7.Cb3 Ae7 y el enroque, el alfil sale a e6 para preparar ...d5. Si las blancas juegan f4 para impedirlo, responde con ...a5 y ...Cb4. FCO destaca que, en los años cuarenta, aceptar ese hueco sin compensación visible fue un descubrimiento revolucionario."
+    },
+    {
+      "nombre": "Richter-Rauzer con 7...a6",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 c1g5 e7e6 d1d2 a7a6 e1a1",
+      "texto": "Con 7...a6 el negro frena Cdb5 y prepara ...b5. Las blancas enrocan largo y eligen dónde poner el alfil. En e3 buscan espacio con f3 y g4. En f4 atacan d6, lo que obliga a ...Ad7. Si se cambia en f6 y el negro recaptura con el peón de g, aparece el rasgo propio del Richter-Rauzer. Los peones f doblados dan pareja de alfiles y control del centro, pero quedan expuestos a f4-f5."
+    },
+    {
+      "nombre": "Richter-Rauzer con 7...Ae7",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 c1g5 e7e6 d1d2 f8e7 e1a1 e8h8",
+      "texto": "Es la forma más antigua y clásica de jugar. El negro completa su desarrollo y deja el peón de d6 expuesto, aunque a las blancas les cuesta aprovecharlo. Si 9.Cdb5 Da5, el peón se entrega, pero queda un alfil fuerte en f6 y una clavada en la columna d. Las ramas principales son 9.Cb3 y 9.f4. Contra 9.f4 el negro prepara ...e5 con 9...h6."
+    },
+    {
+      "nombre": "Ataque Sozin (6.Ac4)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1c4 e7e6 c1e3 f8e7 c4b3 e8h8 e1h1",
+      "texto": "Con el alfil en c4, f7 queda bajo presión y ...g6 y ...e5 resultan dudosas. El plan blanco es f4 y f5, que ataca e6 y, si ese peón desaparece, regala d5 a las piezas blancas. Como referencia, FCO toma la línea 10.f4 Cxd4 11.Axd4 b5 12.e5, que lleva a un peón blanco pasado en d6. Su evaluación sigue siendo incierta: nadie sabe con certeza quién está mejor."
+    },
+    {
+      "nombre": "Ataque Velimirovic",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1c4 e7e6 c1e3 f8e7 d1e2 a7a6 e1a1 d8c7",
+      "texto": "Acá las blancas enrocan largo después de De2 y no de Dd2, así que ...Cg4 deja de molestar. Con el rey en el otro ala, el avance g4-g5 se vuelve una amenaza real. El negro contesta con ...b5 y ...Cxd4 para jugar por la columna c. Hay sacrificios de pieza en d5 y mucha teoría. FCO lo considera apto solo para quien lo estudió a fondo."
+    }
+  ],
+  "historia": "Para FCO, esta posición fue la puerta de entrada de la Siciliana en la época del ajedrez clásico, con 6.Ae2 como prueba natural. Hacia mediados del siglo XX las blancas necesitaron algo más incisivo, y de ahí vinieron el Richter-Rauzer y la Sozin. El manejo moderno del primero, con Dd2 y enroque largo, se debe a Vsevolod Rauzer.",
   "planesBlancas": [
     "Richter-Rauzer: Ag5, Dd2, O-O-O y f4, presionando d6; si Axf6 gxf6, atacar la estructura con f4-f5.",
     "Sozin: Ac4-b3, f4-f5 contra e6 o e5; Velimirovic: De2, O-O-O y g4-g5."
@@ -35,7 +64,7 @@
       "porQue": "Variante Boleslavsky: acepta el hueco en d5 a cambio de juego activo y la ruptura ...d5 más adelante."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 c1g5 e7e6": {
-      "porQue": "Lo más común contra el Rauzer: prepara ...Ae7 para romper la clavada.",
+      "porQue": "Frente a 6.Ag5 las alternativas pierden fuerza. Con 6...g6 las blancas juegan 7.Axf6 y arruinan los peones. Con 6...e5, también sigue 7.Axf6 y luego 8.Cd5. Por eso FCO ve a 6...e6 casi como obligatoria: prepara ...Ae7 y neutraliza la clavada.",
       "porQueNo": [
         {
           "uci": "c6d4",
@@ -122,7 +151,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1c4 e7e6 c1e3 f8e7 c4b3 e8g8 e1g1": {
-      "porQue": "Enroca corto: es el Ataque Sozin clásico."
+      "porQue": "Esta jugada es lo que sobrevive del plan original de la Sozin. La idea de seguir con f4-f5 apareció en los años cincuenta y hizo que 6.Ac4 se tomara en serio. Luego se extendió a la Najdorf y a la Scheveningen, según FCO."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1c4 e7e6 c1e3 f8e7 c4b3 e8g8 e1g1 c6a5": {
       "porQue": "Va a cambiar el alfil de b3, que apunta a e6."
@@ -173,7 +202,7 @@
       "porQue": "Avanza en el flanco de dama, contra el rey blanco."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 c1g5 e7e6 d1d2 a7a6 e1c1 c8d7 f2f4 f8e7 d4f3 b7b5 g5f6": {
-      "porQue": "Cambia el caballo y le rompe la estructura de peones."
+      "porQue": "Con este cambio el negro recaptura con el peón de g y queda con peones f doblados. FCO da como continuación característica 12.f5 Db6 13.g3 O-O-O, donde las blancas deben vigilar siempre la ruptura ...d5."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 c1g5 e7e6 d1d2 f8e7 e1c1 e8g8 d4b5": {
       "porQue": "Ataca d6."
@@ -555,7 +584,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1c4 e7e6 c1e3 f8e7 d1e2 a7a6 c4b3 d8c7 e1c1 e8g8 g2g4": {
-      "porQue": "Avanza contra el enroque."
+      "porQue": "Con el rey blanco en el ala de dama, avanzar los peones del flanco de rey resulta muy ambicioso. Según FCO, si 11.g4 y el negro cambia en d4, las blancas deben recapturar con la torre, porque 12.Axd4 pierde un peón por 12...e5. La alternativa importante es 11.Thg1."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1c4 e7e6 c1e3 f8e7 d1e2 a7a6 c4b3 d8c7 e1c1 e8g8 g2g4 c6d4": {
       "porQue": "Cambia caballos."
@@ -699,7 +728,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», secciones «Classical Variation», «Richter-Rauzer Attack» y «Sozin Attack»"
+      "capitulo": "«Sicilian Defence», pp. 403-410: introducción a 2...Cc6, «Classical Variation» (Boleslavsky), «Richter-Rauzer Attack» y «Sozin Attack» (con el Ataque Velimirovic)"
     },
     {
       "titulo": "Sicilian Defence (Wikipedia en inglés)",
@@ -719,7 +748,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1e2": {
         "ok": true,

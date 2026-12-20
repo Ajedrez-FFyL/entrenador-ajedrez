@@ -3,6 +3,35 @@
   "nombre": "Siciliana Dragón Acelerado",
   "raiz": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6",
   "resumen": "El negro hace el fianchetto antes de jugar ...d6, para poder romper con ...d5 de una sola vez y evitar el Ataque Yugoslavo. La respuesta más posicional de las blancas es el bind de Maroczy (c4): con peones en c4 y e4 controlan d5 y limitan al negro. Contra Cc3, Ae3 y Ac4 hay una trampa conocida si las blancas juegan Dd2 antes de enrocar.",
+  "organizacion": "En el Dragón Acelerado el negro hace el fianchetto con ...g6 antes de jugar ...d6. Así conserva la ruptura ...d5 en una sola jugada y se ahorra el Ataque Yugoslavo. El curso arranca tras 4...g6 y se ordena según la quinta jugada blanca: 5.Cc3 o 5.c4.\n\nCon 5.c4 las blancas arman la Formación Maróczy, con peones en c4 y e4 que dominan d4 y d5. Con 5.Cc3 siguen las líneas con Ae3 y, después, la elección entre Ae2 (la clásica) y Ac4. Según Panjwani, la clásica aparece en cerca del 15 % de las partidas. El resto se reparte por igual entre la Maróczy y las líneas con Ac4.\n\nContra 7.Ac4, la prueba más exigente, el negro tiene dos sistemas. 7...Da5 (Antiyugoslava) obliga a las blancas a enrocar corto. 7...O-O seguido de ...a6, tras 8.Ab3, le da otro plan.\n\nContra la Maróczy se juega sobre las casillas negras. Al negro le conviene cambiar los alfiles de ese color, y la Breyer, con 7...Cg4, lo hace enseguida.\n\nOrden sugerido: primero la clásica, que enseña ...d6, ...Ae6 y ...d5. Después la Breyer, más fácil de jugar. Al final, la línea principal de la Maróczy y el sistema con ...a6, que piden más matices.",
+  "caracterVariantes": [
+    {
+      "nombre": "Clásica (6.Ae2)",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 f1e2 e8h8 e1h1 d7d6",
+      "texto": "El plan negro es directo: ...d6, ...Ae6 y ...d5, algo que las blancas no pueden impedir y que suele alcanzar para igualar. También puede pasar al Dragón jugando ...d6 en el momento oportuno. Panjwani considera inocua esta variante, aunque aparece en cerca del 15 % de las partidas del Acelerado, sobre todo a nivel de club."
+    },
+    {
+      "nombre": "Antiyugoslava (7.Ac4 Da5)",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 f1c4 d8a5",
+      "texto": "La dama sale a a5 y, en la práctica, impide que las blancas armen el Yugoslavo, porque deben enrocar corto. Panjwani adopta el nombre de Donaldson y Silman. A cambio, la dama queda algo incómoda y suele tener que reubicarse. Según Panjwani, muchos jugadores con blancas no conocen la variante y caen en trampas como 8.Dd2? Cxe4! 9.Cxc6 Dxc3!!."
+    },
+    {
+      "nombre": "7.Ac4 O-O 8.Ab3 a6",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 f1c4 e8h8 c4b3 a7a6",
+      "texto": "Es el sistema que juega el propio Panjwani. El negro enroca, espera 8.Ab3 y responde ...a6. La idea es ...b5 y ...Ca5 para cambiar el alfil de b3, que presiona f7. Si hace falta, queda abierta la transposición al Dragón con ...d6. Se trata de un esquema claro y sin el riesgo del Yugoslavo."
+    },
+    {
+      "nombre": "Maróczy, Variante Breyer",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 c2c4 f8g7 c1e3 g8f6 b1c3 f6g4",
+      "texto": "La idea es ocupar d4, casilla que el dúo c4-e4 deja sin vigilancia de peones negros. Para eso cambia con 7...Cg4 el alfil de e3, el mejor guardián blanco de las casillas negras. Después centraliza un caballo en d4. Para Panjwani es fácil de jugar para el negro, aunque con juego preciso las blancas obtienen una posición algo más cómoda."
+    },
+    {
+      "nombre": "Maróczy, línea principal",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 c2c4 f8g7 c1e3 g8f6 b1c3 e8h8 f1e2 d7d6 e1h1",
+      "texto": "Es más matizada que la Breyer: según Panjwani, el negro no puede jugar en piloto automático, pero obtiene a cambio un equilibrio dinámico. El esquema típico combina ...Ad7, ...Cxd4, ...Ac6, ...a5 y ...Cd7-c5, mientras las blancas procuran b2-b4. Panjwani recomienda 9...Ad7 antes de cambiar en d4, por la fuerza de 11.Dd3!."
+    }
+  ],
+  "historia": "Según FCO, hace un siglo el fianchetto con ...g6 se lograba por otro camino. Cuando las blancas pasaron a 6.Ag5 y 6.Ac4, los partidarios de ...g6 retrocedieron una jugada y nació el Acelerado. Panjwani cuenta que Maróczy difundió su formación desde su columna periodística, aunque la primera partida registrada es Swiderski-Maróczy, 1904, con Maróczy de negras.",
   "planesBlancas": [
     "Bind de Maroczy: c4 y e4 para controlar d5.",
     "Desarrollo clásico con Cc3, Ae3, Ac4 y enroque."
@@ -31,7 +60,7 @@
       "porQue": "Dragón Acelerado: fianchetto antes de ...d6, para poder jugar ...d5 de una sola vez."
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 c2c4": {
-      "porQue": "Bind de Maroczy: los peones de c4 y e4 controlan d5.",
+      "porQue": "El dúo c4-e4 deja a d4 sin control de peones negros para siempre. Por eso, según Panjwani, el negro debe jugar sobre las casillas negras. En ese plan le conviene cambiar los alfiles de ese color, y la Breyer se apoya en ocupar d4 con una pieza.",
       "porQueNo": [
         {
           "uci": "h2h3",
@@ -167,7 +196,7 @@
       "porQue": "Enroca: es la variante clásica, más tranquila que el Ataque Yugoslavo."
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 f1e2 e8g8 e1g1 d7d6": {
-      "porQue": "Abre el alfil de c8 y controla e5."
+      "porQue": "Esta jugada prepara ...Ae6 y ...d5. Panjwani cuenta que las blancas no tienen cómo evitar el avance y que, en general, alcanza para igualar."
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 f1e2 e8g8 e1g1 d7d6 d4b3": {
       "porQue": "Retira el caballo para evitar cambios y prepara f4."
@@ -475,6 +504,12 @@
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 d4c6 b7c6 e4e5 f6g8 f2f4 g8h6 f1c4": {
       "porQue": "Desarrolla."
+    },
+    "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 f1c4 d8a5": {
+      "porQue": "7...Da5 define la Antiyugoslava: las blancas casi no pueden armar el Yugoslavo y deben enrocar corto. Según Panjwani, muchos blancos no la conocen. Tras 8.Dd2? Cxe4! 9.Cxc6 Dxc3!! el negro gana material, y 8.Ab3? queda mal parado ante 8...Db4!."
+    },
+    "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 c2c4 f8g7 c1e3 g8f6 b1c3 e8g8 f1e2 d7d6 e1g1": {
+      "porQue": "Es la línea que Panjwani llama principal. El negro reúne ...Ad7, ...Cxd4, ...Ac6, ...a5 y ...Cd7-c5 mientras las blancas procuran b2-b4. Su análisis aconseja 9...Ad7 como mejor orden de jugadas."
     }
   },
   "fuentes": [
@@ -484,7 +519,7 @@
     },
     {
       "titulo": "Raja Panjwani — El Dragón Hiperacelerado (trad. Antonio Gude, La Casa del Ajedrez, 2019)",
-      "capitulo": "introducción (la trampa de 8.Dd2?), cap. 3 «7.Ac4: mi sistema» (8.Ab3 a6!?) y cap. 4 «Formación Maroczy: Variante Breyer» (7...Cg4)"
+      "capitulo": "introducción, cap. 1 «Variante clásica (con Ae2)», cap. 2 «7.Ac4: Variante Antiyugoslava», cap. 3 «7.Ac4: mi sistema» (8.Ab3 a6!?), cap. 4 «Formación Maroczy: Variante Breyer» (7...Cg4) y cap. 5 «Formación Maroczy: línea principal»"
     },
     {
       "titulo": "Sicilian Defence, Accelerated Dragon (Wikipedia en inglés)",
@@ -508,7 +543,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6": {
         "ok": true,
@@ -1069,6 +1104,14 @@
       "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 d4c6 b7c6 e4e5 f6g8 f2f4 g8h6 f1c4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 b1c3 f8g7 c1e3 g8f6 f1c4 d8a5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
+      },
+      "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g7g6 c2c4 f8g7 c1e3 g8f6 b1c3 e8g8 f1e2 d7d6 e1g1": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,6 para el bando que mueve"
       }
     }
   }

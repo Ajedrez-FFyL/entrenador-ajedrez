@@ -3,6 +3,35 @@
   "nombre": "Siciliana Scheveningen",
   "raiz": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6",
   "resumen": "La estructura con peones en e6 y d6. FCO la llama la columna vertebral de la Siciliana: quien no conoce la Scheveningen no conoce la Siciliana, porque aparece de fondo en la Taimanov, la Najdorf y la Clásica. El negro tiene una posición sólida y contraataca en el flanco de dama (...a6, ...Dc7, ...b5). La prueba más crítica de las blancas, desde los años 80, es el Ataque Keres: 6.g4, ganar espacio en el flanco de rey de inmediato.",
+  "organizacion": "La Scheveningen es la estructura con peones en e6 y d6, y su valor excede este curso. Según FCO, es el telón de fondo de la Taimanov, la Najdorf y la Clásica. Lo que se aprende acá sirve en esos cursos. El negro tiene una posición sólida. Busca contrajuego en el ala de dama, con ...a6, ...Dc7 y ...b5, o con un caballo que viaje a c4.\n\nEl curso arranca tras 5...e6 y se ordena por la sexta jugada blanca. Hay planes de ataque. 6.g4 (Keres) es la prueba más seria desde los años ochenta, y 6.f4 es la forma directa anterior, con Df3, Ae3 y enroque largo. Hay planes de calma: 6.Ae2 (la Clásica, con Ae7, enroque corto y f4 sin apuro) y 6.g3. Con 6.Ag5, 6.Ac4 y 6.Ae3 suelen aparecer posiciones de otros cursos, como la Najdorf, la Sozin o el Ataque Inglés.\n\nContra el Keres el negro tiene tres respuestas. Con 6...h6, tras 7.h4 Cc6 8.Tg1, hay que actuar rápido con ...d5 o ...h5. Con 6...a6 y 7.g5 Cfd7, contraataca con ...b5. Con 6...Cc6 y 7.g5 Cd7, enroca corto.\n\nPara estudiar, primero la Clásica, que enseña las ideas de estructura. Después el Keres, la línea más crítica.",
+  "caracterVariantes": [
+    {
+      "nombre": "Scheveningen Clásica (6.Ae2)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 f1e2 f8e7 e1h1 e8h8 f2f4 b8c6 c1e3",
+      "texto": "Los dos bandos se desarrollan sin comprometerse y no hay un orden de jugadas obligado. El plan negro es ...Ae7, ...Cc6 y ...a6, con ...Dc7 y ...b5. Según FCO, desde la partida Maróczy-Euwe de 1923 se sabe que las blancas no deben esperar detrás de e4. Tienen que actuar con e5, f4-f5 o g4-g5."
+    },
+    {
+      "nombre": "Ataque Keres (6.g4 h6)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 g2g4 h7h6 h2h4 b8c6 h1g1",
+      "texto": "Con 6.g4 h6 7.h4 las blancas se preparan para g5 con la torre en g1, sin romper su cadena de peones. Cuando llegue g5, también amenaza g6 y el enroque corto negro deja de ser seguro. Por eso, según FCO, el negro actúa pronto: 8...d5 u 8...h5, y si 9.g5 la respuesta es ...Cg4, no el retroceso a d7. Son líneas muy afiladas y analizadas a fondo."
+    },
+    {
+      "nombre": "Keres con 6...a6 y ...b5",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 g2g4 a7a6 g4g5 f6d7 c1e3 b7b5",
+      "texto": "El negro acepta perder espacio en el flanco de rey y se lanza de inmediato al ataque en el otro, con 7.g5 Cfd7 8.Ae3 b5. El caballo de d7 puede ir luego a b6 o a c5. Si las blancas siguen con a3 y h4, el negro mantiene la iniciativa con ...Ab7. Según FCO, es quizá su manera más afilada de enfrentar el Keres."
+    },
+    {
+      "nombre": "Variante 6.f4",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 f2f4 b8c6 c1e3 f8e7 d1f3",
+      "texto": "Fue el ataque más directo hasta que el Keres tomó su lugar, hacia 1980. Las blancas preparan Df3, Ae3 y enroque largo, y usan los peones e, f o g como ariete. Según FCO, el contragolpe ...e5 resultó una buena manera de trabar esa maquinaria, por ejemplo con 8...e5 9.Cxc6 bxc6 10.f5. Exige conocer bien las líneas."
+    },
+    {
+      "nombre": "Variante 6.g3",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 g2g3 b8c6 f1g2 c8d7",
+      "texto": "Es una variante sobria que casi no pide teoría. Para el negro lo más simple es ...Cc6 seguido de ...Ad7, que evita la amenaza Cxc6 bxc6 e5, y después ...Ae7. FCO no la considera una prueba seria para la Scheveningen, porque las blancas renuncian a la iniciativa y el negro juega a su ritmo."
+    }
+  ],
+  "historia": "Según FCO, la combinación ...e6 y ...d6 tomó forma hacia 1900 a partir de la variante Paulsen. El nombre recuerda el torneo de Scheveningen de 1923, donde Maróczy le ganó a Euwe, paradójicamente una derrota para el esquema negro. El Ataque Keres es de 1943, pero recién se popularizó hacia 1980.",
   "planesBlancas": [
     "Ataque Keres: g4-g5 para echar al caballo de f6 y avanzar en el flanco de rey.",
     "Clásica: Ae2, O-O, f4, Ae3 y Rh1, con paciencia; o f4 con Df3 y g4."
@@ -23,7 +52,7 @@
   "trampas": [],
   "notas": {
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 g2g4": {
-      "porQue": "El Ataque Keres: gana espacio y amenaza g5 para echar al caballo que defiende el centro.",
+      "porQue": "En 1943 Keres propuso atacar de entrada, sin completar antes el desarrollo, y la idea tardó unos cuarenta años en entenderse. Según FCO, desde 1980 el avance g4-g5 aparece en muchas variantes de la Siciliana, como el Ataque Inglés contra la Najdorf.",
       "porQueNo": [
         {
           "uci": "f1b5",
@@ -122,7 +151,7 @@
       "porQue": "Desarrolla y prepara el enroque."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 f1e2 f8e7": {
-      "porQue": "Desarrolla y prepara el enroque."
+      "porQue": "Con ...Ae7 empieza el esquema más habitual, ...Cc6 y ...a6, que lleva a varias posiciones tipo. FCO menciona un plan alternativo con ...Cbd7, que hacia 1940 se llamó «Scheveningen Moderna» pero nunca superó al de ...Cc6. No hay un orden de jugadas obligado."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 f1e2 f8e7 e1g1": {
       "porQue": "Enroca."
@@ -131,7 +160,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 f1e2 f8e7 e1g1 e8g8 f2f4": {
-      "porQue": "Gana espacio en el flanco de rey: es el Scheveningen clásico."
+      "porQue": "FCO ve en esta posición el nacimiento del enfoque moderno de la Siciliana. Las blancas ya no esperan detrás de e4 a que el negro haga algo: la iniciativa pasa por e5, f4-f5 o g4-g5."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 f1e2 f8e7 e1g1 e8g8 f2f4 b8c6": {
       "porQue": "Desarrolla y presiona d4."
@@ -140,7 +169,7 @@
       "porQue": "Defiende d4."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 f1e2 f8e7 e1g1 e8g8 f2f4 b8c6 c1e3 c8d7": {
-      "porQue": "Desarrolla y conecta las torres."
+      "porQue": "9...Ad7 es una alternativa a la lucha en el ala de dama. El negro cambia en d4, lleva el alfil a c6 y presiona e4. Si 10.Cb3, cambia de plan con ...a6 y, tras 11.a4, ...b6. FCO lo considera simple y natural."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 g2g3": {
       "porQue": "Prepara el fianchetto para defender e4.",
@@ -604,7 +633,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «Scheveningen Variation»"
+      "capitulo": "«Sicilian Defence», pp. 421-433: introducción a 2...e6, «Scheveningen Variation» (Clásica, Ataque Keres, 6 f4 y las alternativas 6 g3, 6 Ac4, 6 Ae3 y 6 Ag5)"
     },
     {
       "titulo": "Sicilian Defence, Scheveningen Variation (Wikipedia en inglés)",
@@ -624,7 +653,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e6 g2g4": {
         "ok": true,
