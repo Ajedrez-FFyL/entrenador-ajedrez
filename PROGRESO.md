@@ -2,6 +2,16 @@
 
 Resumen para retomar el trabajo en cualquier sesión. El detalle de métodos y herramientas está en `CLAUDE.md`.
 
+## Fase A7, piloto con un libro: Chernev, *Practical Chess Endings* (L138) (2026-12-20)
+- Libro: Irving Chernev, *Practical Chess Endings* (Dover, 1969; 1.ª ed. 1961), 300 finales, todos «blancas juegan y ganan». Texto con capa digital (descriptiva inglesa) y diagramas como imagen.
+- Lectura de diagramas (scripts privados en `datos-privados/biblioteca/chernev_pce*.py|ts`): la zona del diagrama se renderiza desde la página (en 15 diagramas las piezas están dibujadas encima de la imagen del tablero), se limpia el rayado de las casillas oscuras con aperturas morfológicas horizontal y vertical, y las casillas ocupadas se agrupan con k-means (30 grupos, etiquetados una vez mirando la lámina). 300 de 300 posiciones con un rey por bando y sin peones en la primera u octava fila.
+- Control de lectura: la primera jugada blanca del libro (descriptiva inglesa pasada a la española y resuelta con `lib-descriptiva.ts`; el OCR lee el 7 como 1) tiene que ser legal y ganar. Tablebase de Lichess (hasta 7 piezas) o Stockfish a profundidad 30 (+3 o más). Pasan 282; quedan afuera 18 (4 que la tablebase da tablas: 67, 215, 231 y 233; 6 donde la jugada leída no gana; 8 con Stockfish por debajo de +3 o con la jugada del libro fuera de las mejores). 6 ya estaban en el temario (Réti/Duras, el hombro, Saavedra, Otten, triangulación, Kling).
+- Resultado: 276 posiciones nuevas en Finales (de 171 a 447). 46 van a temas que ya existían (oposición, regla del cuadrado, peón pasado alejado, ruptura, carreras, casillas conjugadas, peones doblados y aislados, alfil equivocado, torre contra peón, Lucena, dama contra peón, dama contra torre) y 230 a 8 temas nuevos de nivel 4, «Estudios de Chernev» (rey y peones 1 y 2, peones contra piezas, caballo, alfil, torre, dama, varias piezas). Consigna con el compositor y el número del libro; pista corta.
+- Control de copia (paso obligatorio): un revisor aparte comparó cada pista con la página del libro: 188 bien, 88 reescritas (20 casi traducción literal de una imagen del autor, 68 paráfrasis). Las nuevas se revisaron contra la jugada ganadora de la tablebase.
+- `node scripts/verificar-finales.ts`: 447 de 447 verificadas. Arreglo en el script: el motor nativo (emscripten) reemplaza el `fetch` global al cargarse y las consultas a la tablebase posteriores fallaban; se guarda el `fetch` original antes.
+- Biblioteca: equivalencia nueva para L138 (ahora «Citado» en 21 temas de Finales); título y autor corregidos en `biblioteca-correcciones.json` (se aplican en la próxima regeneración completa).
+- Costo medido: unos 340.000 tokens de la sesión principal más 229.000 del revisor de copia, unos 570.000 en total, y unas 2 h. La estimación previa (200.000 a 400.000) quedó corta: el control de copia solo costó 229.000.
+
 ## Fase A4 — Módulo «Estrategia» (2026-11-30, PR en borrador)
 
 - Sección nueva «Estrategia» (`src/pantallas/Estrategia.svelte`, `src/lib/estrategia/tipos.ts`). Link directo: `#/estrategia/tema/<id>` (`hashEstrategia` en `enlaces.ts`).
