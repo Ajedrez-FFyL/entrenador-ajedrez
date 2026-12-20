@@ -3,6 +3,35 @@
   "nombre": "Defensa India Antigua",
   "raiz": "d2d4 g8f6 c2c4 d7d6",
   "resumen": "La precursora de la India de Rey: ...d6 y ...e5 con el alfil de rey en e7 en lugar de g7. Tiene fama de pasiva, pero FCO advierte que es una etiqueta engañosa: el negro tiene una posición sólida y puede pasar a la India de Rey con ...g6 en cualquier momento. El plan tradicional es ...Ae7, ...O-O, ...c6, ...a6 y ...b5.",
+  "organizacion": "La India Antigua empieza con 2...d6: el negro prepara ...e5 sin haber fianchetado el alfil de rey, y deja que las blancas armen un centro amplio. FCO la ve como antecesora de la India de Rey, donde el negro fianchetea primero y decide después qué hacer con el peón de e. Por eso la apertura se mueve entre dos modelos: el desarrollo con ...Ae7 y el paso a la India de Rey con ...g6.\n\nLa jugada clave es 3.Cc3. Con 3...e5 el negro planta su peón en el centro, y las blancas deciden cómo tratarlo. Con 4.Cf3 mantienen la tensión y entran en la posición principal tras 4...Cbd7. Con 4.dxe5 buscan un final de damas cambiadas, y con 4.d5 cierran el centro. Con 3...Af5 el negro elige un camino más agudo que impide e4 de entrada.\n\nPara estudiarla, conviene empezar por la posición tras 4...Cbd7 y las tres maneras de desarrollar de las blancas: 5.e4, 5.g3 y 5.Ag5. Después hay que ver los cambios de estructura (4.dxe5, 4.d5) y por último el 3...Af5, que lleva a partidas abiertas y poco habituales en esta apertura.",
+  "caracterVariantes": [
+    {
+      "nombre": "Posición principal (4.Cf3 Cbd7 5.e4)",
+      "jugadas": "d2d4 g8f6 c2c4 d7d6 b1c3 e7e5 g1f3 b8d7 e2e4",
+      "texto": "Es la posición de partida más importante de la defensa. Según FCO, 5.e4 es lo más natural, y el negro sigue con ...Ae7, enroque, ...c6 y ...a6 para preparar ...b5. Esa estructura es muy sólida, y el recurso principal de las blancas es empujar d5 en algún momento. El negro también puede pasar a una India de Rey clásica con ...g6."
+    },
+    {
+      "nombre": "Cambio de damas (4.dxe5)",
+      "jugadas": "d2d4 g8f6 c2c4 d7d6 b1c3 e7e5 d4e5 d6e5 d1d8 e8d8",
+      "texto": "Es la alternativa principal a 4.Cf3. Las blancas buscan un final temprano, con la esperanza de explotar la posición algo insegura del rey negro en d8. Según Stockfish, la posición es pareja. FCO ve en ese rey desplazado el argumento del intento blanco, aunque el negro no enfrenta problemas serios."
+    },
+    {
+      "nombre": "Cierre con 4.d5",
+      "jugadas": "d2d4 g8f6 c2c4 d7d6 b1c3 e7e5 d4d5 g7g6",
+      "texto": "Las blancas cierran el centro y ganan espacio. Según FCO, no es una mala jugada, pero difícilmente moleste a un negro cómodo en la India de Rey, porque ...g6 lleva a terreno conocido. A muchos les parece que, al definirse tan pronto con d5, el blanco se quedó con menos opciones."
+    },
+    {
+      "nombre": "3...Af5",
+      "jugadas": "d2d4 g8f6 c2c4 d7d6 b1c3 c8f5",
+      "texto": "Variante más aguda, que según FCO se puso de moda hacia 1985. Impedir e4 parece inútil ante el simple f3, pero el negro responde ...e5 y, tras e4 exd4 Dxd4, juega ...Cc6 atacando a la dama. La otra reacción crítica es 4.g3, para preparar e4 con Ag2. Las partidas son abiertas y se alejan de la India Antigua clásica."
+    },
+    {
+      "nombre": "4...e4",
+      "jugadas": "d2d4 g8f6 c2c4 d7d6 b1c3 e7e5 g1f3 e5e4",
+      "texto": "FCO la señala como la jugada que pone a prueba 4.Cf3, aunque casi no aparece en torneos. Da posiciones mucho más caóticas que 4...Cbd7. La respuesta decisiva es 5.Cg5 Af5 6.g4: las blancas entregan el peón g para quitar el puesto avanzado del peón negro en e4."
+    }
+  ],
+  "historia": "FCO sostiene que la India Antigua es una de las formas más viejas de responder con 1...Cf6. Dejar que las blancas levanten un gran centro con 3.Cc3 y 4.e4 era revolucionario hace un siglo. Para FCO prefigura la India de Rey.",
   "planesBlancas": [
     "e4, Ae2 y enroque; d5 en el momento justo para ganar espacio.",
     "Con Ag5, impedir que el negro pase a la India de Rey."
@@ -51,7 +80,7 @@
       "porQue": "La forma más natural: centro completo."
     },
     "d2d4 g8f6 c2c4 d7d6 b1c3 e7e5 g1f3 b8d7 e2e4 f8e7": {
-      "porQue": "El desarrollo típico de la India Antigua.",
+      "porQue": "Con ...Ae7 el negro desarrolla su alfil de la manera más modesta. Por eso muchos manuales tildaron de pasiva a la apertura, un rótulo que FCO juzga inexacto. El plan habitual sigue con Ae2, enroque y ...c6, y las blancas pueden adelantar d5 en algún momento.",
       "porQueNo": [
         {
           "uci": "f6h5",
@@ -79,10 +108,10 @@
       "porQue": "Contra el cierre temprano, quien conoce la India de Rey se siente en casa: las blancas se comprometieron con d5 muy pronto y limitaron sus opciones."
     },
     "d2d4 g8f6 c2c4 d7d6 b1c3 e7e5 g1f3 b8d7 e2e4 f8e7 f1e2 e8g8 e1g1 c7c6": {
-      "porQue": "El plan tradicional: ...a6 y ...b5 en el flanco de dama. La posición negra es muy sólida, y la principal arma blanca es avanzar d5 en algún momento."
+      "porQue": "Según FCO, el plan tradicional negro es ...c6 y luego ...a6, para preparar ...b5. Esa posición es muy sólida y cuesta atacarla; la principal arma blanca es el avance d5 en algún momento."
     },
     "d2d4 g8f6 c2c4 d7d6 b1c3 e7e5 g1f3 b8d7 c1g5": {
-      "porQue": "Cambia la situación: impide que el negro pase a la India de Rey con ...g6. Stockfish prefiere el natural 5.e4.",
+      "porQue": "Para FCO, con el alfil en g5 el negro ya no puede pasar a la India de Rey: 5...g6? pierde un peón tras 6.dxe5 dxe5 7.Cxe5. Si desarrolla con ...Ae7, las blancas siguen con e3 y Dc2 y amenazan un ataque al flanco de rey. Stockfish prefiere el natural 5.e4.",
       "inferior": true
     },
     "d2d4 g8f6 c2c4 d7d6 b1c3 e7e5 g1f3 b8d7 c1g5 f8e7": {
@@ -488,7 +517,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 d7d6": {
         "ok": true,

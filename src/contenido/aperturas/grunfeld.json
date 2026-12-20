@@ -3,6 +3,35 @@
   "nombre": "Defensa Grünfeld",
   "raiz": "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5",
   "resumen": "A diferencia de la India de Rey, el negro golpea el centro con ...d5 antes de que las blancas jueguen e4. Toda la Grünfeld gira alrededor de una pregunta: el centro grande de las blancas, ¿es fuerte o es un blanco? En la Variante del Cambio, tras cxd5 Cxd5 e4 Cxc3 bxc3, el negro ataca d4 con ...c5, ...Cc6, ...Ag4 o ...Ad7, y el alfil de g7. Como c3 queda sin defensa, las blancas no pueden responder cómodamente con d5 ni dxc5: muchas veces tienen que limitarse a sostener d4. Otros sistemas: la Rusa (Cf3 y Db3), 4.Af4, 4.Ag5 y el fianchetto con g3.",
+  "organizacion": "La Grünfeld nace con 3...d5. El negro deja que las blancas ocupen el centro y lo ataca enseguida con las piezas, sobre todo con ...c5 y con el alfil de g7. El árbol se ordena por cómo contestan las blancas a ese golpe. Con 4.cxd5 aceptan el desafío y arman el centro con e4 (Variante del Cambio, la más ambiciosa). Con 4.Cf3 desarrollan sin comprometerse y pueden seguir con Db3 (Variante Rusa) o con e3. Con 4.Ag5 y 4.Af4 amenazan d5 o c7 con el alfil.\n\nHay dos preguntas que se repiten. Las blancas tienen que decidir si sostienen un centro grande, lo que las obliga a vigilar d4, o si lo evitan para llegar a una estructura más calma. El negro busca ...c5 con la presión del alfil de g7 sobre d4 y c3. Cuando no puede jugarlo, suele recurrir a ...c6 y a un cambio de damas. Muchas líneas se deciden por detalles tácticos: la dama expuesta en c4, el alfil de g5 sin protección o un rey blanco sin enroque.\n\nPara estudiarla conviene empezar por la Variante del Cambio con 7.Cf3, donde se ve la tensión entre el centro blanco y los ataques negros desde ...c5. Después viene la Variante Rusa, más estratégica, y al final las líneas con Ag5 y Af4, que enseñan los recursos tácticos de cada bando.",
+  "caracterVariantes": [
+    {
+      "nombre": "Variante del Cambio (4.cxd5)",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c4d5 f6d5 e2e4 d5c3 b2c3 f8g7",
+      "texto": "Las blancas levantan el centro e4-d4-c3 y el negro lo ataca con ...c5 y ...Cc6. Según FCO, tras ocho décadas la discusión sigue abierta, porque ese centro puede asfixiar al rival o ser un blanco para él. Las líneas principales son 7.Cf3, con Ae3 o Tb1, y 7.Ac4, con el caballo en e2."
+    },
+    {
+      "nombre": "Variante Rusa (4.Cf3 Ag7 5.Db3)",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 g1f3 f8g7 d1b3 d5c4 b3c4",
+      "texto": "Las blancas toman en c4 con la dama y arman el centro con e4. El negro aprovecha que la dama quedó expuesta con tres planes: ...a6 y ...b5 (Húngara), ...Ca6 (Prins) o ...Ag4 (Smyslov). FCO la cuenta, junto con la del Cambio, entre las formas más ambiciosas de enfrentar la Grünfeld, y destaca la resistencia del negro."
+    },
+    {
+      "nombre": "Sistema con e3 (4.Cf3 Ag7 5.e3)",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 g1f3 f8g7 e2e3",
+      "texto": "Las blancas sostienen d4 con un peón y se desarrollan con calma. Según FCO, su momento teórico fue el de los primeros años, pero sigue siendo jugable aunque poco ambiciosa. El negro enroca y busca ...c5 o ...c6 para atacar el centro. Es un camino sin riesgos para el blanco, pensado para quien evita las líneas más teóricas."
+    },
+    {
+      "nombre": "Ataque con Ag5 (4.Ag5)",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c1g5",
+      "texto": "El alfil amenaza Axf6 para debilitar d5, y la respuesta clásica es ...Ce4. Según Ian Rogers (SOS 6), esta línea tiene fama de segura y hasta aburrida cuando las blancas retiran el alfil (5.Ah4 o 5.Af4). Ideas más radicales, como 5.h4 o 5.cxd5, plantean problemas nuevos. FCO agrega que el negro puede ignorar la amenaza con ...Ag7."
+    },
+    {
+      "nombre": "Ataque con Af4 (4.Af4)",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c1f4",
+      "texto": "El alfil apunta a c7 y a d5 desde f4. Tras ...Ag7 y e3, el negro responde con ...c5, que abre la diagonal del alfil de g7. Según FCO, si las blancas toman en c5 el negro recupera la iniciativa, y existe una línea de tablas forzadas por jaque perpetuo. Una respuesta pasiva de las blancas se paga enseguida."
+    }
+  ],
+  "historia": "Según FCO, Ernst Grünfeld la estrenó en los años veinte, cuando el mundo del ajedrez era muy clásico y la miraba con escepticismo. Más tarde la adoptaron campeones como Botvinnik, Smyslov, Fischer y Kasparov. La Variante Sevilla (7.Ac4 con 12.Axf7+) se llama así por el match Karpov-Kasparov de 1987.",
   "planesBlancas": [
     "Variante del Cambio: centro e4-d4 sostenido por c3, desarrollo con Ac4 o Ae3 y Tb1; a veces ataque en el flanco de rey.",
     "Sistema ruso (Cf3 y Db3): presionar d5 y obligar a ...dxc4."
@@ -65,7 +94,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c4d5 f6d5 e2e4 d5c3 b2c3": {
-      "porQue": "Retoma hacia el centro: c3 sostiene d4."
+      "porQue": "Posición clave de la Grünfeld. El centro blanco puede asfixiar al negro o ser el blanco de ...c5, y según FCO la discusión sigue abierta. El peón de c3 sostiene d4 pero no tiene protección propia: ante ...c5 las blancas no pueden jugar d5 ni dxc5 y quedan obligadas a defender d4."
     },
     "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c4d5 f6d5 e2e4 d5c3 b2c3 f8g7": {
       "porQue": "El alfil apunta a c3 y d4: después vienen ...c5 y ...Cc6.",
@@ -90,7 +119,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c4d5 f6d5 e2e4 d5c3 b2c3 f8g7 g1f3": {
-      "porQue": "El desarrollo moderno: con Ae3 o Tb1 las blancas sostienen d4 y se reservan d5."
+      "porQue": "FCO cuenta que esta jugada cayó en descrédito por más de cincuenta años y se rehabilitó en los ochenta, en parte gracias a Kasparov. El problema es 8.Ae2 Cc6 9.Ae3 Ag4: d4 queda tan atacado que casi obliga a e5, y eso le regala d5 al negro. Por eso las blancas prefieren 8.Ae3 o 8.Tb1."
     },
     "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c4d5 f6d5 e2e4 d5c3 b2c3 f8g7 g1f3 c7c5": {
       "porQue": "La ruptura típica: ataca d4."
@@ -120,7 +149,7 @@
       "porQue": "Variante Rusa: presiona d5 para ocupar el centro con e4."
     },
     "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 g1f3 f8g7 d1b3 d5c4 b3c4 e8g8 e2e4": {
-      "porQue": "El centro ideal: e4 y d4. El negro lo va a atacar aprovechando que la dama está expuesta en c4."
+      "porQue": "Las blancas tienen el centro ideal, pero su dama en c4 está expuesta. Según FCO, el negro cuenta con varios planes para aprovecharlo: ...a6 y ...b5, ...Ca6 con ...c5, o ...Ag4 y ...Cb6 contra d4. FCO destaca lo sólida que resulta la posición negra."
     },
     "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 g1f3 f8g7 d1b3 d5c4 b3c4 e8g8 e2e4 c8g4": {
       "porQue": "Variante Smyslov: ...Cfd7-b6 echa a la dama y presiona d4."
@@ -1067,12 +1096,15 @@
     },
     "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 d1b3 d5c4 b3c4 f8g7 e2e4 e8g8 f1e2 a7a6 c1f4": {
       "porQue": "Desarrolla."
+    },
+    "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c1g5 f6e4 c4d5": {
+      "porQue": "Idea del australiano Goldsmith que presenta Ian Rogers: dejar al alfil de g5 sin protección y capturar en d5. Rogers la considera la más arriesgada de las tres propuestas del artículo, aunque las blancas tienen una salida más tranquila en la jugada 8."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Grünfeld Defence»"
+      "capitulo": "«Grünfeld Defence»: introducción, Variante del Cambio, Variante Rusa y líneas con 4.Ag5, 4.Af4 y 4.Cf3 (incluye 3.g3 y 3.f3)"
     },
     {
       "titulo": "Grünfeld Defence (Wikipedia en inglés)",
@@ -1081,7 +1113,7 @@
     },
     {
       "titulo": "Jeroen Bosch (ed.) — Secrets of Opening Surprises 6 (New In Chess, 2007)",
-      "capitulo": "cap. 2, Ian Rogers, «Triple Trouble for the Grünfeld»"
+      "capitulo": "cap. 2, Ian Rogers, «Triple Trouble for the Grünfeld» (4.Ag5 Ce4 con 5.h4, 5.cxd5 y 5.Dc1)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -1092,7 +1124,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5": {
         "ok": true,
@@ -2453,6 +2485,10 @@
       "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 d1b3 d5c4 b3c4 f8g7 e2e4 e8g8 f1e2 a7a6 c1f4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 g7g6 b1c3 d7d5 c1g5 f6e4 c4d5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
       }
     }
   }
