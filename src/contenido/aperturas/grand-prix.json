@@ -3,6 +3,35 @@
   "nombre": "Siciliana Grand Prix (ataque con f4)",
   "raiz": "e2e4 c7c5 f2f4",
   "resumen": "Las blancas juegan f4 enseguida (2.f4, o 2.Cc3 y 3.f4), con Cf3 y Ab5 o Ac4, y buscan un ataque rápido en el flanco de rey sin abrir el centro con d4. El negro suele hacer el fianchetto, enroca y contraataca con ...d6 y ...Cf6 en el centro y en el flanco de dama.",
+  "organizacion": "El curso parte de 1.e4 c5 2.f4. Las blancas quieren atacar el flanco de rey negro sin abrir el centro con d4. Hoy casi todos juegan 2.Cc3 y 3.f4, porque con 2.f4 enseguida el negro replica 2...d5 y, según Jones y Rogozenko, equilibra sin problemas. El árbol recoge igual esa idea y las transposiciones más comunes.\n\nLa rama central es 2...Cc6 3.Cc3 g6 4.Cf3 Ag7, y ahí las blancas deciden dónde ubicar el alfil de f1. En c4 apoya un ataque rápido con f5, aunque ...e6 y ...d5 suelen obligarlo a retirarse. En b5 sirve a un plan más posicional: cambiarse por el caballo de c6 y estropear los peones negros.\n\nLas otras respuestas cambian el tono. Tras 2...d6 el avance ...d5 tarda más. Por eso rinde mejor el plan con Ac4, O-O, d3 y la dama a h4 por e1. Tras 2...e6 el negro puede jugar ...d5 sin demora, y las blancas deben apuntar primero al centro rival.\n\nPara empezar a estudiar conviene dominar el esquema común: peones en e4 y f4, caballo en f3, alfil activo y enroque corto, con f5 como ruptura. Después se mira cómo lo frena cada defensa.",
+  "caracterVariantes": [
+    {
+      "nombre": "5.Ac4 e6",
+      "jugadas": "e2e4 c7c5 f2f4 b8c6 b1c3 g7g6 g1f3 f8g7 f1c4 e7e6",
+      "texto": "El negro arma ...e6 y ...Cge7, y con ...d5 hace retroceder al alfil de c4. Si las blancas se apuran con f5, el negro suele quedarse con el flanco de dama gracias a ...d5 y ...b5. En la base de Jones (4312 partidas) las blancas suman solo 42 %, pero enfrentando rivales de rating algo mayor."
+    },
+    {
+      "nombre": "5.Ab5 Cd4",
+      "jugadas": "e2e4 c7c5 f2f4 b8c6 b1c3 g7g6 g1f3 f8g7 f1b5 c6d4",
+      "texto": "Con el alfil en b5 las blancas buscan cambiarlo en c6 y dañar la estructura rival, en un juego menos directo que con 5.Ac4. Jones la ve como la línea principal de todo el Grand Prix. En su base, el negro elige ...Cd4 en el 80 % de los casos. Tras 6.O-O Cxb5 7.Cxb5 d5, el blanco puede ceder un peón a cambio de iniciativa: es la posición crítica."
+    },
+    {
+      "nombre": "2...d6 y plan con Ac4",
+      "jugadas": "e2e4 c7c5 f2f4 d7d6 b1c3 b8c6 g1f3 g7g6 f1c4 f8g7",
+      "texto": "Jones considera 2...d6 la defensa contra la que mejor anda el Grand Prix, porque ...d5 resulta menos accesible. Las blancas siguen con O-O, d3 y De1, para llevar la dama a h4. Lanzar f5 demasiado pronto se paga caro: lo sufrieron las blancas ante Gelfand en 1990."
+    },
+    {
+      "nombre": "2...e6 y ...d5",
+      "jugadas": "e2e4 c7c5 f2f4 b8c6 b1c3 e7e6 g1f3 d7d5",
+      "texto": "Con el peón negro en e6, ...d5 llega sin demora y los planes habituales contra el rey se debilitan. Jones admite que esta defensa le resulta incómoda, y propone atacar el centro rival, por ejemplo con Ab5, antes de pensar en f5."
+    },
+    {
+      "nombre": "2...d5, gambito del negro",
+      "jugadas": "e2e4 c7c5 f2f4 d7d5 e4d5 g8f6",
+      "texto": "Por esta réplica se prefiere hoy el orden con 2.Cc3. Tras 3.exd5 Cf6 el negro recupera el peón sin problemas: contra 4.c4 sirve ...e6, y contra 4.Cc3 sirve ...Cxd5. Jones reproduce partidas de Kasparov con negras en esta línea."
+    }
+  ],
+  "historia": "Jones explica que el nombre honra a jugadores británicos, como Mark Hebden y Dave Rumens. Le sacaron provecho en torneos de fin de semana durante los años setenta y ochenta. Plaskett agrega que f4 temprano tuvo otros nombres, entre ellos Larsen-Santasiere.",
   "planesBlancas": [
     "f4-f5 y ataque en el flanco de rey con Cf3, Ac4 o Ab5.",
     "Desarrollo rápido y sin abrir el centro."
@@ -23,7 +52,7 @@
   "trampas": [],
   "notas": {
     "e2e4 c7c5 f2f4 b8c6 b1c3 e7e6": {
-      "porQue": "Prepara ...d5 para golpear el centro.",
+      "porQue": "Con ...e6 el negro puede jugar ...d5 en el acto. El ataque contra el rey tendría que prepararse con más detalle que de costumbre. Jones prefiere primero ir contra el centro negro.",
       "porQueNo": [
         {
           "uci": "g8f6",
@@ -126,7 +155,7 @@
       "porQue": "Toma en e4."
     },
     "e2e4 c7c5 f2f4 b8c6 b1c3 g7g6 g1f3 f8g7 f1c4 e7e6 f4f5": {
-      "porQue": "Avanza en el flanco de rey.",
+      "porQue": "Es el avance directo sobre el flanco de rey. Si el negro lo resiste con ...Cge7 y ...fxe6, luego puede imponerse en el flanco de dama con ...d5 y ...b5. Entonces las blancas dependen de que su iniciativa alcance.",
       "inferior": true
     },
     "e2e4 c7c5 f2f4 b8c6 b1c3 g7g6 g1f3 f8g7 f1c4 e7e6 f4f5 g6f5": {
@@ -149,6 +178,9 @@
     },
     "e2e4 c7c5 f2f4 b8c6 b1c3 g7g6 g1f3 f8g7 f1b5 c6d4 e1g1 d4b5 c3b5 d7d5 e4e5 a7a6": {
       "porQue": "Ataca el caballo."
+    },
+    "e2e4 c7c5 f2f4 b8c6 b1c3 g7g6 g1f3 f8g7 f1b5": {
+      "porQue": "Jones la presenta como la línea principal del Grand Prix. El alfil de c4 suele tener poco que hacer, y desde b5 amenaza cambiarse en c6 para quebrar los peones negros. Según su base, el negro responde ...Cd4 en el 80 % de las partidas."
     }
   },
   "fuentes": [
@@ -162,7 +194,7 @@
     },
     {
       "titulo": "James Plaskett — Sicilian Grand Prix Attack (Everyman, 2000)",
-      "capitulo": "cap. 2 (2.Cc3 Cc6 3.f4 g6 4.Cf3 Ag7 5.Ac4), partida 12 (Wedberg-Kharlov) y comentarios"
+      "capitulo": "introducción (nombres y orden de jugadas), cap. 2 (2.Cc3 Cc6 3.f4 g6 4.Cf3 Ag7 5.Ac4), partida 12 (Wedberg-Kharlov) y comentarios"
     },
     {
       "titulo": "Sicilian Defence (Wikipedia en inglés)",
@@ -171,7 +203,7 @@
     },
     {
       "titulo": "Gawain Jones — Starting Out: Sicilian Grand Prix Attack (Everyman, 2008)",
-      "capitulo": "cap. 7, «2...Cc6 3.Ab5»"
+      "capitulo": "Introducción y caps. 1 a 4 (5.Ac4, 5.Ab5, 2...d6 y 2...e6) y cap. 7, «2...Cc6 3.Ab5»"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -182,7 +214,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 f2f4 b8c6 b1c3 e7e6": {
         "ok": true,
@@ -343,6 +375,10 @@
       "e2e4 c7c5 f2f4 b8c6 b1c3 g7g6 g1f3 f8g7 f1b5 c6d4 e1g1 d4b5 c3b5 d7d5 e4e5 a7a6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,0 para el bando que mueve"
+      },
+      "e2e4 c7c5 f2f4 b8c6 b1c3 g7g6 g1f3 f8g7 f1b5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
       }
     }
   }

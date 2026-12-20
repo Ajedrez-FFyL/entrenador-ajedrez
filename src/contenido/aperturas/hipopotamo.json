@@ -3,6 +3,34 @@
   "nombre": "Defensa Hipopótamo",
   "raiz": "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6",
   "resumen": "Más que una apertura, un esquema universal para el negro: los dos fianchettos (...b6 y ...g6), los peones en la sexta fila (...d6, ...e6, ...h6, ...a6) y los caballos en d7 y e7. El negro le cede el centro al blanco y espera, bien replegado, el momento de golpear con ...c5, ...e5, ...f5 o ...b5/...g5. Requiere poca teoría, pero sí mucho criterio: casi siempre hay que desviarse del esquema completo (el «semi-Hipopótamo») contra ciertas ideas del blanco, sobre todo el Ataque Austriaco con f4-f5. Acá se sigue el orden con 1...b6 que recomienda De Santis; con 1...g6 se llega por la Moderna.",
+  "organizacion": "El curso usa el orden de jugadas de De Santis: 1.e4 b6 2.d4 Ab7 3.Cc3 e6. Las ramas dependen de si las blancas arman el centro con dos peones, el esquema clásico, o con tres, que es el Ataque Austriaco con f4. Contra el centro clásico, el Hipopótamo puro se arma casi solo. Las jugadas son ...d6, ...Cd7, ...g6, ...Ag7, ...Ce7, ...h6 y ...a6, con los peones en la sexta fila.\n\nEl obstáculo es f4. De Santis cuenta que el Ataque Austriaco pasa por ser casi una refutación del esquema completo, y que la salida es desviarse. Contra 4.f4 el negro juega ...Ab4; contra un f4 tardío puede probar ...Dh4+. Su regla práctica es adelantarse con ...f5 antes de que las blancas jueguen f5. Cada desvío es un semi-Hipopótamo, y ahí vive la teoría del sistema.\n\nPara estudiar, conviene empezar por el esquema completo, 4.a3 d6 5.Ad3 Cd7 6.Cf3 g6, que se repite en casi todo el curso. Después vienen los desvíos con ...Ab4 contra Cf3 y Ad3, donde el negro disputa e4 con ...f5 o ...Ce4. Según De Santis, el Hipopótamo puro pide poca teoría; lo que hay que estudiar son los semi-Hipopótamos.",
+  "caracterVariantes": [
+    {
+      "nombre": "Hipopótamo completo",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 a2a3 d7d6 f1d3 b8d7 g1f3 g7g6 e1h1 f8g7 c1e3 g8e7 d1d2 h7h6 a1e1 a7a6",
+      "texto": "Es el esquema completo: peones en d6, e6, g6, h6 y a6, caballos en d7 y e7, alfiles en b7 y g7. Las blancas tienen una posición compacta pero sin amenazas reales. Para De Santis, el negro puede esperar y atacar con ...c5 cuando las torres rivales estén mal ubicadas."
+    },
+    {
+      "nombre": "4.f4 y ...Ab4",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 f2f4 f8b4",
+      "texto": "Es el Ataque Austriaco temprano. Con la clavada sobre el caballo de c3 el negro carga contra e4 y frena el avance blanco. De Santis la tiene por la mejor respuesta a 4.f4. Si las blancas juegan 4.a3 para evitarla, el Hipopótamo puro vuelve a ser posible."
+    },
+    {
+      "nombre": "Intento austriaco tardío, 6.f4 Dh4+",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 a2a3 d7d6 f1d3 b8d7 f2f4 d8h4",
+      "texto": "Es la última chance del plan austriaco. El jaque fuerza g3 y la dama vuelve a e7, con un juego complicado que según De Santis a las blancas no suele gustarles. Stockfish prefiere otras jugadas del negro, así que esto sirve más como sorpresa que como línea base."
+    },
+    {
+      "nombre": "Semi-Hipopótamo con 4.Cf3 Ab4",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 g1f3 f8b4 f1d3 g8f6 d1e2",
+      "texto": "Con la clavada, el caballo de c3 deja de controlar e4 y el negro disputa esa casilla con ...f5 y ...Ce4. En un ejemplo equivalente con 1.d4 b6 2.c4, De Santis muestra que un caballo firme en e4 inmoviliza al blanco. Este solo logra cambios y un final igualado."
+    },
+    {
+      "nombre": "4.a3 d6 5.f4 Cf6 y ...c5",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 a2a3 d7d6 f2f4 g8f6 f1d3 c7c5",
+      "texto": "Con f4 y el alfil en d3, el peón de g2 queda sin protección. Por eso e5 no amenaza nada: ...Axg2 atacaría la torre. Según De Santis, esto no existe empezando con ...g6, y es una razón para preferir ...b6. El negro sigue con ...Cf6 y golpea el centro con ...c5."
+    }
+  ],
   "planesBlancas": [
     "Desarrollo natural (Cf3, Ad3, O-O, Ae3, Dd2) con el centro de dos peones.",
     "El Ataque Austriaco: f4 y f5 para abrir el flanco de rey antes de que el negro se acomode."
@@ -114,12 +142,21 @@
     },
     "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 g1f3 f8b4 f1d3 g8f6 c1g5 h7h6 g5f6 d8f6 e1g1 b4c3 b2c3 d7d6": {
       "porQue": "Sostiene la estructura."
+    },
+    "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6": {
+      "porQue": "Según De Santis, ...e6 acompaña bien al fianchetto de dama y amenaza ...Ab4, clavada de la que nacen varias líneas. El orden más preciso para armar el Hipopótamo sigue sin estar resuelto."
+    },
+    "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 g1f3 f8b4": {
+      "porQue": "La clavada le quita al caballo de c3 la vigilancia de e4, y el negro pelea por esa casilla con ...f5 y ...Ce4. Son semi-Hipopótamos, porque el negro se desvía del esquema completo."
+    },
+    "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 a2a3 d7d6 f2f4": {
+      "porQue": "Con este avance las blancas inician el Ataque Austriaco, que De Santis menciona como casi una refutación del esquema completo. Su consejo es jugar ...f5 antes de que lo haga el blanco, y para eso hay que desviarse con un semi-Hipopótamo."
     }
   },
   "fuentes": [
     {
       "titulo": "Alessio De Santis — The Hippopotamus Defence (New In Chess, 2019)",
-      "capitulo": "Caps. 7 y 8 (las jugadas del Hipopótamo y del semi-Hipopótamo)"
+      "capitulo": "Prefacio, «The Hippopotamus in 60 seconds» y caps. 7 y 8 (las jugadas del Hipopótamo y del semi-Hipopótamo)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -130,7 +167,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 a2a3": {
         "ok": true,
@@ -251,6 +288,18 @@
       "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 g1f3 f8b4 f1d3 g8f6 c1g5 h7h6 g5f6 d8f6 e1g1 b4c3 b2c3 d7d6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
+      },
+      "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 g1f3 f8b4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,6 para el bando que mueve"
+      },
+      "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 a2a3 d7d6 f2f4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,6 para el bando que mueve"
       }
     }
   }
