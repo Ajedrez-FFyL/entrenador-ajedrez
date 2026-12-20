@@ -3,6 +3,40 @@
   "nombre": "Defensa Chigorin",
   "raiz": "d2d4 d7d5 c2c4 b8c6",
   "resumen": "Contra el Gambito de Dama, el negro saca el caballo a c6 aunque tape el peón de c. La esencia de la Chigorin es crear posiciones desequilibradas: el negro entrega sin problema la pareja de alfiles (...Ag4xf3) y acepta estructuras raras a cambio de juego de piezas activo y presión sobre d4. Contra cxd5 y Dxd5, tiene que golpear rápido con ...e5 antes de que Cc3 gane tiempo sobre la dama. Contra e3, ...e5 es como un Contragambito Albin en mejores condiciones.",
+  "organizacion": "La Chigorin nace con 2...Cc6. El negro deja de lado el apoyo clásico al centro, bloquea su peón de c y apuesta por sus piezas. A cambio de iniciativa, acepta desprenderse de un alfil o quedarse con peones doblados.\n\nEl curso se ordena por la tercera jugada blanca, que decide con qué herramientas responde el negro. Con 3.Cc3 hay dos planes: 3...Cf6, seguido de ...dxc4 o de ...Ag4, y el gambito 3...e5. Con 3.Cf3 la idea central es ...Ag4 y, después de cxd5, cambiar el alfil en f3. Con 3.cxd5 la dama toma en d5 y todo depende de jugar ...e5 antes de que Cc3 gane tiempo. Con 3.e3, la respuesta ...e5 lleva a un Albin donde el caballo negro ya está en c6.\n\nSe repite una idea en las ramas con ...e5: el negro cambia estructura por actividad. Aparece casi siempre ...Ab4 y el cambio en c3, y ahí las blancas eligen. Si retoman con el alfil, buscan desarrollo rápido. Si retoman con el peón, buscan un centro grande con f3 y e4.\n\nPara empezar a estudiar conviene recorrer 3.Cc3 Cf6 4.Cf3 dxc4 5.Ag5, el sistema posicional que recomienda Schandorff. Después sigue la línea 3.cxd5 Dxd5 4.e3 e5, que FCO toma como principal contra 3.cxd5. Por último quedan las ramas de 3.Cf3 y 3.e3.",
+  "caracterVariantes": [
+    {
+      "nombre": "3.Cc3 Cf6 4.Cf3 dxc4 5.Ag5",
+      "jugadas": "d2d4 d7d5 c2c4 b8c6 b1c3 g8f6 g1f3 d5c4 c1g5",
+      "texto": "Schandorff lo recomienda en lugar del complicado 5.e4. Con el alfil en g5 y luego e3, las blancas recuperan c4 sin apuro. Si el negro juega ...h6, Axf6 y ...exf6 le dejan una estructura inferior. Según el autor, la ventaja es chica pero real, y la partida es lenta y estratégica."
+    },
+    {
+      "nombre": "3.Cf3 Ag4 4.cxd5 Axf3",
+      "jugadas": "d2d4 d7d5 c2c4 b8c6 g1f3 c8g4 c4d5 g4f3 g2f3 d8d5 e2e3 e7e5",
+      "texto": "Para FCO es la línea principal contra 3.Cf3. El negro cambia su alfil por el caballo y las blancas quedan con peones doblados en f. La dama activa en d5 y el avance ...e5 compensan. Salen posiciones desequilibradas, con alfil contra caballo y difíciles de valorar."
+    },
+    {
+      "nombre": "3.cxd5 Dxd5 4.e3 e5",
+      "jugadas": "d2d4 d7d5 c2c4 b8c6 c4d5 d8d5 e2e3 e7e5 b1c3 f8b4",
+      "texto": "Las blancas quieren jugar Cc3 con tempo sobre la dama, así que el negro responde enseguida con ...e5. Después de ...Ab4 y ...Axc3 hay dos retomas. Con Axc3, el caballo va a e2 para tomar en d4. Con bxc3, las blancas arman un centro grande con f3 y e4. Las dos llevan a partidas vivas y muy debatidas."
+    },
+    {
+      "nombre": "Idea de Ribli, 4...Ag4",
+      "jugadas": "d2d4 d7d5 c2c4 b8c6 b1c3 g8f6 g1f3 c8g4 c4d5 f6d5 e2e4 g4f3 g2f3 d5c3 b2c3 e7e5 a1b1",
+      "texto": "Schandorff juzga impreciso el alfil a g4. Tras 5.cxd5 Cxd5 6.e4 Axf3 7.gxf3 Cxc3 8.bxc3 e5, 9.Tb1 amenaza b7, y al negro le falta el alfil de casillas blancas para defenderlo. Las blancas tienen peones doblados, pero también el centro y la iniciativa."
+    },
+    {
+      "nombre": "3.e3 e5",
+      "jugadas": "d2d4 d7d5 c2c4 b8c6 e2e3 e7e5 d4e5 d5d4",
+      "texto": "Contra 3.e3 sirve ...e5, y tras 4.dxe5 d4 la posición recuerda al Contragambito Albin. Si las blancas juegan 5.Cf3, ...Ab4+ las castiga. Si toman con 5.exd4 Dxd4, el negro tiene buena compensación por el peón, según FCO. Aquí el caballo de c6 ya está en juego, a diferencia del Albin común."
+    },
+    {
+      "nombre": "3.Cc3 e5, el gambito",
+      "jugadas": "d2d4 d7d5 c2c4 b8c6 b1c3 e7e5",
+      "texto": "Ni Schandorff ni FCO confían en este gambito. Tras 4.cxd5 Cxd4 5.e3 Cf5, el caballo negro perdió tiempo y las blancas ganan espacio con e4 y Ab5+. Sirve más para sorprender que como base de un repertorio. Schandorff sigue con 6.Cf3 Ad6 7.e4 y juzga que las blancas quedan algo mejor."
+    }
+  ],
+  "historia": "Debe su nombre a Mikhail Chigorin (1850-1908). FCO anota que renació más de cien años después de su primer apogeo. Para Schandorff, durante años pasó por ingenua, hasta que Morozevich la adoptó.",
   "planesBlancas": [
     "Cf3 y cxd5 para que la dama negra salga temprano y ganar tiempos sobre ella.",
     "Centro de peones con e4."
@@ -262,7 +296,7 @@
       "porQue": "Ataca el caballo."
     },
     "d2d4 d7d5 c2c4 b8c6 b1c3 e7e5 c4d5 c6d4 e2e3 d4f5": {
-      "porQue": "Retira el caballo."
+      "porQue": "Con el caballo negro en f5 tras dos movimientos, las blancas ganan tiempos con Cf3 y e4. Schandorff ve una ventaja pequeña, pero muy cómoda."
     },
     "d2d4 d7d5 c2c4 b8c6 b1c3 e7e6 g1f3 g8f6 c4d5 e6d5 c1g5 f8e7 e2e3": {
       "porQue": "Sostiene la estructura."
@@ -307,7 +341,7 @@
       "porQue": "Toma en d5."
     },
     "d2d4 d7d5 c2c4 b8c6 c4d5 d8d5 e2e3 e7e5 b1c3 f8b4 c1d2 b4c3 d2c3 e5d4 g1e2": {
-      "porQue": "Desarrolla."
+      "porQue": "Idea de FCO: en vez de retomar en d4 de inmediato, el caballo pasa por e2 y toma recién después, con mejor desarrollo."
     },
     "d2d4 d7d5 c2c4 b8c6 c4d5 d8d5 e2e3 e7e5 b1c3 f8b4 c1d2 b4c3 d2c3 e5d4 g1e2 g8f6": {
       "porQue": "Desarrolla."
@@ -456,12 +490,18 @@
     },
     "d2d4 d7d5 c2c4 b8c6 e2e3 e7e5 c4d5 d8d5": {
       "porQue": "Recaptura."
+    },
+    "d2d4 d7d5 c2c4 b8c6 b1c3 d5c4 g1f3 g8f6 c1g5": {
+      "porQue": "Plan de Schandorff: el alfil sale con tempo contra el caballo antes de recuperar el peón. Después e3 y Axc4 lo devuelven sin correr riesgos."
+    },
+    "d2d4 d7d5 c2c4 b8c6 b1c3 d5c4 g1f3 g8f6 c1g5 h7h6 g5f6": {
+      "porQue": "Axf6 cede el alfil, pero gana tiempo y daña los peones. Tras ...exf6 el negro arrastra una estructura peor y las blancas presionan por el flanco de dama (Schandorff)."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 d5 Openings», sección «Chigorin Defence»"
+      "capitulo": "«Other 1 d4 d5 Openings», sección «Chigorin Defence» (pp. 47 y 48)"
     },
     {
       "titulo": "Chigorin Defense (Wikipedia en inglés)",
@@ -470,7 +510,7 @@
     },
     {
       "titulo": "Lars Schandorff — Playing the Queen's Gambit: A Grandmaster Guide (Quality Chess, 2009)",
-      "capitulo": "cap. 7, «Chigorin»"
+      "capitulo": "cap. 7, «The Chigorin» (pp. 206 a 217; partidas 57 a 59), y p. 216 sobre 3...e5"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -481,7 +521,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 d7d5 c2c4 b8c6": {
         "ok": true,
@@ -1022,6 +1062,14 @@
       "d2d4 d7d5 c2c4 b8c6 e2e3 e7e5 c4d5 d8d5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,5 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 b8c6 b1c3 d5c4 g1f3 g8f6 c1g5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 b8c6 b1c3 d5c4 g1f3 g8f6 c1g5 h7h6 g5f6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
       }
     }
   }

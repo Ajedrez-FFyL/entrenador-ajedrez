@@ -9,6 +9,40 @@
   "nombre": "Apertura Catalana",
   "raiz": "d2d4 g8f6 c2c4 e7e6 g2g3",
   "resumen": "Gambito de Dama con el alfil de rey en fianchetto: el alfil de g2 presiona la diagonal larga y, sobre todo, el flanco de dama negro (b7, c6). Si el negro toma en c4 (Catalana abierta), las blancas suelen recuperar el peón con Da4+ o Ce5 y quedan con el alfil muy activo; si no lo toma (cerrada), el negro queda sólido pero algo apretado.",
+  "organizacion": "La Catalana toma la estructura del Gambito de Dama y coloca el alfil de rey en g2. No persigue una ruptura inmediata ni un esquema de peones fijo: el alfil presiona la gran diagonal a largo plazo. Según FCO, esa presión se siente más cuando el negro juega ...c5 o captura en c4.\n\nEl curso se ordena por la decisión del negro en la cuarta o quinta jugada. Con ...Ae7 y el enroque entra en la Catalana cerrada, que Raetsky y Chetverik ponen primera por su importancia. Con ...dxc4 llega la Catalana abierta, donde las blancas pueden recuperar el peón enseguida con Da4+ o dejarlo y jugar por la iniciativa. Con ...c5 el negro ataca d4. Con ...c6 y ...Ad6 hay un sistema menos habitual.\n\nEn la abierta, lo que separa las ramas es qué hace el negro con el peón de c4. Puede defenderlo con ...b5, a veces preparado por ...a6 o ...Tb8. Puede en cambio atacar d4 con ...Cc6 o ...c5, o sacar el alfil de dama con ...Ad7. Las blancas suelen combinar Ce5, Dc2 o Da4 y el avance e4.\n\nPara empezar a estudiar conviene la cerrada con 6...Cbd7 y, después, 4...dxc4 5.Ag2 Ae7 6.O-O O-O 7.Dc2. Ahí se ven los dos temas del curso. Uno es la fuerza del alfil de g2. El otro son los problemas del negro para dar vida a su alfil de c8.",
+  "caracterVariantes": [
+    {
+      "nombre": "Catalana cerrada, 6...Cbd7",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 f8e7 g1f3 e8h8 e1h1 b8d7",
+      "texto": "Aquí el negro se desarrolla sin apuro y deja el centro para más tarde. Raetsky y Chetverik consideran 6...Cbd7 la respuesta principal a 6.O-O. Las blancas pueden entonces ofrecer el gambito con 7.Cc3 dxc4 8.e4, o jugar con calma 7.Dc2 c6. En esa línea el negro apunta a ...b6 y ...Ab7, o bien a la ruptura ...c5."
+    },
+    {
+      "nombre": "Abierta, 5...Ae7 y 7.Dc2",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 g1f3 f8e7 e1h1 e8h8 d1c2 a7a6 c2c4 b7b5 c4c2 c8b7",
+      "texto": "El negro captura en c4 y las blancas lo recuperan con la dama. Con ...a6 y ...b5 el negro gana espacio atacando a la dama. Su alfil en b7 anula la presión del de g2, como señala FCO. Raetsky y Chetverik le dedican su capítulo más largo."
+    },
+    {
+      "nombre": "Abierta, 5...Cc6",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 g1f3 b8c6",
+      "texto": "El caballo presiona d4 y, con ...Tb8 y ...b5, el negro piensa conservar el peón de c4. FCO observa que así se ahorra ...a6, pero ante Da4 ya no tiene ...b5 ni logra fácil ...c5. Para Raetsky y Chetverik, lo más fuerte parece 6.O-O Tb8 7.Cc3."
+    },
+    {
+      "nombre": "Abierta, 5...b5",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 g1f3 b7b5 a2a4 c7c6 f3e5",
+      "texto": "El negro defiende el peón de c4 de inmediato, a costa de su flanco de dama. FCO describe el plan blanco: a4 y, tras ...c6, Ce5. Raetsky y Chetverik ven más prometedor 7.O-O Ab7 8.Ce5 que cambiar en b5. En esa captura, los peones negros del flanco de dama dan buen contrajuego."
+    },
+    {
+      "nombre": "Abierta, 5.Da4+",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 d1a4 b8d7 a4c4 a7a6",
+      "texto": "Las blancas recuperan el peón enseguida. Según FCO, tras ...Cbd7 y ...a6 el negro llega a ...b5 y ...Ab7, y su alfil frena al de g2. Raetsky y Chetverik juzgan poco peligroso este jaque: el negro puede igualar jugada a jugada, por ejemplo con ...a6 y ...c5."
+    },
+    {
+      "nombre": "Abierta, 5...c5",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 g1f3 c7c5 e1h1 b8c6",
+      "texto": "Al negro no le importa retener el peón de c4: lo que busca es atacar d4. FCO dice que las blancas necesitan jugar con mucha energía si quieren conservar ventaja. Raetsky y Chetverik notan que una posible fortaleza de tablas le quitó fuerza a 7.Da4, y que por eso hoy se mira más 7.Ce5."
+    }
+  ],
+  "historia": "Khalifman, en su libro sobre el repertorio de Karpov con negras, ubica el nacimiento de la Catalana a fines de los años veinte. Era un camino para esquivar la Nimzoindia.",
   "planesBlancas": [
     "Presionar la diagonal larga con el alfil de g2 y la dama (Dc2, Da4).",
     "Recuperar el peón de c4 en la Catalana abierta y aprovechar el desarrollo.",
@@ -46,7 +80,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2": {
-      "porQue": "El alfil en la diagonal larga: presiona d5 y b7."
+      "porQue": "Aquí nace la Catalana: el alfil apunta a b7 y d5. FCO subraya que su efecto es de largo plazo y se hace notar sobre todo ante ...c5 o ...dxc4."
     },
     "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4": {
       "porQue": "Catalana abierta: toma el peón y obliga a las blancas a gastar tiempo para recuperarlo.",
@@ -233,7 +267,7 @@
       "porQue": "La dama se retira a c2, desde donde controla c6 y la columna c."
     },
     "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 f8e7 g1f3 e8g8 e1g1 b8d7 d1c2 c7c6": {
-      "porQue": "Refuerza d5."
+      "porQue": "Desde Botvinnik-Rabinovich (1938), el negro suele seguir con ...b5, apoyado en ...c6. Así amenaza c4 y las blancas deben aclarar el centro (Raetsky y Chetverik)."
     },
     "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 f8e7 g1f3 e8g8 e1g1 b8d7 d1c2 c7c6 b1d2": {
       "porQue": "Desarrolla el caballo y apoya el avance e4."
@@ -808,7 +842,7 @@
       "porQue": "Enroca."
     },
     "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 g1f3 c7c5 e1g1 b8c6": {
-      "porQue": "Desarrolla."
+      "porQue": "Ataca d4. Para no quedarse sin ventaja, anota FCO, las blancas deben actuar con decisión: las pruebas críticas son 7.Da4 y el sacrificio de peón 7.Ce5."
     },
     "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 d1a4": {
       "porQue": "Da jaque para recuperar el peón."
@@ -824,16 +858,19 @@
     },
     "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 d1a4 b8d7 a4c4 a7a6 c4c2": {
       "porQue": "Retira la dama."
+    },
+    "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 f8e7 g1f3 e8h8 e1h1 b8d7 b1c3 d5c4 e2e4": {
+      "porQue": "Es el gambito principal de la cerrada. Raetsky y Chetverik observan que su valoración cambió en la última década: el negro halló en ...c6 y ...e5!? un modo de contestar a la iniciativa blanca."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Queen's Gambit Declined», sección «The Catalan»"
+      "capitulo": "«Queen's Gambit Declined», sección «The Catalan» (pp. 24 a 26)"
     },
     {
       "titulo": "Alexander Raetsky y Maxim Chetverik — The Catalan (Everyman Chess, 2004)",
-      "capitulo": "caps. 5 a 12 (4...dxc4 5.Ag2 y las sextas jugadas del negro: ...Cc6, ...b5, ...c6, ...Ab4+, ...Ad7), resúmenes de cada capítulo"
+      "capitulo": "introducción y caps. 1 a 12 (cerrada, 4...c6, 5.Da4+, 5.Ag2 con ...Ae7, ...a6, ...Cc6, ...c5, ...b5, ...c6, ...Ab4+, ...Cbd7 y ...Ad7), con los resúmenes de cada capítulo"
     },
     {
       "titulo": "Catalan Opening (Wikipedia en inglés)",
@@ -844,12 +881,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Alexander Khalifman — Opening for Black According to Karpov (2001)",
+      "capitulo": "parte 4, cap. 17, «Catalan Opening» (introducción)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 e7e6 g2g3": {
         "ok": true,
@@ -1886,6 +1927,10 @@
       "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 d5c4 d1a4 b8d7 a4c4 a7a6 c4c2": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,0 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 e7e6 g2g3 d7d5 f1g2 f8e7 g1f3 e8h8 e1h1 b8d7 b1c3 d5c4 e2e4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): 0,0 para el bando que mueve"
       }
     }
   }

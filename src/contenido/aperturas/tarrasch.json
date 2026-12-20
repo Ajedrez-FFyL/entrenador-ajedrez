@@ -3,6 +3,40 @@
   "nombre": "Defensa Tarrasch",
   "raiz": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5",
   "resumen": "El negro desafía el centro enseguida con ...c5 y acepta quedarse con un peón aislado en d5. Tarrasch sostenía que la actividad de las piezas compensa esa debilidad. Las blancas suelen hacer el fianchetto (g3, Ag2) para presionar d5.",
+  "organizacion": "La Defensa Tarrasch es una apuesta por la actividad. El negro reclama su parte del centro con ...c5 y, después del cambio en d5, acepta un peón aislado. A cambio, sus piezas salen con total libertad: FCO la ve como la apertura más cómoda de desarrollar para el negro.\n\nEl curso gira en torno a una decisión blanca en la cuarta jugada: cambiar (4.cxd5) o esperar (4.e3). Con 4.cxd5 exd5 se llega a la línea principal: 5.Cf3 Cc6 6.g3 Cf6 7.Ag2 Ae7 8.O-O O-O. FCO y Schandorff la toman como posición de partida. Desde ahí las blancas eligen entre 9.Ag5, que clava el caballo defensor de d5, y 9.dxc5, que primero resuelve el peón de c.\n\nContra 9.Ag5 el negro tiene tres respuestas. ...cxd4 abre la gran línea teórica. ...c4 se libra del peón aislado, pero deja débil el peón de c. ...Ae6 refuerza d5, aunque según Schandorff deja forzar un final superior. Además hay desvíos con vida propia: 6...c4, la variante sueca, y el gambito Schara-Hennig (4...cxd4). Queda 4.e3, la espera que prefería el propio Tarrasch.\n\nPara empezar a estudiar conviene la partida Karpov-Kasparov de 1984 (Schandorff, partida 52). Muestra el tema de todo el curso. Las blancas sostienen la presión sobre d5 sin apurar los cambios, y la actividad inicial del negro se va diluyendo.",
+  "caracterVariantes": [
+    {
+      "nombre": "Línea principal, 9.Ag5 cxd4",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 e6d5 g1f3 b8c6 g2g3 g8f6 f1g2 f8e7 e1h1 e8h8 c1g5 c5d4 f3d4 h7h6",
+      "texto": "Schandorff la llama la gran línea principal. Con Ag5 las blancas amenazan al caballo que defiende d5. El negro cambia en d4, interroga al alfil con ...h6 y se instala en la columna e con ...Te8. Karpov eligió Db3 y Schandorff recomienda Da4."
+    },
+    {
+      "nombre": "9.Ag5 c4",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 e6d5 g1f3 b8c6 g2g3 g8f6 f1g2 f8e7 e1h1 e8h8 c1g5 c5c4",
+      "texto": "Las blancas contestan con Ce5 y b3, para romper enseguida la cadena de peones. El negro se libra del peón aislado en d5, pero queda con un punto débil en c. Según Schandorff, la rama fue popular y sus resultados fueron empeorando. La ventaja blanca suele ser pequeña y duradera."
+    },
+    {
+      "nombre": "9.Ag5 Ae6",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 e6d5 g1f3 b8c6 g2g3 g8f6 f1g2 f8e7 e1h1 e8h8 c1g5 c8e6",
+      "texto": "El alfil completa el desarrollo y defiende d5. Schandorff muestra que las blancas siguen con dxc5, Axf6 y Cxd5, y fuerzan un final favorable en el que casi no arriesgan. Pesan más la técnica y la estructura de peones que el ataque."
+    },
+    {
+      "nombre": "9.dxc5 Axc5 10.Ag5",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 e6d5 g1f3 b8c6 g2g3 g8f6 f1g2 f8e7 e1h1 e8h8 d4c5 e7c5 c1g5",
+      "texto": "FCO la cuenta entre las dos grandes líneas de la novena jugada. El negro recupera el peón con ...Axc5 y las blancas clavan el caballo de f6, defensor de d5. Según Schandorff, empujar ...d4 le deja la iniciativa a las blancas, y el negro debe preferir enrocar."
+    },
+    {
+      "nombre": "Gambito Schara-Hennig",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 c5d4",
+      "texto": "El negro sacrifica un peón por desarrollo. En la línea principal, 5.Dxd4 Cc6 6.Dd1 exd5 7.Dxd5 deja a las blancas con un peón de más. Según FCO, el medio juego premia el cálculo más que las ideas posicionales. Schandorff lo considera ajeno al Tarrasch tradicional."
+    },
+    {
+      "nombre": "4.e3, la espera de Tarrasch",
+      "jugadas": "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 e2e3 g8f6 g1f3 b8c6",
+      "texto": "Tarrasch la prefería a cambiar en d5: ambos bandos esperan el momento oportuno para resolver la tensión central. Hoy casi no se juega, pero FCO señala que sus posiciones surgen por transposición, por ejemplo desde la Inglesa simétrica. Después suelen venir 6.a3 o cxd5, con maniobras."
+    }
+  ],
+  "historia": "FCO cuenta que Siegbert Tarrasch (1862-1934), teórico de gran influencia, tenía a ...c5 por la única jugada correcta. Para él, las líneas abiertas y la libertad de las piezas pesaban más que el peón aislado. Schandorff ubica el apogeo en los años 80, con Kasparov rumbo al título. Dice que Karpov la desgastó en su primer match.",
   "planesBlancas": [
     "Fianchetto del rey y presión sobre d5.",
     "Cambiar piezas y llegar a un final donde el peón aislado pese."
@@ -211,7 +245,7 @@
       "porQue": "Retoma con el peón: queda una estructura de peón aislado si se cambia en d4."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 e2e3 g8f6 g1f3 b8c6 a2a3": {
-      "porQue": "Prepara dxc5 y b4 para ganar espacio en el flanco de dama."
+      "porQue": "Jugada de espera, muy en el espíritu de Tarrasch: las blancas dejan que el negro defina el centro. Según FCO, el negro suele responder con la misma idea, ...a6, y 7.b3 es otra espera posible."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 e2e3 g8f6 g1f3 b8c6 a2a3 c5d4": {
       "porQue": "Cambia en d4."
@@ -548,12 +582,18 @@
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 e2e3 g8f6 g1f3 b8c6 c4d5 e6d5 f1b5 c5d4 f3d4 c8d7 e1g1 f8d6 d4f3 d7e6 b2b3": {
       "porQue": "Prepara Ab2."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 e6d5 g1f3 b8c6 g2g3 c5c4": {
+      "porQue": "Es la variante sueca. Con ...c4 el negro gana terreno en el flanco de dama y estorba a las blancas. FCO propone deshacer esa cadena con b3 o con un e4 en el momento justo. Schandorff ve mejor a las blancas."
+    },
+    "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 e6d5 g1f3 b8c6 e2e3": {
+      "porQue": "Alternativa serena a 6.g3. Tras ...Cf6, FCO da como habituales Ae2 y Ab5, con menos agudeza y menos teoría. Esta posición suele alcanzarse por otros órdenes de jugadas."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Queen's Gambit Declined», sección «Tarrasch Defence»"
+      "capitulo": "«Queen's Gambit Declined», sección «Tarrasch Defence» (pp. 11 a 14): historia, 4.e3, Schara-Hennig, línea 6.g3 y variante sueca"
     },
     {
       "titulo": "Tarrasch Defense (Wikipedia en inglés)",
@@ -571,13 +611,13 @@
     },
     {
       "titulo": "Lars Schandorff — Playing the Queen's Gambit: A Grandmaster Guide (Quality Chess, 2009)",
-      "capitulo": "cap. 6, «The Tarrasch» (partidas 52 a 55)"
+      "capitulo": "cap. 6, «The Tarrasch» (pp. 182 a 205; partidas 52 a 56) y el resumen «Theory»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5": {
         "ok": true,
@@ -1246,6 +1286,14 @@
       "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 e2e3 g8f6 g1f3 b8c6 c4d5 e6d5 f1b5 c5d4 f3d4 c8d7 e1g1 f8d6 d4f3 d7e6 b2b3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,0 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 e6d5 g1f3 b8c6 g2g3 c5c4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 d7d5 c2c4 e7e6 b1c3 c7c5 c4d5 e6d5 g1f3 b8c6 e2e3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
       }
     }
   }

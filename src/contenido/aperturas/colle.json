@@ -3,6 +3,40 @@
   "nombre": "Sistema Colle",
   "raiz": "d2d4 d7d5 g1f3 g8f6 e2e3",
   "resumen": "Un sistema para las blancas: peones en c3, d4 y e3, alfil en d3, caballo en d2 y enroque corto. El plan es preparar la ruptura e4, que abre el juego contra el enroque negro, con el alfil de d3 apuntando a h7. Es sólido y fácil de aprender; su punto débil es que el alfil de c1 queda encerrado.",
+  "organizacion": "El Sistema Colle no es una lista de variantes sino un esquema de desarrollo para las blancas. Colocan los peones en c3, d4 y e3, el alfil en d3 y el caballo en d2, enrocan, y recién entonces empujan e4. Koltanowski le da mucho peso al momento de esa ruptura. Si el negro logra frenarla sin pagar un precio, es él quien toma la iniciativa.\n\nEl curso se ordena por lo que hace el negro frente a ese esquema. Contra el desarrollo clásico con ...e6 y ...c5, las blancas pueden elegir c3 y Cbd2 con e4. También pueden elegir el esquema más antiguo de Zukertort, con b3 y Ab2. Ese segundo plan lleva a ataques con Ce5 y f4, o a peones colgantes si las blancas juegan c4 (FCO).\n\nSi el negro saca temprano el alfil de dama, el flanco de dama queda flojo. Contra ...Af5, Koltanowski aconseja abandonar el esquema y jugar c4. Contra ...Ag4, prefiere e4. Frente a la India de Rey con ...g6, recomienda desviarse con g3 cuando todavía se puede. La defensa que más incomoda es ...c5 con ...Cbd7, ...g6, ...Ag7 y ...e5.\n\nPara empezar a estudiar conviene recorrer 3...e6 4.Ad3 c5 5.c3 Cc6 6.Cbd2, la posición de partida del sistema. Hay que mirar cómo llegan las blancas a e4. Después se ven las ramas con ...b6 y el esquema Zukertort.",
+  "caracterVariantes": [
+    {
+      "nombre": "Colle clásico, 3...e6 y 4...c5",
+      "jugadas": "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3 c7c5 c2c3 b8c6 b1d2",
+      "texto": "Es la posición de partida del sistema. Las blancas arman la cadena c3, d4 y e3, enrocan y preparan e4. Según FCO, tras 6.O-O Ad6 7.Cbd2 O-O 8.dxc5 Axc5 9.e4, lo mejor del negro es ...Dc7, que evita e5. Koltanowski aclara que e4 solo se juega cuando el desarrollo está completo."
+    },
+    {
+      "nombre": "Colle-Zukertort, 4...c5 5.b3",
+      "jugadas": "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3 c7c5 b2b3",
+      "texto": "FCO atribuye a Zukertort este esquema, el más viejo: b3 y Ab2 en lugar de c3. Tras 5...Cc6 6.O-O Ad6 7.Ab2 O-O, el camino tradicional lleva a Ce5 y f4, con vistas al ataque sobre el rey. Hoy también se juega 8.c4, que puede dejar peones colgantes y un medio juego muy complejo."
+    },
+    {
+      "nombre": "Contra ...b6",
+      "jugadas": "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3 b7b6 e1h1",
+      "texto": "Koltanowski confiesa que no le gusta el fianchetto de dama para el negro, y le dedica varias partidas del libro. Las blancas siguen su esquema habitual: enrocan, desarrollan el caballo en d2 y preparan e4 sin apuro. Entre ellas está la partida 13, que ganó un premio de belleza."
+    },
+    {
+      "nombre": "3...c5 4.c3 Cbd7",
+      "jugadas": "d2d4 d7d5 g1f3 g8f6 e2e3 c7c5 c2c3 b8d7",
+      "texto": "Koltanowski la tiene por la mejor defensa contra el Colle. El negro reúne ...Cbd7, ...g6, ...Ag7 y ...e5. El caballo de d7 prepara ...e5 sin ocupar la casilla del alfil, que sale por g7. Si el negro llega a ...e5 a tiempo, toma la iniciativa."
+    },
+    {
+      "nombre": "3...Af5 y 4.c4",
+      "jugadas": "d2d4 d7d5 g1f3 g8f6 e2e3 c8f5 c2c4",
+      "texto": "Con el alfil de dama afuera tan pronto, el flanco de dama queda flojo. Koltanowski deja el Colle y juega 4.c4, con Db3 a continuación. Su regla es seguir con el sistema mientras el rival acompaña, y cambiar de plan cuando conviene. Contra 3...Ag4 propone en cambio 4.e4."
+    },
+    {
+      "nombre": "Contra la India de Rey, 3...g6 4.c4",
+      "jugadas": "d2d4 d7d5 g1f3 g8f6 e2e3 g7g6 c2c4",
+      "texto": "Koltanowski dedica la parte III de su libro a la India de Rey, muy de moda contra el Colle en su época. Recomienda desviarse con 3.g3 cuando el negro juega ...g6 sin haber movido el peón de d. En esta posición, con e3 ya jugado, Stockfish prefiere 4.c4, que lleva a un Gambito de Dama."
+    }
+  ],
+  "historia": "La biografía que abre la edición de Koltanowski cuenta que Edgard Colle nació en Gante en 1897 y murió en 1932. Con este sistema logró muchos triunfos de torneo. Según FCO, la apertura vivió su época de mayor auge en los años veinte y treinta.",
   "planesBlancas": [
     "Preparar e4 con Cbd2, Te1 y Dc2 o De2.",
     "Ataque contra h7 con el alfil de d3."
@@ -28,7 +62,7 @@
   ],
   "notas": {
     "d2d4 d7d5 g1f3 g8f6 e2e3": {
-      "porQue": "Sistema Colle: cadena c3-d4-e3, Ad3, Cbd2 y la ruptura e4."
+      "porQue": "Según Koltanowski, e3 va antes que e4 para no ofrecer un peón adelantado que sirva de blanco. El peón llegará a e4 más tarde, cuando las piezas estén listas."
     },
     "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6": {
       "porQue": "Desarrollo sólido.",
@@ -40,7 +74,7 @@
       ]
     },
     "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3": {
-      "porQue": "El alfil apunta a h7."
+      "porQue": "Koltanowski ordena el desarrollo así: e3, Ad3, Cbd2, enroque y, al final, e4. Desde d3 el alfil prepara la ruptura y apunta a h7."
     },
     "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3 c7c5": {
       "porQue": "Ataca d4."
@@ -68,7 +102,7 @@
       ]
     },
     "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3 c7c5 b2b3": {
-      "porQue": "Colle-Zukertort: el alfil va a b2. El plan es Ce5 y f4, o c4 para jugar con peones colgantes."
+      "porQue": "Con el alfil en b2 empieza el esquema que FCO atribuye a Zukertort: el ataque con Ce5 y f4. Hoy también se juega c4, que puede llevar a peones colgantes."
     },
     "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3 c7c5 c2c3 b8c6 e1g1 f8d6 b1d2 e8g8 d4c5 d6c5 e3e4": {
       "porQue": "La posición básica del Colle: la ruptura e4 se cumplió y el negro debe vigilar e5 con ...Dc7."
@@ -210,7 +244,7 @@
       "porQue": "Recaptura."
     },
     "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3 c7c5 c2c3 b8c6 b1d2 f8d6 e1g1 e8g8 d4c5 d6c5 e3e4 d8c7": {
-      "porQue": "Controla e5."
+      "porQue": "La dama en c7 se adelanta a e5. FCO la considera la mejor jugada negra en esta posición."
     },
     "d2d4 d7d5 g1f3 g8f6 e2e3 e7e6 f1d3 c7c5 c2c3 b8c6 b1d2 f8d6 e1g1 e8g8 d4c5 d6c5 e3e4 d8c7 d1e2": {
       "porQue": "Sostiene e4."
@@ -492,11 +526,11 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 d5 Openings», sección «Queen's Pawn Game» (Colle y Zukertort)"
+      "capitulo": "«Other 1 d4 d5 Openings», sección «Queen's Pawn Game» (pp. 53 a 55, el Colle y el esquema Zukertort)"
     },
     {
       "titulo": "George Koltanowski — Colle System (12.ª ed., Chess Enterprises, 1990)",
-      "capitulo": "Parte I, lecciones 4 y 5"
+      "capitulo": "biografía de Edgard Colle, parte I (lecciones 1 a 9), parte III (India de Rey) y resumen"
     },
     {
       "titulo": "Colle System (Wikipedia en inglés)",
@@ -512,7 +546,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 d7d5 g1f3 g8f6 e2e3": {
         "ok": true,

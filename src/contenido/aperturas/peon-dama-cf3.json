@@ -3,6 +3,40 @@
   "nombre": "Peón dama con 2.Cf3",
   "raiz": "d2d4 d7d5 g1f3",
   "resumen": "Después de 1.d4 d5, 2.Cf3 desarrolla una pieza, impide ...e5 y deja abiertas las dos ideas del blanco: c4 (Gambito de Dama) o e3 con Ad3 (Sistema Colle). Si el negro saca temprano el alfil de c8 a g4 o f5, el blanco suele jugar c4 enseguida y atacar b7, que quedó sin defensa.",
+  "organizacion": "Después de 1.d4 d5, la jugada 2.Cf3 es de espera con dos destinos posibles. Desarrolla una pieza, impide ...e5 y deja la decisión para después. Las blancas pueden jugar c4, que lleva al Gambito de Dama, o e3 con Ad3, que lleva al Sistema Colle. Para FCO, renunciar a c4 no evita el combate: solo lo posterga y obliga al negro a mostrar sus planes primero.\n\nEl curso se ordena por la segunda jugada negra. Con ...Ag4 o ...Af5 el alfil sale antes de ...e6 y b7 queda sin defensa. Las blancas juegan c4 y apuntan a Db3, como recomienda Koltanowski. ...Ag4 tiene además una versión ambiciosa, el Ataque Chigorin, que Bosch analiza en SOS 6 y donde 3.Ce5 es la respuesta más crítica. Con ...c5 se vuelve al Gambito de Dama por 3.c4, o se juega 3.dxc5. Con ...Cc6, Af4 o g3 permiten demorar c4 sin abandonarlo.\n\nCon ...e6 las blancas pueden armar el esquema de Londres, que según FCO rinde más cuando el alfil de dama negro ya quedó encerrado. Con ...Cf6 se entra en ramas con curso propio: Colle (3.e3), Ataque Torre (3.Ag5) o Londres (3.Af4).\n\nPara empezar conviene ver 2...Ag4 3.c4 y 2...Af5 3.c4, que enseñan por qué un alfil de dama sacado temprano es un problema. Después sigue 2...c5 3.c4.",
+  "caracterVariantes": [
+    {
+      "nombre": "Ataque Chigorin, 2...Ag4 3.c4",
+      "jugadas": "d2d4 d7d5 g1f3 c8g4 c2c4 g4f3 g2f3 e7e6",
+      "texto": "Bosch bautiza Ataque Chigorin a 2...Ag4. Contra Cbd2, e3 o g3, el negro ya resolvió cómo sacar su alfil de dama. Solo 3.c4 y, sobre todo, 3.Ce5 ponen a prueba la idea. Tras 3.c4 Axf3 4.gxf3 e6, las blancas conservan la pareja de alfiles pero con peones doblados, y Bosch considera cómodo al negro."
+    },
+    {
+      "nombre": "2...Ag4 3.Ce5",
+      "jugadas": "d2d4 d7d5 g1f3 c8g4 f3e5",
+      "texto": "Es la respuesta más incisiva: el caballo ataca al alfil. Bosch repasa tres retiradas. 3...Af5 y 3...Ah5 son las más naturales, y 4.Dd3 contra ...Ah5 es un doble ataque que ya se vio en Steinitz-Chigorin, 1889. 3...Ae6!? es una rareza de Gurgenidze y Tseitlin: allí el alfil no sirve de blanco."
+    },
+    {
+      "nombre": "2...Af5 3.c4",
+      "jugadas": "d2d4 d7d5 g1f3 c8f5 c2c4 e7e6 d1b3 b8c6 a2a3",
+      "texto": "Con el alfil afuera, b7 queda sin defensa. Koltanowski cree prematuro sacar ese alfil tan pronto, y FCO recomienda aquí la línea principal 3.c4, aunque en general acepta otros planes. Tras 3...e6 4.Db3 Cc6, Koltanowski avisa que Dxb7? cae en ...Cb4, y a3 evita ese recurso."
+    },
+    {
+      "nombre": "2...c5 3.c4",
+      "jugadas": "d2d4 d7d5 g1f3 c7c5 c2c4",
+      "texto": "Con ...c5 el negro avisa que quiere la iniciativa. FCO no considera malas a 3.e3 ni 3.c3, pero dice que muestran que las blancas no pretenden ventaja. La vía más directa es 3.c4, que vuelve al Gambito de Dama tras ...e6 o ...dxc4. Otra es 3.dxc5 e6 4.e4, un terreno poco explorado."
+    },
+    {
+      "nombre": "2...Cc6 3.Af4",
+      "jugadas": "d2d4 d7d5 g1f3 b8c6 c1f4",
+      "texto": "2...Cc6 bloquea el peón de c. Con 3.c4 las blancas aceptan una Chigorin, pero FCO ve tan fiables a 3.Af4 y 3.g3, que solo demoran c4. Contra 3.Af4 el negro suele jugar ...Ag4, y siguen e3, ...e6 y c4. Koltanowski, en un ejemplo, juega Af4 y e3, cambia alfiles en g3 y recién entonces c4."
+    },
+    {
+      "nombre": "2...e6 3.Af4",
+      "jugadas": "d2d4 d7d5 g1f3 e7e6 c1f4 c7c5 e2e3 d8b6",
+      "texto": "Tras ...e6, el alfil de dama negro queda encerrado, y por eso FCO considera que el esquema de Londres rinde más aquí. Las blancas ordenan Cf3, Af4, c3, e3, Ad3 y Cbd2, y atacan en el flanco de rey con Ce5. Como réplica, FCO sugiere 3...c5 4.e3 Db6, que lleva a una jugada pasiva como 5.Dc1."
+    }
+  ],
+  "historia": "FCO cuenta que 2...Cf6 3.e3 fue durante buena parte de un siglo la línea principal de este Juego del Peón de Dama. Su apogeo llegó en la primera mitad del siglo XX. Bosch recuerda que Chigorin tenía debilidad por 2...Ag4.",
   "planesBlancas": [
     "Contra 2...Cf6: el Sistema Colle (e3, Ad3, Cbd2, 0-0 y el avance e4 en el momento justo), o c4 y un Gambito de Dama.",
     "Contra 2...Ag4 o 2...Af5: 3.c4 y Db3, apuntando a b7."
@@ -28,7 +62,7 @@
   ],
   "notas": {
     "d2d4 d7d5 g1f3": {
-      "porQue": "Desarrolla, impide ...e5 y no se compromete todavía entre c4 y e3."
+      "porQue": "FCO ve en 2.Cf3 una forma de postergar c4 mientras el negro define su plan. Si c4 no llega nunca, la partida resulta más lenta que un Gambito de Dama y sin variantes forzadas."
     },
     "d2d4 d7d5 g1f3 c8g4 c2c4": {
       "porQue": "El alfil de c8 salió antes de ...e6 y b7 quedó sin defensa: 3.c4 abre la diagonal de la dama hacia b7. Si 3...Axf3, el negro entrega sin necesidad su alfil por un caballo (Koltanowski)."
@@ -178,7 +212,7 @@
       "porQue": "Refuerza d5 y abre el alfil de f8."
     },
     "d2d4 d7d5 g1f3 e7e6 c1f4 c7c5": {
-      "porQue": "Golpea en d4."
+      "porQue": "Contra el esquema de Londres, FCO sugiere ...c5 y, tras e3, ...Db6, que empuja a las blancas hacia una jugada tímida."
     },
     "d2d4 d7d5 g1f3 e7e6 c1f4 c7c5 e2e3": {
       "porQue": "Sostiene d4: es una estructura de Londres."
@@ -639,22 +673,32 @@
     },
     "g1f3 d7d5 d2d4 g8f6 c1f4 c7c5 e2e3 b8c6 b1d2 e7e6 c2c3 f8d6 f4g3 e8g8 f1b5 c6e7 b5d3 b7b6": {
       "porQue": "Prepara ...Ab7."
+    },
+    "d2d4 d7d5 g1f3 e7e6 c1f4 c7c5 e2e3 d8b6": {
+      "porQue": "Idea de FCO: la dama negra amenaza b2 y fuerza una jugada pasiva como Dc1."
+    },
+    "d2d4 d7d5 g1f3 c8g4 c2c4 g4f3 g2f3 e7e6": {
+      "porQue": "Es la versión propia del Ataque Chigorin: 4...Cc6 volvería a una Defensa Chigorin común. Bosch nota que, tras Cc3 Cf6 y cxd5 exd5, la estructura recuerda a la variante del cambio del Gambito de Dama. Para él, el negro está bien, pues ya cambió su alfil de dama."
     }
   },
   "fuentes": [
     {
       "titulo": "George Koltanowski — Colle System (12.ª ed., Chess Enterprises, 1990)",
-      "capitulo": "Parte I, lecciones 2 a 4"
+      "capitulo": "parte I, lecciones 1 a 4"
     },
     {
       "titulo": "Jeroen Bosch (ed.) — Secrets of Opening Surprises 6 (New In Chess, 2007)",
       "capitulo": "cap. 10, Jeroen Bosch, «The Chigorin Attack»"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Other 1 d4 d5 Openings», sección «Queen's Pawn Game» (pp. 50 a 55)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 d7d5 g1f3": {
         "ok": true,
@@ -1451,6 +1495,14 @@
       "g1f3 d7d5 d2d4 g8f6 c1f4 c7c5 e2e3 b8c6 b1d2 e7e6 c2c3 f8d6 f4g3 e8g8 f1b5 c6e7 b5d3 b7b6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 g1f3 e7e6 c1f4 c7c5 e2e3 d8b6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "d2d4 d7d5 g1f3 c8g4 c2c4 g4f3 g2f3 e7e6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −1,0 para el bando que mueve"
       }
     }
   }
