@@ -3,6 +3,40 @@
   "nombre": "Defensa Philidor",
   "raiz": "e2e4 e7e5 g1f3 d7d6",
   "resumen": "El negro defiende e5 con un peón en vez de con el caballo. Es sólida pero pasiva: el peón de d6 tapa el alfil de f8. Las blancas suelen ganar espacio con d4 y el negro elige entre cambiar en d4 (más simple) o mantener el punto e5 (variante Hanham), donde hay varias trampas sobre f7.",
+  "organizacion": "Después de 1.e4 e5 2.Cf3 d6 el negro defiende e5 con un peón, a costa de tapar un poco el alfil de f8. La decisión de fondo llega con 3.d4: el negro puede cambiar en d4, sostener e5 con piezas o contraatacar con peones. El curso se ordena por esa elección.\n\nTomar en d4 (3...exd4 4.Cxd4) es la línea del Cambio. Las blancas tienen más espacio y el negro, una posición flexible y sin debilidades, con ...Cf6, ...Ae7 y ...O-O. Sostener e5 con ...Cf6 y ...Cbd7 es la variante Hanham, más estrecha pero muy sólida. Existe también 3...Cd7, que FCO describe como una versión más pesada y con problemas prácticos. El contraataque 3...f5, la idea del propio Philidor, quedó atrás con el siglo XIX.\n\nLo común a todas es que el negro cede espacio pero no ofrece blancos. La lucha suele decidirse con la ruptura ...c5 o ...d5 en el momento justo. Sistac compara el plan con el del Erizo. Las blancas pueden romper pronto con 4.dxe5, que para Sistac es el punto más delicado de la Hanham. O dejan que el negro termine su esquema defensivo.\n\nPara empezar conviene estudiar la línea del Cambio y la Hanham con 4.Cc3, en ese orden. Después van 3...Cd7 y las trampas de 3...Ag4, que sirven para saber qué evitar.",
+  "caracterVariantes": [
+    {
+      "nombre": "Línea del Cambio (3...exd4)",
+      "jugadas": "e2e4 e7e5 g1f3 d7d6 d2d4 e5d4 f3d4 g8f6 b1c3 f8e7 f1e2 e8g8 e1g1 f8e8 f2f4 e7f8",
+      "texto": "El negro cambia en el centro y se acomoda con ...Cf6, ...Ae7 y ...O-O. Las blancas tienen más espacio, pero según FCO cuesta mucho atacar esa fortaleza. Cuando juegan f4, el regreso ...Af8 recuerda a la Breyer de la Española, apunta Sistac. La ruptura ...c5 transforma al negro: deja de defenderse y pone en juego sus piezas."
+    },
+    {
+      "nombre": "Variante Hanham (3...Cf6)",
+      "jugadas": "e2e4 e7e5 g1f3 d7d6 d2d4 g8f6 b1c3 b8d7 f1c4 f8e7 e1g1 e8g8 d1e2 c7c6 a2a4",
+      "texto": "Es una estrategia de paciencia: ...Cbd7, ...Ae7, ...O-O y ...c6 antes de pensar en la lucha. El peón de c6 libera a la dama y alienta ...b5, de modo que a4 es la forma habitual de frenarlo. Si las blancas cierran el centro con d5, el juego se traslada al flanco de dama, como en la partida Rosito-Franco que analiza Sistac. Él menciona a Nimzowitsch entre sus defensores."
+    },
+    {
+      "nombre": "Ruptura temprana (4.dxe5)",
+      "jugadas": "e2e4 e7e5 g1f3 d7d6 d2d4 g8f6 d4e5 f6e4 d1d5 e4c5",
+      "texto": "Las blancas pueden abrir el centro antes de que el negro termine su esquema defensivo. Para Sistac, ese es el punto débil de la variante. Recapturar con 4...dxe5? pierde: tras 5.Dxd8+ Rxd8 6.Cxe5 el negro queda sin enroque y sin un peón. Corresponde 4...Cxe4. Con 5.Dd5 Cc5 6.Ag5 Ae7, Sistac ve cierta iniciativa blanca, no decisiva."
+    },
+    {
+      "nombre": "3...Cd7",
+      "jugadas": "e2e4 e7e5 g1f3 d7d6 d2d4 b8d7 f1c4 c7c6 e1g1 f8e7",
+      "texto": "Protege e5 sin exponer el caballo de b8 a una clavada, y paga con una posición más estrecha pero firme, según FCO. El peligro práctico es 4.Ac4. Allí 4...Cgf6? pierde a la fuerza por 5.dxe5 dxe5 6.Cg5, y 4...Ae7? también falla. Hay que jugar 4...c6 y ...Ae7, y aun así 6.dxe5 dxe5 7.Cg5 incomoda, sin refutar."
+    },
+    {
+      "nombre": "Contragambito (3...f5)",
+      "jugadas": "e2e4 e7e5 g1f3 d7d6 d2d4 f7f5",
+      "texto": "Philidor la ideó para golpear de inmediato el centro blanco con un peón lateral. Durante siglos fue terreno de estudio central. FCO anota que jamás se la refutó con claridad, pero los jugadores dejaron de animarse a una jugada tan arriesgada. Según Stockfish, hoy 3...Cf6 es mejor."
+    },
+    {
+      "nombre": "Variante Larsen (3...exd4 4.Cxd4 g6)",
+      "jugadas": "e2e4 e7e5 g1f3 d7d6 d2d4 e5d4 f3d4 g7g6",
+      "texto": "Con 4...g6 el alfil de f8 va a g7 en lugar de e7. Sistac recuerda que Larsen lo probó contra Tal en 1969. El negro cambia el esquema compacto por una diagonal larga, y las blancas conservan más espacio en el centro."
+    }
+  ],
+  "historia": "Según FCO, Philidor prefería 2...d6 a 2...Cc6 porque no quería estorbar a sus peones, y la completaba con 3...f5. Sistac documenta partidas desde 1575, entre ellas la de López de Segura contra Leonardo. Para Sistac, la variante Hanham honra al mayor James Moore Hanham (1840-1923).",
   "planesBlancas": [
     "Abrir con d4 y aprovechar el mayor espacio.",
     "Presionar f7 con Ac4 cuando el negro mantiene la tensión en e5.",
@@ -153,7 +187,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 d7d6 d2d4 e5d4 d1d4 b8c6": {
-      "porQue": "Desarrollo con tiempo: la dama blanca tiene que moverse otra vez."
+      "porQue": "El caballo gana un tiempo contra la dama. Según Sistac, Morphy aconsejaba esta recaptura con dama. Planeaba 5.Ab5 Ad7 6.Axc6 Axc6 7.Cc3 Cf6 8.Ag5 y enroque largo, con espacio y ataque a su favor. Pero tras perder con Harrwitz en 1858 no volvió a jugarla."
     },
     "e2e4 e7e5 g1f3 d7d6 d2d4 b8d7 f1c4 c7c6 e1g1": {
       "porQue": "Lo más sencillo: el rey a salvo antes de abrir el centro. Cc3 y Cg5 (que apunta a f7) son igual de fuertes."
@@ -215,7 +249,7 @@
       "porQue": "Pone la torre en la columna e, detrás del peón de e4."
     },
     "e2e4 e7e5 g1f3 d7d6 d2d4 e5d4 f3d4 g8f6 b1c3 f8e7 f1e2 e8g8 e1g1 f8e8 f2f4 e7f8": {
-      "porQue": "Retira el alfil para despejar la columna e para la torre."
+      "porQue": "Sistac nota que esta maniobra evoca la Breyer de la Española. El alfil vuelve a f8 y la torre ocupa la columna e. Mientras tanto, el negro guarda ...c5 como preparación de ...Cc6."
     },
     "e2e4 e7e5 g1f3 d7d6 d2d4 e5d4 f3d4 g8f6 b1c3 f8e7 f1e2 e8g8 e1g1 f8e8 f2f4 e7f8 e2f3": {
       "porQue": "Defiende e4."
@@ -274,7 +308,7 @@
       "inferior": true
     },
     "e2e4 e7e5 g1f3 d7d6 d2d4 c8g4 d4e5": {
-      "porQue": "Toma el peón."
+      "porQue": "Golpe central contra la clavada. Tras 4...Axf3 5.Dxf3 dxe5 6.Ac4, tanto Sistac como Aguilera ven mejor a las blancas, que cuentan con la pareja de alfiles en posición abierta. Es el esquema de la partida de la ópera que jugó Morphy."
     },
     "e2e4 e7e5 g1f3 d7d6 d2d4 c8g4 d4e5 b8d7": {
       "porQue": "Ofrece un peón para abrir líneas."
@@ -359,7 +393,7 @@
       "porQue": "Recaptura y mantiene el punto e5."
     },
     "e2e4 e7e5 g1f3 d7d6 d2d4 b8d7 f1c4 c7c6 e1g1 f8e7 d4e5 d6e5 f3g5": {
-      "porQue": "El caballo ataca f7."
+      "porQue": "Tras 7.Cg5 Axg5 8.Dh5 g6 9.Dxg5, FCO considera que el plan negro queda trastornado. Aun así, no lo ve como una refutación de 3...Cd7."
     },
     "e2e4 e7e5 g1f3 d7d6 d2d4 b8d7 f1c4 c7c6 e1g1 f8e7 d4e5 d6e5 f3g5 e7g5": {
       "porQue": "Cambia el alfil por el caballo."
@@ -466,10 +500,11 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 e4 e5 Openings», sección «Philidor Defence»"
+      "capitulo": "«Other 1 e4 e5 Openings», sección «Philidor Defence» (pp. 337-339)"
     },
     {
-      "titulo": "Horacio Sistac — «Defensa Philidor: Línea del Cambio y Variante Hanham», Cuadernos de Ajedrez n.º 64 (abril de 2013)"
+      "titulo": "Horacio Sistac — «Defensa Philidor: Línea del Cambio y Variante Hanham», Cuadernos de Ajedrez n.º 64 (abril de 2013)",
+      "capitulo": "Historia, Planteo, Línea del Cambio y Variante Hanham (pp. 1-5)"
     },
     {
       "titulo": "Philidor Defence (Wikipedia en inglés)",
@@ -480,12 +515,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Ricardo Aguilera — El espíritu de la apertura (3.ª ed., Madrid, 1973)",
+      "capitulo": "lección 17.ª «Defensa Philidor»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 g1f3 d7d6": {
         "ok": true,

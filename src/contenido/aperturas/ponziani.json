@@ -3,6 +3,35 @@
   "nombre": "Apertura Ponziani",
   "raiz": "e2e4 e7e5 g1f3 b8c6 c2c3",
   "resumen": "Las blancas preparan d4 con c3 para armar un centro de peones. El precio es que el caballo de b1 pierde su mejor casilla y el peón de e4 queda sin defensa natural. El negro responde contraatacando en el centro con ...Cf6 o ...d5.",
+  "organizacion": "La Ponziani apunta a d4 con 3.c3, pero esa jugada quita c3 al caballo de b1 y deja a e4 sin sostén cómodo. En la Española las blancas protegen e4 antes de llegar al mismo plan, y de ahí la comparación de FCO. Como aquí no hubo presión previa, el negro puede reaccionar de inmediato en el centro. Aguilera la ubica entre las aperturas inferiores.\n\nEl curso se ordena por la reacción negra en la tercera jugada. 3...Cf6 es la más simple y sólida. Tras 4.d4 el negro elige entre dos caminos. Puede capturar en d4 (variante Pratt, 5.e5) o tomar e4 con 4...Cxe4 5.d5 Ce7 6.Cxe5 Cg6, donde Alterman ve igualdad. 3...d5 es la respuesta más enérgica y la crítica es 4.Da4, que clava el caballo de c6 y amenaza Cxe5. 3...f5 es la opción de gambito, que Alterman propone a quienes les gusta el juego afilado.\n\nLo común es el centro: el negro tiene que impedir que las blancas lo completen con d4 sin pagar nada. Las blancas, por su parte, tienen que justificar que el caballo de b1 y el peón de e4 hayan quedado sin apoyo natural.\n\nPara empezar conviene 3...Cf6 4.d4, que muestra las ideas centrales, y después 3...d5 4.Da4, con la ruptura de la clavada.",
+  "caracterVariantes": [
+    {
+      "nombre": "3...Cf6 4.d4 Cxe4 5.d5",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 c2c3 g8f6 d2d4 f6e4 d4d5 c6e7",
+      "texto": "Con 5.d5 las blancas ganan espacio y obligan al caballo de c6 a retirarse. Tras 6.Cxe5 Cg6, FCO se pregunta si esa ventaja pesa de verdad, y Alterman ve la posición igualada pese a que la teoría sigue. Al negro le conviene colocar bien sus piezas y evitar que e5 se vuelva un blanco."
+    },
+    {
+      "nombre": "Variante Pratt (4.d4 exd4 5.e5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 c2c3 g8f6 d2d4 e5d4 e4e5 f6d5",
+      "texto": "Las blancas postergan la recuperación del peón de d4 y ganan espacio atacando el caballo. Este se centraliza en d5. Hay que calcular con cuidado, porque el peón blanco de e5 queda muy adelantado y puede convertirse en blanco de ataque."
+    },
+    {
+      "nombre": "3...d5 4.Da4",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 c2c3 d7d5 d1a4 c8d7 e4d5 c6d4",
+      "texto": "Es la reacción enérgica. FCO observa que se la juega poco, tal vez por temor a 4.Da4, y propone 3...Cf6 como alternativa segura. Alterman analiza 5.exd5 Cd4 6.Dd1 Cxf3+ 7.Dxf3 Ad6 y estima que el peón da al negro juego razonable. Contra 4.Ab5 dxe4 5.Cxe5 Dd5 también habría complicaciones."
+    },
+    {
+      "nombre": "3...Cf6 4.d3",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 c2c3 g8f6 d2d3 d7d5 b1d2",
+      "texto": "Las blancas renuncian a d4 por ahora y defienden e4 con calma. El negro ocupa el centro con ...d5. Es una estructura cerrada, en la que Cbd2 ubica al caballo en una casilla útil, ya que c3 está ocupada por el peón. El juego se decide con maniobras y con la ruptura central de cada bando."
+    },
+    {
+      "nombre": "Gambito 3...f5",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 c2c3 f7f5 d2d4 f5e4 f3e5 d8f6",
+      "texto": "Alterman la recomienda a quienes disfrutan de los gambitos. Con 4.d4 fxe4 5.Cxe5 Df6!? el negro pone en duda que c3 sirva de algo: queda una Vienesa con colores invertidos, según él. Si 4.exf5 e4 5.Cd4 Cf6, juzga que la posición negra es prometedora."
+    }
+  ],
+  "historia": "FCO la asocia con Domenico Ponziani (1719-1796) y dice que tuvo cierto auge en el siglo XIX. Luego la Española, que ejecuta el mismo plan en condiciones más favorables, la relegó.",
   "planesBlancas": [
     "d4 para ocupar el centro con dos peones.",
     "Da4 o Ab5 para presionar el caballo de c6."
@@ -23,7 +52,7 @@
   "trampas": [],
   "notas": {
     "e2e4 e7e5 g1f3 b8c6 c2c3": {
-      "porQue": "Prepara d4 para armar un centro de peones; a cambio le quita c3 al caballo.",
+      "porQue": "Prepara d4, pero el costo es que el caballo de b1 pierde c3 y e4 queda sin apoyo natural. En la Española, comparan FCO, esa jugada llega con e4 ya protegido. Aguilera la clasifica como apertura inferior: su lentitud permite al negro igualar y hasta tomar la iniciativa.",
       "inferior": true
     },
     "e2e4 e7e5 g1f3 b8c6 c2c3 g8f6": {
@@ -40,7 +69,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 c2c3 d7d5": {
-      "porQue": "La respuesta más enérgica: abre el centro antes de que llegue d4."
+      "porQue": "Como el blanco no presionó antes de c3, el negro puede responder con firmeza en el centro. FCO la ve poco jugada, quizá por el miedo a 4.Da4, y señala 3...Cf6 como opción sólida."
     },
     "e2e4 e7e5 g1f3 b8c6 c2c3 g8f6 d2d4": {
       "porQue": "Lo coherente: completa el plan del centro."
@@ -62,13 +91,13 @@
       "porQue": "También bueno: toma el peón central y el juego se abre enseguida."
     },
     "e2e4 e7e5 g1f3 b8c6 c2c3 g8f6 d2d4 f6e4 d4d5": {
-      "porQue": "Gana espacio con tiempo: el caballo de c6 tiene que moverse."
+      "porQue": "Gana espacio y fuerza la retirada del caballo de c6. Para FCO, tras 5...Ce7 6.Cxe5 Cg6 no está claro que eso importe. Alterman considera igual la posición."
     },
     "e2e4 e7e5 g1f3 b8c6 c2c3 d7d5 d1a4": {
       "porQue": "La respuesta crítica, la que preocupa a los que juegan 1...e5: la dama clava el caballo de c6 y amenaza Cxe5."
     },
     "e2e4 e7e5 g1f3 b8c6 c2c3 d7d5 d1a4 c8d7": {
-      "porQue": "Rompe la clavada: el caballo de c6 vuelve a defender e5 de verdad.",
+      "porQue": "Rompe la clavada: el caballo de c6 vuelve a defender e5. En la línea de Alterman, 5.exd5 Cd4 6.Dd1 Cxf3+ 7.Dxf3 Ad6, el peón entregado le da al negro un juego razonable.",
       "porQueNo": [
         {
           "uci": "d5e4",
@@ -236,7 +265,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 e4 e5 Openings», sección «Ponziani Opening»"
+      "capitulo": "«Other 1 e4 e5 Openings», sección «Ponziani Opening» (pp. 337-338)"
     },
     {
       "titulo": "Ponziani Opening (Wikipedia en inglés)",
@@ -247,12 +276,20 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 2 (Quality Chess, 2012)",
+      "capitulo": "Game 49 (3.c3 con 3...f5 y 3...d5)"
+    },
+    {
+      "titulo": "Ricardo Aguilera — El error en la apertura (5.ª ed., Fundamentos, Madrid, 1988)",
+      "capitulo": "partida modelo con la Ponziani (3.c3 d5)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 c2c3": {
         "ok": true,
