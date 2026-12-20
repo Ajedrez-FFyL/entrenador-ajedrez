@@ -17,6 +17,8 @@ const piezas = (fen: string) => fen.split(' ')[0].replace(/[^a-z]/gi, '').length
 let motor: MotorNativo | undefined
 
 const RUTA = 'src/contenido/finales/temario.json'
+// El motor nativo (emscripten) reemplaza el fetch global al cargarse: se guarda el original antes.
+const traer = globalThis.fetch.bind(globalThis)
 const espera = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
 interface RespuestaTablebase {
@@ -28,7 +30,7 @@ interface RespuestaTablebase {
 
 async function consultar(fen: string): Promise<RespuestaTablebase> {
   for (let intento = 0; intento < 5; intento++) {
-    const r = await fetch(`https://tablebase.lichess.ovh/standard?fen=${encodeURIComponent(fen)}`)
+    const r = await traer(`https://tablebase.lichess.ovh/standard?fen=${encodeURIComponent(fen)}`)
     if (r.status === 429) {
       await espera(60_000)
       continue

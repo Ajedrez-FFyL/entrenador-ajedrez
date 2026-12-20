@@ -101,6 +101,21 @@
             "dtm": 0,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-1",
+          "fen": "8/8/8/8/8/1k5P/8/2K5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 1)",
+          "pista": "Contá: el rey negro no entra en el cuadrado del peón si el peón sale ya.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h3h4",
+            "dtm": 25,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -116,6 +131,10 @@
         {
           "titulo": "Jeremy Silman — El curso de finales completo (Siles Press, 2007)",
           "capitulo": "Parte Cuatro (ELO 1400-1599): «Entrando al cuadrado del peón»"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn», n.º 1"
         }
       ]
     },
@@ -194,6 +213,66 @@
             "dtm": 0,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-3",
+          "fen": "4k3/8/3K4/4P3/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 3)",
+          "pista": "Antes de tocar el peón, acercá el rey al rey negro y quedate con la oposición.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d6e6",
+            "dtm": 25,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-4",
+          "fen": "8/5k2/3P4/8/6K1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 4)",
+          "pista": "El rey va al encuentro del rey negro y se queda con la oposición en cada paso.",
+          "maxJugadas": 22,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g4f5",
+            "dtm": 23,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-5",
+          "fen": "3k4/8/1P6/8/4K3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 5)",
+          "pista": "Rey adelante del peón; ojo con acercarte al peón demasiado pronto: buscá la oposición.",
+          "maxJugadas": 22,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4d5",
+            "dtm": 23,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-8",
+          "fen": "8/8/5k2/8/5K2/8/4P3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 8)",
+          "pista": "El rey adelante, enfrentado al rey negro; el peón espera.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e2e3",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -214,6 +293,10 @@
         {
           "titulo": "Jeremy Silman — El curso de finales completo (Siles Press, 2007)",
           "capitulo": "Parte Dos (ELO 1000-1199): «Oposición»; Parte Tres: «Más allá de la Oposición básica»"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn», n.º 3, n.º 4, n.º 5, n.º 8"
         }
       ]
     },
@@ -307,6 +390,21 @@
             "dtm": 41,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-211",
+          "fen": "3K4/3P2k1/8/8/8/8/2r5/5R2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Lucena, 1497. (Chernev, n.º 211)",
+          "pista": "Armá el puente: la torre va a cuarta para cortar los jaques.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f1f4",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -322,6 +420,10 @@
         {
           "titulo": "Jeremy Silman — El curso de finales completo (Siles Press, 2007)",
           "capitulo": "Parte Cuatro: «La posición Lucena»"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Rook», n.º 211"
         }
       ]
     },
@@ -417,6 +519,51 @@
             "dtm": 0,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-135",
+          "fen": "8/4k3/8/7P/4B3/5K2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 135)",
+          "pista": "El alfil no controla la casilla de coronación: avanzá el peón con cuidado de que el rey negro no llegue a la esquina.",
+          "maxJugadas": 24,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h5h6",
+            "dtm": 27,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-136",
+          "fen": "4k3/8/8/7P/8/4K2B/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Troitzky, 1896. (Chernev, n.º 136)",
+          "pista": "Peón de torre con el alfil equivocado: que el rey negro no llegue al rincón.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h3e6",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-144",
+          "fen": "8/k7/8/1pK5/p4B2/P7/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz, 1885. (Chernev, n.º 144)",
+          "pista": "Alfil equivocado, pero el rey negro todavía no llegó al rincón: impedíselo.",
+          "maxJugadas": 20,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c5c6",
+            "dtm": 19,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -428,6 +575,10 @@
         {
           "titulo": "Jeremy Silman — El curso de finales completo (Siles Press, 2007)",
           "capitulo": "Parte Cuatro: «Alfil y Peón de Torre que corona en casilla de color diferente al Alfil contra Rey»"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Bishop», n.º 135, n.º 136, n.º 144"
         }
       ]
     },
@@ -634,6 +785,111 @@
             "dtm": 19,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-243",
+          "fen": "8/Q5K1/8/8/8/8/3kp3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 243)",
+          "pista": "Acercá la dama con jaques y obligá al rey negro a tapar el peón.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a7d4",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-244",
+          "fen": "8/8/8/4K3/8/8/3Q1p2/6k1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Greco, 1612. (Chernev, n.º 244)",
+          "pista": "Peón de alfil: el rey se acerca, aunque el negro amenace ahogarse.",
+          "maxJugadas": 17,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5f4",
+            "dtm": 13,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-245",
+          "fen": "8/8/8/8/6K1/6Q1/2p5/3k4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 245)",
+          "pista": "Clavá el peón y que el rey negro no llegue a la esquina.",
+          "maxJugadas": 21,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g3b3",
+            "dtm": 21,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-246",
+          "fen": "5Q2/8/8/8/K7/8/2p5/1k6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Salvioli, 1887. (Chernev, n.º 246)",
+          "pista": "Acercá el rey mientras la dama controla la coronación.",
+          "maxJugadas": 17,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f8b4",
+            "dtm": 13,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-247",
+          "fen": "Q7/8/8/8/8/8/pk2K2P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Salvioli, 1887. (Chernev, n.º 247)",
+          "pista": "Ojo con el ahogado: ganás únicamente si tu rey está lo bastante cerca para ayudar al mate.",
+          "maxJugadas": 20,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e2d3",
+            "dtm": 19,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-248",
+          "fen": "Q7/8/8/3K4/8/8/pk6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Salvioli, 1887. (Chernev, n.º 248)",
+          "pista": "El rey está cerca: con jaques llevá al rey negro a donde lo mate.",
+          "maxJugadas": 20,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5c4",
+            "dtm": 19,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-250",
+          "fen": "7Q/8/1K6/8/p7/8/7p/6k1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Berger, 1922. (Chernev, n.º 250)",
+          "pista": "Con jaques, la dama baja en zigzag y frena los dos peones.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h8d4",
+            "dtm": 29,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -657,6 +913,10 @@
         {
           "titulo": "Jesús de la Villa — Los 100 finales que hay que saber (Esfera, 2008)",
           "capitulo": "cap. 4, Final 19 «Un truco demasiado frecuente» (diagramas 4.11 y 4.12) y Final 20 «Dama contra dama» (diagrama 4.13)"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Queen», n.º 243, n.º 244, n.º 245, n.º 246, n.º 247, n.º 248, n.º 250"
         }
       ]
     },
@@ -951,6 +1211,111 @@
             "dtm": 51,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-181",
+          "fen": "8/1K6/8/8/3pk3/8/8/R7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Euwe, 1934. (Chernev, n.º 181)",
+          "pista": "El rey blanco se acerca al peón; la torre corta al rey negro.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b7c6",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-182",
+          "fen": "K6R/8/7p/6k1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 182)",
+          "pista": "Con la torre sola el peón se salva; traé el rey a tiempo para ayudar.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8b7",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-183",
+          "fen": "K5R1/8/6p1/5k2/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 183)",
+          "pista": "El rey viene de lejos; la torre frena el peón y amenaza mate cuando haga falta.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8b7",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-184",
+          "fen": "8/7p/8/8/6k1/8/8/KR6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 184)",
+          "pista": "Jaque primero, para cortar al rey negro antes de ir por el peón.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b1g1",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-185",
+          "fen": "1R6/8/8/7p/6k1/8/8/K7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fine, 1941. (Chernev, n.º 185)",
+          "pista": "Con jaques ganás tiempos para que el rey llegue al peón.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b8g8",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-186",
+          "fen": "8/5K2/R7/8/p7/k7/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Isenegger. (Chernev, n.º 186)",
+          "pista": "La primera jugada de torre corta al rey negro del peón.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a6b6",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-187",
+          "fen": "3R4/4K3/8/5kp1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Euwe, 1934. (Chernev, n.º 187)",
+          "pista": "Con un jaque, la torre pasa al otro lado del peón.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7d6",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -961,6 +1326,10 @@
         {
           "titulo": "Jeremy Silman — El curso de finales completo (Siles Press, 2007)",
           "capitulo": "Parte Tres: «Torre contra un solo Peón»"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Rook», n.º 181, n.º 182, n.º 183, n.º 184, n.º 185, n.º 186, n.º 187"
         }
       ]
     },
@@ -1215,6 +1584,21 @@
             "dtm": 41,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-54",
+          "fen": "8/8/3k4/2p2p2/P1K2P2/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 54)",
+          "pista": "El peón pasado alejado distrae al rey negro; tu rey se come los peones del otro lado.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4a5",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -1229,6 +1613,10 @@
         {
           "titulo": "Jesús de la Villa — Los 100 finales que hay que saber (Esfera, 2008)",
           "capitulo": "cap. 12 «Finales de peones», Final 90 «El peón pasado alejado» (diagrama 12.38)"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn», n.º 54"
         }
       ]
     },
@@ -1469,6 +1857,48 @@
             "dtm": 29,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-74",
+          "fen": "8/4k1pp/8/4KPPP/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 74)",
+          "pista": "Sacrificá un peón para abrir camino: solo así el otro peón llega a coronar.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g5g6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-80",
+          "fen": "8/1pp5/p2p4/P2P4/1PP5/7k/8/7K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 80)",
+          "pista": "Los peones llegan solos: empujalos con jugadas de ruptura que dejen pasar a uno.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 7.07",
+            "mejor": "c4c5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-84",
+          "fen": "8/2p5/1pPp4/1P1Pp3/4Pp1k/5P2/5KP1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 84)",
+          "pista": "Con jaques de peón y sacrificios sucesivos, abrite paso en una cadena que parecía sólida.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 7.89",
+            "mejor": "g2g3",
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -1483,6 +1913,10 @@
         {
           "titulo": "Jesús de la Villa — Los 100 finales que hay que saber (Esfera, 2008)",
           "capitulo": "cap. 12 «Finales de peones», Final 92 «Rupturas lejos del rey» (diagramas 12.41 y 12.42)"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn», n.º 74, n.º 80, n.º 84"
         }
       ]
     },
@@ -1620,6 +2054,51 @@
             "dtm": 39,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-20",
+          "fen": "8/8/8/3KP1k1/6p1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 20)",
+          "pista": "Coronar primero no basta: fijate quién da jaque al coronar, porque eso decide la carrera.",
+          "maxJugadas": 24,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5e6",
+            "dtm": 27,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-21",
+          "fen": "8/1p6/7K/8/7P/8/5k2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de De Feijter, 1939. (Chernev, n.º 21)",
+          "pista": "El rey frena al peón negro justo a tiempo y tu peón corona con jaque.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h6g5",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-22",
+          "fen": "8/8/5P2/8/6K1/7p/6k1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 22)",
+          "pista": "Coronan los dos, pero tu dama llega primero y tiene jaques y amenazas de mate.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f6f7",
+            "dtm": 25,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -1634,6 +2113,10 @@
         {
           "titulo": "Jesús de la Villa — Los 100 finales que hay que saber (Esfera, 2008)",
           "capitulo": "cap. 12 «Finales de peones», Final 80 (diagrama 12.8, los caminos del rey) y Final 82 «Peones pasados. Maniobras del rey con doble objetivo» (Duras 1905 y Ljubojević–Browne 1972)"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn», n.º 20, n.º 21, n.º 22"
         }
       ]
     },
@@ -1715,6 +2198,21 @@
             "dtm": 0,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-251",
+          "fen": "3Q4/kr6/2K5/8/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 251)",
+          "pista": "La torre separada de su rey se pierde: buscá el jaque doble.",
+          "maxJugadas": 20,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d8d4",
+            "dtm": 19,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -1725,6 +2223,10 @@
         {
           "titulo": "Jeremy Silman — El curso de finales completo (Siles Press, 2007)",
           "capitulo": "Parte Siete: «Bloqueo: Dama contra Torre y peón»"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Queen», n.º 251"
         }
       ]
     },
@@ -2918,6 +3420,21 @@
             "dtm": 47,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-13",
+          "fen": "6k1/8/5KP1/6P1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 13)",
+          "pista": "Un peón se sacrifica para que el otro corone: cuidado con el ahogado.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g6g7",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
@@ -2928,6 +3445,10 @@
         {
           "titulo": "Paul Keres — Finales prácticos (edición electrónica en notación algebraica, «Club de Ajedrez»)",
           "capitulo": "cap. 2 «Finales de peones», diagrama 23 (estudio de N. Grigoriev, 1935)"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn», n.º 13"
         }
       ]
     },
@@ -2975,12 +3496,31 @@
             "dtm": 35,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-14",
+          "fen": "8/8/8/8/2k5/P1P5/7K/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Allgaier, 1795. (Chernev, n.º 14)",
+          "pista": "Si el rey ataca un peón, empujá el otro: se cubren mutuamente. No los adelantes antes de tiempo.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a3a4",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
         {
           "titulo": "Jesús de la Villa — Los 100 finales que hay que saber (Esfera, 2008)",
           "capitulo": "cap. 12 «Finales de peones», Final 78 «Peones aislados» (diagramas 12.2 y 12.3)"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn», n.º 14"
         }
       ]
     },
@@ -3591,12 +4131,46 @@
             "dtm": 61,
             "fecha": "2026-10-11"
           }
+        },
+        {
+          "id": "chernev-65",
+          "fen": "8/8/4k3/1p5p/1P5P/4K3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Capablanca, 1921. (Chernev, n.º 65)",
+          "pista": "Tomá la oposición y obligá al rey negro a ceder.",
+          "maxJugadas": 38,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e3e4",
+            "dtm": 55,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-66",
+          "fen": "4K3/8/8/1p5p/1P5P/8/8/4k3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1929. (Chernev, n.º 66)",
+          "pista": "Oposición a distancia: aunque los reyes estén lejos, mové el tuyo enfrentado al negro.",
+          "maxJugadas": 38,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e8e7",
+            "dtm": 55,
+            "fecha": "2026-12-20"
+          }
         }
       ],
       "fuentes": [
         {
           "titulo": "Jon Speelman — Preparación de finales (Paidotribo, col. Caissa, D. L. 1995; orig. Endgame Preparation, Batsford)",
           "capitulo": "cap. 4 «La teoría de las casillas conjugadas», «La oposición», diagrama 93"
+        },
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn», n.º 65, n.º 66"
         }
       ]
     },
@@ -4043,6 +4617,3729 @@
         {
           "titulo": "Mark Dvoretsky — Dvoretsky's Endgame Manual (Russell Enterprises, 2003)",
           "capitulo": "cap. 1 «Pawn Endgames», «The King Routes»: «The Pendulum» (1-93) y «Shouldering» (1-95, Schlage-Ahues, Berlín 1921)"
+        }
+      ]
+    },
+    {
+      "id": "chernev-peones-1",
+      "titulo": "Estudios de Chernev: rey y peones (1)",
+      "nivel": 4,
+      "explicacion": [
+        "Finales de reyes y peones en los que la idea no es la más obvia: el rey que se adelanta o da un rodeo, el peón que se entrega a tiempo, la oposición en el momento justo.",
+        "Son estudios y finales de partida elegidos por Irving Chernev para practicar con pocas piezas. En todos juegan las blancas y ganan."
+      ],
+      "ideas": [
+        "Antes de empujar un peón, preguntate dónde tiene que estar el rey.",
+        "Contá jugadas: muchas veces la diferencia es un solo tiempo.",
+        "Cuidado con el ahogado cuando el rey rival queda encerrado."
+      ],
+      "posiciones": [
+        {
+          "id": "chernev-2",
+          "fen": "8/8/8/6K1/8/5k2/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Chernev, 1960. (Chernev, n.º 2)",
+          "pista": "El peón solo no llega: primero el rey se acerca para cortarle el camino al rey negro.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g5f5",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-6",
+          "fen": "6k1/8/7K/8/2P5/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 6)",
+          "pista": "El rey activo gana: buscá la casilla ideal delante del peón antes de empujarlo.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h6g6",
+            "dtm": 29,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-7",
+          "fen": "8/7k/5K2/6P1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 7)",
+          "pista": "Poné el rey delante del peón; el jaque con el peón ahoga.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f6f7",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-9",
+          "fen": "8/7k/8/8/8/3P4/8/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 9)",
+          "pista": "El rey va a ponerse delante del peón, aunque para eso tenga que dar un rodeo.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g1f2",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-10",
+          "fen": "8/8/8/1k6/8/K7/6P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev. (Chernev, n.º 10)",
+          "pista": "El peón no puede avanzar solo: el rey primero se acerca a escoltarlo.",
+          "maxJugadas": 38,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a3b3",
+            "dtm": 55,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-12",
+          "fen": "7k/7P/6P1/8/8/6K1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 12)",
+          "pista": "Ganar es fácil, salvo por el ahogado: cuidá que el rey negro conserve una casilla libre.",
+          "maxJugadas": 20,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g3f3",
+            "dtm": 19,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-15",
+          "fen": "8/8/5Ppk/8/8/4K3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokeš, 1946. (Chernev, n.º 15)",
+          "pista": "No te apures a comer: primero ubicá bien el rey.",
+          "maxJugadas": 24,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e3f4",
+            "dtm": 27,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-16",
+          "fen": "8/8/5k2/8/p7/8/1PK5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Dedrle, 1921. (Chernev, n.º 16)",
+          "pista": "Que el rey negro no llegue a la casilla de la esquina: retrocedé con el rey para frenar el peón.",
+          "maxJugadas": 36,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c2b1",
+            "dtm": 51,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-17",
+          "fen": "8/8/2p5/8/8/P4k2/8/2K5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Berger, 1916. (Chernev, n.º 17)",
+          "pista": "Su propio peón le tapa la casilla clave: empujá el tuyo y el rey negro llegará tarde.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a3a4",
+            "dtm": 29,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-19",
+          "fen": "8/8/8/7p/1PK2k2/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Moravec, 1952. (Chernev, n.º 19)",
+          "pista": "Empujá el peón y llevá el rey por un camino indirecto hasta apoyar su coronación.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b4b5",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-23",
+          "fen": "8/8/1p6/8/8/6P1/k1K5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1928. (Chernev, n.º 23)",
+          "pista": "Antes de empujar, el rey se pone a escoltar el peón.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c2c3",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-25",
+          "fen": "8/1pK5/8/8/8/8/k4P2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Mandler, 1938. (Chernev, n.º 25)",
+          "pista": "Ni comer ni avanzar funcionan: el rey debe ir primero a una casilla que vigile ambos peones.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c7d6",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-26",
+          "fen": "8/2p5/6K1/8/8/5k2/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1932. (Chernev, n.º 26)",
+          "pista": "No empujes el peón todavía: el rey va primero contra el peón negro.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g6f5",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-28",
+          "fen": "8/6k1/1p6/6KP/P7/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 28)",
+          "pista": "Entregá el peón pasado: mientras el rey negro lo come, el tuyo gana del otro lado.",
+          "maxJugadas": 24,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h5h6",
+            "dtm": 27,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-29",
+          "fen": "8/8/5k2/p7/P3KP2/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 29)",
+          "pista": "Empujar el peón de alfil solo lleva a tablas: soltalo y usá el rey en el otro flanco.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4d3",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-30",
+          "fen": "8/2p1k3/2P5/1P2K3/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 30)",
+          "pista": "Rodeá por la retaguardia: tu rey tiene que llegar a la casilla desde donde cae el peón negro.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5d5",
+            "dtm": 25,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-31",
+          "fen": "8/kp6/8/PP6/1K6/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 31)",
+          "pista": "El rey acompaña a los peones; usá la amenaza de avanzarlos para ganar terreno.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b4c5",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-32",
+          "fen": "8/6k1/3p4/3P1PK1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 32)",
+          "pista": "Cambiá un peón por la oposición: con ella tu rey llega al peón negro y el otro corona.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f5f6",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-33",
+          "fen": "8/3k4/2pP4/2P1K3/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 33)",
+          "pista": "Con el rey en la sexta, el peón pasado sirve de carnada; después tu rey cobra el peón negro.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5f5",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-34",
+          "fen": "8/1k6/2pK4/8/1P1P4/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 34)",
+          "pista": "El cambio recién gana si antes el rey ocupa una casilla dominante a espaldas del peón negro.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d6d7",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-35",
+          "fen": "2k5/1p6/1P6/2PK4/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 35)",
+          "pista": "Empujá al rey negro hasta el rincón; con un peón de señuelo, el otro abre paso.",
+          "maxJugadas": 19,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5d6",
+            "dtm": 17,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-36",
+          "fen": "8/8/kpK5/8/P1P5/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 36)",
+          "pista": "Un movimiento de rey que parece raro deja listas dos continuaciones ganadoras, según qué elija el negro.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c6d7",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-37",
+          "fen": "3k4/2p5/2K5/1P1P4/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 37)",
+          "pista": "Antes de ofrecer el peón, ubicá el rey en la casilla activa tras las líneas negras.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c6b7",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-38",
+          "fen": "4k3/8/4KP2/7p/8/6P1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 38)",
+          "pista": "Hay un camino simple y otro con un sacrificio de peón: cualquiera gana si el rey llega.",
+          "maxJugadas": 16,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f6f7",
+            "dtm": 11,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-39",
+          "fen": "6k1/7p/7K/7P/8/8/6P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 39)",
+          "pista": "¿Avance de uno o de dos? Elegí el que te deje la oposición en el momento clave.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g2g3",
+            "dtm": 29,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-40",
+          "fen": "8/8/8/5kP1/4p2P/4K3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 40)",
+          "pista": "Buscá la posición clave con el negro obligado a mover: cuidado con los tiempos.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e3d2",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-42",
+          "fen": "8/1pk5/8/1K6/1PP5/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 42)",
+          "pista": "Buscá cambiar un par de peones: te queda uno libre y sin rival.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4c5",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-43",
+          "fen": "8/8/8/8/4k1p1/8/4KPP1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 43)",
+          "pista": "Elegí el momento del cambio de peones y luego instalá el rey en la casilla que manda.",
+          "maxJugadas": 36,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g2g3",
+            "dtm": 51,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-44",
+          "fen": "8/8/1kp5/8/K1PP4/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Chéron, 1950. (Chernev, n.º 44)",
+          "pista": "Hasta la jugada inicial tiene trampa: medí los tiempos del rey para no regalar el empate.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4b3",
+            "dtm": 53,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-45",
+          "fen": "8/p7/P7/8/8/4k3/4P3/4K3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Crum, 1913. (Chernev, n.º 45)",
+          "pista": "Con el peón de rey alejás al rey negro de la columna torre y recién entonces avanzás.",
+          "maxJugadas": 38,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e1f1",
+            "dtm": 55,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-46",
+          "fen": "3k4/1K3p2/8/4P3/8/6P1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1936. (Chernev, n.º 46)",
+          "pista": "Primero el rey frena al peón negro; después avanzan los peones.",
+          "maxJugadas": 39,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b7c6",
+            "dtm": 57,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-47",
+          "fen": "8/6p1/8/5P2/5P2/5K2/8/6k1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Ebersz, 1942. (Chernev, n.º 47)",
+          "pista": "Hay que comer el peón de caballo, pero el camino directo tablea: fijalo antes.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f5f6",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-48",
+          "fen": "8/6p1/8/K6P/7P/1k6/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1914. (Chernev, n.º 48)",
+          "pista": "El rey vuelve a tiempo; al final no te apures con la jugada que ahoga.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a5b5",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-49",
+          "fen": "8/6p1/8/4K3/7P/4k2P/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1935. (Chernev, n.º 49)",
+          "pista": "Ir directo por el peón de caballo no alcanza: el rey tiene que elegir otro camino.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5e6",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-50",
+          "fen": "5k2/5p2/8/4P3/2K1P3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Crum, 1913. (Chernev, n.º 50)",
+          "pista": "Sacrificá un peón ya: si esperás, el negro toma la oposición y se terminan las chances.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5e6",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn»"
+        }
+      ]
+    },
+    {
+      "id": "chernev-peones-2",
+      "titulo": "Estudios de Chernev: rey y peones (2)",
+      "nivel": 4,
+      "explicacion": [
+        "Más finales de peones, ahora con varios peones por bando: rupturas, peones doblados que resisten, carreras para coronar y elegir bien la pieza de la coronación.",
+        "En todos juegan las blancas y ganan."
+      ],
+      "ideas": [
+        "Un peón pasado lejano distrae al rey rival.",
+        "Si los dos coronan, importa quién da el primer jaque.",
+        "Una jugada de rey que parece perder tiempo puede ser la única que gana."
+      ],
+      "posiciones": [
+        {
+          "id": "chernev-51",
+          "fen": "4K3/8/2p5/8/P2k4/8/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1935. (Chernev, n.º 51)",
+          "pista": "Los dos peones doblados cierran el paso del rey negro por sí solos.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4a5",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-52",
+          "fen": "8/8/8/8/1k6/4p1P1/6P1/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1935. (Chernev, n.º 52)",
+          "pista": "El rey negro no puede con los peones doblados mientras tu rey se acerca.",
+          "maxJugadas": 41,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g1f1",
+            "dtm": 61,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-53",
+          "fen": "8/6p1/8/8/7K/7P/4k2P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1932. (Chernev, n.º 53)",
+          "pista": "Retrocedé con el rey: parece un paso atrás, pero las jugadas directas solo dan tablas.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h4g3",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-55",
+          "fen": "8/p5kp/8/1P6/8/1K6/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 55)",
+          "pista": "Hay dos peones para coronar: escogé cuál promover primero, porque coronar en el orden incorrecto da tablas.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a2a4",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-56",
+          "fen": "8/2k5/2Pp3p/1P6/8/5K2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling, 1851. (Chernev, n.º 56)",
+          "pista": "Nada amenaza tus peones y los negros no pueden moverse sin perderse: acosalos con el rey.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f3f4",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-57",
+          "fen": "8/7k/4K2p/6p1/6P1/7P/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 57)",
+          "pista": "El rey se acerca a los peones negros; la ruptura llega después.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6f7",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-58",
+          "fen": "7k/6p1/6P1/8/8/p5K1/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Moravec, 1941. (Chernev, n.º 58)",
+          "pista": "Ir directo por el peón de torre empata: el rey toma otro camino.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g3f4",
+            "dtm": 59,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-59",
+          "fen": "8/8/8/7p/5Ppk/4KP2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1925. (Chernev, n.º 59)",
+          "pista": "El rey se mantiene cerca del peón para coronar primero y con ventaja.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e3f2",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-60",
+          "fen": "8/8/8/p2K1p2/3P1Pk1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1927. (Chernev, n.º 60)",
+          "pista": "La jugada de rey es necesaria: la dama nueva puede caer en una diagonal.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5c4",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-61",
+          "fen": "8/5k2/5p2/p7/2P1K1P1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 61)",
+          "pista": "No empujes enseguida: el rey se ubica y recién ahí llega el sacrificio.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4d4",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-62",
+          "fen": "2K5/8/5p2/3k2p1/P5P1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1930. (Chernev, n.º 62)",
+          "pista": "Atacar los peones con el rey no gana: corré con el peón de torre.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c8d7",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-63",
+          "fen": "8/8/7p/p7/k1P2K2/8/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1925. (Chernev, n.º 63)",
+          "pista": "No captures el peón de torre negro: la jugada tranquila de peón gana.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a2a3",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-64",
+          "fen": "8/8/8/KP6/1p6/k4p2/5P2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1929. (Chernev, n.º 64)",
+          "pista": "Las jugadas parecen forzadas, pero al coronar elegí bien la pieza: la dama no siempre es la mejor.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b5b6",
+            "dtm": 59,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-68",
+          "fen": "8/8/5p2/6p1/P2k2P1/8/8/K7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Chekhover, 1947. (Chernev, n.º 68)",
+          "pista": "El peón de torre corre: si el rey negro lo persigue, tu rey gana del otro lado.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4a5",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-69",
+          "fen": "8/p2p4/8/8/8/k7/5P1P/7K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1930. (Chernev, n.º 69)",
+          "pista": "Avanzá el peón que corona con jaque.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f2f4",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-71",
+          "fen": "8/p6p/4k3/8/4K3/8/P5PP/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 71)",
+          "pista": "Con un peón de más, abrí el flanco de rey con cambios y dejá un pasado.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a2a3",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-72",
+          "fen": "8/8/8/1p3k1p/1P5P/5KP1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 72)",
+          "pista": "Sacrificá un peón un instante para forzar el cambio y quedar con dos contra uno.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g3g4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-73",
+          "fen": "8/3pp2p/8/1kPP4/5P2/8/1K6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fontana, 1943. (Chernev, n.º 73)",
+          "pista": "Una ruptura con sacrificio abre camino a un peón.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.67",
+            "mejor": "c5c6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-75",
+          "fen": "8/p7/Pp6/1P6/8/K2k4/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev. (Chernev, n.º 75)",
+          "pista": "Ganás solo con una maniobra de rey sorpresiva; la captura natural permite el empate.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a3b4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-76",
+          "fen": "k7/P7/1P6/4p3/4Pp2/5K2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz, 1851. (Chernev, n.º 76)",
+          "pista": "Tus peones llevan ventaja de avance: acercá el rey y desatá la combinación.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f3e2",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-77",
+          "fen": "8/8/8/2p5/2Pp4/3K2Pk/7P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling, 1851. (Chernev, n.º 77)",
+          "pista": "El rey avanza al centro; el peón de caballo no se puede comer.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d3c2",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-78",
+          "fen": "K7/5p2/k7/6p1/P5P1/8/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1930. (Chernev, n.º 78)",
+          "pista": "El negro corre a coronar: avanzá el peón justo para coronar a tiempo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a2a3",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-79",
+          "fen": "8/1p6/p3k3/8/6p1/PP6/4KPP1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 79)",
+          "pista": "Cambiá un par de peones a la fuerza y tu peón queda libre de rivales.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.77",
+            "mejor": "f2f4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-82",
+          "fen": "7k/8/5PpK/Pp1P2pp/3P4/8/5p2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Sackmann, 1913. (Chernev, n.º 82)",
+          "pista": "Los peones juntos pueden más que la dama sola: empujá el que amenaza coronar.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 7.75",
+            "mejor": "a5a6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-83",
+          "fen": "k7/2p1pp2/2P3p1/4P1P1/5P2/p7/Kp3P2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling, 1851. (Chernev, n.º 83)",
+          "pista": "La ruptura en el flanco de rey abre paso a dos peones ligados.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.48",
+            "mejor": "f4f5",
+            "fecha": "2026-12-20"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn»"
+        }
+      ]
+    },
+    {
+      "id": "chernev-peones-3",
+      "titulo": "Estudios de Chernev: peones contra piezas",
+      "nivel": 4,
+      "explicacion": [
+        "Peones que pelean contra un caballo, un alfil o una torre. La pieza frena un peón, pero no siempre dos, y el rey propio decide quién llega primero.",
+        "En todos juegan las blancas y ganan."
+      ],
+      "ideas": [
+        "El caballo se frena con el rey: acompañá al peón.",
+        "Contra el alfil, cortale la diagonal por donde controla la coronación.",
+        "Dos peones separados estiran a una pieza sola."
+      ],
+      "posiciones": [
+        {
+          "id": "chernev-86",
+          "fen": "3K4/8/8/1n5P/5k2/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 86)",
+          "pista": "Peón contra caballo: avanzá y mantené al caballo lejos con el rey.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h5h6",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-87",
+          "fen": "8/8/8/4P3/2k5/6K1/8/2n5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 87)",
+          "pista": "Avanzá el peón: si el rey lo acompaña bien, el caballo no llega a frenarlo.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5e6",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-88",
+          "fen": "8/8/1P6/8/2K2kn1/8/6P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1937. (Chernev, n.º 88)",
+          "pista": "No corones apurado: primero el rey se acerca para que el caballo no frene el peón.",
+          "maxJugadas": 36,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4d5",
+            "dtm": 51,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-89",
+          "fen": "8/5n2/8/3P2PK/3k2p1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Lapin. (Chernev, n.º 89)",
+          "pista": "El caballo frena un peón, pero el otro lo deja sin juego.",
+          "maxJugadas": 36,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g5g6",
+            "dtm": 51,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-90",
+          "fen": "8/7K/7P/1P6/2n4k/4n3/1P6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Neumann, 1926. (Chernev, n.º 90)",
+          "pista": "El rey avanza y el peón paraliza a los caballos.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h7g6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-92",
+          "fen": "8/8/1P6/8/2K2k2/8/1b4P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1937. (Chernev, n.º 92)",
+          "pista": "No empujes enseguida: primero el rey corta la diagonal del alfil.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4d5",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-93",
+          "fen": "8/2b5/7P/1p6/1P4K1/8/8/5k2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de De Feijter, 1932. (Chernev, n.º 93)",
+          "pista": "Antes de empujar, cerrale al alfil negro el acceso a la gran diagonal con tu rey.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g4f5",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-94",
+          "fen": "6b1/8/2k4K/4P3/7P/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Isenegger, 1946. (Chernev, n.º 94)",
+          "pista": "El rey va a ayudar al peón de torre; el de rey amenaza avanzar con jaque.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h6g7",
+            "dtm": 47,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-95",
+          "fen": "8/8/5b2/5P2/2P1K1k1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling, 1851. (Chernev, n.º 95)",
+          "pista": "Dos peones separados contra el alfil: avanzá el que abre otra diagonal.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4c5",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-96",
+          "fen": "4k3/8/2K5/8/PP6/8/8/4b3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 96)",
+          "pista": "La jugada natural de peón no gana: buscá cuál empujar primero.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4a5",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-97",
+          "fen": "K7/8/kPP5/1b6/1P6/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Moravec, 1925. (Chernev, n.º 97)",
+          "pista": "Una jugada de peón inesperada: llevá el peón adonde el alfil no lo puede controlar.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c6c7",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-98",
+          "fen": "8/5b2/7p/7P/5PP1/8/1K4k1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz, 1884. (Chernev, n.º 98)",
+          "pista": "Dos peones pasados lejanos bastan contra el alfil, aunque el rey ni intervenga.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f4f5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-99",
+          "fen": "4b1k1/4P1P1/5P1K/8/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling. (Chernev, n.º 99)",
+          "pista": "El rey da la vuelta para apoyar la coronación del peón de rey.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h6g5",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-100",
+          "fen": "6k1/3p4/P4P2/2P5/1K6/7b/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Holm, 1913. (Chernev, n.º 100)",
+          "pista": "No apures el peón de torre: un sacrificio previo desvía al alfil.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c5c6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-102",
+          "fen": "6K1/1k4P1/6P1/8/8/8/r7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling. (Chernev, n.º 102)",
+          "pista": "Acercá el rey a la torre negra para quedar a salvo de los jaques.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g8f7",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Pawn»"
+        }
+      ]
+    },
+    {
+      "id": "chernev-caballo",
+      "titulo": "Estudios de Chernev: el caballo",
+      "nivel": 4,
+      "explicacion": [
+        "Finales con caballo: cómo corta diagonales, cómo da mate con ayuda de un peón rival, cómo evita los jaques perpetuos y cuándo un jaque gana el tiempo decisivo.",
+        "En todos juegan las blancas y ganan."
+      ],
+      "ideas": [
+        "El caballo tapa una diagonal y deja pasar al peón.",
+        "Con caballo contra peón, ojo con ahogar al rey rival.",
+        "Un jaque de caballo puede desplazar a la pieza que defiende."
+      ],
+      "posiciones": [
+        {
+          "id": "chernev-103",
+          "fen": "8/8/8/8/pN6/8/2K5/k7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 103)",
+          "pista": "El peón negro se encierra solo a su rey: con ese bloqueo, un caballo alcanza para el mate.",
+          "maxJugadas": 17,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c2c1",
+            "dtm": 13,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-104",
+          "fen": "8/3N4/8/8/8/2P1k3/8/7K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 104)",
+          "pista": "El caballo vuelve para frenar al rey negro y proteger el peón.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d7b6",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-105",
+          "fen": "8/8/8/8/2K5/p1N5/Pk6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Berger. (Chernev, n.º 105)",
+          "pista": "No comas el peón: sería ahogado. Entregá el tuyo y forzá al peón negro a moverse.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4d3",
+            "dtm": 25,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-106",
+          "fen": "8/5k2/7P/6K1/1N6/p7/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1933. (Chernev, n.º 106)",
+          "pista": "Bloqueá el peón negro con el caballo, cuidando que el rey negro conserve movimientos.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b4a2",
+            "dtm": 29,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-107",
+          "fen": "8/8/4N3/8/7p/3K1k2/7P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kubbel, 1914. (Chernev, n.º 107)",
+          "pista": "Empujá el peón y usá el caballo para frenar al peón negro sin ahogar.",
+          "maxJugadas": 39,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h2h3",
+            "dtm": 57,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-108",
+          "fen": "8/8/7p/8/6pp/4N1Pk/5K2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Troitzky, 1906. (Chernev, n.º 108)",
+          "pista": "Aparenta tablas, pero el caballo se ubica de modo que el rey negro termina mateado.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e3g2",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-109",
+          "fen": "b3K3/8/3P4/4k1N1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Dimentberg, 1949. (Chernev, n.º 109)",
+          "pista": "El rey va primero a cubrir la coronación; el peón espera.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e8d7",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-110",
+          "fen": "8/Kb6/1Pk5/8/7N/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kosek, 1923. (Chernev, n.º 110)",
+          "pista": "El caballo controla las casillas por donde el alfil frenaría al peón.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h4f5",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-111",
+          "fen": "8/8/8/1PK5/3N4/8/5kb1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kosek, 1910. (Chernev, n.º 111)",
+          "pista": "Interponé el caballo en la gran diagonal y el peón gana vía libre hacia la séptima.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d4c6",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-112",
+          "fen": "8/P1K1k3/8/8/2N5/5b2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 112)",
+          "pista": "Calculá la ruta del caballo hasta cerrar la diagonal; un tiempo de más o de menos lo arruina.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4a5",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-113",
+          "fen": "8/3PK3/8/N1k5/5b2/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Halberstadt, 1939. (Chernev, n.º 113)",
+          "pista": "Caballo contra alfil: el jaque de caballo gana un tiempo para el peón.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a5b7",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-114",
+          "fen": "4k3/8/4N3/5n1P/8/8/8/K7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 114)",
+          "pista": "Con un jaque de caballo obligás al bloqueador a capturar y destrabás el camino de tu peón.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6g7",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-115",
+          "fen": "8/7k/8/2K5/1P2N3/n7/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Pongrácz. (Chernev, n.º 115)",
+          "pista": "Antes de avanzar el peón, desplazá al caballo negro hacia el borde con tu propio caballo.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4d2",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-116",
+          "fen": "K2n4/8/P7/8/2k5/8/2N5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 116)",
+          "pista": "La jugada natural de rey tablea: buscá la que evita los jaques del caballo.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8a7",
+            "dtm": 53,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-118",
+          "fen": "1K6/P7/1nk5/8/4N3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 118)",
+          "pista": "El caballo evita el jaque perpetuo antes de que el peón corone.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4f6",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-119",
+          "fen": "k4n2/8/8/2N1P3/5K2/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Halberstadt, 1949. (Chernev, n.º 119)",
+          "pista": "El rey se acerca al caballo negro para quitarle casillas.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f4g5",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-120",
+          "fen": "8/8/8/5P1p/3N3k/8/8/3n3K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1915. (Chernev, n.º 120)",
+          "pista": "Cada paso del peón amenaza coronar y empuja al caballo negro a soltar la casilla clave.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f5f6",
+            "dtm": 53,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-122",
+          "fen": "8/pK6/pP6/8/8/r6N/8/5k2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Renner, 1941. (Chernev, n.º 122)",
+          "pista": "Capturar es fácil; el desafío es el refugio del rey ante los jaques, cuidando la séptima fila.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6a7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-124",
+          "fen": "1K6/5p2/k3P3/p7/8/3p4/P1N5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokeš, 1947. (Chernev, n.º 124)",
+          "pista": "Jaque de caballo: la amenaza de mate empuja al rey negro.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.90",
+            "mejor": "c2b4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-125",
+          "fen": "2n5/8/1PN1Pk2/8/4K3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokeš, 1938. (Chernev, n.º 125)",
+          "pista": "Avanzá un peón para dejar al negro con menos defensas.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6b7",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-126",
+          "fen": "5n2/8/3K4/2N2k1P/8/6P1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Belenky, 1955. (Chernev, n.º 126)",
+          "pista": "El negro defiende caballo y peones sin ver que su rey está por caer en una red.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d6e7",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-127",
+          "fen": "5n2/8/7P/4k1P1/p4N2/8/5K2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Tapiolinna, 1929. (Chernev, n.º 127)",
+          "pista": "Avanzá los peones y usá el caballo para ganar el tiempo que falta.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g5g6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-128",
+          "fen": "8/8/2k4b/P7/8/8/2N2PKp/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 128)",
+          "pista": "Jaque de caballo y una jugada de espera con el rey: el negro, obligado a mover, pierde material.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c2d4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-129",
+          "fen": "4k3/3p1N2/8/P1P4b/8/8/7K/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Mattison, 1914. (Chernev, n.º 129)",
+          "pista": "Avanzá el peón: el caballo tapa la diagonal larga del alfil.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c5c6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-130",
+          "fen": "8/1pN2p2/1P6/8/2P5/5k2/b7/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Berger, 1889. (Chernev, n.º 130)",
+          "pista": "Amenazá romper con peones; el caballo vigila el contraataque del alfil.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.19",
+            "mejor": "c4c5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-131",
+          "fen": "8/8/P4PK1/8/6N1/8/8/r6k w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kotov, 1945. (Chernev, n.º 131)",
+          "pista": "Empujá el peón y escondé el rey de los jaques de torre.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f6f7",
+            "dtm": 53,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-132",
+          "fen": "8/7p/1P5K/3N1r2/8/3k4/6P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kaminer, 1925. (Chernev, n.º 132)",
+          "pista": "Avanzá el peón y que el caballo corte a la torre.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6b7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-133",
+          "fen": "1k2N2b/2p4P/2p2p2/2P2P2/8/5K2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1920. (Chernev, n.º 133)",
+          "pista": "Tu caballo cae, pero a cambio tu rey se acerca y cobra el alfil mal ubicado.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.21",
+            "mejor": "f3g4",
+            "fecha": "2026-12-20"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Knight»"
+        }
+      ]
+    },
+    {
+      "id": "chernev-alfil",
+      "titulo": "Estudios de Chernev: el alfil",
+      "nivel": 4,
+      "explicacion": [
+        "Finales con alfil: alfil contra alfil, alfil contra caballo y contra torre, peones del color equivocado y maniobras para cortar la diagonal del alfil rival.",
+        "En todos juegan las blancas y ganan."
+      ],
+      "ideas": [
+        "Contra un alfil, el rey se para en la diagonal que frena al peón.",
+        "Con peón de torre, mirá de qué color es la casilla de coronación.",
+        "Que el alfil rival no pueda entregarse por los dos peones."
+      ],
+      "posiciones": [
+        {
+          "id": "chernev-134",
+          "fen": "2K5/p7/k1B5/p7/p7/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Sachodakin, 1932. (Chernev, n.º 134)",
+          "pista": "El rey negro quedó emparedado por sus propios peones: aprovechá con el alfil para rematarlo.",
+          "maxJugadas": 15,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c8c7",
+            "dtm": 7,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-137",
+          "fen": "6K1/8/7p/8/k7/2B5/1P6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1939. (Chernev, n.º 137)",
+          "pista": "El rey corre hacia el peón de torre; el alfil gana el tiempo que falta.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g8f7",
+            "dtm": 47,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-138",
+          "fen": "8/3k4/P7/K7/1B6/1p6/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Efron. (Chernev, n.º 138)",
+          "pista": "Frenar el peón negro no alcanza: avanzá el tuyo primero.",
+          "maxJugadas": 24,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a6a7",
+            "dtm": 27,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-139",
+          "fen": "6k1/3p4/8/8/8/B7/P7/7K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Duras, 1908. (Chernev, n.º 139)",
+          "pista": "El alfil corta al rey negro de la casilla de coronación.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a3b4",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-140",
+          "fen": "8/8/k1K5/8/pB6/P7/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling, 1851. (Chernev, n.º 140)",
+          "pista": "Primero cerrá la esquina de torre al rey negro; con él lejos, el peón restante cae.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b4c5",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-141",
+          "fen": "8/2P5/1K6/3k4/8/p7/6p1/B7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1916. (Chernev, n.º 141)",
+          "pista": "El alfil se sacrifica para frenar un peón; el tuyo corona.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a1d4",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-142",
+          "fen": "8/3p4/8/7p/1KPk4/8/B7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kayev, 1940. (Chernev, n.º 142)",
+          "pista": "El peón de torre negro amenaza: el peón propio avanza para distraer al rey.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4c5",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-143",
+          "fen": "8/8/8/1pk1K3/2p5/8/1P5B/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Neustadt, 1930. (Chernev, n.º 143)",
+          "pista": "No podés perder este peón: un jaque con el alfil te da el tiempo para salvarlo.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h2g1",
+            "dtm": 47,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-145",
+          "fen": "8/8/3p4/4p2B/4P3/8/4K1kp/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Del Rio, 1750. (Chernev, n.º 145)",
+          "pista": "El alfil encierra al rey negro y su peón queda sin poder moverse.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h5f3",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-146",
+          "fen": "8/3K4/3P1p2/p4p2/k3B3/p7/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 146)",
+          "pista": "Peones pasados en los dos flancos: el alfil frena el peón de torre.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.89",
+            "mejor": "e4b1",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-147",
+          "fen": "3n4/2K5/1P6/k7/2B5/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling. (Chernev, n.º 147)",
+          "pista": "Alfil contra caballo: el rey cerca del peón y zugzwang.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4b3",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-148",
+          "fen": "8/8/3B4/8/7K/5k1P/8/3n4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 148)",
+          "pista": "Si el negro no come el alfil, el peón avanza; el rey se acerca.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h4g5",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-149",
+          "fen": "6K1/5P2/6k1/2b5/8/8/3B4/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 149)",
+          "pista": "El alfil negro cubre dos diagonales hacia la casilla de coronación; expulsalo de ambas, de a una.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d2c3",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-150",
+          "fen": "3B4/5K2/4P3/2bk4/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 150)",
+          "pista": "Interponé el alfil en la diagonal del alfil negro para que el peón avance.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d8e7",
+            "dtm": 29,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-151",
+          "fen": "8/4B1b1/6P1/5K1k/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 151)",
+          "pista": "El rey va a la casilla clave y el alfil desaloja al alfil negro.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7g5",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-152",
+          "fen": "5k2/8/6PK/8/8/2b3B1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Centurini, 1856. (Chernev, n.º 152)",
+          "pista": "Que el rey negro no vuelva a la esquina: el rey se ubica primero.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h6h7",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-153",
+          "fen": "8/8/6K1/4B2P/6k1/4b3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Centurini, 1847. (Chernev, n.º 153)",
+          "pista": "El alfil corta la diagonal por la que el alfil negro frena el peón.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5g7",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-154",
+          "fen": "2KB4/1P6/2k5/8/8/8/7b/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Centurini, 1856. (Chernev, n.º 154)",
+          "pista": "Maniobrá el alfil para interceptar la diagonal del alfil negro.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d8h4",
+            "dtm": 53,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-155",
+          "fen": "2k5/P1p5/1n2K3/8/4B3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1915. (Chernev, n.º 155)",
+          "pista": "Bloqueá el peón negro con el alfil antes de avanzar.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4c6",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-156",
+          "fen": "2B5/8/5k1K/4p3/1b4P1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Weenink, 1919. (Chernev, n.º 156)",
+          "pista": "Empujar el peón es lo obvio y lo que pierde: el alfil negro lo clava; hay un jaque previo.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g4g5",
+            "dtm": 39,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-158",
+          "fen": "6b1/5p2/8/2B2K2/7k/8/6P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz, 1884. (Chernev, n.º 158)",
+          "pista": "Con jaques sucesivos el rey negro retrocede hasta la octava fila, donde peón y alfil lo matan.",
+          "maxJugadas": 18,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c5f2",
+            "dtm": 15,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-159",
+          "fen": "b7/6K1/2p5/8/4Pp2/8/2k3B1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 159)",
+          "pista": "El alfil negro es el único que frena tu peón: avanzá para quitarle sus diagonales.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4e5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-160",
+          "fen": "6k1/8/p4K2/2P5/6p1/1b6/8/5B2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 160)",
+          "pista": "Poné peones en distintas casillas como cebo: el alfil no puede ignorar todos y alguno lo desvía.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c5c6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-161",
+          "fen": "k7/8/3P2K1/B7/8/8/7r/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1931. (Chernev, n.º 161)",
+          "pista": "Empujá el peón; el alfil le quita a la torre el camino a la primera fila.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d6d7",
+            "dtm": 25,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-162",
+          "fen": "8/8/1P6/3K4/1k6/5rB1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Mattison, 1924. (Chernev, n.º 162)",
+          "pista": "Avanzá el peón: la torre negra no puede volver a tiempo a la primera fila.",
+          "maxJugadas": 44,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6b7",
+            "dtm": 67,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-163",
+          "fen": "8/8/2P5/4K3/8/1B5k/6r1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Halberstadt, 1938. (Chernev, n.º 163)",
+          "pista": "Avanzá el peón y que el alfil corte a la torre.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c6c7",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-164",
+          "fen": "8/8/P7/3p3r/3k3B/3P4/5K2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 164)",
+          "pista": "Alfil contra torre: avanzá el peón y que el alfil tape las columnas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a6a7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-165",
+          "fen": "4k3/8/1P2b3/4K3/4B3/8/8/r7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1933. (Chernev, n.º 165)",
+          "pista": "Avanzá el peón aunque el alfil negro parezca controlarlo.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6b7",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-166",
+          "fen": "8/3b1K1B/6Pk/8/8/8/7P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Isenegger, 1951. (Chernev, n.º 166)",
+          "pista": "Una jugada de rey tranquila antes de avanzar el peón.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f7g8",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-167",
+          "fen": "5k2/8/5K2/6P1/5P2/1bB5/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Berger. (Chernev, n.º 167)",
+          "pista": "Ubicá ambos peones en la sexta fila; recién después buscá cómo coronar uno.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f4f5",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-168",
+          "fen": "5b2/5k2/8/4P3/5P2/5K2/4B3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Tarrasch, 1921. (Chernev, n.º 168)",
+          "pista": "Un jaque de alfil primero; después el rey se pone delante de los peones.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e2c4",
+            "dtm": 47,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-169",
+          "fen": "8/8/8/4bk2/8/8/3B1PP1/5K2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Averbaj, 1954. (Chernev, n.º 169)",
+          "pista": "Escoltá los peones con el rey y evitá que el alfil negro se cambie por ambos.",
+          "maxJugadas": 36,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f2f3",
+            "dtm": 51,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-170",
+          "fen": "8/8/7k/8/8/6Pb/4B2P/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 170)",
+          "pista": "Llevá los peones juntos; que el alfil no pueda darse por los dos.",
+          "maxJugadas": 41,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g1f2",
+            "dtm": 61,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-171",
+          "fen": "8/5b2/8/4k3/4B3/3PKP2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fine, 1941. (Chernev, n.º 171)",
+          "pista": "Un peón de más con alfiles iguales: el rey abre camino.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d3d4",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-172",
+          "fen": "4k3/4P3/8/4Pp2/7K/8/4B2n/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1920. (Chernev, n.º 172)",
+          "pista": "Los peones parecen débiles, pero el rey los apoya.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h4g5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-173",
+          "fen": "4b2k/7p/1p6/6K1/2P1B1P1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1919. (Chernev, n.º 173)",
+          "pista": "El rey se acerca al rey negro antes de comer.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.03",
+            "mejor": "g5h6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-174",
+          "fen": "k2K4/8/6P1/2B5/5P2/p7/4p2b/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Troitzky, 1916. (Chernev, n.º 174)",
+          "pista": "El peón corona antes, y el rey se esconde de los jaques.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.10",
+            "mejor": "g6g7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-175",
+          "fen": "K7/8/Pp6/kp6/1n6/1P6/8/B7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1951. (Chernev, n.º 175)",
+          "pista": "Avanzá el peón de torre; el alfil decide según la defensa.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 8.14",
+            "mejor": "a6a7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-176",
+          "fen": "6n1/7k/2p2p2/8/P2P4/8/8/2B4K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Troitzky, 1924. (Chernev, n.º 176)",
+          "pista": "El alfil se ubica para frenar el caballo antes de avanzar el peón.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.05",
+            "mejor": "c1a3",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-177",
+          "fen": "8/8/2r3pP/6P1/8/K7/7k/3B4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Neustadt. (Chernev, n.º 177)",
+          "pista": "Dos peones ligados en sexta paralizan a la torre; el alfil gana los tiempos que faltan.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d1h5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-178",
+          "fen": "1kr5/4P1Pp/8/8/8/B7/7K/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Vančura, 1916. (Chernev, n.º 178)",
+          "pista": "Coroná con cuidado: el rey se mantiene lejos de los jaques.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7e8q",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-179",
+          "fen": "4k3/4p3/P2p4/8/2bP4/p7/2P5/K2B4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 179)",
+          "pista": "Llamá al alfil negro a otro sector y luego cortá su diagonal con un muro de piezas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.92",
+            "mejor": "a6a7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-180",
+          "fen": "8/2p2b2/Pp1p4/4pp2/k7/2P5/1P2BPK1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Queckenstedt. (Chernev, n.º 180)",
+          "pista": "Tu peón pasado compensa el material: usalo para amenazar la coronación y atar al negro.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.49",
+            "mejor": "b2b3",
+            "fecha": "2026-12-20"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Bishop»"
+        }
+      ]
+    },
+    {
+      "id": "chernev-torre",
+      "titulo": "Estudios de Chernev: la torre",
+      "nivel": 4,
+      "explicacion": [
+        "Finales de torres y de torre contra piezas o peones: refugios del rey contra los jaques, cortes, rupturas de clavadas, ensartadas y peones que coronan apoyados por la torre.",
+        "En todos juegan las blancas y ganan."
+      ],
+      "ideas": [
+        "La torre rinde más detrás de los peones pasados.",
+        "Para coronar, el rey necesita un refugio de los jaques.",
+        "Un jaque a tiempo corta al rey rival del peón."
+      ],
+      "posiciones": [
+        {
+          "id": "chernev-188",
+          "fen": "2R5/7k/5K2/8/p7/8/1p6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling. (Chernev, n.º 188)",
+          "pista": "Mantené al rey negro bajo amenaza de mate: así tu otro flanco queda libre para capturar peones.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c8c7",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-189",
+          "fen": "K7/2k5/R7/8/5p2/6p1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Sozin, 1935. (Chernev, n.º 189)",
+          "pista": "La torre ataca los peones de frente y los frena a los dos.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a6g6",
+            "dtm": 47,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-190",
+          "fen": "8/8/8/3R4/2K5/6pp/k7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Shapiro, 1914. (Chernev, n.º 190)",
+          "pista": "Atacar los peones directamente no sirve: dá jaques y acercá tu rey mientras el negro se defiende.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5d2",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-191",
+          "fen": "8/8/p4K1R/8/p7/8/8/k7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kivi, 1932. (Chernev, n.º 191)",
+          "pista": "La torre corta al rey negro y lo encierra en el rincón.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h6h2",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-192",
+          "fen": "6k1/8/4K3/3R4/3p4/8/7b/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 192)",
+          "pista": "El peón negro le quita casillas a su rey: jaque y ataque doble.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5g5",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-194",
+          "fen": "8/kp6/4R3/1P2K3/8/3pp3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Richter, 1939. (Chernev, n.º 194)",
+          "pista": "Tu rey bloquea a tu propia torre: hay que ganar con una maniobra de rey y un sacrificio.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5d6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-195",
+          "fen": "8/8/8/pp5R/k6p/2K5/1P4p1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokeš, 1924. (Chernev, n.º 195)",
+          "pista": "La torre amenaza mate y el rey negro queda encerrado.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish mate en 6",
+            "mejor": "h5g5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-196",
+          "fen": "5Rn1/7b/8/8/k5P1/8/3K4/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokop, 1924. (Chernev, n.º 196)",
+          "pista": "La torre ataca al caballo y deja al alfil sin buenas casillas.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f8f7",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-197",
+          "fen": "8/8/4P2R/8/1r6/k7/8/K7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1930. (Chernev, n.º 197)",
+          "pista": "Avanzá el peón; si la torre negra lo frena, desviala con jaques.",
+          "maxJugadas": 47,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6e7",
+            "dtm": 73,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-198",
+          "fen": "8/8/8/4kr1P/7K/8/8/7R w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1923. (Chernev, n.º 198)",
+          "pista": "El peón avanza; la torre impide que el rey negro se acerque.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h5h6",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-199",
+          "fen": "3r4/8/8/8/k2P4/3K4/8/1R6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 199)",
+          "pista": "Primero subí el peón a la quinta; con él ahí, el rey puede desalojar a la torre negra.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d4d5",
+            "dtm": 53,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-200",
+          "fen": "K7/P5R1/2k5/8/8/8/2r5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Ponziani, 1782. (Chernev, n.º 200)",
+          "pista": "Hacé retroceder al rey negro con jaques de torre hasta que ya no estorbe al peón.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8b8",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-201",
+          "fen": "R7/P7/8/8/6K1/8/6k1/r7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 201)",
+          "pista": "El rey se acerca para esconderse de los jaques de la torre.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g4f4",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-202",
+          "fen": "K7/P3k3/8/8/8/8/2R5/1r6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Karstedt, 1909. (Chernev, n.º 202)",
+          "pista": "La torre amenaza mate y gana el tiempo para coronar.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c2c8",
+            "dtm": 53,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-203",
+          "fen": "R7/1K1k4/P7/8/8/8/8/2r5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Puder. (Chernev, n.º 203)",
+          "pista": "Avanzá el peón: el negro no puede comerlo sin perder la torre.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a6a7",
+            "dtm": 47,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-204",
+          "fen": "b7/8/4k3/P7/K7/3R4/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 204)",
+          "pista": "El rey negro está cortado: acercá tu rey al peón.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a5a6",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-205",
+          "fen": "8/r4k2/8/8/P7/K3R3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 205)",
+          "pista": "Evitá el cambio de torres: el rey va a apoyar el peón.",
+          "maxJugadas": 49,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a3b4",
+            "dtm": 77,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-206",
+          "fen": "6K1/6R1/r5P1/8/7k/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 206)",
+          "pista": "Un jaque para alejar al rey negro y después el rey sale a coronar.",
+          "maxJugadas": 41,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g7h7",
+            "dtm": 61,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-207",
+          "fen": "7r/6k1/1P6/8/8/5R2/8/K7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 207)",
+          "pista": "El rey se acerca antes de empujar el peón.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a1b2",
+            "dtm": 59,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-208",
+          "fen": "1r6/4k3/8/8/1P6/1K6/8/3R4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1937. (Chernev, n.º 208)",
+          "pista": "Torre a la cuarta: custodia el peón, aísla al rey negro y deja a tu rey avanzar.",
+          "maxJugadas": 46,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d1d4",
+            "dtm": 71,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-209",
+          "fen": "1r6/8/8/5k2/8/1P6/1K6/4R3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1937. (Chernev, n.º 209)",
+          "pista": "El rey negro está cortado: el rey blanco escolta el peón.",
+          "maxJugadas": 48,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b2c3",
+            "dtm": 75,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-210",
+          "fen": "8/k7/8/3P4/7r/2K5/1R6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Chéron, 1944. (Chernev, n.º 210)",
+          "pista": "Avanzar el peón ya no gana: primero el rey.",
+          "maxJugadas": 45,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c3d3",
+            "dtm": 69,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-212",
+          "fen": "6k1/r2KP3/8/8/8/8/8/5R2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Tarrasch, 1906. (Chernev, n.º 212)",
+          "pista": "El rey busca refugio de los jaques cerca del peón.",
+          "maxJugadas": 22,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d7e6",
+            "dtm": 23,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-213",
+          "fen": "8/1r2K3/4P1k1/8/8/8/8/R7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Grigoriev, 1937. (Chernev, n.º 213)",
+          "pista": "El rey vuelve hacia el peón para escapar de los jaques.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7d6",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-214",
+          "fen": "8/8/7k/4P3/r7/4K3/8/6R1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Chéron. (Chernev, n.º 214)",
+          "pista": "El rey se acerca al peón y la torre corta al rey negro.",
+          "maxJugadas": 45,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e3d3",
+            "dtm": 69,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-216",
+          "fen": "1K6/1P1k4/1P6/8/8/r7/2R5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 216)",
+          "pista": "Un jaque desaloja al rey negro antes de avanzar.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c2d2",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-217",
+          "fen": "8/8/P7/8/3K4/r7/P2R4/k7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokeš, 1941. (Chernev, n.º 217)",
+          "pista": "Parece tablas: acercá el rey y armá con la torre una red de mate.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d4c4",
+            "dtm": 59,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-218",
+          "fen": "2R5/2P5/1k6/8/7r/1K5P/1P6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 218)",
+          "pista": "La torre deja pasar al peón y vigila los jaques.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c8d8",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-219",
+          "fen": "8/8/P5rk/8/8/KpR5/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 219)",
+          "pista": "Con jaque, la torre ataca y el peón avanza.",
+          "maxJugadas": 50,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c3h3",
+            "dtm": 79,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-220",
+          "fen": "8/8/6P1/8/5p1k/r7/6K1/2R5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz. (Chernev, n.º 220)",
+          "pista": "La torre detrás del peón pasado lo apoya.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c1g1",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-221",
+          "fen": "6k1/4K3/8/r4p2/4P3/8/8/5R2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1923. (Chernev, n.º 221)",
+          "pista": "Comer un peón ya no gana: primero un jaque para cortar al rey negro.",
+          "maxJugadas": 38,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f1g1",
+            "dtm": 55,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-222",
+          "fen": "8/8/2P2K2/8/6pr/6k1/R7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1953. (Chernev, n.º 222)",
+          "pista": "Mové el rey a un costado para despejar la columna por donde pasa el peón.",
+          "maxJugadas": 36,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f6g5",
+            "dtm": 51,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-223",
+          "fen": "4k3/6K1/1P6/8/1p6/8/r7/6R1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1953. (Chernev, n.º 223)",
+          "pista": "Avanzá el peón aunque esté clavado: rompe la clavada.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6b7",
+            "dtm": 59,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-224",
+          "fen": "3r4/P4Kp1/k7/8/8/8/1R6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Moravec, 1949. (Chernev, n.º 224)",
+          "pista": "No te apures con la torre: primero el rey se acerca al peón.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f7e7",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-225",
+          "fen": "2K5/2P2R2/k7/8/8/8/2r2p2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 225)",
+          "pista": "Con la torre y el rey en maniobra repetida, el rey negro retrocede hasta el lugar del golpe final.",
+          "maxJugadas": 49,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c8b8",
+            "dtm": 77,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-226",
+          "fen": "R6K/7P/p6k/r7/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Pfeiffer, 1939. (Chernev, n.º 226)",
+          "pista": "La torre se ubica para dar jaques y el peón corona.",
+          "maxJugadas": 56,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8f8",
+            "dtm": 91,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-227",
+          "fen": "8/8/1P6/8/2k3pr/8/3RK3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1911. (Chernev, n.º 227)",
+          "pista": "Empujá el peón ya: un jaque previo deja jugar a la torre negra.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6b7",
+            "dtm": 45,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-228",
+          "fen": "8/6pP/6R1/7r/8/8/5K2/7k w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokop, 1925. (Chernev, n.º 228)",
+          "pista": "No comas enseguida: un jaque primero.",
+          "maxJugadas": 46,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g6g1",
+            "dtm": 71,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-229",
+          "fen": "8/5R2/4PK2/2r5/8/2k1p3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Troitzky, 1908. (Chernev, n.º 229)",
+          "pista": "Avanzá el peón: las dos torres se sacrifican por los peones.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6e7",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-230",
+          "fen": "8/8/2R3P1/8/7p/4k3/3r4/7K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kantorovich, 1952. (Chernev, n.º 230)",
+          "pista": "Avanzá el peón y que la torre corte a la torre negra.",
+          "maxJugadas": 38,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c6e6",
+            "dtm": 55,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-232",
+          "fen": "K7/2rp4/8/2p3P1/8/8/5R2/7k w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Vlk. (Chernev, n.º 232)",
+          "pista": "Una jugada de rey que deja al negro sin poder evitar el cambio de torres.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8b8",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-234",
+          "fen": "7k/8/4K1Rp/6pP/5p1r/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1912. (Chernev, n.º 234)",
+          "pista": "Pese al material que falta, rey y torre bien situados atacan al rey negro y fuerzan el mate.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.41",
+            "mejor": "e6f7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-235",
+          "fen": "k7/p2K1p2/7R/r1p1P3/1p6/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Herbstmann. (Chernev, n.º 235)",
+          "pista": "Con el rey cerca, avanzá el peón buscando mate.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.90",
+            "mejor": "e5e6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-236",
+          "fen": "8/2k5/2P3Pr/8/8/8/6p1/2R3K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokeš, 1940. (Chernev, n.º 236)",
+          "pista": "Avanzá el peón: si la torre lo come, la ensartás.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g6g7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-237",
+          "fen": "1R6/2pk4/1P6/8/3r4/K7/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Moravec, 1937. (Chernev, n.º 237)",
+          "pista": "Jaque primero, para ganar el tiempo que le falta al peón.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b8d8",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-238",
+          "fen": "2r5/6k1/6p1/P7/3P4/8/6K1/3R4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Gabor, 1933. (Chernev, n.º 238)",
+          "pista": "Avanzá el peón: el negro no puede comerlo sin perder la torre.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d4d5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-239",
+          "fen": "6R1/3r3p/2p2pP1/8/p1P5/8/5K1k/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1914. (Chernev, n.º 239)",
+          "pista": "La torre ataca el peón de torre negro.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 3.51",
+            "mejor": "g8h8",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-241",
+          "fen": "5r1k/R5p1/6Pp/5P1K/7P/1p1p4/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Selezniev, 1919. (Chernev, n.º 241)",
+          "pista": "Un avance de peón con amenaza de ganar la torre.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.09",
+            "mejor": "f5f6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-242",
+          "fen": "8/r4kp1/5p1p/3R1K1P/4PPP1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Partida Botvinnik–Najdorf, Moscú, 1956. (Chernev, n.º 242)",
+          "pista": "El rey se mete en el campo negro: avanzá el peón.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 4.71",
+            "mejor": "d5c5",
+            "fecha": "2026-12-20"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Rook»"
+        }
+      ]
+    },
+    {
+      "id": "chernev-dama",
+      "titulo": "Estudios de Chernev: la dama",
+      "nivel": 4,
+      "explicacion": [
+        "Finales de dama: dama contra peones, dama contra dama con peón y combinaciones de dama con otras piezas para ganar la dama rival o dar mate.",
+        "En todos juegan las blancas y ganan."
+      ],
+      "ideas": [
+        "La dama se acerca con jaques en zigzag.",
+        "Si la coronación da tablas por ahogado, coroná otra pieza.",
+        "Buscá el jaque doble o la ensartada para ganar la dama rival."
+      ],
+      "posiciones": [
+        {
+          "id": "chernev-252",
+          "fen": "7Q/8/8/8/8/8/6rp/4K2k w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1917. (Chernev, n.º 252)",
+          "pista": "Con jaques alternados, la dama persigue al rey negro hasta el mate en la primera fila.",
+          "maxJugadas": 22,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h8a8",
+            "dtm": 23,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-253",
+          "fen": "8/P7/R7/8/2q5/5K2/7k/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kantorovich, 1952. (Chernev, n.º 253)",
+          "pista": "Un sacrificio de torre sorprendente prepara la coronación.",
+          "maxJugadas": 19,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a6h6",
+            "dtm": 17,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-254",
+          "fen": "8/5P1k/5Q2/7q/8/6K1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Cohn, 1929. (Chernev, n.º 254)",
+          "pista": "Coronar dama no gana: coroná otra pieza, con jaque.",
+          "maxJugadas": 21,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f7f8n",
+            "dtm": 21,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-255",
+          "fen": "8/3KP1q1/8/8/8/4Q3/k7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling. (Chernev, n.º 255)",
+          "pista": "El peón está clavado: el rey se mueve para liberarlo.",
+          "maxJugadas": 21,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d7d6",
+            "dtm": 21,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-256",
+          "fen": "6K1/5P2/6Q1/3q4/1k6/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling, 1851. (Chernev, n.º 256)",
+          "pista": "El rey se esconde de los jaques para que el peón corone.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g8h7",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-257",
+          "fen": "K7/1P6/k1q5/8/8/1Q6/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Van Vliet, 1888. (Chernev, n.º 257)",
+          "pista": "Una jugada de dama extraña inmoviliza a la dama negra.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b3b4",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-258",
+          "fen": "6k1/5q2/3Pp2K/8/4Q3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling, 1851. (Chernev, n.º 258)",
+          "pista": "Jaque de dama y amenaza de mate.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4g2",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-259",
+          "fen": "8/7q/2K2p2/4p3/2k1P2p/8/3P4/7Q w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 259)",
+          "pista": "Sin jaque, la dama se ubica para amenazar mate en dos y dejar al negro sin defensa.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 7.37",
+            "mejor": "h1b1",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-260",
+          "fen": "2b4q/4K3/4p3/p2p1pk1/8/1P3P2/2P5/1Q6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 260)",
+          "pista": "Jaque y el rey negro no puede ir a la columna de torre.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.87",
+            "mejor": "b1c1",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-261",
+          "fen": "8/8/8/8/5k2/3q1N2/Q4K2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 261)",
+          "pista": "Jaque de dama: después llega la ensartada.",
+          "maxJugadas": 24,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a2f7",
+            "dtm": 27,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-262",
+          "fen": "8/5B2/q7/8/4k3/8/5K2/3Q4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1903. (Chernev, n.º 262)",
+          "pista": "Con jaques, la dama y el alfil le ganan la dama negra.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d1g4",
+            "dtm": 25,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-263",
+          "fen": "1QK3kq/6p1/8/6B1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Richter. (Chernev, n.º 263)",
+          "pista": "El jaque descubierto con el rey en d7 parece natural, pero el rey tiene que ir a otra casilla.",
+          "maxJugadas": 22,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c8b7",
+            "dtm": 23,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-264",
+          "fen": "8/8/8/8/1q6/3Q3K/p7/k1N5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Gunst, 1933. (Chernev, n.º 264)",
+          "pista": "Una jugada de dama que amenaza un jaque descubierto con el caballo.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d3f1",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-265",
+          "fen": "8/2K5/2N5/pk6/q7/4Q3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Sormann, 1908. (Chernev, n.º 265)",
+          "pista": "Dama y caballo arman una red de mate.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e3b6",
+            "dtm": 31,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-266",
+          "fen": "K7/8/8/5q2/3Q4/k6p/4N3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Prokop, 1944. (Chernev, n.º 266)",
+          "pista": "Jaque de dama y el caballo amenaza la horquilla.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d4a1",
+            "dtm": 33,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-267",
+          "fen": "8/8/1q1p4/1ppp4/8/5N1K/5k2/3Q4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kubbel, 1940. (Chernev, n.º 267)",
+          "pista": "El caballo amenaza mate y prepara la horquilla.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.29",
+            "mejor": "f3h2",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-268",
+          "fen": "1R6/8/8/6K1/8/2Q5/qr6/k7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 268)",
+          "pista": "Primero apartá tu rey de los jaques molestos; recién con él a salvo lanzás la ofensiva.",
+          "maxJugadas": 39,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g5h4",
+            "dtm": 57,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-269",
+          "fen": "3q3b/2pp4/8/2B5/8/1k6/3P3Q/3K4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Clausen. (Chernev, n.º 269)",
+          "pista": "Tras la combinación, un peón humilde llega a séptima y decide. Empezá empujando el peón de dama.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.64",
+            "mejor": "d2d4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-270",
+          "fen": "3q2r1/6P1/p7/8/8/k3N1Qp/8/2K5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Erochin, 1928. (Chernev, n.º 270)",
+          "pista": "Aunque rey y dama negros estén distantes, un jaque de caballo los une en una horquilla.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.35",
+            "mejor": "e3c2",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-271",
+          "fen": "8/8/2Q4K/5p2/1k1qn1N1/1P3p2/5P2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Somov-Nasimovich, 1927. (Chernev, n.º 271)",
+          "pista": "Jaque de dama para empezar a ganar material.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.58",
+            "mejor": "c6a4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-272",
+          "fen": "6q1/7k/1r2NQ2/1p4p1/5PP1/1K3p2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Troitzky, 1929. (Chernev, n.º 272)",
+          "pista": "La dama da jaques casi sola, de una casilla a la vecina, hasta ganar.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.69",
+            "mejor": "f6f5",
+            "fecha": "2026-12-20"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«The Queen»"
+        }
+      ]
+    },
+    {
+      "id": "chernev-variadas",
+      "titulo": "Estudios de Chernev: varias piezas",
+      "nivel": 4,
+      "explicacion": [
+        "Finales con varias piezas: combinaciones para atrapar piezas, ganar la dama, dar mate con material escaso o forzar un final ganado.",
+        "En todos juegan las blancas y ganan."
+      ],
+      "ideas": [
+        "Empezá por los jaques y las amenazas.",
+        "Mirá si alguna pieza rival está suelta o sin casillas.",
+        "A veces conviene devolver material para llegar a un final ganado."
+      ],
+      "posiciones": [
+        {
+          "id": "chernev-274",
+          "fen": "3KNB1k/7p/8/8/8/8/3n4/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Gorgiev, 1938. (Chernev, n.º 274)",
+          "pista": "El rey negro está encerrado en el rincón: el alfil prepara la red y el mate puede venir de cualquiera de las dos piezas.",
+          "maxJugadas": 21,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d8e7",
+            "dtm": 21,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-276",
+          "fen": "8/8/4P3/k1N4r/8/K3N3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Eisenstadt, 1931. (Chernev, n.º 276)",
+          "pista": "La torre no frena el peón: los caballos la cortan.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6e7",
+            "dtm": 29,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-277",
+          "fen": "8/5B2/p7/q5B1/k7/3K4/1P6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1914. (Chernev, n.º 277)",
+          "pista": "Un jaque de peón y los alfiles atrapan a la dama negra.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b2b3",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-278",
+          "fen": "2b4k/8/5Pr1/5N2/8/8/8/K1B5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 278)",
+          "pista": "Avanzá el peón con el caballo cerca.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f6f7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-279",
+          "fen": "N7/1p1kqP2/8/3P4/KP6/4B3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Nazanian, 1938. (Chernev, n.º 279)",
+          "pista": "Jaque de caballo para empezar la combinación.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.22",
+            "mejor": "a8b6",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-280",
+          "fen": "8/8/8/8/5N2/p1RK4/pk6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Troitzky, 1916. (Chernev, n.º 280)",
+          "pista": "Jaque de torre: el negro no puede comerla sin quedar mal.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c3c2",
+            "dtm": 43,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-281",
+          "fen": "2k5/6R1/N7/8/8/6K1/7p/5b2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rossolimo, 1928. (Chernev, n.º 281)",
+          "pista": "Jaque de torre y el caballo vuelve a frenar el peón.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g7g8",
+            "dtm": 59,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-282",
+          "fen": "8/2k3Nr/8/3K4/1R6/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Isenegger, 1949. (Chernev, n.º 282)",
+          "pista": "Jaque de caballo: la torre negra queda colgada.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g7e8",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-283",
+          "fen": "3Nk3/r7/7R/8/3K4/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Topsejev, 1927. (Chernev, n.º 283)",
+          "pista": "Jaque de torre, y el caballo amenaza la horquilla.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h6h8",
+            "dtm": 37,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-284",
+          "fen": "R7/8/8/8/4K2p/8/8/3k1N1r w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kakovin, 1951. (Chernev, n.º 284)",
+          "pista": "Jaque y después el caballo gana la torre.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8a1",
+            "dtm": 41,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-285",
+          "fen": "8/b7/8/8/7K/1R6/2n5/N2k4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Chernev, n.º 285)",
+          "pista": "Torre contra alfil parece tablas, pero con el rey bien ubicado el alfil se queda sin casillas seguras.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b3b1",
+            "dtm": 53,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-286",
+          "fen": "8/8/8/1K2k1n1/1n6/5R2/8/4N3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1951. (Chernev, n.º 286)",
+          "pista": "Jaque de torre: el negro no puede salvar sus dos piezas.",
+          "maxJugadas": 44,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f3e3",
+            "dtm": 67,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-287",
+          "fen": "8/8/7n/3k4/B4p2/8/8/b2K2R1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1951. (Chernev, n.º 287)",
+          "pista": "No te distraigas con piezas menores: apuntá al rey negro con jaques y mate.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4b3",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-288",
+          "fen": "7k/7p/B7/1K6/8/1n3b2/8/5R2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Gorgiev, 1928. (Chernev, n.º 288)",
+          "pista": "No comas enseguida: una jugada de rey primero.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b5b4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-289",
+          "fen": "8/8/8/5p2/8/3R4/P7/1k1K1B1r w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Fritz, 1953. (Chernev, n.º 289)",
+          "pista": "Dejá caer el alfil: el peón vale más porque puede coronar. Empujalo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a2a3",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-290",
+          "fen": "3N4/4R3/6k1/8/5K1P/8/5p2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Kasparyan, 1936. (Chernev, n.º 290)",
+          "pista": "Jaque de peón y las piezas frenan al peón negro en séptima.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h4h5",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-291",
+          "fen": "q3N1R1/p7/8/8/4P2k/8/4K2P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Platov, 1914. (Chernev, n.º 291)",
+          "pista": "Empezá con jaque de torre: en pocas jugadas se arma el mate.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.98",
+            "mejor": "g8h8",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-292",
+          "fen": "3N4/2p5/8/3q4/3k4/8/3PKP2/R7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Horwitz y Kling, 1851. (Chernev, n.º 292)",
+          "pista": "Jaque de torre para ganar la dama.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.41",
+            "mejor": "a1a4",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-293",
+          "fen": "5q2/2R5/5p2/1k3N2/2p1P3/2P5/2K5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Bron, 1927. (Chernev, n.º 293)",
+          "pista": "La torre se ofrece: si la come, la horquilla de caballo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.64",
+            "mejor": "c7c8",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-294",
+          "fen": "1q3k2/7K/1P1P1p2/R2P4/8/B5b1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Dainieko, 1951. (Chernev, n.º 294)",
+          "pista": "Avanzá el peón con amenaza fuerte.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.42",
+            "mejor": "b6b7",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-295",
+          "fen": "2K5/4p3/1p1p1p2/1p2k3/1P3q2/8/1PBPPP2/7R w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Bron, 1946. (Chernev, n.º 295)",
+          "pista": "Aunque el negro tiene dama, torre y alfil se las arreglan con jaques y amenazas para mate.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.87",
+            "mejor": "h1h5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-296",
+          "fen": "RK6/8/1k6/7R/8/8/pp6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Wotawa, 1952. (Chernev, n.º 296)",
+          "pista": "Contra dos peones en séptima: la torre gana tiempos.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h5a5",
+            "dtm": 35,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-297",
+          "fen": "8/8/8/8/7k/6pq/R1R5/4K3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Platov, 1927. (Chernev, n.º 297)",
+          "pista": "Cada jugada tiene que ser un jaque o una amenaza.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a2a4",
+            "dtm": 49,
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-299",
+          "fen": "5kr1/7R/3K4/7R/2p5/2P1p1r1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Rinck, 1922. (Chernev, n.º 299)",
+          "pista": "Dos torres alternan jaques y sacan al rey negro de su refugio hasta darle mate.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish mate en 18",
+            "mejor": "h5f5",
+            "fecha": "2026-12-20"
+          }
+        },
+        {
+          "id": "chernev-300",
+          "fen": "1B6/8/5kP1/8/8/7K/8/1r1B2N1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. Estudio de Wotawa, 1916. (Chernev, n.º 300)",
+          "pista": "Las piezas están sueltas: jaque de alfil para ganar tiempo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b8e5",
+            "fecha": "2026-12-20"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Irving Chernev — Practical Chess Endings (Dover, 1969; 1.ª ed. Simon and Schuster, 1961)",
+          "capitulo": "«Variety of Pieces»"
         }
       ]
     }

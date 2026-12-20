@@ -4207,7 +4207,92 @@
   "enApp": {
    "problemas": 0,
    "partidas": 0,
-   "finales": [],
+   "finales": [
+    {
+     "id": "regla-del-cuadrado",
+     "titulo": "La regla del cuadrado"
+    },
+    {
+     "id": "oposicion",
+     "titulo": "Rey y peón: oposición y casillas clave"
+    },
+    {
+     "id": "lucena",
+     "titulo": "Finales de torres: la posición de Lucena"
+    },
+    {
+     "id": "alfil-equivocado",
+     "titulo": "Alfil y peón de torre del color equivocado"
+    },
+    {
+     "id": "dama-contra-peon",
+     "titulo": "Dama contra peón en séptima"
+    },
+    {
+     "id": "torre-contra-peon",
+     "titulo": "Torre contra peón"
+    },
+    {
+     "id": "peon-pasado-alejado",
+     "titulo": "Finales de peones: el peón pasado alejado"
+    },
+    {
+     "id": "ruptura",
+     "titulo": "La ruptura de peones"
+    },
+    {
+     "id": "carreras",
+     "titulo": "Carreras de peones: contar y el doble objetivo"
+    },
+    {
+     "id": "dama-contra-torre",
+     "titulo": "Dama contra torre"
+    },
+    {
+     "id": "peones-doblados",
+     "titulo": "Peones doblados contra rey solo"
+    },
+    {
+     "id": "peones-aislados",
+     "titulo": "Dos peones separados contra rey solo"
+    },
+    {
+     "id": "casillas-conjugadas",
+     "titulo": "Casillas conjugadas y oposición distante"
+    },
+    {
+     "id": "chernev-peones-1",
+     "titulo": "Estudios de Chernev: rey y peones (1)"
+    },
+    {
+     "id": "chernev-peones-2",
+     "titulo": "Estudios de Chernev: rey y peones (2)"
+    },
+    {
+     "id": "chernev-peones-3",
+     "titulo": "Estudios de Chernev: peones contra piezas"
+    },
+    {
+     "id": "chernev-caballo",
+     "titulo": "Estudios de Chernev: el caballo"
+    },
+    {
+     "id": "chernev-alfil",
+     "titulo": "Estudios de Chernev: el alfil"
+    },
+    {
+     "id": "chernev-torre",
+     "titulo": "Estudios de Chernev: la torre"
+    },
+    {
+     "id": "chernev-dama",
+     "titulo": "Estudios de Chernev: la dama"
+    },
+    {
+     "id": "chernev-variadas",
+     "titulo": "Estudios de Chernev: varias piezas"
+    }
+   ],
    "aperturas": [],
    "estrategia": []
   }
