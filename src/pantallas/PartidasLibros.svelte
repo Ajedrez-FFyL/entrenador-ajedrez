@@ -1,6 +1,6 @@
 <script lang="ts">
   import { FEN_INICIAL } from '../lib/ajedrez/posicion.ts'
-  import { cargarPartidasLibros, type PartidaLibro } from '../lib/partidas-libros/partidas-libros.ts'
+  import { cargarPartidasLibros, estaEnLibro, librosDe, type PartidaLibro } from '../lib/partidas-libros/partidas-libros.ts'
   import Tablero from '../lib/ui/Tablero.svelte'
   import VisorLinea from '../lib/ui/VisorLinea.svelte'
   import BotonJugarDesdeAca from '../lib/ui/BotonJugarDesdeAca.svelte'
@@ -19,12 +19,12 @@
     cargando = false
   })
 
-  let libros = $derived([...new Set(todas.map((p) => p.fuente.titulo))].sort())
+  let libros = $derived([...new Set(todas.flatMap((p) => librosDe(p).map((f) => f.titulo)))].sort())
   const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   let filtradas = $derived.by(() => {
     const q = norm(busqueda.trim())
     return todas.filter(
-      (p) => (!libro || p.fuente.titulo === libro) && (!q || norm(`${p.blancas} ${p.negras} ${p.lugar ?? ''} ${p.anio ?? ''}`).includes(q)),
+      (p) => (!libro || estaEnLibro(p, libro)) && (!q || norm(`${p.blancas} ${p.negras} ${p.lugar ?? ''} ${p.anio ?? ''}`).includes(q)),
     )
   })
   $effect(() => {
@@ -32,6 +32,12 @@
     pagina = 0
   })
   let visibles = $derived(filtradas.slice(pagina * POR_PAGINA, (pagina + 1) * POR_PAGINA))
+  /** Con un libro elegido que trae la partida repetida de otro: dónde está en ese libro y en cuál se guarda. */
+  const referencia = (p: PartidaLibro) => {
+    if (!libro || p.fuente.titulo === libro) return undefined
+    const aca = p.tambienEn?.find((f) => f.titulo === libro)
+    return `${aca?.capitulo ? `${aca.capitulo} de este libro; ` : ''}es la misma que en ${p.fuente.titulo}${p.fuente.capitulo ? `, ${p.fuente.capitulo}` : ''}`
+  }
   const titulo = (p: PartidaLibro) => `${p.blancas} – ${p.negras}${p.resultado ? ` (${p.resultado.replace('1/2-1/2', '½-½')})` : ''}`
 </script>
 
@@ -41,6 +47,12 @@
   <p class="suave">
     {[elegida.lugar, elegida.anio].filter(Boolean).join(', ')} · Del libro: <cite>{elegida.fuente.titulo}</cite>{elegida.fuente.capitulo ? `, ${elegida.fuente.capitulo}` : ''}
   </p>
+  {#if elegida.tambienEn?.length}
+    <p class="suave">
+      También está en:
+      {#each elegida.tambienEn as f, i (f.titulo + (f.capitulo ?? ''))}{i ? '; ' : ''}<cite>{f.titulo}</cite>{f.capitulo ? `, ${f.capitulo}` : ''}{/each}
+    </p>
+  {/if}
   <Tablero fen={vista.fen} orientacion="white" ultimaJugada={vista.ultima} />
   <div class="fila"><BotonJugarDesdeAca fen={vista.fen} /></div>
   {#key elegida.id}
@@ -80,6 +92,7 @@
           >
             <b>{titulo(p)}</b>
             <span class="suave">{[p.lugar, p.anio].filter(Boolean).join(', ')} · {Math.ceil(p.jugadas.length / 2)} jugadas</span>
+            {#if referencia(p)}<span class="suave">↪ {referencia(p)}</span>{/if}
           </button>
         </li>
       {/each}

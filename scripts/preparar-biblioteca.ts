@@ -75,7 +75,7 @@ function limpiarTitulo(t: string): string {
 
 // ---------- Lo que hay en la app ----------
 interface FuenteApp { titulo: string }
-interface ProblemaLibro { fuente: FuenteApp }
+interface ProblemaLibro { fuente: FuenteApp; tambienEn?: FuenteApp[] }
 interface TemaFinal { id: string; titulo: string; fuentes?: FuenteApp[] }
 interface CursoApertura { id: string; nombre: string; fuentes?: FuenteApp[] }
 
@@ -109,9 +109,12 @@ for (const p of problemas) {
   else sinAsignar.set(p.fuente.titulo, 'Problemas de libros')
 }
 for (const p of partidas) {
-  const id = equivalencias[p.fuente.titulo]
-  if (id) sumar(nPartidas, id)
-  else sinAsignar.set(p.fuente.titulo, 'Partidas de libros')
+  // Una partida repetida en dos libros se guarda una vez y cuenta para los dos (`tambienEn`).
+  for (const f of [p.fuente, ...(p.tambienEn ?? [])]) {
+    const id = equivalencias[f.titulo]
+    if (id) sumar(nPartidas, id)
+    else sinAsignar.set(f.titulo, 'Partidas de libros')
+  }
 }
 for (const tema of temario.temas) {
   for (const f of tema.fuentes ?? []) {
