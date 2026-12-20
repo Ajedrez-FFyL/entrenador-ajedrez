@@ -3,6 +3,35 @@
   "nombre": "Siciliana Alapin (2.c3)",
   "raiz": "e2e4 c7c5 c2c3",
   "resumen": "Con 2.c3 las blancas preparan d4 para retomar con peón y formar un centro de dos peones. Su defecto es el mismo de 1...c5: no desarrolla, y además le quita c3 al caballo. Por eso el negro ataca el centro enseguida. Con 2...d5 la dama retoma en d5 sin que Cc3 la moleste; con 2...Cf6 se provoca e5 y se llega a estructuras parecidas a la Alekhine, aunque el peón de c5 impide que las blancas formen un centro grande. Muchas líneas terminan con un peón aislado blanco en d4.",
+  "organizacion": "Con 2.c3 el blanco busca d4 y retomar con peón para armar un centro de dos peones. Pero c3 no desarrolla nada y además le quita su casilla natural al caballo de dama. Por eso el negro debe reaccionar rápido, y el árbol se ordena según su respuesta.\n\nLas dos respuestas principales atacan e4 enseguida. Con 2...d5 la dama retoma en d5 sin temer a Cc3, que ya no es posible. Suelen aparecer posiciones con peón aislado blanco en d4. Con 2...Cf6 se provoca 3.e5. Tras 3...Cd5 se llega a estructuras emparentadas con la Alekhine, aunque el peón de c5 le impide al blanco formar un gran centro. Según Collins, Tiviakov y Sveshnikov consideran a 2...Cf6 la mejor defensa.\n\nEn esa rama, después de 4.d4 cxd4 5.Cf3, el negro cubre el caballo de d5 con ...e6 o lo deja y desarrolla con ...Cc6. Con ...e6 el alfil de c8 queda encerrado, pero la estructura es sana.\n\nLas otras respuestas son secundarias. 2...e6 puede terminar en una Francesa del Avance, y 2...d6 y 2...g6 esperan a que el blanco juegue d4. El blanco también puede demorar d4, por ejemplo con el fianchetto 4.g3.\n\nConviene empezar por 2...Cf6 y después ver 2...d5.",
+  "caracterVariantes": [
+    {
+      "nombre": "2...Cf6 3.e5 Cd5 4.d4 cxd4 5.Cf3 e6",
+      "jugadas": "e2e4 c7c5 c2c3 g8f6 e4e5 f6d5 d2d4 c5d4 g1f3 e7e6 c3d4 d7d6 f1c4 b8c6 e1h1 f8e7",
+      "texto": "Con 5...e6 el negro cubre su caballo y amenaza ...dxc3. A cambio, el alfil de casillas claras queda detrás de la cadena. Las blancas apuntan al flanco de rey; el negro busca juego en el centro y en el ala de dama. Rogozenko señala que cada cambio de piezas alivia al negro."
+    },
+    {
+      "nombre": "Fianchetto 4.g3",
+      "jugadas": "e2e4 c7c5 c2c3 g8f6 e4e5 f6d5 g2g3 d7d6",
+      "texto": "Esta jugada esquiva la teoría principal. Rogozenko cuenta que Rozentalis la introdujo a comienzos de los noventa y que el negro podía quedar presionado si no sabía qué hacer. Hoy está superada: 4...d6 ataca e5 y, tras 5.exd6, ...e6 permite retomar con el alfil."
+    },
+    {
+      "nombre": "2...d5 3.exd5 Dxd5 4.d4 Cf6",
+      "jugadas": "e2e4 c7c5 c2c3 d7d5 e4d5 d8d5 d2d4 g8f6",
+      "texto": "La dama retoma sin riesgo porque c3 le quitó la casilla al caballo. FCO aconseja paciencia: 4...Cf6 y ...e6 antes de cambiar en d4, a la espera de que el blanco ubique mal alguna pieza menor. Si el negro cambia enseguida, queda un peón aislado blanco en d4 y las blancas desarrollan a gusto."
+    },
+    {
+      "nombre": "2...e6 3.d4 d5 4.e5",
+      "jugadas": "e2e4 c7c5 c2c3 e7e6 d2d4 d7d5 e4e5",
+      "texto": "Se pasa a una Francesa del Avance con c3 ya jugado. FCO ve a 2...e6 como una opción sólida pero muy poco siciliana. Tras 4.exd5 exd5 el juego recuerda a la Tarrasch de la Francesa, y el negro deja de pelear por una estructura propiamente siciliana."
+    },
+    {
+      "nombre": "2...d6 3.d4 Cf6 4.Ad3",
+      "jugadas": "e2e4 c7c5 c2c3 d7d6 d2d4 g8f6 f1d3",
+      "texto": "Sin comprometerse, el negro aguarda a 3.d4 y recién entonces juega 3...Cf6. La captura 4.dxc5 no lo asusta, porque 4...Cc6 amenaza e4 con juego rápido. Por eso muchas blancas prefieren 4.Ad3, y el negro apunta a d4 con ...e5, enseguida o tras ...cxd4 y ...g6."
+    }
+  ],
+  "historia": "Rogozenko cuenta que la variante lleva el nombre del lituano Simon Alapin, que jugó 2.c3 tres veces en el torneo de Viena de 1898. Según FCO, se la tuvo por inofensiva hasta cerca de 1980.",
   "planesBlancas": [
     "d4 para formar el centro de peones.",
     "Desarrollo tranquilo: Cf3, Ad3 o Ac4, enroque."
@@ -23,7 +52,7 @@
   "trampas": [],
   "notas": {
     "e2e4 c7c5 c2c3 g8f6 e4e5": {
-      "porQue": "Echa al caballo y gana espacio.",
+      "porQue": "Gana tiempo y espacio, pero Collins advierte, como en la Alekhine, que el precio es el control de d4. Ya no hay centro de dos peones.",
       "porQueNo": [
         {
           "uci": "b2b4",
@@ -43,7 +72,7 @@
       "porQue": "El caballo se centraliza en d5."
     },
     "e2e4 c7c5 c2c3 g8f6 e4e5 f6d5 d2d4": {
-      "porQue": "El centro de peones que buscaba c3.",
+      "porQue": "La jugada más directa. Sin el centro ideal, igual vale tener un peón en d4. Apoya a e5, y si el negro cambia, c3 queda libre para el caballo.",
       "porQueNo": [
         {
           "uci": "d1g4",
@@ -119,7 +148,7 @@
       "porQue": "La recaptura natural: el blanco queda con los peones de d4 y e5."
     },
     "e2e4 c7c5 c2c3 g8f6 e4e5 f6d5 d2d4 c5d4 g1f3 e7e6 c3d4 d7d6": {
-      "porQue": "Ataca la punta de la cadena (e5) y libera d7 para el caballo o el alfil."
+      "porQue": "Ataca e5 enseguida y libera d7. Rogozenko la prefiere a 6...Cc6 porque conserva la opción de ...Ac6 vía d7 y luego ...Cd7."
     },
     "e2e4 c7c5 c2c3 g8f6 e4e5 f6d5 d2d4 c5d4 g1f3 e7e6 c3d4 d7d6 f1c4": {
       "porQue": "Alfil agresivo, que presiona al caballo de d5 y prepara el enroque. La gran alternativa es 7.a3, para llevar el alfil a d3 sin permitir la molesta ...Cb4."
@@ -352,7 +381,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 c2c3 g8f6 e4e5 f6d5 d2d4 c5d4 g1f3 e7e6 c3d4 d7d6 f1c4 b8c6 e1g1 f8e7": {
-      "porQue": "Desarrolla."
+      "porQue": "Las blancas apuntan a la diagonal b1-h7 con dama y alfil para atacar al rey. El negro busca juego en el centro y en el ala de dama. Rogozenko destaca que cada cambio de piezas favorece al negro."
     },
     "e2e4 c7c5 c2c3 g8f6 e4e5 f6d5 d2d4 c5d4 g1f3 e7e6 c3d4 d7d6 f1c4 b8c6 e1g1 f8e7 d1e2": {
       "porQue": "Desarrolla la dama."
@@ -811,11 +840,11 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «Alapin Variation»"
+      "capitulo": "«Sicilian Defence», sección «Alapin Variation» y 2 c3 d5 / 2 c3 Cf6 (p. 395 a 399)"
     },
     {
       "titulo": "Dorian Rogozenko — Anti-Sicilians: A Guide for Black (Gambit, 2003)",
-      "capitulo": "cap. 4 «The Alapin Variation (2 c3)»: introducción, terceras jugadas raras y línea B1 (4.g3)"
+      "capitulo": "cap. 4 «The Alapin Variation (2 c3)»: introducción, terceras jugadas raras, líneas B1 (4.g3), B21 y B211 a B212 (7.a3 y 7.Ac4)"
     },
     {
       "titulo": "Sam Collins — Chess Explained: The c3 Sicilian (Gambit, 2007)",
@@ -835,7 +864,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 c2c3 g8f6 e4e5": {
         "ok": true,

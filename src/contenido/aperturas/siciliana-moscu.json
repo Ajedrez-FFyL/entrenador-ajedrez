@@ -3,6 +3,39 @@
   "nombre": "Siciliana Moscú (3.Ab5+)",
   "raiz": "e2e4 c7c5 g1f3 d7d6 f1b5",
   "resumen": "Contra 2...d6, las blancas dan jaque con el alfil en lugar de abrir con d4. Evitan la Najdorf y el Dragón y buscan un juego más tranquilo, muchas veces cambiando alfiles en d7. El negro tapa con el alfil (lo más sólido), con el caballo o con ...Cc6.",
+  "organizacion": "La Moscú pone el jaque 3.Ab5+ antes de abrir el centro. Así el blanco esquiva las teorías más pesadas de la Siciliana abierta y elige él el tipo de posición. El curso se ordena según cómo contesta el negro al jaque.\n\nCon 3...Ad7 se cambia el alfil y, tras 4.Axd7+, se recaptura con la dama o con el caballo. Con 3...Cd7 el negro guarda sus alfiles, pero se desarrolla más lento. Con 3...Cc6, la Híbrida, acepta peones doblados para quedarse con la pareja de alfiles.\n\nEn casi todas las ramas las blancas cambian el alfil y juegan por espacio, con dos estructuras posibles. Una es el bind de Maroczy, con peones en c4 y e4, que presiona el peón de d6. La otra es c3 y d4, que el negro enfrenta con ...e6 y ...d5 para llegar a un esquema de tipo francés.\n\nPara estudiar conviene empezar por 3...Ad7 4.Axd7+ Dxd7, la línea más frecuente. Siguiendo a Jones, el blanco enroca primero y decide el plan según lo que haga el negro. Si viene ...e6, arma el Maroczy. Si viene ...g6, juega c3 con d4. Después se pasa a 3...Cd7 y por último a la Híbrida.",
+  "caracterVariantes": [
+    {
+      "nombre": "3...Ad7 4.Axd7+ Dxd7 5.O-O Cf6 6.De2 Cc6 7.Td1",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 d8d7 e1h1 g8f6 d1e2 b8c6 f1d1",
+      "texto": "Es la elección de Jones, una rareza que los libros de Rogozenko y Ftacnik no tratan. Las blancas esperan a ver con qué estructura se queda el negro. Si viene ...e6 pasan al Maroczy con c4, y si viene ...g6 abren con c3 y d4. Jones la juzga poco habitual pero sana en teoría."
+    },
+    {
+      "nombre": "Bind de Maroczy",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 d8d7 c2c4 b8c6 b1c3 g7g6 d2d4 c5d4 f3d4 f8g7",
+      "texto": "Con peones en c4 y e4, el blanco controla d5 y hostiga el peón de d6. Como el alfil de casillas claras ya fue cambiado, no queda una pieza mala detrás de la cadena, ventaja que Jones destaca. El negro suele responder con ...g6 y ...Ag7."
+    },
+    {
+      "nombre": "Centro con c3 y d4",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 d8d7 e1h1 b8c6 c2c3 g8f6 d2d4",
+      "texto": "El blanco ocupa el centro con c3 y d4. Tras 6.c3 Cf6 puede jugar con calma 7.De2, o con filo 7.d4, que sacrifica un peón. Si 7...Cxe4, 8.d5 y 9.Te1 dan una gran ventaja de desarrollo, según FCO. El negro busca un esquema francés con ...e6 y ...d5."
+    },
+    {
+      "nombre": "3...Cd7 4.d4 Cf6 5.O-O",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 f1b5 b8d7 d2d4 g8f6 e1h1 c5d4 d1d4",
+      "texto": "El blanco abre el centro sin demora, porque el caballo de d7 estorba al alfil de c8. Con 5.O-O ofrece el peón de e4. Tomarlo es arriesgado para el negro, así que lo habitual es 5...cxd4 6.Dxd4, y Jones juzga cómodo ese juego para las blancas."
+    },
+    {
+      "nombre": "Híbrida: 3...Cc6",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 f1b5 b8c6 b5c6 b7c6 e1h1",
+      "texto": "Según Jones, 3...Cc6 mezcla la Siciliana con ...d6 y con ...Cc6. Él recomienda capturar en c6, como Rublevsky, para seguir un solo esquema contra ambas. El negro tiene los dos alfiles pero peones doblados: si se queda pasivo, el blanco lo aprovecha. Si busca complicaciones, la teoría se vuelve más aguda."
+    },
+    {
+      "nombre": "4...Cxd7: la recaptura pasiva",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 b8d7 e1h1 g8f6 d1e2 e7e6 b2b3 f8e7 c1b2 e8h8 c2c4 a7a6 d2d4 c5d4 f3d4",
+      "texto": "El negro recaptura con el caballo, que desarrolla pero no presiona d4 ni el centro. Las blancas ganan espacio con b3, Ab2 y c4, y el esquema recuerda a un erizo sólido y pasivo. Jones advierte que ...d5 es casi imposible y que el negro, ya desarrollado, debe encontrar un plan."
+    }
+  ],
   "planesBlancas": [
     "Cambiar alfiles en d7 y jugar c4 o c3 y d4.",
     "Desarrollo rápido y enroque corto."
@@ -54,7 +87,7 @@
       "porQue": "Cambia alfiles. Después las blancas eligen entre c4 (estructura Maroczy) y c3 con d4."
     },
     "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 d8d7 c2c4": {
-      "porQue": "Bind de Maroczy: con c4 y e4, las blancas controlan d5."
+      "porQue": "Bind de Maroczy: con c4 y e4, las blancas controlan d5. Tras el cambio de alfiles no queda una pieza mala detrás de los peones, destaca Jones."
     },
     "e2e4 c7c5 g1f3 d7d6 f1b5 b8d7 d2d4": {
       "porQue": "Jones recomienda abrir el centro enseguida: el caballo de d7 tapa al alfil de c8 y el negro todavía no enrocó."
@@ -103,7 +136,7 @@
       "porQue": "Desarrolla y ataca e4."
     },
     "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 d8d7 e1g1 g8f6 d1e2": {
-      "porQue": "Defiende e4."
+      "porQue": "Defiende e4. Si el negro prefiere 5...Cc6, el juego suele transponer tras 6.De2 Cf6. Con 6...g6, la mejor alternativa según Jones, las blancas igual pueden seguir con c3 y d4."
     },
     "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 d8d7 e1g1 g8f6 d1e2 b8c6": {
       "porQue": "Desarrolla."
@@ -277,7 +310,7 @@
       "porQue": "Sostiene la estructura."
     },
     "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 b8d7 e1g1 g8f6 d1e2 e7e6 b2b3": {
-      "porQue": "Prepara Ab2."
+      "porQue": "Prepara Ab2. Jones ve aquí la línea principal de 4...Cxd7. Con el caballo en d7 resulta muy difícil ...d5, y el negro presiona menos. Eso sí, ya completó su desarrollo y debe encontrar un plan."
     },
     "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 b8d7 e1g1 g8f6 d1e2 e7e6 b2b3 f8e7": {
       "porQue": "Desarrolla."
@@ -383,7 +416,7 @@
       "porQue": "Sostiene la estructura."
     },
     "e2e4 c7c5 g1f3 d7d6 f1b5 b8d7 d2d4 g8f6 e1g1 c5d4 d1d4 a7a6 b5d7 c8d7 c1g5 e7e6 b1d2": {
-      "porQue": "Desarrolla."
+      "porQue": "Idea de Rublevsky, recogida por Jones: Cbd2 y Cc4 aumentan la presión sobre d6, el punto débil tras ...e6."
     },
     "e2e4 c7c5 g1f3 d7d6 f1b5 c8d7 b5d7 d8d7 e1g1 g8f6 d1e2 b8c6 f1d1 g7g5": {
       "porQue": "Avanza en el flanco de rey."
@@ -407,11 +440,11 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «2 Nf3 d6»"
+      "capitulo": "«Sicilian Defence», sección «2 Nf3 d6»: jaque con el alfil y comienzo de la Najdorf (p. 434 y 435)"
     },
     {
       "titulo": "Gawain Jones — How to Beat the Sicilian Defence (Everyman, 2011)",
-      "capitulo": "Caps. 1 a 4 (3...Cd7; 3...Ad7 con 4...Dxd7 y 4...Cxd7; 3...Cc6)"
+      "capitulo": "Introducción y caps. 1 a 4 (3...Cd7; 3...Ad7 con 4...Dxd7 y 4...Cxd7; 3...Cc6)"
     },
     {
       "titulo": "Sicilian Defence (Wikipedia en inglés)",
@@ -427,7 +460,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 d7d6 f1b5": {
         "ok": true,
