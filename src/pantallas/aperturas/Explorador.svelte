@@ -3,7 +3,7 @@
   import { etiquetasJugadas, lineaSan, posDesdeFen, sanDeUci } from '../../lib/ajedrez/posicion.ts'
   import { detectarMotivoError } from '../../lib/ajedrez/temas.ts'
   import { armarArbol, continuaciones, fensDeLinea, nombreDeLinea, type Arbol } from '../../lib/aperturas/arbol.ts'
-  import { cargarCatalogo, familiaEnEspanol, nombreEnEspanol, type Catalogo } from '../../lib/aperturas/catalogo.ts'
+  import { cargarCatalogo, nombreEnEspanol, type Catalogo } from '../../lib/aperturas/catalogo.ts'
   import { explicacionPara, notaPara, porQueNoPara } from '../../lib/aperturas/explicaciones.ts'
   import { consultarMasters, type RespuestaMasters } from '../../lib/aperturas/masters.ts'
   import { agregarLinea } from '../../lib/aperturas/repertorio.ts'
@@ -74,7 +74,7 @@
     const palabras = norm(busqueda).split(/\s+/).filter(Boolean)
     return catalogo.aperturas
       .filter((a) => {
-        const texto = norm(`${a.nombre} ${familiaEnEspanol(a.familia)} ${a.eco}`)
+        const texto = norm(`${a.nombre} ${nombreEnEspanol(a)} ${a.eco}`)
         return palabras.every((p) => texto.includes(p))
       })
       .sort((a, b) => a.ucis.length - b.ucis.length)

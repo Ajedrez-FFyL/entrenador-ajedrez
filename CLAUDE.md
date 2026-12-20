@@ -84,7 +84,7 @@ Contexto del jugador: `docs/contexto/analisis-partidas-avatargs.md` y `docs/cont
 - `src/lib/importar/` — Lichess (NDJSON en streaming) y Chess.com (archivos mensuales). Id de Chess.com = jugadores + hash de las jugadas (la fecha no sirve: la exportación web da la de inicio y la API la de fin).
 - `src/lib/analisis/` — `errores.ts` (arma un error a partir de dos evaluaciones, compartido con el script del análisis previo) y `cola.svelte.ts` (análisis de fondo).
 - `src/lib/repaso/repaso.ts` — FSRS para la tabla `repasos`, compartida por mis errores, problemas (`lichess-problema:`) y finales (`final:`, `final-propio:`); cada grupo tiene su límite diario.
-- `src/lib/aperturas/` — catálogo (dataset CC0 en `public/datos/aperturas.json`), árbol de teoría, explicaciones, repertorio, práctica/niveles, Masters en línea.
+- `src/lib/aperturas/` — catálogo (dataset CC0 en `public/datos/aperturas.json`; los nombres se traducen al español por partes en `nombres-es.ts`, y `scripts/revisar-nombres-es.ts` lista lo que quedó en inglés), árbol de teoría, explicaciones, repertorio, práctica/niveles, Masters en línea.
 - `src/lib/estadisticas/`, `src/lib/problemas/`, `src/lib/finales/`, `src/lib/progreso.ts`.
 - `src/lib/estrategia/tipos.ts` + `src/pantallas/Estrategia.svelte` — módulo de Estrategia (fase A4): temas de estrategia posicional con posiciones de libros verificadas con Stockfish (`#/estrategia/tema/<id>`).
 - `src/contenido/aperturas/*.json`, `src/contenido/finales/temario.json` — contenido escrito y verificado.
