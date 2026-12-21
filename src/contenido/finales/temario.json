@@ -8342,6 +8342,2926 @@
           "capitulo": "«Variety of Pieces»"
         }
       ]
+    },
+    {
+      "id": "bk-peones-ganar",
+      "titulo": "Ejercicios de Barlov y Karaklajić: rey y peones, ganar",
+      "nivel": 3,
+      "explicacion": [
+        "Finales de reyes y peones para ganar: oposición, triangulación, peón pasado alejado, rupturas y carreras de coronación.",
+        "Juega el bando que indica la consigna y gana."
+      ],
+      "ideas": [
+        "Antes de empujar, mirá dónde tiene que estar el rey.",
+        "Contá jugadas: muchas veces la diferencia es un tiempo.",
+        "Un peón pasado lejano se lleva al rey rival."
+      ],
+      "posiciones": [
+        {
+          "id": "bk-3",
+          "fen": "k7/8/2P5/8/K7/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rey adelante del peón: Rb5 y después buscá b7 o c7 para escoltarlo.",
+          "maxJugadas": 22,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4b5",
+            "dtm": 23,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-8",
+          "fen": "8/8/3k4/3p4/1p6/1p2P3/1P2P3/5K2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Los peones del flanco de dama están trabados. Llevá el rey al centro (Rg2, Rf3) y recién entonces e4 abre camino.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.97",
+            "mejor": "f1g2",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-12",
+          "fen": "8/8/4k1P1/4p1p1/4K3/3P4/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Empujá el peón g: el rey negro tiene que ir a pararlo y deja e5 sin defensa.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g6g7",
+            "dtm": 45,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-29",
+          "fen": "8/8/8/8/8/P4p2/k6K/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "a4 ya, sin perder tiempo: el rey negro no alcanza al peón y el tuyo vuelve a tiempo para frenar el peón f.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a3a4",
+            "dtm": 45,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-37",
+          "fen": "4k3/8/4K3/7p/6p1/6P1/7P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rf5: el rey entra por el flanco de rey y los peones negros caen.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6f5",
+            "dtm": 45,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-40",
+          "fen": "8/1p2k2p/8/P4K2/8/7P/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rg5, a por h7. El peón a mantiene ocupado al rey negro.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f5g5",
+            "dtm": 59,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-45",
+          "fen": "8/8/8/k1p5/2P5/1K6/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ra3: oposición. Al negro le toca mover y tiene que ceder terreno.",
+          "maxJugadas": 35,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b3a3",
+            "dtm": 49,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-49",
+          "fen": "8/5k1p/5p2/p4Pp1/P3K1P1/8/8/8 b - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con negras. (Barlov y Karaklajić)",
+          "pista": "Rf8: cedé la jugada (triangulación). El rey blanco no puede abandonar el centro.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 7.41",
+            "mejor": "f7f8",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-53",
+          "fen": "8/4p1p1/1k2p1p1/p3P1P1/P1p2P2/2P5/5P2/4K3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Los peones están trabados: el que decide es el rey. Llevalo por d2, e2 y f3 hacia el flanco de rey.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.84",
+            "mejor": "e1d1",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-54",
+          "fen": "8/3kp2p/4p2p/1p2P2P/1P2P1P1/8/1P6/7K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rg1 y después Rg2, Rf2, Re2: el rey va al centro y desde ahí entra por el flanco de dama. El peón b te da jugadas de espera.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.55",
+            "mejor": "h1g1",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-57",
+          "fen": "8/8/1p6/8/k7/3K4/5P2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rd4: frenás el peón b y el tuyo corre solo.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d3d4",
+            "dtm": 39,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-63",
+          "fen": "8/4P3/8/5K2/8/5k2/7p/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Coroná ya: con la dama alcanza para frenar el peón h y ganar.",
+          "maxJugadas": 19,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7e8q",
+            "dtm": 17,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-67",
+          "fen": "8/6p1/8/8/8/8/1P6/4K2k w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Re2 o Rf2: encerrás al rey negro en la esquina y el peón b corona.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e1e2",
+            "dtm": 31,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-68",
+          "fen": "8/2p5/8/8/8/8/1k1K3P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rd3: frenás el peón c antes de que avance y el peón h corona solo.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d2d3",
+            "dtm": 35,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-69",
+          "fen": "8/8/4K3/P7/7p/8/7k/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rf5 y Rg4: atajás el peón h. El peón a corre solo.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6f5",
+            "dtm": 31,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-80",
+          "fen": "8/7p/6p1/8/5K2/3k4/6PP/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rg5: tu rey tiene el camino libre hacia g6 y h7 y se come los peones negros, mientras los tuyos quedan protegidos.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f4g5",
+            "dtm": 43,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-83",
+          "fen": "8/K3p3/5p2/5P2/8/8/2k1P3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rb6 y después hacia los peones negros. Tu peón e2 espera.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a7b6",
+            "dtm": 41,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-84",
+          "fen": "8/8/1k6/p7/PpK3P1/8/8/8 b - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con negras. (Barlov y Karaklajić)",
+          "pista": "Rc6: tomás la oposición. El rey blanco tiene que ceder y tu peón b avanza.",
+          "maxJugadas": 39,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6c6",
+            "dtm": 57,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-89",
+          "fen": "8/8/3pPk2/3P1p2/5K2/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rf3: triangulación. Necesitás la misma posición pero con el negro en la obligación de mover.",
+          "maxJugadas": 39,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f4f3",
+            "dtm": 57,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-94",
+          "fen": "8/4Pk2/1p3P2/8/8/1p6/pK2P3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "e3: jugada de espera con el peón. El negro tiene que mover y pierde el control de las casillas de coronación.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.66",
+            "mejor": "e2e3",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-95",
+          "fen": "1k6/1P6/Pp6/1P6/1P6/8/2P3p1/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rxg2: comé el peón. Los peones negros están trabados y tu rey va a apoyar a los tuyos.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish mate en 10",
+            "mejor": "g1g2",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-97",
+          "fen": "7k/6p1/p7/8/Pp5P/8/1K4P1/8 b - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con negras. (Barlov y Karaklajić)",
+          "pista": "a5: fijás el peón a4. Tu peón b arrastra al rey blanco y tu rey come en el flanco de rey.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.83",
+            "mejor": "a6a5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-98",
+          "fen": "8/8/8/6p1/1K3p1p/5P1P/1k4P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rc5, Rd4, Re4: tu rey va a por los peones negros. El negro no tiene nada que comer en tu campo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.08",
+            "mejor": "b4c4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-104",
+          "fen": "8/5p2/2p5/5k1p/2PP3P/5K2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Re3 y Re4: primero el rey al centro. d5, en el momento justo, crea un peón pasado.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.22",
+            "mejor": "f3e3",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-105",
+          "fen": "8/8/3k1ppp/8/3K2PP/P7/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Re4 y h5: creá un peón pasado en el flanco de rey mientras el rey negro mira el peón a.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 7.44",
+            "mejor": "h4h5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-107",
+          "fen": "2K5/8/3k1p2/6p1/P5P1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "a5: el peón corre y el rey negro tiene que ir a pararlo. Mientras, tu rey come en el flanco de rey.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4a5",
+            "dtm": 45,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-111",
+          "fen": "8/6p1/4p1k1/2P4p/4p2P/6P1/5P1K/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "c6: el peón pasado distrae al rey negro y los peones de e caen después.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 9.74",
+            "mejor": "c5c6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-112",
+          "fen": "8/8/8/3P1k2/7P/3K1p2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "d6: corre el peón d. El rey negro no puede atender a dos peones.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5d6",
+            "dtm": 29,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-114",
+          "fen": "1k6/1P6/2P5/P7/5ppp/8/6K1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rg1 y Rf2: primero frená los peones del flanco de rey. Cuando corones en b8, elegí torre: la dama ahoga.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.41",
+            "mejor": "g2g1",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-117",
+          "fen": "8/8/8/3pkpK1/P7/2P5/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "a5: el peón pasado se escapa. El rey negro no puede frenarlo y cuidar d5 y f5 a la vez.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4a5",
+            "dtm": 43,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-118",
+          "fen": "8/p7/5p2/1K6/5k2/8/3P3P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "d4: avanzá el peón d con tempo; el rey negro no puede frenar a la vez tus dos peones pasados, d y h.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d2d4",
+            "dtm": 47,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-119",
+          "fen": "8/8/8/3p4/1k3PpP/8/3K4/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "f5: el peón f sale del cuadrado del rey negro, que no puede atrapar f y h a la vez.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f4f5",
+            "dtm": 41,
+            "fecha": "2026-12-21"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Dragan Barlov y Nikola Karaklajić — Disculpen las aperturas, los finales son fundamentales, parte 1: peones y piezas menores (2005)"
+        }
+      ]
+    },
+    {
+      "id": "bk-peones-tablas",
+      "titulo": "Ejercicios de Barlov y Karaklajić: rey y peones, defender",
+      "nivel": 3,
+      "explicacion": [
+        "Finales de reyes y peones en los que hay que salvarse: la oposición defensiva, el rey que persigue dos objetivos a la vez y el ahogado en la esquina.",
+        "En todos hay al menos una jugada que pierde: encontrá la que tablea."
+      ],
+      "ideas": [
+        "Un rey en diagonal se acerca a dos lugares a la vez.",
+        "En la esquina, el ahogado es un recurso.",
+        "Con peones trabados, alcanza con cuidar las casillas de entrada."
+      ],
+      "posiciones": [
+        {
+          "id": "bk-11",
+          "fen": "8/3k2p1/5p1p/3K1P1P/4P1P1/8/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "No te apures a enfrentar al rey blanco: Re8 y tomá la oposición cuando avance. Tus peones g7 y h6 se quedan quietos.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish -0.02",
+            "mejor": "d7e8",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-19",
+          "fen": "5K2/8/8/1p5p/1P5P/8/8/3k4 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "El rey negro se va a comer b4. Vos andá ya a por h5 (Re7, Rf6, Rg5): llegás a tiempo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f8e7",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-23",
+          "fen": "5k2/8/2p1p3/1pPpP3/1P1P2K1/8/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Todo está trabado: tu rey solo tiene que cuidar las casillas de entrada. Rg8 y tomá la oposición cuando el blanco se acerque.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "f8g8",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-24",
+          "fen": "8/8/1p1k2p1/p3p1P1/1PP1K3/P7/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "a4 deja fijos los peones del flanco de dama. Si llega c5+, cambiá: tu rey vuelve a tiempo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "a5a4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-30",
+          "fen": "8/7K/k1P5/p7/8/8/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Marchá en diagonal (Rg6, Rf5...): te acercás al peón a y seguís a tiro de apoyar el tuyo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "h7g6",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-32",
+          "fen": "K7/8/p7/1k6/5P2/8/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rb7: atacás a6. Si el negro se queda a defenderlo, tu peón f corre solo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "a8b7",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-33",
+          "fen": "3K4/7p/3k4/P7/8/8/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rc8, camino de b7: tu peón a obliga al rey negro a vigilarlo y el peón h no corre solo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "d8c8",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-34",
+          "fen": "2k5/p7/8/4P3/8/7K/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rg4 y Rf5: tu rey apoya el peón e para que el rey negro tenga que quedarse a cuidarlo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "h3g4",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-77",
+          "fen": "8/p4p1k/8/P7/8/8/2K5/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rd3, al centro: desde ahí llegás a frenar el peón f y también a cuidar a5.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "c2d3",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-78",
+          "fen": "8/4K1pk/p7/P7/8/8/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rd6, Rc6, Rb6: carrera a por a6. Llegás a coronar a la vez que el negro.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "e7d6",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-86",
+          "fen": "8/8/8/1p6/k4p2/2K2P2/1P6/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rc2: cuidás b2 y b3. No te apures a cambiar peones.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "c3c2",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-91",
+          "fen": "8/3K1k2/6p1/7p/5P1P/6P1/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Casi todo tablea: f5 cambia peones y simplifica. Lo que no podés es dejar al rey negro entrar por g4.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f4f5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-92",
+          "fen": "8/8/8/2ppk2K/8/5P2/5PP1/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rg4: el rey se acerca a f4 para apoyar tus peones. Esa amenaza distrae al negro de los suyos.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "h5g4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-128",
+          "fen": "8/8/8/8/p1k5/8/2p5/K7 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rb2: atacás el peón c2 y te quedás pegado a la esquina, donde el negro tiene que cuidarse del ahogado.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "a1b2",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-129",
+          "fen": "1k6/8/p5p1/6p1/6P1/5P1P/6PK/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "f4: abrí el flanco de rey antes de que llegue el rey negro. Con los peones cambiados es tablas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "f3f4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-131",
+          "fen": "k3K3/1p6/7p/1P6/1P6/8/PP6/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rd7 y Rc7: encerrá al rey negro en a8. Si no puede moverse, el ahogado te salva.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "e8d7",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-133",
+          "fen": "8/8/8/5kpp/8/5PPP/8/2K5 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "h4: con dos peones congelás los tres blancos del flanco de rey.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "h5h4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-134",
+          "fen": "7k/5K2/7P/6pP/8/8/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rf6 y Rxg5: comé el peón. El negro queda en la esquina, que es tablas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f7f6",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-135",
+          "fen": "2k2K2/2p5/P7/Pp1P4/8/7p/7P/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Re7 apoyando d6: abrís camino a tu peón d.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "f8e7",
+            "fecha": "2026-12-21"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Dragan Barlov y Nikola Karaklajić — Disculpen las aperturas, los finales son fundamentales, parte 1: peones y piezas menores (2005)"
+        }
+      ]
+    },
+    {
+      "id": "bk-menores",
+      "titulo": "Ejercicios de Barlov y Karaklajić: piezas menores",
+      "nivel": 3,
+      "explicacion": [
+        "Finales con caballo o alfil: la pieza contra los peones, el peón de torre con alfil del color equivocado, las interferencias y la pieza que no alcanza a frenar dos peones.",
+        "Juega el bando que indica la consigna, para ganar o para hacer tablas."
+      ],
+      "ideas": [
+        "Dos peones separados estiran a una pieza sola.",
+        "Con peón de torre, mirá el color de la casilla de coronación.",
+        "Un jaque a tiempo gana el tiempo que falta."
+      ],
+      "posiciones": [
+        {
+          "id": "bk-35",
+          "fen": "5K2/k7/4P1p1/8/8/8/4b3/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Re7 apoya el peón: el alfil va a tener que entregarse por él, y el peón g solo no alcanza.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f8e7",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-36",
+          "fen": "8/1pPK3b/8/8/8/5k2/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rc8 y después a por b7. No sueltes c7: es lo que obliga al alfil a vigilar.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "d7c8",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-130",
+          "fen": "8/8/8/8/7p/4Bkp1/2B2p2/7K w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ae4+: con jaque ganás el tiempo que necesitás para frenar el peón f.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "c2e4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-139",
+          "fen": "8/8/5nk1/8/5PPP/5K2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "f5+: jaque con peón. El caballo pierde casillas y los peones avanzan juntos.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f4f5",
+            "dtm": 47,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-141",
+          "fen": "K7/6p1/8/5p2/5N2/4p3/k7/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Cd5: el caballo vuelve a frenar el peón e (por c3 o f4); con un caballo bien puesto alcanza.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f4d5",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-145",
+          "fen": "8/8/p7/P7/2N5/1k1K4/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Cd6: el caballo controla b5 y b7. El rey negro no puede acercarse a defender a6.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4d6",
+            "dtm": 43,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-146",
+          "fen": "K7/5p2/8/8/5k2/8/2P4N/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rb7: tu rey corre a ayudar al peón c. El caballo frena el peón f.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8b7",
+            "dtm": 53,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-147",
+          "fen": "6n1/8/6Pk/3P3P/8/7K/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "d6: el peón d desvía al caballo. Los peones del flanco de rey hacen el resto.",
+          "maxJugadas": 38,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5d6",
+            "dtm": 55,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-149",
+          "fen": "8/KP1n4/N2k4/8/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Cb4: el caballo controla c6 y d5 y abre paso al peón b.",
+          "maxJugadas": 37,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a6b4",
+            "dtm": 53,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-150",
+          "fen": "k7/2K5/8/nPN5/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "b6: el peón avanza con apoyo del caballo y el rey negro queda atrapado en la esquina.",
+          "maxJugadas": 21,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b5b6",
+            "dtm": 21,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-157",
+          "fen": "4N3/3nP3/1k6/8/1K6/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ra3: jugada de espera. Le toca mover al negro y su caballo tiene que ceder terreno.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b4a3",
+            "dtm": 47,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-158",
+          "fen": "8/2P5/1n1N4/8/8/K4Pk1/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rb2: no hay apuro. Acercá el rey y el peón c corona con apoyo del caballo.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a3b2",
+            "dtm": 45,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-159",
+          "fen": "8/3p1n1p/3p1P2/1pp1P2P/1Pp3P1/7k/3N4/K7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "e6: entregás un peón para abrir paso a f7. Con g5 y Ce4, el peón f corona.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.97",
+            "mejor": "e5e6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-171",
+          "fen": "8/8/2N5/8/N7/2p4p/5p1P/5k1K w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Cd4 y después Cf3+: un caballo acosa al rey negro mientras el otro cae sobre el peón c.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish -0.26",
+            "mejor": "c6d4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-172",
+          "fen": "4n1NK/8/8/5p1n/8/8/2k5/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ce7: el caballo sale de la esquina y ataca f5.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "g8e7",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-175",
+          "fen": "8/8/8/6N1/7B/7K/p7/2n4k w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ce4: el caballo llega a c3 a tiempo para frenar el peón a.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "g5e4",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-176",
+          "fen": "7k/8/2p2Pn1/6KP/2p5/1p6/ppP5/4B3 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "f7 y Rh6: la amenaza de coronar obliga al caballo a f8. El negro tiene que conformarse con tablas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "f6f7",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-177",
+          "fen": "4b2k/7P/8/6K1/1B2p1Np/p3P3/1p2p2p/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rh6: tu rey se pone al lado del negro. La amenaza de mate con el caballo lo obliga a buscar tablas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "g5h6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-178",
+          "fen": "8/8/1p6/k5P1/1p6/1p1N2b1/bK6/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ra1: el rey se mete en la esquina. Con tu caballo y tu peón bloqueando, el ahogado está en el aire.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish -0.04",
+            "mejor": "b2a1",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-179",
+          "fen": "8/6K1/8/7P/8/1k6/b2P4/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rf6: tu rey apoya el peón h. El alfil negro no puede con h y d.",
+          "maxJugadas": 34,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g7f6",
+            "dtm": 47,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-184",
+          "fen": "8/p1p5/3p4/p3p3/k4p2/2K3pB/7p/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ad7+: con jaque el alfil gana tiempo para encerrar al rey negro. Buscá el bloqueo o el ahogado.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish -0.01",
+            "mejor": "h3d7",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-185",
+          "fen": "8/1p6/7k/K4p1p/B4p1p/5P2/2P2P2/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ab5 y Af1: el alfil frena los peones h desde g2 mientras tu rey va a por b7.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.97",
+            "mejor": "a4b5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-187",
+          "fen": "3b4/8/5P2/3kP3/5K2/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rf5: el rey apoya los peones. Si el alfil se entrega por uno, el otro corona.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f4f5",
+            "dtm": 45,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-188",
+          "fen": "8/8/6k1/3P3p/4KbP1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "gxh5+: capturá con jaque. Después el peón d corona porque el alfil no puede con dos.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g4h5",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-191",
+          "fen": "8/8/6K1/7P/6k1/2B1b3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ag7: cubrís h8 y el peón h avanza protegido.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c3g7",
+            "dtm": 37,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-203",
+          "fen": "3k4/8/1p1P4/1B6/7b/5K2/7P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rf4 y Re5: el rey va a apoyar el peón d.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f3f4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-206",
+          "fen": "4B3/8/4k3/P5p1/1PK5/8/8/4b3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Rc5: el rey apoya los peones del flanco de dama. El alfil negro no puede frenar a los dos.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4c5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-207",
+          "fen": "8/B1p4b/2p2K2/P7/4k3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ac5: el alfil corta la diagonal del alfil negro y el peón a corona.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a7c5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-208",
+          "fen": "4b3/2pp4/2P5/P5B1/8/2K5/7k/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Af4+: jaque para ganar tiempo. Después el alfil controla la diagonal de los peones negros y el peón a corre.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.30",
+            "mejor": "g5f4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-209",
+          "fen": "4k3/8/2PK4/2P3B1/6b1/8/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Mantené el alfil en casillas claras y a salvo del alfil blanco, por ejemplo en d1, e2 o f3.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "g4d1",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-210",
+          "fen": "5k2/p4p2/1p1P3p/1B1KP3/P5Pb/8/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ag3: el alfil vigila a los peones blancos desde la diagonal. El rey bloquea el peón d.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish -0.08",
+            "mejor": "h4g3",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-215",
+          "fen": "8/3p4/5B1k/7P/8/p7/P7/K7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ab2: jugada tranquila. El alfil cuida la gran diagonal y el negro se queda sin jugadas buenas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f6b2",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-216",
+          "fen": "8/8/8/P7/5pk1/7b/P6p/4B2K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "a6: corré con el peón a. El alfil negro va a tener que entregarse.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.27",
+            "mejor": "a5a6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-218",
+          "fen": "8/5k2/7P/8/4B3/5K2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ah7: el alfil toma g8 y el peón h avanza solo.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4h7",
+            "dtm": 25,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-219",
+          "fen": "8/1p6/4p3/3B4/8/8/2k4P/K7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Af3: el alfil protege la diagonal larga y el peón h corre.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5f3",
+            "dtm": 43,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-220",
+          "fen": "1k6/8/P2P4/8/8/B2K4/7p/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "d7: el rey negro tiene que ir a pararlo y el peón a corona.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d6d7",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-221",
+          "fen": "8/8/8/2k5/p1b5/8/1P1K4/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rc2 hacia b1 y a1: el alfil negro no controla a1. Con tu rey en la esquina, es tablas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "d2c2",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-224",
+          "fen": "k7/8/2p5/4P3/4B3/6p1/8/2n3K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ad3: el alfil vigila los peones negros y el tuyo de e corre.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4d3",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-228",
+          "fen": "8/8/8/2n1k2p/2P1B2P/4K3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Af3: el alfil quita casillas al caballo y el peón c avanza.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e4f3",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-229",
+          "fen": "8/k7/6p1/P3Kp1p/5PnP/8/4B3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Re6: el rey va a por los peones negros. El alfil vigila al caballo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.30",
+            "mejor": "e5e6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-230",
+          "fen": "8/8/8/5p1p/2kb1P1P/6P1/2pK4/2N5 b - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con negras. (Barlov y Karaklajić)",
+          "pista": "Ab2 apoya la coronación en c1. Después de los cambios, el final de peones es tuyo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.37",
+            "mejor": "d4b2",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-231",
+          "fen": "8/5p2/8/8/1pbk1K2/4N3/5P2/8 b - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con negras. (Barlov y Karaklajić)",
+          "pista": "b3: el peón corre apoyado por el alfil y el caballo no alcanza.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b4b3",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-243",
+          "fen": "8/8/8/6B1/3p4/4p3/5p1k/5K2 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ah4: el alfil se pone detrás del peón f2 y lo vigila. Tu rey frena lo demás.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "g5h4",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-244",
+          "fen": "3b4/8/8/p7/8/1p6/1B6/K3k3 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ac3+: jaque, y el alfil se pone en la diagonal del peón.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "b2c3",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-250",
+          "fen": "8/1p6/1P6/3p1p1p/p2PpPpk/2p1P2P/2P1B1P1/6K1 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Rf2 y Af1: tu rey y tu alfil cuidan las casillas clave. Todo lo demás está trabado.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "g1f2",
+            "fecha": "2026-12-21"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Dragan Barlov y Nikola Karaklajić — Disculpen las aperturas, los finales son fundamentales, parte 1: peones y piezas menores (2005)"
+        }
+      ]
+    },
+    {
+      "id": "bk-torre",
+      "titulo": "Ejercicios de Barlov y Karaklajić: con torres y damas",
+      "nivel": 3,
+      "explicacion": [
+        "Finales con torre o dama: cambios que llevan a un final de peones ganado, peones que corren contra la torre y defensas con ahogado.",
+        "Juega el bando que indica la consigna, para ganar o para hacer tablas."
+      ],
+      "ideas": [
+        "Antes de cambiar piezas, mirá el final de peones que queda.",
+        "Contra la torre, el rey busca refugio de los jaques.",
+        "Coronar en torre o caballo puede evitar un ahogado."
+      ],
+      "posiciones": [
+        {
+          "id": "bk-110",
+          "fen": "2k5/pp3p2/2p5/3rR2p/7P/P5P1/1P3PK1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Txd5: cambiá torres. El final de peones es tuyo gracias a la mayoría del flanco de rey.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.05",
+            "mejor": "e5d5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-168",
+          "fen": "k1r5/Pp5R/1P2p3/1pp3p1/4p1P1/1p2PpN1/5P1K/3b4 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "Ch1: la defensa termina en ahogado. Cuando el negro corone, entregá la torre en la octava.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 0.00",
+            "mejor": "g3h1",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-169",
+          "fen": "8/6Pk/4R1p1/1p6/1P6/1Np5/BPPp4/1K1n2r1 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Barlov y Karaklajić)",
+          "pista": "g8=D+ y Txg6+: dos sacrificios que desvían al rey y a la torre negros; después Cxd2+ da jaque descubierto con el alfil de a2.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish -0.11",
+            "mejor": "g7g8q",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-232",
+          "fen": "8/8/P7/4k3/7B/8/1K6/6r1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "a7: el peón llega a la séptima. Tu rey busca refugio de los jaques de la torre y el alfil protege al peón desde la diagonal.",
+          "maxJugadas": 48,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a6a7",
+            "dtm": 75,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-233",
+          "fen": "8/8/6K1/7P/8/5B2/k7/r7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "h6 y h7: empujá el peón; el alfil y tu rey lo escoltan y la torre negra no logra frenarlo con sus jaques.",
+          "maxJugadas": 44,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h5h6",
+            "dtm": 67,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-235",
+          "fen": "6R1/5p2/4bP1k/8/8/1p5p/8/2K5 b - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con negras. (Barlov y Karaklajić)",
+          "pista": "Af5 corta a la torre de la primera fila y tu peón h corona.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 7.39",
+            "mejor": "e6f5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-236",
+          "fen": "K1k2r2/Pp6/1P6/8/8/8/2B5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Aa4: el alfil protege el camino del peón a.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c2a4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-238",
+          "fen": "8/7p/B5P1/7P/5rk1/8/7P/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Ae2+: jaque que gana tiempo. Después g7, y coroná en torre (g8=T).",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.72",
+            "mejor": "g6g7",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-239",
+          "fen": "8/p3B2p/1P5P/3P4/5r2/3k4/8/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "b7: el peón b corre. La torre negra no puede con b y d.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.18",
+            "mejor": "b6b7",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "bk-240",
+          "fen": "8/3R4/2P4r/4pk2/P1B5/2K2b2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Barlov y Karaklajić)",
+          "pista": "Tf7+: jaque, el rey negro se aleja y el peón c corre.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.23",
+            "mejor": "d7f7",
+            "fecha": "2026-12-21"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Dragan Barlov y Nikola Karaklajić — Disculpen las aperturas, los finales son fundamentales, parte 1: peones y piezas menores (2005)"
+        }
+      ]
+    },
+    {
+      "id": "averbakh-torre",
+      "titulo": "Ejercicios de Averbakh: con torres y damas",
+      "nivel": 3,
+      "explicacion": [
+        "Finales con torre o dama: cambios que llevan a un final de peones ganado, peones que corren contra la torre y defensas con ahogado.",
+        "Juega el bando que indica la consigna, para ganar o para hacer tablas."
+      ],
+      "ideas": [
+        "Antes de cambiar piezas, mirá el final de peones que queda.",
+        "Contra la torre, el rey busca refugio de los jaques.",
+        "Coronar en torre o caballo puede evitar un ahogado."
+      ],
+      "posiciones": [
+        {
+          "id": "averbakh-1",
+          "fen": "8/8/3k4/8/8/8/8/KQ6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Mate con dama: achicá el cuadrado del rey negro con la dama (por ejemplo De1) y traé tu rey. Cuidado con el ahogado.",
+          "maxJugadas": 19,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b1e1",
+            "dtm": 17,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-4",
+          "fen": "8/8/8/3k4/8/8/8/KR6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Mate con torre: Te1 corta al rey negro en una franja. Después acercá el rey y achicá la franja de a una fila.",
+          "maxJugadas": 25,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b1e1",
+            "dtm": 29,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-12",
+          "fen": "8/3rk3/8/4KQ2/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Dama contra torre: con Db1 empezás a separar al rey de la torre. Buscá el jaque doble que gana la torre.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f5b1",
+            "dtm": 39,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-14",
+          "fen": "8/8/3nk3/8/8/8/8/KQ6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Dama contra caballo: Rb2, sin apuro. Acercá el rey y buscá separar el caballo de su rey para ganarlo.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a1b2",
+            "dtm": 37,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-15",
+          "fen": "5k2/5r2/4Q3/6K1/8/8/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Tg7+: con la torre al lado del rey, los jaques y el ahogado te salvan. No te alejes de tu rey.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f7g7",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-16",
+          "fen": "8/8/8/3bk3/8/3QK3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Dama contra alfil: Db5 ataca el alfil y le quita casillas. El jaque doble aparece pronto.",
+          "maxJugadas": 21,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d3b5",
+            "dtm": 21,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-18",
+          "fen": "5k2/8/4K3/8/7R/4n3/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Torre contra caballo: Te4 corta al caballo de su rey. Un caballo lejos del rey se pierde.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h4e4",
+            "dtm": 43,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-19",
+          "fen": "8/kn6/8/1K1R4/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Torre contra caballo: Td7 clava al caballo contra la séptima y el rey negro no puede ayudarlo.",
+          "maxJugadas": 20,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5d7",
+            "dtm": 19,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-21",
+          "fen": "7k/8/4R3/8/8/6b1/4K3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rf3: una sola jugada gana. El rey se acerca y ataca al alfil; la torre se ocupa del rey negro.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e2f3",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-25",
+          "fen": "8/1Q4K1/8/8/8/2p5/8/2k5 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Averbakh)",
+          "pista": "Dh1+ y seguí con jaques: con tu rey tan lejos, lo que buscás es el jaque perpetuo para que el peón de c no corone.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "b7h1",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-26",
+          "fen": "K1Q5/8/8/8/8/8/2pk4/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Averbakh)",
+          "pista": "Dxc2+: entregá todo y el resto es tablas. Con el rey tan lejos, no hay nada mejor.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "c8c2",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-28",
+          "fen": "8/3RK3/8/5kp1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rd6: es la única que gana. Le quitás e5 y e6 al rey negro y después la torre ataca el peón g5 desde atrás con Tg7.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7d6",
+            "dtm": 39,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-32",
+          "fen": "6K1/8/8/4p3/3k4/8/8/2R5 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Td1+: el jaque corta al rey negro del peón. Después tu rey vuelve a tiempo.",
+          "maxJugadas": 33,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c1d1",
+            "dtm": 45,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-35",
+          "fen": "8/6k1/3PK3/6r1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "d7: una sola jugada gana. El peón avanza y tu rey lo protege de los jaques de la torre.",
+          "maxJugadas": 50,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d6d7",
+            "dtm": 79,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-42",
+          "fen": "8/P1n5/8/4K3/3R4/8/7k/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Td8: la torre controla la octava y el peón a corona. El caballo no alcanza.",
+          "maxJugadas": 18,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d4d8",
+            "dtm": 15,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-88",
+          "fen": "4K3/4P1k1/8/8/8/8/3r4/5R2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Tg1+: el jaque aleja al rey negro. Después el rey blanco se esconde detrás del peón (puente de Lucena).",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f1g1",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-89",
+          "fen": "4k3/R7/8/3KP3/8/8/8/7r b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Tb1: la torre va a dar jaques desde lejos, por detrás. Tu rey se queda en la casilla de coronación.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "h1b1",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-90",
+          "fen": "4R3/2k5/4K3/4P3/8/8/8/4r3 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Th1: la torre se va al otro flanco a dar jaques laterales desde lejos.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "e1h1",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-91",
+          "fen": "8/1k6/3P1K2/8/8/8/6r1/2R5 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Td2: la torre se pone detrás del peón y va a dar jaques. El rey blanco no puede esconderse.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "g2d2",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-92",
+          "fen": "3r4/5k2/8/8/3P4/3K4/8/4R3 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rc4: una sola jugada gana. El rey avanza junto al peón, protegido de los jaques.",
+          "maxJugadas": 47,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d3c4",
+            "dtm": 73,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-93",
+          "fen": "3r4/8/8/5k2/3P4/3K4/8/4R3 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Averbakh)",
+          "pista": "d5: es una de las jugadas que tablean. Si la torre negra toma en d5 con jaque, queda un final de torre contra torre que es tablas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "d4d5",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-94",
+          "fen": "k7/8/7R/PK6/8/8/8/6r1 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Averbakh)",
+          "pista": "a6: con el peón en sexta y la torre activa, no hay más que tablas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "a5a6",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-95",
+          "fen": "K7/P4k2/8/8/8/8/4R3/1r6 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Tc2: la torre corta al rey negro de la columna a o lo aparta. Después tu rey sale de la esquina.",
+          "maxJugadas": 38,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e2c2",
+            "dtm": 55,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-98",
+          "fen": "r7/P3K3/8/8/2k5/8/8/R7 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rd6: el rey va a esconderse de los jaques en la columna b. Con la torre detrás del peón, después corona.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7d6",
+            "dtm": 37,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-101",
+          "fen": "R7/P2K4/7k/8/8/8/8/6r1 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Tg7+: jaques desde el costado. Cuando el rey blanco se acerque a la torre, volvé atrás del peón.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "g1g7",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-105",
+          "fen": "7R/K2k4/P7/8/8/8/8/1r6 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Averbakh)",
+          "pista": "Th2: la torre se pone en la segunda fila, activa, para dar jaques desde lejos. Tu rey y tu peón de a6 están encerrados, así que no la dejes pasiva.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "h8h2",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-134",
+          "fen": "8/5pk1/r5pp/P7/3R3P/6P1/5PK1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Td5: protegés el peón a5, que estaba atacado por la torre negra, y activás la torre. Después acercá el rey.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 4.12",
+            "mejor": "d4a4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-136",
+          "fen": "R7/6k1/P7/5p1p/5PpP/6P1/r7/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rf1: el rey se acerca a la columna a para apoyar el peón. Los jaques se terminan.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.10",
+            "mejor": "a6a7",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-137",
+          "fen": "8/5k2/4p1p1/P5Rp/5P1P/r7/4K1P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rd2 y Rc2: el rey va hacia el peón a para escoltarlo. La torre corta.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.76",
+            "mejor": "e2d2",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-140",
+          "fen": "8/8/5r2/1pkp1P2/8/3K4/1P6/5R2 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Tf2: la torre vigila la segunda fila contra los peones negros. Tu rey se acerca.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 4.58",
+            "mejor": "f1f3",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-141",
+          "fen": "8/5kpp/p4p2/1p6/2rP1P2/P3K1P1/1R5P/8 b - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con negras. (Averbakh)",
+          "pista": "Re6: tu rey se acerca a d5. La torre negra activa ataca los peones.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 4.66",
+            "mejor": "f7e6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-142",
+          "fen": "3r4/5kp1/3pR2p/2pP1K1P/2P3P1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Tg6: la torre ataca g7. Con el rey en f5, los peones negros caen.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.98",
+            "mejor": "e6g6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-143",
+          "fen": "5k2/p1p4R/1pr5/3p1pP1/P2P1P2/2P2K2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rg3 y Rh4: el rey va a apoyar el peón g, aunque cueste un peón del flanco de dama.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 4.38",
+            "mejor": "f3g3",
+            "fecha": "2026-12-21"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Yuri Averbakh — Chess Endings: Essential Knowledge (Everyman, 3.ª ed. 1993)"
+        }
+      ]
+    },
+    {
+      "id": "averbakh-menores",
+      "titulo": "Ejercicios de Averbakh: piezas menores",
+      "nivel": 3,
+      "explicacion": [
+        "Finales con caballo o alfil: la pieza contra los peones, el peón de torre con alfil del color equivocado, las interferencias y la pieza que no alcanza a frenar dos peones.",
+        "Juega el bando que indica la consigna, para ganar o para hacer tablas."
+      ],
+      "ideas": [
+        "Dos peones separados estiran a una pieza sola.",
+        "Con peón de torre, mirá el color de la casilla de coronación.",
+        "Un jaque a tiempo gana el tiempo que falta."
+      ],
+      "posiciones": [
+        {
+          "id": "averbakh-3",
+          "fen": "1k6/4K3/8/1B1N4/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Mate con alfil y caballo. El rey negro tiene que terminar en la esquina del color del alfil: a8 es clara, así que vas bien. Aa6 le quita casillas.",
+          "maxJugadas": 17,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b5a6",
+            "dtm": 13,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-5",
+          "fen": "8/8/8/8/4k3/8/4B2B/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Mate con dos alfiles: los alfiles, uno al lado del otro, forman una barrera. Primero traé el rey (Rf2).",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g1f2",
+            "dtm": 31,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-6",
+          "fen": "7k/8/5K2/4N3/4B3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Con alfil de casillas claras, h8 es una esquina oscura: tenés que llevar al rey negro a a8 o h1. Cf7+ lo saca de h8.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5f7",
+            "dtm": 39,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-7",
+          "fen": "8/8/4k3/8/2NKB3/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Alfil y caballo: Ce3 le quita casillas al rey negro. Empujalo hacia la esquina clara, a8 o h1.",
+          "maxJugadas": 36,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c4e3",
+            "dtm": 51,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-8",
+          "fen": "3k4/8/4BK2/3N4/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Alfil y caballo: Cb4 lleva al caballo a cerrar el paso por c6 mientras el rey y el alfil empujan al negro a la esquina a8.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5b4",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-10",
+          "fen": "8/5K1k/8/5N2/8/3p4/3N4/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Cf3: controla d2 y e1 para que el peón negro no corone, y el otro caballo ayuda a armar la red de mate. Con dos caballos solo se gana si el negro tiene un peón que evite el ahogado.",
+          "maxJugadas": 15,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d2f3",
+            "dtm": 7,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-33",
+          "fen": "8/8/5k2/P2K2b1/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Re4: es la única que gana; le quita e3 y d4 al alfil negro para que no llegue a controlar a7. Ojo: a6 enseguida solo tablea.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d5e4",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-37",
+          "fen": "8/P1n5/8/2K5/8/2k5/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rc6: el rey acompaña al peón y le quita casillas al caballo.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c5c6",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-38",
+          "fen": "8/8/8/1N1k4/1p6/8/7K/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Averbakh)",
+          "pista": "Cc7+: con jaque, el caballo vuelve a frenar el peón b.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "b5c7",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-39",
+          "fen": "8/2K3k1/1P6/8/8/8/8/4n3 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Cd3: el caballo llega a tiempo a b4 o c5 para frenar el peón b.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "e1d3",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-40",
+          "fen": "8/8/3K4/1P6/5n2/8/6k1/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Cd3: el caballo vuelve hacia b4 y frena el peón. El rey blanco no llega a impedirlo.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f4d3",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-41",
+          "fen": "8/P3P3/1n1PK3/8/8/8/7k/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "e8=D: coroná. Con dama de más y otros dos peones cerca de coronar, el resto es sencillo.",
+          "maxJugadas": 17,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7e8q",
+            "dtm": 13,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-43",
+          "fen": "7N/2K5/8/8/7p/2k5/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Averbakh)",
+          "pista": "Cf7: el caballo vuelve a frenar el peón h desde g5 y la columna h.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "h8f7",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-45",
+          "fen": "8/8/8/8/8/p2N4/k1K5/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Cb4+: jaque. El rey negro queda encerrado en la esquina y el mate llega en pocas jugadas.",
+          "maxJugadas": 15,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d3b4",
+            "dtm": 5,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-54",
+          "fen": "7K/5k1P/8/8/8/8/1N6/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Cd3: tu rey en h8 no tiene casillas porque el rey negro cubre g8 y g7, así que movés el caballo para no quedar ahogado y echar al rey negro de f7. Con el rey negro fuera, tu rey sale y el peón h corona.",
+          "maxJugadas": 21,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b2d3",
+            "dtm": 21,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-56",
+          "fen": "8/k7/P7/8/1N6/1K6/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Ra3: jugada de espera. Con el caballo cuidando todo, el rey negro tiene que ceder.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b3a3",
+            "dtm": 25,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-58",
+          "fen": "1N1k4/8/3P4/4K3/8/8/n7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Re6: el rey apoya al peón d. El caballo negro está lejos.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e5e6",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-59",
+          "fen": "8/3KPk1n/2N5/8/8/8/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Cf8+: jaque con el caballo. Si el blanco corona con exf8=D+, tu rey toma la dama y quedan tablas.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "h7f8",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-60",
+          "fen": "B7/8/K7/2k5/8/2P5/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Ad5: sacrificá el alfil. Si el rey lo toma, Rb5 gana el final de peón con la oposición.",
+          "maxJugadas": 28,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a8d5",
+            "dtm": 35,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-61",
+          "fen": "8/8/8/8/N7/P7/2k5/7K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Cb2: sacrificá el caballo. Si el rey lo toma, a4 y el peón corre sin que el rey negro lo alcance.",
+          "maxJugadas": 32,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "a4b2",
+            "dtm": 43,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-64",
+          "fen": "6kn/4K3/5P2/4N3/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Re8: el rey se acerca a g7 por el lado justo. El caballo negro está encerrado en h8.",
+          "maxJugadas": 30,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e7e8",
+            "dtm": 39,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-68",
+          "fen": "4k3/8/4N3/5n1P/8/8/8/7K w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Cg7+: jaque. El rey negro se aleja y el caballo negro ya no puede frenar el peón h.",
+          "maxJugadas": 31,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6g7",
+            "dtm": 41,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-69",
+          "fen": "8/8/P3k3/8/6b1/8/5K1B/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Af5: es la única que tablea; si el blanco juega a7, el alfil va a e4 y vigila a8 desde la gran diagonal.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "g4f5",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-70",
+          "fen": "5k2/2K5/3P4/1b5B/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Af3: el alfil corta la diagonal del alfil negro y el peón d corona.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h5f3",
+            "dtm": 25,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-72",
+          "fen": "8/K7/bP6/k4B2/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Ad7: cubre b5 y c8 y limita al alfil negro de a6; con tu rey en a7, el peón b va a decidir.",
+          "maxJugadas": 22,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "f5d7",
+            "dtm": 23,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-75",
+          "fen": "3b4/8/8/3K1k2/1P6/2B5/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Rf4: es la única que tablea; tu rey se acerca al alfil blanco de c3 mientras tu alfil de d8 frena el peón b desde lejos vigilando b6.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f5f4",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-77",
+          "fen": "8/3k4/8/3P3n/2KB4/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Ae5: el alfil le quita casillas al caballo y el peón d avanza.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d4e5",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-78",
+          "fen": "8/6n1/5kPK/8/6B1/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Ad7: el alfil vigila la diagonal de coronación. El caballo no alcanza a frenar el peón g.",
+          "maxJugadas": 23,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "g4d7",
+            "dtm": 25,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-79",
+          "fen": "8/3n4/2kPK3/8/3B4/8/8/8 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Cb8: el caballo cuida c6 y d7 a la vez. El peón no avanza.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "d7b8",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-80",
+          "fen": "4K3/1nkP4/8/8/8/3B4/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Re7: una sola jugada gana. El rey apoya al peón de d7 desde el costado.",
+          "maxJugadas": 24,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e8e7",
+            "dtm": 27,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-82",
+          "fen": "2K5/3P4/2nk4/8/8/2B5/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Ab4+: jaque que desvía al caballo. Si Cxb4, d8=D+ y ganás.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c3b4",
+            "dtm": 37,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-86",
+          "fen": "b7/P7/1K2k3/N7/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rc7: es la única que gana. El rey va a b8 a atacar el alfil de a8; si el alfil se va, el peón corona en a8.",
+          "maxJugadas": 29,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b6c7",
+            "dtm": 37,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-87",
+          "fen": "8/2bP4/2N1K3/8/8/8/k7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rd5: el rey va a cuidar el peón. El alfil negro solo frena si llega a d8 a tiempo.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "e6d5",
+            "dtm": 31,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-120",
+          "fen": "8/5pkp/1n4p1/1P6/3K2P1/2N4P/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rc5: el rey apoya el peón b. El caballo negro da jaques, pero no alcanza.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.82",
+            "mejor": "d4c5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-122",
+          "fen": "6k1/2b2ppp/p7/8/8/7P/PP3PP1/4B1K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rf1 y Re2: rey al centro. Tu mayoría del flanco de dama decide.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.46",
+            "mejor": "g1f1",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-123",
+          "fen": "8/8/8/1p2bk1p/7P/4KP2/8/4B3 b - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con negras. (Averbakh)",
+          "pista": "Ad6: el alfil se reacomoda para ganar tiempos. Tu rey entra por f4.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.02",
+            "mejor": "e5d6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-124",
+          "fen": "8/5b2/p2k4/1p1p1p1p/1P1K1P1P/2P1PB2/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Ad1 y Ac2: llevá el alfil a la diagonal buena. El plan es dejar al rey negro sin jugadas útiles (zugzwang).",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.49",
+            "mejor": "f3e2",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-129",
+          "fen": "8/8/4b1p1/2Bp3p/5P1P/1pK1Pk2/8/8 w - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con blancas: hacé tablas. (Averbakh)",
+          "pista": "Ad4: el alfil frena el peón b desde la diagonal. Tu rey se queda cuidando.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish -0.01",
+            "mejor": "c5d4",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-130",
+          "fen": "8/8/2k3p1/5p2/2KP3p/2N1bP1P/6P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Cd5: el caballo salta a e7 y ataca g6. El final se gana con peones.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.06",
+            "mejor": "c3d5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-131",
+          "fen": "5n2/8/1p1k1p1p/p1p2P2/P4KPP/2P5/1P2B3/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "g5: abrí el flanco de rey. Tu rey entra por la columna abierta.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.91",
+            "mejor": "g4g5",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-133",
+          "fen": "8/2kb4/p1p2pp1/2Pp4/3N1PP1/1P4K1/P7/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "g5: abrí el flanco de rey. Después tu rey entra por h4 y g5.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.18",
+            "mejor": "g4g5",
+            "fecha": "2026-12-21"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Yuri Averbakh — Chess Endings: Essential Knowledge (Everyman, 3.ª ed. 1993)"
+        }
+      ]
+    },
+    {
+      "id": "averbakh-peones-ganar",
+      "titulo": "Ejercicios de Averbakh: rey y peones, ganar",
+      "nivel": 3,
+      "explicacion": [
+        "Finales de reyes y peones para ganar: oposición, triangulación, peón pasado alejado, rupturas y carreras de coronación.",
+        "Juega el bando que indica la consigna y gana."
+      ],
+      "ideas": [
+        "Antes de empujar, mirá dónde tiene que estar el rey.",
+        "Contá jugadas: muchas veces la diferencia es un tiempo.",
+        "Un peón pasado lejano se lleva al rey rival."
+      ],
+      "posiciones": [
+        {
+          "id": "averbakh-47",
+          "fen": "5k2/8/8/2P5/8/2P5/8/3K4 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rc2: acercá el rey a los peones doblados de la columna c; con el rey negro lejos, tu rey los acompaña y uno de los dos corona.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "d1c2",
+            "dtm": 31,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-49",
+          "fen": "8/8/8/8/1k6/7K/7P/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rg4: el rey va adelante del peón h. Con peón de torre, el rey tiene que llegar primero a g7 o g8.",
+          "maxJugadas": 27,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "h3g4",
+            "dtm": 33,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-50",
+          "fen": "8/8/8/8/1P6/6k1/8/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "b5: una sola jugada gana. El peón sale del cuadrado del rey negro.",
+          "maxJugadas": 22,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "b4b5",
+            "dtm": 23,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-51",
+          "fen": "8/k7/2K5/1P6/8/8/8/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "Rc7: el rey ocupa la casilla clave delante del peón. El negro ya no puede frenarlo.",
+          "maxJugadas": 26,
+          "verificacion": {
+            "ok": true,
+            "resultado": "win",
+            "mejor": "c6c7",
+            "dtm": 31,
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-114",
+          "fen": "8/8/8/6p1/1kp2p1p/5P1P/PK4P1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "a3+: el jaque gana tiempo. Tu rey corre hacia c3 y tu peón a, alejado, decide.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.32",
+            "mejor": "a2a3",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-115",
+          "fen": "8/ppp5/8/PPP5/6k1/8/6K1/8 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "b6: la ruptura clásica de tres contra tres. Después de cxb6, a6, y un peón corona.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 6.88",
+            "mejor": "b5b6",
+            "fecha": "2026-12-21"
+          }
+        },
+        {
+          "id": "averbakh-116",
+          "fen": "5k2/p4ppp/8/8/8/8/PP3PPP/6K1 w - - 0 1",
+          "objetivo": "ganar",
+          "consigna": "Ganá con blancas. (Averbakh)",
+          "pista": "b4: avanzá la mayoría del flanco de dama. Mientras, el rey va al centro.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "stockfish 5.85",
+            "mejor": "b2b4",
+            "fecha": "2026-12-21"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Yuri Averbakh — Chess Endings: Essential Knowledge (Everyman, 3.ª ed. 1993)"
+        }
+      ]
+    },
+    {
+      "id": "averbakh-peones-tablas",
+      "titulo": "Ejercicios de Averbakh: rey y peones, defender",
+      "nivel": 3,
+      "explicacion": [
+        "Finales de reyes y peones en los que hay que salvarse: la oposición defensiva, el rey que persigue dos objetivos a la vez y el ahogado en la esquina.",
+        "En todos hay al menos una jugada que pierde: encontrá la que tablea."
+      ],
+      "ideas": [
+        "Un rey en diagonal se acerca a dos lugares a la vez.",
+        "En la esquina, el ahogado es un recurso.",
+        "Con peones trabados, alcanza con cuidar las casillas de entrada."
+      ],
+      "posiciones": [
+        {
+          "id": "averbakh-110",
+          "fen": "8/8/8/8/5k2/2pP4/2P5/4K3 b - - 0 1",
+          "objetivo": "tablas",
+          "consigna": "Jugás con negras: hacé tablas. (Averbakh)",
+          "pista": "Rf3: tu rey se acerca al peón d3 y el rey blanco está tapado por sus propios peones. Cuidado de no quedarte sin jugadas útiles.",
+          "maxJugadas": 40,
+          "verificacion": {
+            "ok": true,
+            "resultado": "draw",
+            "mejor": "f4f3",
+            "dtm": 0,
+            "fecha": "2026-12-21"
+          }
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Yuri Averbakh — Chess Endings: Essential Knowledge (Everyman, 3.ª ed. 1993)"
+        }
+      ]
     }
   ]
 }

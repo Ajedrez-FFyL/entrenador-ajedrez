@@ -2,6 +2,17 @@
 
 Resumen para retomar el trabajo en cualquier sesión. El detalle de métodos y herramientas está en `CLAUDE.md`.
 
+## Fase A7, tanda 2: Barlov y Karaklajić, parte 1 (L234), y Averbakh, *Chess Endings: Essential Knowledge* (L141) (2026-12-21)
+
+- Mati pidió seguir «de a dos». La parte 2 de Barlov (L235) se descartó con su acuerdo: es un escaneo de contraste dispar, con OCR ilegible, y de 171 diagramas solo 9 dieron con la tablebase el resultado que pide el libro. En su lugar entró Averbakh, L141 (escaneo limpio, sin texto).
+- Barlov parte 1: 251 diagramas, 242 tableros legibles, consigna («Juegan blancas/negras y ganan / tablas») leída del texto en 162. Verificadas contra la consigna: 127. Se descartaron 10 «tablas» donde ninguna jugada pierde (sin interés para defender). Quedan 106 nuevas (10 ya estaban; una más salió porque `verificar-finales` le dio 0.00 con Stockfish 30) en 4 temas: `bk-peones-ganar`, `bk-peones-tablas`, `bk-menores`, `bk-torre`.
+- Averbakh EK: 148 diagramas, 133 legibles; el turno sale de la marca «B» del diagrama. Sin texto, el objetivo sale de la verificación: gana el que mueve → ganar; tablas con alguna jugada que pierde → tablas. Se descartaron 4 (un repetido y 3 con dos damas blancas, probable dama negra mal leída). Quedan 82 nuevas (7 ya estaban) en `averbakh-torre`, `averbakh-menores`, `averbakh-peones-ganar`, `averbakh-peones-tablas`. Incluye los mates básicos (dama, torre, dos alfiles, alfil y caballo).
+- Pistas escritas a partir de la verificación (tablebase o Stockfish 30), sin el texto de los libros. Revisor aparte (Sonnet) por libro: corrección contra el FEN y la línea, y en Barlov también copia contra el texto del libro. Barlov: 105 OK, 10 errores y 2 cercanas al libro, corregidas (más 4 retocadas). Averbakh: 68 OK y 21 errores corregidos.
+- Las consignas no llevan número de diagrama: la numeración propia del libro no se leyó de forma confiable.
+- Costo aproximado (tokens): Barlov parte 1 unos 290.000 (150.000 de la sesión y 142.000 del revisor); Averbakh unos 280.000 (120.000 y 157.000); el intento con la parte 2, unos 60.000. Por posición: unos 2.700 en Barlov y 3.400 en Averbakh (Chernev: 2.100).
+- Scripts privados en `datos-privados/biblioteca/`: `barlov_extraer.py`, `barlov_consigna.py`, `barlov2_clasif.py`, `barlov_selec.py`, `averbakh_ek_extraer.py`, `averbakh_ek_selec.py`, `a7_digesto.ts`, `a7_armar.py`; notas en `A7-tanda2-plan.md`.
+- `public/datos/biblioteca.json` regenerado: además de L234 y L141, toma los cursos de Aperturas que ya estaban en main.
+
 ## Fase A8 — «Sobre la apertura» en los 77 cursos que faltaban (2026-12-17 a 2026-12-21)
 
 - Hechos los 77: tanda chica (Alekhine, Escandinava, Pirc, Moderna, Nimzowitsch) el 17/12 y los 72 restantes en 12 grupos. Cada curso tiene `organizacion`, `caracterVariantes`, `historia` cuando un libro la cuenta y 2 a 5 notas de libros nuevas o mejoradas. Los 96 cursos tienen ahora la pestaña completa.
