@@ -36,7 +36,7 @@
       "texto": "Tras 4.g3 el negro decide entre una Bogoindia y una Catalana. Orlov y otros prefieren 4...Ab4+, más sólido pero algo pasivo. Benjamin, Christiansen y Simmelink han elegido la Catalana afilada con 4...d5. Según Palliser, eso desconcierta a quien contaba con una ventaja cómoda. A las blancas les conviene pasar a una línea aguda de la Catalana abierta."
     }
   ],
-  "historia": "Según Palliser, el Oxford Companion clasifica 2...Cc6 como Defensa Kevitz-Trajkovic, por los nombres de Alexander Kevitz y Mihailo Trajkovic, dos de sus primeros practicantes. En un principio se la llamó Mexicana, porque Carlos Torre la estrenó en un torneo internacional. El apodo «Tango» viene del entrenador moldavo Vecheslav Chebanenko, y su alumno Georgi Orlov la difundió con un folleto y un libro de 1998.",
+  "historia": "Según Palliser, el Oxford Companion clasifica 2...Cc6 como Defensa Kevitz-Trajkovic, por los nombres de Alexander Kevitz y Mihailo Trajkovic, dos de sus primeros practicantes. En un principio se la llamó Mexicana, porque Carlos Torre la estrenó en un torneo internacional. El apodo «Tango» viene del entrenador moldavo Vecheslav Chebanenko, y su alumno Georgi Orlov la difundió con un folleto y un libro de 1998. Orlov cuenta que el nombre original figura en el libro del torneo de Baden-Baden 1925, donde Torre la estrenó contra Sämisch con 3.d5 Ce5. Torre la abandonó pronto y volcó su trabajo en otras líneas, como el ataque que lleva su nombre.",
   "planesBlancas": [
     "Mantener el centro con Cf3 y Cc3 y aprovechar que el caballo de c6 tapa el peón de c negro.",
     "Si el negro juega ...e5, d5 para ganar espacio con tiempo."
@@ -158,7 +158,7 @@
       "porQue": "Gana espacio echando al caballo."
     },
     "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 e2e4": {
-      "porQue": "Ocupa el centro."
+      "porQue": "Con 5.e4 las blancas ocupan el centro y ganan espacio, pero a costa de las casillas oscuras. Orlov ofrece dos caminos: una India de Rey común con ...d6 y ...g6, o 5...Cg6 para jugar sobre esas casillas. Prefiere lo segundo y cuenta que tiene muchas partidas jugadas desde esta posición."
     },
     "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 g1f3": {
       "porQue": "Según Stockfish es un error: era mejor 4. d5 (+0,9 contra −0,1, para el bando que juega).",
@@ -179,7 +179,7 @@
       "error": true
     },
     "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 e2e4 e7g6 c1e3": {
-      "porQue": "Desarrolla."
+      "porQue": "Orlov ve en 6.Ae3 un intento de frenar ...Cg4 y ...Ac5 para armar un centro de tipo Sämisch. El costo es estructural: tras 6...Ab4 7.Ad3 Axc3+ 8.bxc3 d6 9.f3, las blancas quedan con peones doblados en el flanco de dama. El negro enroca y lleva un caballo a c5 vía d7. Si c4-c5 llega a jugarse, presiona por la columna c."
     },
     "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 e2e4 e7g6 c1e3 f8b4": {
       "porQue": "Clava el caballo de c3."
@@ -308,6 +308,31 @@
     },
     "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 g2g3 d7d5": {
       "porQue": "Palliser considera que 4...d5 descoloca a quien juega 4.g3 confiando en una ventaja cómoda. Para las blancas, lo más recomendable es pasar a una de las líneas más agudas de la Catalana abierta. Más tranquila es la Bogoindia con 4...Ab4+."
+    },
+    "d2d4 g8f6 c2c4 b8c6 d4d5 c6e5 b1c3 e7e6 e2e4 e6d5 c4d5 f8c5 f1e2": {
+      "porQue": "Orlov aconseja a las blancas moderar sus ambiciones. Con 7.f4 entra ...Ceg4, y tras 7.h3 d6 8.f4 Cg6 el peón de f4 queda bajo presión. Después de 7.Ae2 d6 8.Cf3 O-O 9.Cxe5 dxe5 10.O-O h6, el negro sale de la apertura en buena forma."
+    },
+    "d2d4 g8f6 c2c4 b8c6 d4d5 c6e5 d1c2 e7e6 e2e4 b7b5": {
+      "porQue": "Contra 4.Dc2, Orlov considera mejor este gambito de peón. Tras 6.dxe6 fxe6 7.cxb5 Ab7 8.Cc3 Ab4 9.f3 d5, el negro tiene buen contrajuego por el peón. Se apoya en su ventaja de desarrollo, y con ella conviene abrir la posición cuanto antes. La alternativa tranquila que menciona es 5...Ac5."
+    },
+    "d2d4 g8f6 c2c4 b8c6 g2g3 e7e5": {
+      "porQue": "3.g3 es sólida, pero Orlov le objeta que permite ...e5 de inmediato, y con eso el negro resuelve a su favor la pelea por el centro. A su juicio, además, quien juega 3.g3 evita meterse en un debate teórico. Si 4.d5, sigue 4...Ab4+."
+    },
+    "d2d4 g8f6 c2c4 b8c6 g2g3 e7e5 d4d5 f8b4 b1d2": {
+      "porQue": "Tras 5...Ce7 6.Cf3, hay que evitar 6...d6?? 7.Da4+, que pierde una pieza. Orlov juega 6...Cg6, con una estructura de tipo Holandesa. Con 5.Cd2 las blancas quieren el par de alfiles y pagan tiempo por él. Orlov confía en que el negro iguale, porque en posiciones cerradas los caballos rinden tanto como los alfiles."
+    },
+    "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 h2h4 e7g8": {
+      "porQue": "5.h4 espera 5...Cg6 6.h5 para echar de nuevo al caballo. Orlov atribuye a Chebanenko la solución 5...Ceg8: el alfil de f8 gana su diagonal, el caballo se reubica y el avance del peón h se queda sin blanco. Después el negro prepara ...f5 y ...Cgf6. Orlov cita la partida Gorniak-Chebanenko, URSS 1984."
+    },
+    "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 d4d5": {
+      "porQue": "Orlov marca 4.d5? con signo de error: tras 4...exd5 5.cxd5 Ab4+ el negro se queda con un peón, una trampa que recomienda recordar. Stockfish prefiere 4.e3, aunque solo la ve algo inferior.",
+      "inferior": true
+    },
+    "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 g2g3 f8b4 b1d2 d7d5 f1g2 f6e4": {
+      "porQue": "Orlov descarta 6...dxc4, porque en esa Catalana las blancas tienen compensación suficiente por el peón, y propone 6...Ce4. Si sigue 7.O-O f5, el negro arma algo cercano a una Holandesa. El alfil de b4 quizá deba retroceder, pero el tiempo se justifica: el caballo de d2 queda mal ubicado y d5 no sufre presión."
+    },
+    "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 b1c3 f8b4 d1c2 d7d6 a2a3 b4c3 c2c3 e8g8 b2b4 e6e5": {
+      "porQue": "Contra un avance de flanco, el negro contesta en el centro con ...e5. Tras 9.dxe5, Orlov propone 9...Cxe5!, que la teoría no recoge (solo da 9...Ce4). Si las blancas toman en e5, hay compensación; si no, el negro juega con facilidad. Contra 8.b3 vale lo mismo: 8...e5! es un sacrificio de peón típico, apoyado en el mejor desarrollo negro."
     }
   },
   "fuentes": [
@@ -318,6 +343,10 @@
     {
       "titulo": "Richard Palliser — Tango! A Dynamic Answer to 1 d4 (Everyman, 2005)",
       "capitulo": "Introducción y caps. 1 («The Dark-squared Centre»), 3 («The Lunge»), 4 («The Menagerie») y 8 («The Fianchetto»)"
+    },
+    {
+      "titulo": "Georgi Orlov — The Mexican Defense (The Black Knights' Tango) (ICE, 1997)",
+      "capitulo": "Las cuatro partes: 3.d5 (pp. 2-5), 3.g3 (pp. 6-7), 3.Cc3 (pp. 8-11) y 3.Cf3 (pp. 12-16)"
     },
     {
       "titulo": "Black Knights' Tango (Wikipedia en inglés)",
@@ -628,6 +657,38 @@
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
       },
       "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 g2g3 d7d5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 d4d5 c6e5 b1c3 e7e6 e2e4 e6d5 c4d5 f8c5 f1e2": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,0 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 d4d5 c6e5 d1c2 e7e6 e2e4 b7b5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,0 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 g2g3 e7e5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 g2g3 e7e5 d4d5 f8b4 b1d2": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 h2h4 e7g8": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 d4d5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18) prefiere e3: +0,5 contra +0,0 (marcada como inferior pero jugable)"
+      },
+      "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 g2g3 f8b4 b1d2 d7d5 f1g2 f6e4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 b1c3 f8b4 d1c2 d7d6 a2a3 b4c3 c2c3 e8g8 b2b4 e6e5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
       }
