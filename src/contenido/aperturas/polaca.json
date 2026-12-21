@@ -3,6 +3,40 @@
   "nombre": "Apertura Polaca",
   "raiz": "b2b4",
   "resumen": "También llamada Orangután. Las blancas ganan espacio en el flanco de dama y preparan Ab2 contra e5. El peón de b4 queda algo flojo: el negro puede atacarlo con ...e5 y ...Axb4, o con ...a5.",
+  "organizacion": "Todas las ramas de este curso nacen de una misma pregunta: qué hace el negro con el peón de b4, que queda sin defensores. Después de 1.b4 el blanco casi siempre sigue con Ab2 para tomar la diagonal larga, y recién entonces el negro elige un plan.\n\nLa rama central es 1...e5 2.Ab2, posición donde FCO ubica casi todo el debate teórico. El negro puede sostener e5 con ...d6 o ...f6. También puede tomar en b4 y dejar que el blanco recupere en e5, con desarrollo rápido para los dos. Las demás ramas ocupan el centro sin tocar b4 (...d5, ...e6, ...Cf6). Otras atacan el peón con otro peón o con la dama (...c6 seguido de ...a5 o ...Db6).\n\nEn todas ellas el blanco debe resolver lo mismo. Puede sostener b4 con a3 o a4, avanzarlo hasta b5 cuando se pueda, o aceptar la pérdida a cambio de centro y actividad. El negro, por su parte, decide entre presionar b4 y ocupar el centro.\n\nPara empezar a estudiar conviene recorrer 1...e5, que muestra el motivo básico de la apertura: el alfil de b2 contra e5. Después se ven ...d5 y ...e6, donde el peón suele avanzar a b5.",
+  "caracterVariantes": [
+    {
+      "nombre": "Gambito aceptado: 1...e5 2.Ab2 Axb4 3.Axe5 Cf6",
+      "jugadas": "b2b4 e7e5 c1b2 f8b4 b2e5 g8f6",
+      "texto": "El negro se lleva el peón de b4 y el blanco, con su alfil, el de e5, así que el material queda parejo. Cada bando recibe algo a cambio: las blancas, un alfil muy activo en el centro; las negras, desarrollo rápido y sin tiempos perdidos. Para Stockfish lo más preciso es 4.c3, que echa al alfil de b4 y prepara d4 o Cf3."
+    },
+    {
+      "nombre": "Defensa sólida: 2...d6",
+      "jugadas": "b2b4 e7e5 c1b2 d7d6 e2e3",
+      "texto": "El negro protege e5 con un peón y deja el de b4 en pie. El alfil de b2 queda apuntando a e5, así que las blancas desarrollan con e3, c4 y Cf3 para sumar presión desde lejos. Es la forma más tranquila de responder: no hay sacrificios de peón y la partida se juega con maniobras."
+    },
+    {
+      "nombre": "Defensa con 2...f6 y 3.b5",
+      "jugadas": "b2b4 e7e5 c1b2 f7f6 b4b5",
+      "texto": "Otra manera de proteger e5, a costa de debilitar un poco el flanco de rey. Las blancas contestan 3.b5. Ganan espacio, le sacan la casilla c6 al caballo de b8 y ponen el peón fuera del alcance del alfil de f8. El alfil de b2 sigue apretando la diagonal larga mientras el negro arregla su flanco."
+    },
+    {
+      "nombre": "Centro con peones: 1...d5",
+      "jugadas": "b2b4 d7d5 c1b2 g8f6 g1f3",
+      "texto": "El negro ocupa el centro con peones y no toca el de b4. Para Aramil, 1.b4 deja el centro sin disputar. No queda refutada, pero el negro llega a una partida cómoda sin demasiado esfuerzo. Las blancas siguen con Cf3 y e3, y más adelante pueden empujar b5 para ganar espacio en el flanco de dama."
+    },
+    {
+      "nombre": "Con 1...e6 y 3.b5",
+      "jugadas": "b2b4 e7e6 c1b2 g8f6 b4b5",
+      "texto": "La jugada ...e6 abre el camino del alfil de f8 hacia b4. Por eso las blancas avanzan b5 y el peón deja de ser atacable. Después el negro puede apretar con ...a6 para abrir la columna a, o preparar ...b6 y ...Ab7. El plan blanco es conservar el espacio ganado en el flanco de dama."
+    },
+    {
+      "nombre": "Ataque al peón con 1...c6",
+      "jugadas": "b2b4 c7c6 c1b2 a7a5 b4b5 c6b5 e2e4",
+      "texto": "El negro ataca el peón de b4 con otros peones, con ...a5 o con ...Db6. Si el blanco avanza b5 y el negro toma, las blancas ocupan el centro con e4 a cambio del peón. Es una forma directa de poner a prueba la primera jugada. El blanco elige entre sostener b4 con a3 o a4 y jugar por el centro."
+    }
+  ],
+  "historia": "Según FCO, a 1.b4 se la asoció primero con Englisch y más tarde con Sokolsky. El apodo Orangután, inventado por Tartakower, hizo que casi nadie quisiera ver su apellido ligado a esta jugada.",
   "planesBlancas": [
     "Ab2 contra e5 y la diagonal larga.",
     "Espacio en el flanco de dama con a3, c4 o b5."
@@ -36,7 +70,7 @@
       ]
     },
     "b2b4 e7e5 c1b2": {
-      "porQue": "Ataca e5: el negro tiene que decidir entre defenderlo y tomar en b4."
+      "porQue": "Aquí se juega lo esencial de la teoría, según FCO. El negro puede defender e5 con ...d6 o ...f6, o bien capturar en b4 y permitir que el blanco recupere en e5."
     },
     "b2b4 e7e5 c1b2 f8b4": {
       "porQue": "Toma el peón: b4 quedó sin defensa.",
@@ -52,7 +86,7 @@
       ]
     },
     "b2b4 e7e5 c1b2 f8b4 b2e5 g8f6": {
-      "porQue": "Desarrollo rápido y sencillo a cambio del peón central."
+      "porQue": "FCO lo plantea como la salida sencilla frente a defender e5: se cambian peones y el negro desarrolla sin perder tiempos."
     },
     "b2b4 e7e5 c1b2 d7d6": {
       "porQue": "Sólida: el peón de e5 queda bien protegido."
@@ -91,7 +125,7 @@
       "porQue": "El mismo plan contra cualquier respuesta: el alfil en la gran diagonal, y después e3, Cf3 y a veces b5."
     },
     "b2b4 d7d5": {
-      "porQue": "Ocupa el centro."
+      "porQue": "Según Aramil, esta primera jugada no disputa el centro y por eso el negro iguala con facilidad, por ejemplo ocupándolo con ...d5. Igual no la considera refutada."
     },
     "b2b4 d7d5 c1b2 g8f6": {
       "porQue": "Desarrolla y cierra la diagonal del alfil de b2 hacia g7."
@@ -271,12 +305,16 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other Flank Openings», 1 b4"
+      "capitulo": "«Other Flank Openings», 1 b4 (pp. 261-262)"
     },
     {
       "titulo": "Polish Opening (Wikipedia en inglés)",
       "url": "https://en.wikipedia.org/wiki/Polish_Opening",
       "licencia": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "William Aramil — The Complete Idiot’s Guide to Chess Openings (Alpha Books, 2008)",
+      "capitulo": "cap. 13, «The Long Shots» (p. 169)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -287,7 +325,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "b2b4": {
         "ok": true,

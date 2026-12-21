@@ -3,6 +3,34 @@
   "nombre": "Defensa Mikenas (1.d4 Cc6)",
   "raiz": "d2d4 b8c6",
   "resumen": "1...Cc6 contra 1.d4 bloquea el peón de c pero prepara ...e5. Contra 2.c4 e5 el blanco puede cerrar con 3.d5 (con ...Ce7 o ...Cd4) o tomar con 3.dxe5. Contra 2.Cf3 o 2.e4 el negro suele pasar a una Nimzowitsch o a esquemas con ...d6 y ...e5.",
+  "organizacion": "Responder 1...Cc6 a 1.d4 es una provocación. FCO la compara con 1.d4 Cf6 2.c4 Cc6 y marca tres rasgos. Si el blanco juega 2.e4, el negro puede pasar a la Nimzowitsch. Si juega 2.d5, el caballo queda atacado. Y contra 2.c4 el negro piensa en ...e5. Frente a 2.Cf3, las salidas son 2...d5, que vuelve a terreno conocido, o la más audaz 2...d6.\n\nEl árbol se ordena por la segunda jugada blanca. Las ramas son 2.c4 e5 (con 3.d5 o 3.dxe5), 2.Cf3 (con ...d5 o ...d6), 2.d5 Ce5 y 2.e4 e5. Lo común a todas es que el caballo de c6 bloquea el peón de c y que el negro apunta a ...e5.\n\nStockfish considera algo inferior la primera jugada, así que conviene revisar con cuidado en qué casos la transposición vale la pena. Según FCO, con esta jugada el negro exige muchísimo a sus propios recursos y a los de la teoría.\n\nPara empezar a estudiar conviene recorrer 2.c4 e5 3.d5 y 2.Cf3 d5, donde se ven las dos formas de volver a una estructura normal. Después se estudian 2.d5 Ce5 y 2.e4.",
+  "caracterVariantes": [
+    {
+      "nombre": "Contra 2.c4: 2...e5 3.d5",
+      "jugadas": "d2d4 b8c6 c2c4 e7e5 d4d5 c6e7",
+      "texto": "El blanco cierra el centro con 3.d5 y echa al caballo. El negro suele responder con ...Ce7 o ...Cd4. Resulta una estructura cerrada en la que las blancas ganan espacio. Para FCO, 2...e5 es justo la respuesta que el negro tenía prevista al jugar 1...Cc6."
+    },
+    {
+      "nombre": "Contra 2.c4: 3.dxe5",
+      "jugadas": "d2d4 b8c6 c2c4 e7e5 d4e5 c6e5",
+      "texto": "El blanco toma el peón de e5 y el negro lo recupera con el caballo, que queda centralizado y activo. Stockfish marca 3.dxe5 como algo inferior, de modo que no es la mejor manera de enfrentar la defensa en este orden de jugadas."
+    },
+    {
+      "nombre": "Contra 2.Cf3: 2...d5",
+      "jugadas": "d2d4 b8c6 g1f3 d7d5 c2c4",
+      "texto": "FCO considera que 2.Cf3 es una réplica sólida que frustra el plan negro, que puede volver a la teoría normal con 2...d5. Tras 3.c4 resulta un Gambito de Dama con la Defensa Chigorin, con el caballo ya en c6. 2...d6 es bastante más riesgosa."
+    },
+    {
+      "nombre": "Contra 2.Cf3: la salida arriesgada 2...d6",
+      "jugadas": "d2d4 b8c6 g1f3 d7d6 d4d5 c6e5 f3e5 d6e5",
+      "texto": "FCO califica de arriesgada esta línea, en la que el negro se expone todavía más. Tras 3.d5 Ce5 4.Cxe5 dxe5, el negro queda con los peones de e doblados. Stockfish marca 3.d5 como algo inferior, de modo que las blancas no logran aquí una ventaja especial."
+    },
+    {
+      "nombre": "Contra 2.e4",
+      "jugadas": "d2d4 b8c6 e2e4 e7e5 d4d5",
+      "texto": "Con 2.e4 se abre la puerta a la Nimzowitsch, si el negro responde 2...d5. Pero el negro puede seguir con su plan de ...e5, y tras 3.d5 el caballo es atacado y debe retirarse. FCO incluye esa chance de transponer entre las razones de la jugada inicial."
+    }
+  ],
   "planesBlancas": [
     "Ganar espacio con d5 y echar al caballo.",
     "Ocupar el centro con c4 y e4."
@@ -30,7 +58,7 @@
       "porQue": "Ocupa el centro."
     },
     "d2d4 b8c6 c2c4 e7e5": {
-      "porQue": "Golpea el centro."
+      "porQue": "FCO dice que ...e5 es la respuesta que el negro planeaba contra 2.c4."
     },
     "d2d4 b8c6 c2c4 e7e5 d4d5": {
       "porQue": "Gana espacio echando al caballo."
@@ -71,7 +99,7 @@
       "porQue": "Ocupa el centro."
     },
     "d2d4 b8c6 g1f3": {
-      "porQue": "Desarrolla e impide ...e5."
+      "porQue": "Según FCO, esta réplica tranquila obliga al negro a elegir entre volver a la teoría normal con ...d5 o arriesgar más con ...d6."
     },
     "d2d4 b8c6 g1f3 d7d6": {
       "porQue": "Prepara ...e5."
@@ -80,7 +108,7 @@
       "porQue": "Ocupa el centro."
     },
     "d2d4 b8c6 d4d5": {
-      "porQue": "Echa al caballo."
+      "porQue": "Echa al caballo. FCO anota que 1...Cc6 invita al blanco a jugar precisamente así."
     },
     "d2d4 b8c6 d4d5 c6e5": {
       "porQue": "Centraliza el caballo."
@@ -89,7 +117,7 @@
       "porQue": "Ocupa el centro."
     },
     "d2d4 b8c6 e2e4": {
-      "porQue": "Ocupa el centro."
+      "porQue": "FCO apunta que con este avance el negro puede transponer a la Defensa Nimzowitsch, una apertura de 1.e4."
     },
     "d2d4 b8c6 e2e4 e7e5": {
       "porQue": "Golpea el centro."
@@ -202,6 +230,10 @@
   },
   "fuentes": [
     {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Other 1 d4 Openings», 1...Cc6 (pp. 185-186)"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -210,7 +242,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 b8c6": {
         "ok": true,

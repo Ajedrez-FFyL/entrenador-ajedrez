@@ -3,6 +3,29 @@
   "nombre": "Gambito Englund",
   "raiz": "d2d4 e7e5",
   "resumen": "Un gambito dudoso: el negro entrega el peón de e5 sin compensación real. Vale la pena conocerlo por la trampa que tiene (4.Af4 Db4+ 5.Ad2 Dxb2 6.Ac3?? Ab4 y mate). Con juego correcto las blancas quedan claramente mejor.",
+  "organizacion": "El Gambito Englund (1.d4 e5) ofrece un peón desde la primera jugada. Según Sepúlveda, el negro busca recuperar el peón rápido y complicar. El árbol se ordena por lo que haga el blanco en su segunda jugada.\n\nLa respuesta principal es 2.dxe5, y el negro sigue con 2...Cc6 y, tras 3.Cf3, 3...De7. Contra 4.Af4, Sepúlveda recomienda 4...d6, que revive el gambito si el blanco no se cuida. La otra rama, 4...Db4+, lleva a la trampa que da fama al curso. Contra 3.Af4, Sepúlveda propone 3...g5!?, una idea que viene del Gambito Budapest.\n\nLas demás respuestas blancas (2.d5, 2.Cf3, 2.e3, 2.c3 y 2.e4) rechazan el gambito. Stockfish ve el gambito aceptado con más severidad que Sepúlveda y da ventaja al blanco tras 2.dxe5. Tras 2.d5 Ac5, o tras 2.c3 y 2.e3, el negro se desarrolla rápido. Apunta al flanco de rey apoyándose en la columna e y en e4. Stockfish marca 2.d5, 2.Cf3 y 2.e3 como errores, porque tomar en e5 es mejor.\n\nPara empezar a estudiar conviene recorrer 2.dxe5 Cc6 3.Cf3 De7 y las trampas con Ac3, que muestran por qué hay que defender con cuidado. Después se ven 3.Af4 g5 y los rechazos del gambito.",
+  "caracterVariantes": [
+    {
+      "nombre": "Línea de la trampa: 4.Af4 Db4+ 5.Ad2 Dxb2 6.Cc3",
+      "jugadas": "d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 c1f4 e7b4 f4d2 b4b2 b1c3",
+      "texto": "El negro captura b2 con la dama. Con 6.Cc3 el blanco conserva un ataque muy fuerte, según Sepúlveda. Con 6.Ac3?? cae en la trampa famosa: 6...Ab4 7.Dd2 Axc3 8.Dxc3 Dc1#. Sepúlveda considera 4...Db4+ más dudosa que buena para el negro."
+    },
+    {
+      "nombre": "Idea de Sepúlveda: 4...d6",
+      "jugadas": "d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 c1f4 d7d6 e5d6 e7f6",
+      "texto": "Sepúlveda ve en 4...d6 la jugada que le devuelve vida al gambito. Tras 5.exd6 Df6 se amenazan f4 y b2 a la vez. El negro cede otro peón, pero a cambio gana desarrollo y juego contra el centro y el rey. Stockfish la prefiere a 4...Db4+."
+    },
+    {
+      "nombre": "Contra 3.Af4: 3...g5",
+      "jugadas": "d2d4 e7e5 d4e5 b8c6 c1f4 g7g5 f4g3 f8g7",
+      "texto": "Contra 3.Af4, Sepúlveda sugiere 3...g5!?, recurso que viene del Gambito Budapest. El peón desplaza al alfil y, con ...Ag7 y ...De7, el negro recupera e5 con una posición satisfactoria. Stockfish la considera la mejor respuesta. Sepúlveda la ilustra con una partida de 2000 (Damgaard contra Petersen)."
+    },
+    {
+      "nombre": "Rechazo con 2.d5",
+      "jugadas": "d2d4 e7e5 d4d5 f8c5 e2e4 d8h4",
+      "texto": "Con 2...Ac5 el alfil queda libre de la cadena de peones y apunta a la diagonal g1-a7. Sepúlveda aconseja seguir con ...d6, ...f5, ...Cf6 y el enroque, rumbo al flanco de rey blanco. Si el blanco juega e4 sin cuidado, ...Dh4 amenaza mate en f2."
+    }
+  ],
   "planesBlancas": [
     "Quedarse con el peón de e5 y desarrollarse rápido (Cf3, Af4, Cc3).",
     "Evitar la trampa: tras ...Dxb2, defender con Cc3, no con Ac3."
@@ -115,7 +138,7 @@
       "porQue": "Gana espacio con tiempo: el caballo tiene que moverse."
     },
     "d2d4 e7e5 d4d5 f8c5": {
-      "porQue": "Desarrolla apuntando a f2: si el blanco juega e4 sin cuidado, ...Dh4 amenaza mate en f2."
+      "porQue": "Sepúlveda destaca que el alfil, fuera de la cadena de peones, controla la diagonal g1-a7. Su plan: ...d6, ...f5, ...Cf6, enroque y ...De8-g6, contra el rey blanco. Si el blanco juega e4 sin cuidado, ...Dh4 amenaza mate en f2."
     },
     "d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 c1f4 e7b4": {
       "porQue": "Da jaque y ataca b2."
@@ -176,6 +199,12 @@
     "d2d4 e7e5 e2e3": {
       "porQue": "Según Stockfish es un error: era mejor 2. dxe5 (+1,4 contra +0,2, para el bando que juega).",
       "error": true
+    },
+    "d2d4 e7e5 c2c3 e5d4 c3d4 d7d5": {
+      "porQue": "Contra 2.c3, Sepúlveda quiere un desarrollo veloz con ...c6, ...Ad6, ...Cf6, enroque y ...Af5, usando la columna e y e4 como base del ataque al flanco de rey."
+    },
+    "d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 d1d5 f7f6": {
+      "porQue": "Frente a 4.Dd5, Sepúlveda recomienda ofrecer este peón: lo que busca es poner en juego cuanto antes todas las piezas negras."
     }
   },
   "fuentes": [
@@ -185,7 +214,8 @@
       "licencia": "CC BY-SA 4.0"
     },
     {
-      "titulo": "Job Sepúlveda — «Resumen teoría Gambito 1.d4 e5!?» (proletario.cl)"
+      "titulo": "Job Sepúlveda — «Resumen teoría Gambito 1.d4 e5!?» (proletario.cl)",
+      "capitulo": "pp. 1-4, líneas principales y partidas complementarias"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -196,7 +226,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 e7e5 d4e5": {
         "ok": true,
@@ -353,6 +383,14 @@
       "d2d4 e7e5 e2e3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) confirma el error: pierde 0.223"
+      },
+      "d2d4 e7e5 c2c3 e5d4 c3d4 d7d5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 d1d5 f7f6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
       }
     }
   }

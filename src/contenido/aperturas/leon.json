@@ -3,6 +3,35 @@
   "nombre": "Defensa León",
   "raiz": "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7",
   "resumen": "Un camino a la Philidor que evita sus líneas forzadas: el negro desarrolla primero ...Cf6 y ...Cbd7 y recién después juega ...e5. Llega a estructuras sólidas con el peón en e5 y el alfil en e7. El blanco puede probar f4 (el Anti-Philidor) o g4 (el Ataque Bayoneta).",
+  "organizacion": "Con 3...Cbd7 el negro llega a la estructura de la Philidor por un rodeo. No empuja ...e5 enseguida: desarrolla primero el caballo de b8 y recién después juega el peón. FCO ve en 3...e5 4.Cf3 Cbd7 una entrada lateral a la misma estructura, con menos peligros que 3...Cd7 o 3...Cf6 en el orden clásico.\n\nEl árbol parte de la jugada blanca tras 3...Cbd7. Con 4.Cf3 e5 se llega a la Philidor, y de ahí salen dos ramas. Con 5.Ac4 hay que cuidar los golpes sobre f7. Con 5.Ae2 el juego es más tranquilo. Con 4.f4 (el Anti-Philidor) y 4.g4 (el Ataque Bayoneta) el blanco juega por el espacio y por el ataque directo.\n\nEn la estructura de la Philidor, el plan negro consiste en ...Ae7, ...O-O y ...c6, y recién entonces luchar por el centro. Sistac señala que el blanco puede frenar esos planes con a4 o abrir el centro temprano.\n\nPara empezar a estudiar conviene recorrer 4.Cf3 e5 5.Ac4 Ae7 6.O-O O-O 7.Te1 c6, que es la posición típica. Después se ven las líneas con f4 y g4.",
+  "caracterVariantes": [
+    {
+      "nombre": "Philidor con 5.Ac4",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1c4 f8e7 e1h1 e8h8 f1e1 c7c6 a2a4",
+      "texto": "Es la posición típica del esquema ...Cbd7, ...Ae7, ...O-O y ...c6, que Sistac asocia con la variante Hanham. El negro se prepara para romper con ...b5 o ...d5 y las blancas sostienen la tensión. Con a4 frenan los avances en el flanco de dama."
+    },
+    {
+      "nombre": "Philidor con 5.Ae2",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1e2 f8e7 e1h1 c7c6 a2a4",
+      "texto": "Una versión sólida del mismo esquema: el alfil se queda en e2 y no da lugar a los golpes tácticos en f7. Las blancas desarrollan con O-O y mantienen su centro. El negro sigue con ...Ae7, ...O-O y ...c6, y las blancas ganan espacio con a4."
+    },
+    {
+      "nombre": "Golpe en f7: 6.Cg5",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1c4 f8e7 f3g5 e8h8 c4f7 f8f7 g5e6 d8e8 e6c7 e8d8 c7a8 b7b5",
+      "texto": "Con 6.Cg5 O-O 7.Axf7+ Txf7 8.Ce6 la dama negra parece atrapada, pero tiene e8. Según Sistac, tras 9.Cxc7 Dd8 10.Cxa8 b5 las negras compensan el material con desarrollo e iniciativa. Agrega que 6...O-O es imprescindible para no perder la dama."
+    },
+    {
+      "nombre": "Anti-Philidor: 4.f4",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 f2f4 e7e5 g1f3 e5d4 f3d4 d7c5 c1e3 g7g6",
+      "texto": "Con 4.f4 las blancas buscan espacio. FCO anota que tras 4...e5 5.Cf3 exd4 6.Cxd4 disponen de más terreno y de líneas abiertas. Como defensa más prometedora propone 6...Cc5 y ...g6, que ataca el centro blanco al estilo de una Pirc genuina."
+    },
+    {
+      "nombre": "Ataque Bayoneta: 4.g4",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g2g4 h7h6 c1e3",
+      "texto": "Con 4.g4 las blancas echan al caballo de f6 con un avance de peones. El negro responde 4...h6 para recapturar con ...hxg5 si el peón llega a g5. Es una línea afilada, donde el blanco renuncia al desarrollo tranquilo y busca el ataque contra el flanco de rey."
+    }
+  ],
+  "historia": "El esquema del León (...Cbd7, ...Ae7, ...O-O y ...c6) coincide con la variante Hanham de la Philidor. Sistac cuenta que lleva el nombre del mayor James Moore Hanham. Había nacido en Mississippi en 1840 y murió en Nueva York en 1923. Nimzowitsch la apoyó.",
   "planesBlancas": [
     "Atacar el centro negro con f4 antes de ...e5.",
     "Ganar espacio con g4 y g5 para echar al caballo de f6."
@@ -63,7 +92,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5": {
-      "porQue": "Llega a la estructura de la Philidor."
+      "porQue": "FCO la presenta como un camino alternativo a la Philidor, con algunas trampas propias pero menos graves que en 3...Cd7 o 3...Cf6."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1c4": {
       "porQue": "Apunta a f7."
@@ -81,10 +110,10 @@
       "porQue": "Refuerza e4."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1c4 f8e7 e1g1 e8g8 f1e1 c7c6": {
-      "porQue": "Prepara ...b5 o ...d5."
+      "porQue": "Sistac explica que ...c6 apunta a los avances ...b5 y ...a5 y, de paso, abre camino a la dama."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1c4 f8e7 e1g1 e8g8 f1e1 c7c6 a2a4": {
-      "porQue": "Impide ...b5."
+      "porQue": "Corta los avances negros en el flanco de dama. Sistac registra que muchos eligen a4 antes que Te1."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1c4 f8e7 d4e5": {
       "porQue": "Cambia en e5."
@@ -116,7 +145,7 @@
       "inferior": true
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1c4 f8e7 f3g5 e8g8": {
-      "porQue": "Enroca y deja f7 expuesto al sacrificio."
+      "porQue": "Sistac la llama imprescindible: con 6...Tf8?? se pierde la dama. Tras 7.Axf7+ Txf7 8.Ce6 De8 9.Cxc7 Dd8 10.Cxa8 b5, según él, el negro compensa el material."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7 g1f3 e7e5 f1c4 f8e7 f3g5 e8g8 c4f7": {
       "porQue": "Sacrifica en f7 para seguir con Ce6."
@@ -451,6 +480,14 @@
   },
   "fuentes": [
     {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Other 1 e4 e5 Openings», Philidor Defence (pp. 338-339), y «Pirc Defence», 3...Cbd7 (p. 454)"
+    },
+    {
+      "titulo": "Horacio Sistac — Defensa Philidor, línea del Cambio y variante Hanham (Cuadernos de Ajedrez, n.º 64, 2013)",
+      "capitulo": "pp. 1-4, variante Hanham"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -459,7 +496,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 d7d6 d2d4 g8f6 b1c3 b8d7": {
         "ok": true,
