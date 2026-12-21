@@ -56,7 +56,9 @@
       posición queda quieta: podés recorrerla con las flechas, prender Stockfish, jugar desde ahí o tocar «Seguir». Si preferís
       que pase sola a la siguiente, activalo en Ajustes («Pasar solo a la siguiente línea»). En cada curso, la pestaña
       <b>Mapa</b> muestra el árbol de la apertura con sus variantes con nombre: cada rama tiene su posición, su descripción,
-      cuántas de sus líneas ya aprendiste y un botón para ir a su lección. La pestaña <b>Partidas modelo</b> tiene partidas
+      cuántas de sus líneas ya aprendiste y un botón para ir a su lección. En la compu se ve como un árbol dibujado (el grosor
+      de cada rama es cuántas líneas pasan por ahí) o como lista; en el celular, siempre como lista. «Juntar ramas chicas»
+      mete las respuestas raras del rival en una caja «Otras ramas». La pestaña <b>Partidas modelo</b> tiene partidas
       de maestros sacadas de los libros de la biblioteca que siguen esa apertura: el visor arranca donde la partida deja la
       teoría del curso, para ver cómo sigue en el medio juego.
     </p>
