@@ -596,10 +596,6 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
-    },
-    {
-      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 Nf6 Openings», «Trompowsky Attack»"
     }
   ],
   "verificacion": {

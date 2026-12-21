@@ -154,7 +154,7 @@
       "porQueNo": [
         {
           "uci": "e5c6",
-          "texto": "5...Cc6? 6.d5! y el caballo vuelve a ser atacado: el blanco gana espacio con tiempo y recupera buena parte de la compensación (Keiser)."
+          "texto": "5...Cc6? 6.d5! y el caballo vuelve a ser atacado: el blanco gana espacio con tiempo y recupera buena parte de la compensación."
         }
       ]
     },
@@ -757,17 +757,13 @@
       "capitulo": "introducción (recomendaciones por sistema), caps. 1 y 2 (4.Ab5), 4 (Escocesa), 8 (Belgrado), 9 (sistema Glek) y 12 «Unusual Fourth Moves by White» (4.a3)"
     },
     {
-      "titulo": "Paul Keiser — Critical Lines in the Halloween Gambit (UON 13, 2005)",
+      "titulo": "Paul Keiser — Critical Lines in the Halloween Gambit (Unorthodox Openings Newsletter n.º 13, 2005)",
       "capitulo": "introducción, modelo de partida y línea principal 4.Cxe5 Cxe5 5.d4"
     },
     {
       "titulo": "Four Knights Game (Wikipedia en inglés)",
       "url": "https://en.wikipedia.org/wiki/Four_Knights_Game",
       "licencia": "CC BY-SA 4.0"
-    },
-    {
-      "titulo": "Paul Keiser — Critical Lines in the Halloween Gambit (Unorthodox Openings Newsletter n.º 13, 2005)",
-      "capitulo": "introducción, modelo de partida y línea principal 4.Cxe5 Cxe5 5.d4"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -778,7 +774,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 b1c3": {
         "ok": true,
