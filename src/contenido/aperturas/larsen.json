@@ -3,6 +3,35 @@
   "nombre": "Apertura Larsen",
   "raiz": "b2b3",
   "resumen": "Las blancas hacen el fianchetto del alfil de dama de entrada: el alfil en b2 controla e5 y la diagonal larga. Es una apertura hipermoderna: no ocupa el centro con peones sino que lo controla de lejos. La respuesta más directa del negro es ocupar el centro con ...e5.",
+  "organizacion": "La Apertura Larsen mueve primero el peón de b y fianchetta el alfil de dama a b2. Desde allí vigila e5 y la gran diagonal. Es una jugada de flanco: el blanco no ocupa el centro con peones, lo controla desde lejos. FCO sostiene que su atractivo viene justamente de dejar pasar 1...e5: el blanco dispone de muchos modos de hostigar ese peón.\n\nEl árbol se ordena por la respuesta del negro. La rama central es 1...e5. Tras 2.Ab2, el negro puede defender el peón con 2...Cc6 o armar una India de Rey con 2...d6. Contra 2...Cc6 el blanco elige entre 3.e3, que tolera ...d5 y prepara Ab5, y 3.c4, que lleva a una Siciliana invertida. Las demás ramas son 1...d5, 1...Cf6, 1...f5 y 1...c5. Allí se puede transponer a una Réti, a una Bird o a una apertura de peón de dama.\n\nEl hilo común es el alfil de b2, que mira hacia el flanco de rey. Jugadas como e3, c4 o f4 definen después el tratamiento del centro.\n\nPara empezar, mirá la posición crítica 1...e5 2.Ab2 Cc6 3.e3 d5 4.Ab5 Ad6 y después la alternativa 3.c4. Son los dos temperamentos de la apertura: el audaz y el prudente.",
+  "caracterVariantes": [
+    {
+      "nombre": "3.e3 y la posición crítica",
+      "jugadas": "b2b3 e7e5 c1b2 b8c6 e2e3 d7d5 f1b5 f8d6",
+      "texto": "Parece una jugada humilde, pero FCO la considera audaz porque concede ...d5. Tras 4.Ab5 Ad6 el negro ocupa el centro y el blanco debe revelar su plan. La opción más cortante es f4, sobre la cual los libros discrepan. Una más contenida es Cf3 y c4. Hay muy poca teoría consensuada."
+    },
+    {
+      "nombre": "3.c4, Siciliana invertida",
+      "jugadas": "b2b3 e7e5 c1b2 b8c6 c2c4 g8f6 e2e3 d7d5 c4d5 f6d5",
+      "texto": "Es la alternativa prudente: el blanco permanece dentro de una Siciliana invertida, un terreno más conocido. Según FCO, igual resulta polémica. La línea crítica es 3...Cf6 4.e3 d5 5.cxd5 Cxd5, con el negro dueño del centro y el alfil de b2 apuntando contra él."
+    },
+    {
+      "nombre": "2...d6, esquema de India de Rey",
+      "jugadas": "b2b3 e7e5 c1b2 d7d6 e2e3 g8f6 c2c4 g7g6 g1f3",
+      "texto": "Con 2...d6 el negro deja de lado ...d5 y se prepara para fianchettar, como en una India de Rey. El blanco puede responder de dos maneras (FCO). Una es la estrategia de flanco con g3, Ag2 y c4, que arma una Siciliana invertida. La otra es discutir el centro negro de frente, con d4 o con e3 y c4."
+    },
+    {
+      "nombre": "1...Cf6 2.Ab2 g6",
+      "jugadas": "b2b3 g8f6 c1b2 g7g6 c2c4",
+      "texto": "Frente a un esquema de India de Rey, FCO menciona 3.e4, que le da a la partida aire de 1.e4. El curso recoge además 3.c4, que busca una estructura de flanco con el alfil de b2 frente al de g7."
+    },
+    {
+      "nombre": "1...d5 2.Ab2 Cf6 3.e3",
+      "jugadas": "b2b3 d7d5 c1b2 g8f6 e2e3",
+      "texto": "Si el negro se planta en d5, el blanco puede elegir más tarde entre dos rumbos. Con f4 se pasa a una Bird, y con Cf3 a la Réti con b3 que impulsó Nimzowitsch. Según FCO, tras 1.b3 el negro elige su esquema con libertad, aunque conviene que conozca las transposiciones posibles."
+    }
+  ],
+  "historia": "FCO atribuye la difusión de 1.b3 a Nimzowitsch en los años veinte y treinta. También a Larsen en los sesenta, cuando estaba entre los mejores del mundo. De ahí el nombre Ataque Nimzowitsch-Larsen. Larsen bromeaba llamándola Orangután bebé, para subrayar el parentesco con 1.b4.",
   "planesBlancas": [
     "Alfil en b2 contra e5 y la diagonal larga.",
     "Desarrollo flexible: e3, Cf3, c4 o f4 según lo que haga el negro."
@@ -223,7 +252,7 @@
       "inferior": true
     },
     "b2b3 e7e5 c1b2 b8c6 e2e3 g8f6 f1b5 d7d6 g1e2": {
-      "porQue": "Desarrolla."
+      "porQue": "Contra ...d6, FCO sugiere esta maniobra para seguir con d4 o f4 y atacar el peón de e5."
     },
     "b2b3 e7e5 c1b2 b8c6 e2e3 g8f6 f1b5 d7d6 g1e2 c8d7": {
       "porQue": "Desarrolla."
@@ -239,7 +268,7 @@
       "inferior": true
     },
     "b2b3 e7e5 c1b2 d7d6 e2e3 g7g6 d2d4": {
-      "porQue": "Golpea el centro."
+      "porQue": "Desafía de frente el centro negro. Según FCO, es la alternativa a la estrategia de flanco con g3, Ag2 y c4."
     },
     "b2b3 e7e5 c1b2 d7d6 e2e3 g7g6 d2d4 b8d7": {
       "porQue": "Desarrolla."
@@ -365,6 +394,9 @@
     "b2b3 b7b5": {
       "porQue": "Una rareza.",
       "inferior": true
+    },
+    "b2b3 g8f6 c1b2 g7g6 e2e4": {
+      "porQue": "Contra ...g6, el blanco puede ocupar el centro con peones. Según FCO, la partida adquiere así un aire de 1.e4."
     }
   },
   "fuentes": [
@@ -386,7 +418,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "b2b3": {
         "ok": true,
@@ -823,6 +855,10 @@
       "b2b3 b7b5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) prefiere e5: +0,2 contra −0,4 (marcada como inferior pero jugable)"
+      },
+      "b2b3 g8f6 c1b2 g7g6 e2e4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
       }
     }
   }

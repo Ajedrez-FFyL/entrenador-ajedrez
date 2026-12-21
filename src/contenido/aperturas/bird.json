@@ -9,6 +9,35 @@
   "nombre": "Apertura Bird",
   "raiz": "f2f4",
   "resumen": "Las blancas controlan e5 con el peón de f: es una Holandesa con colores invertidos. Da juego de ataque en el flanco de rey, a costa de debilitar el propio rey. Contra 1...e5 (Gambito From) hay que conocer la trampa de Dh4+.",
+  "organizacion": "La Bird (1.f4) controla e5 con el peón de f, igual que la Holandesa pero con colores cambiados y un tiempo de más. El blanco renuncia a parte de la seguridad de su rey y obtiene a cambio juego de ataque en ese flanco. Según FCO, su público natural son los jugadores de club y no los grandes maestros. La excepción fue Larsen, que la sacaba como arma sorpresa.\n\nEl árbol se ordena por la respuesta del negro. La más natural es 1...d5, que lleva a estructuras de Holandesa. Si el blanco sigue con g3, se llega a una Leningrado invertida, y ahí vive el Sistema del Oso Polar de Danielsen. Si sigue con e3 y b3, el alfil de dama se instala en la gran diagonal. La respuesta 1...e5 es el Gambito From: el negro entrega un peón para atacar al rey blanco con ...Dh4+. Con 1...Cf6, 1...c5 y 1...g6 el blanco suele jugar e4 o transponer; contra 1...c5, FCO indica una transposición a la Siciliana.\n\nPara empezar, estudiá 1...d5 2.Cf3 Cf6 3.g3, la estructura central de la Bird, y luego el Gambito From. En ambos casos conviene prestar atención a lo que debilita f4: la diagonal a7-g1 y la casilla h4.",
+  "caracterVariantes": [
+    {
+      "nombre": "Leningrado invertida",
+      "jugadas": "f2f4 d7d5 g1f3 g8f6 g2g3 g7g6 f1g2 f8g7 e1h1 e8h8 d2d3 c7c5",
+      "texto": "Es la variante Leningrado de la Holandesa con los colores cambiados. FCO toma como base la posición que sigue a 6...c5, donde el blanco puede elegir entre 7.Cc3, 7.c3 y 7.De1. Los temas son los mismos que en la Holandesa: preparar e4 y vigilar la diagonal a7-g1. Importa más entender la estructura y los planes que memorizar variantes."
+    },
+    {
+      "nombre": "Sistema del Oso Polar",
+      "jugadas": "f2f4 d7d5 g1f3 g7g6 g2g3 f8g7 f1g2 g8f6 e1h1 e8h8 d2d3 c7c5 c2c3 b8c6 b1a3",
+      "texto": "Danielsen lo pulió durante quince años con partidas propias, pensándolo para quien prefiere posiciones originales a una ventaja teórica demostrable. La meta es instalar un peón en e4. Si el negro cambia en e4, el blanco queda algo mejor y no teme los cambios de damas. Si mantiene la tensión, sigue e5. Ante ...e5 se empuja f5, que abre la columna f. El alfil de c1 es la pieza de difícil ubicación."
+    },
+    {
+      "nombre": "3.e3 y el plan con b3",
+      "jugadas": "f2f4 d7d5 g1f3 g8f6 e2e3 g7g6 b2b3",
+      "texto": "Con 3.e3 el blanco no busca el Stonewall, que resultaría demasiado pasivo, sino un juego más agresivo que aproveche su tiempo de más. FCO plantea dos caminos. Uno es el esquema de la Holandesa clásica (Ae2, O-O, d3 y De1). El otro es el fianchetto del alfil de dama con b3 y Ab2. Larsen ensayó 4.b4, que frena ...c5 y ...Cc6."
+    },
+    {
+      "nombre": "Gambito From",
+      "jugadas": "f2f4 e7e5 f4e5 d7d6 e5d6 f8d6 g1f3 g7g5",
+      "texto": "El negro sacrifica un peón para abrir líneas contra el rey blanco. Después de 3.exd6 Axd6 acecha un mate que arranca con ...Dh4+, aunque 4.Cf3 lo neutraliza sin esfuerzo. La posición sigue siendo delicada. Para FCO exige temple e inventiva a los dos bandos. El negro puede continuar con el agresivo 4...g5 o con 4...Cf6. Si el blanco contesta 2.e4, ofrece él mismo un Gambito de Rey."
+    },
+    {
+      "nombre": "1...c5 2.e4",
+      "jugadas": "f2f4 c7c5 e2e4 b8c6 g1f3 g7g6",
+      "texto": "Si el negro responde 1...c5, el blanco juega 2.e4 y la partida pasa a una Siciliana con f4 ya jugado. Según FCO, la misma transposición se produce con 2.Cf3 g6 3.e4 o con 2...Cc6 3.e4. El peón de f adelantado marca el carácter de la posición."
+    }
+  ],
+  "historia": "Según FCO, la apertura lleva el nombre del inglés Henry Bird (1830-1908), que la adoptó como jugada habitual. Él decía que, después de seis años lejos del tablero, no recordaba las aperturas más conocidas. También se la llamó Ataque Holandés.",
   "planesBlancas": [
     "Fianchetto (Cf3, g3, Ag2) o Stonewall (d4, e3).",
     "Controlar e5 y atacar en el flanco de rey."
@@ -247,7 +276,7 @@
       "porQue": "Gana espacio en el flanco de dama."
     },
     "f2f4 d7d5 g1f3 g7g6 g2g3 f8g7 f1g2 g8f6 e1g1 e8g8 d2d3 c7c5 c2c3": {
-      "porQue": "Controla d4 y prepara Da4 o e4."
+      "porQue": "Danielsen valora que este peón limite al caballo de c6 y al alfil de g7. También deja libre la diagonal d1-a4 para la dama. A cambio, d3 pierde protección."
     },
     "f2f4 d7d5 g1f3 g7g6 g2g3 f8g7 f1g2 g8f6 e1g1 e8g8 d2d3 c7c5 c2c3 b8c6": {
       "porQue": "Desarrolla."
@@ -262,7 +291,7 @@
       "porQue": "El caballo va a c2."
     },
     "f2f4 d7d5 g1f3 g7g6 g2g3 f8g7 f1g2 g8f6 e1g1 e8g8 d2d3 c7c5 c2c3 b8c6 b1a3 a8b8 f3e5": {
-      "porQue": "El caballo ocupa e5."
+      "porQue": "Cuando el negro se prepara para avanzar ...b5 con ...Tb8, Danielsen recomienda este salto de caballo, porque falta tiempo para armar e4 con Dc2."
     },
     "f2f4 d7d5 g1f3 g7g6 g2g3 f8g7 f1g2 g8f6 e1g1 e8g8 d2d3 c7c5 c2c3 b8c6 b1a3 a8b8 f3e5 d8c7": {
       "porQue": "Desarrolla la dama."
@@ -461,6 +490,10 @@
     },
     "f2f4 b7b5": {
       "porQue": "Una rareza."
+    },
+    "f2f4 d7d5 g1f3 g7g6 g2g3 f8g7 f1g2 g8f6 e1g1 e8g8 d2d3 c7c5 c2c3 b8c6 b1a3 f8e8 f3h4": {
+      "porQue": "Danielsen la considera típica del Oso Polar. En vez de frenar el plan del negro, el blanco lanza el suyo contra el flanco de rey. Si el negro responde ...e5, f5 resulta fuerte. Stockfish prefiere 9.Dc2.",
+      "inferior": true
     }
   },
   "fuentes": [
@@ -486,7 +519,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "f2f4": {
         "ok": true,
@@ -1019,6 +1052,10 @@
       "f2f4 b7b5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "f2f4 d7d5 g1f3 g7g6 g2g3 f8g7 f1g2 g8f6 e1g1 e8g8 d2d3 c7c5 c2c3 b8c6 b1a3 f8e8 f3h4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18) prefiere Dc2: −0,2 contra −0,7 (marcada como inferior pero jugable)"
       }
     }
   }

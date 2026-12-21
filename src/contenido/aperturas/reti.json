@@ -4,6 +4,40 @@
   "nombre": "Apertura Réti",
   "raiz": "g1f3 d7d5",
   "resumen": "Hipermoderna: las blancas no ocupan el centro, lo atacan desde el costado con c4 y el fianchetto. Muy flexible: puede transponer a una Catalana, una Inglesa o un Gambito de Dama.",
+  "organizacion": "La Réti parte de 1.Cf3 d5. Las blancas no ocupan el centro: lo vigilan desde los costados y esperan para elegir su plan. Lo que reparte las ramas es la segunda jugada blanca, porque cada una anticipa una estructura distinta.\n\nCon 2.c4 las blancas atacan d5 de frente. El negro puede aceptar el desafío con ...d4, una Benoni con colores invertidos. También puede apoyar el centro con ...c6 o ...e6, o tomar con ...dxc4. Con 2.g3 el plan es más flexible. El alfil sale a g2 y recién después el blanco decide entre c4, d4 o d3 con e4. Esta última lleva a un Ataque Indio de Rey. Con 2.b3 el blanco juega un esquema de flanco puro, con Ab2. Con 2.d4 se pasa a una apertura de peón de dama.\n\nFCO distingue dos usos de 1.Cf3. Uno es sostener la estrategia de flanco hasta el final. El otro es entrar por una puerta lateral a las variantes favoritas de peón de dama. De ahí las transposiciones a la Catalana, la Eslava o la Tarrasch. Conviene saber adónde conduce cada orden de jugadas.\n\nPara empezar, mirá 2.g3 Cf6 3.Ag2 y los esquemas con ...c6 y ...e6, que muestran el fianchetto y los tres planes del blanco. Después estudiá 2.c4 d4 y 2.c4 c6, donde las ideas son más concretas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Benoni invertida, 2.c4 d4",
+      "jugadas": "g1f3 d7d5 c2c4 d5d4 g2g3",
+      "texto": "Es una Benoni con los colores cambiados, y según FCO la teoría la miró siempre con recelo. Contra el peón adelantado hay tres recursos. Uno es 3.e3, para atacarlo de inmediato. Otro es 3.b4 con Ab2, para cercarlo. El tercero es 3.g3, que deja más margen. El negro gana espacio, pero ese peón puede volverse un objetivo."
+    },
+    {
+      "nombre": "Lasker y Capablanca contra ...c6",
+      "jugadas": "g1f3 d7d5 c2c4 c7c6 b2b3 g8f6 g2g3 c8f5",
+      "texto": "Con 3.b3 el blanco cubre c4 antes de que lo tomen, y ...dxc4 deja de ser una captura limpia. La variante Lasker, o de Nueva York, saca el alfil negro a f5; nació en una partida de 1924 contra Réti. Capablanca introdujo en 1925 la salida ...Ag4. Para el negro la posición es compacta; para el blanco, el centro se prepara con e4 o con b4 tras mucha maniobra."
+    },
+    {
+      "nombre": "2.c4 dxc4",
+      "jugadas": "g1f3 d7d5 c2c4 d5c4 d1a4",
+      "texto": "El negro suelta la tensión central y adapta su desarrollo a la forma en que el blanco recupere el peón. Para FCO, esa recuperación puede ser 3.Da4+ seguida de g3, 3.Ca3 con Cxc4, o 3.e3, que suele transponer a un Gambito de Dama Aceptado. Intentar retener el peón con ...b5 pierde ante a4."
+    },
+    {
+      "nombre": "2.g3 y Ataque Indio de Rey",
+      "jugadas": "g1f3 d7d5 g2g3 g8f6 f1g2 e7e6 e1h1 f8e7 d2d3 e8h8 b1d2 c7c5 e2e4",
+      "texto": "La partida pasa a un Ataque Indio de Rey: d3, Cbd2 y e4, con el alfil en g2. La misma posición se alcanza desde la Réti, la Francesa o la Siciliana. FCO recuerda que estuvo de moda en los años sesenta. El avance e5 le da espacio en el flanco de rey, y el blanco puede desentenderse casi del otro lado."
+    },
+    {
+      "nombre": "Grünfeld invertida",
+      "jugadas": "g1f3 d7d5 g2g3 c7c5 f1g2 b8c6 d2d4",
+      "texto": "Con 4.d4 las blancas juegan una Grünfeld a la inversa, y el tiempo de más del alfil en g2 se hace sentir. FCO advierte que la réplica ...cxd4 y ...e5 deja al negro mal parado tras Cxc6 y c4. Lo más seguro es desarrollar con ...Cf6 y ...e6, y llegar así a una Catalana o a una Tarrasch. Hay más contacto central que en el resto de 2.g3."
+    },
+    {
+      "nombre": "Esquema de Nimzowitsch, 2.b3",
+      "jugadas": "g1f3 d7d5 b2b3 g8f6 c1b2",
+      "texto": "Es flanco en estado puro: Ab2, e3 y, cuando conviene, Ab5 contra un caballo en c6. Según FCO, Nimzowitsch la defendió en los años veinte, y casi no exige conocer teoría ni transposiciones. Las respuestas más comunes son ...c5 y ...Cf6. Las líneas están poco definidas y dependen de la creatividad de cada bando."
+    }
+  ],
+  "historia": "Según FCO, 1.Cf3 se consideraba irregular hasta que Richard Réti (1889-1929) la usó con éxito en 1923 y 1924 y escribió artículos para defenderla. Así, de a poco, la apertura terminó llevando su nombre.",
   "planesBlancas": [
     "c4 contra d5, fianchetto con g3 y Ag2, a veces b3 y Ab2.",
     "Contra ...d4, expansión con e3 o b4."
@@ -148,7 +182,7 @@
       ]
     },
     "g1f3 d7d5 g2g3 c7c5 f1g2": {
-      "porQue": "Completa el fianchetto antes de decidir el plan central."
+      "porQue": "Completa el fianchetto antes de decidir el plan central. Si el negro responde con ...c5, FCO lo compara con jugar una apertura de peón de dama con los colores cambiados. Al blanco le quedan tres planes por decidir: c4, d4 o d3 con e4."
     },
     "g1f3 d7d5 g2g3 c7c5 f1g2 b8c6": {
       "porQue": "Desarrolla y prepara ...e5."
@@ -732,6 +766,12 @@
     "g1f3 d7d5 c2c4 b7b5": {
       "porQue": "Según Stockfish es un error: era mejor 2... d4 (+0,1 contra −1,7, para el bando que juega).",
       "error": true
+    },
+    "g1f3 d7d5 g2g3 g8f6 f1g2 e7e6 e1g1 f8e7 d2d3": {
+      "porQue": "Prepara Cbd2 y e4, el esquema del Ataque Indio de Rey. Para FCO, la ventaja de espacio que trae e5 puede ser peligrosa para el rey negro. El negro busca juego avanzando en el flanco de dama."
+    },
+    "g1f3 d7d5 c2c4 d5c4 d1a4": {
+      "porQue": "Recupera el peón con jaque. Si el negro responde ...Cd7, FCO propone 4.g3: se puede demorar la captura en c4, porque el fianchetto aprovecha la diagonal h1-a8 abierta."
     }
   },
   "fuentes": [
@@ -753,7 +793,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "g1f3": {
         "ok": true,
@@ -1662,6 +1702,14 @@
       "g1f3 d7d5 c2c4 b7b5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) confirma el error: pierde 0.321"
+      },
+      "g1f3 d7d5 g2g3 g8f6 f1g2 e7e6 e1g1 f8e7 d2d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): 0,0 para el bando que mueve"
+      },
+      "g1f3 d7d5 c2c4 d5c4 d1a4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,0 para el bando que mueve"
       }
     }
   }
