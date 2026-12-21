@@ -207,7 +207,7 @@
       ]
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1g1 e8g8 d1e2": {
-      "porQue": "Prepara e4 para ganar espacio; a cambio, la casilla b4 quedó en manos del negro."
+      "porQue": "El plan sigue siendo el «centro ideal»: se amenaza e4 de inmediato. Con 8...Cbd7 en lugar de enrocar, 9.De2 también es natural, pero 9.Db3 a5 10.Ca2 Ae7 11.Cc3 Ab4 es una repetición forzada, y 9...Db6 10.e4 resulta muy teórica y peligrosa (Shaw)."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1g1 e8g8 f3h4": {
       "porQue": "Busca cambiar el alfil de f5."
@@ -1743,13 +1743,10 @@
     "d2d4 d7d5 c2c4 c7c6 c4d5 c6d5 b1c3 g8f6 f2f3 b8c6": {
       "porQue": "Desarrolla."
     },
-    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1h1 e8h8 d1e2": {
-      "porQue": "El plan sigue siendo el «centro ideal»: se amenaza e4 de inmediato. Con 8...Cbd7 en lugar de enrocar, 9.De2 también es natural, pero 9.Db3 a5 10.Ca2 Ae7 11.Cc3 Ab4 es una repetición forzada, y 9...Db6 10.e4 resulta muy teórica y peligrosa (Shaw)."
-    },
-    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1h1 e8h8 d1e2 f5g6": {
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1g1 e8g8 d1e2 f5g6": {
       "porQue": "Vigila e4: la jugada inmediata 10.e4 falla ante 10...Axc3 (Shaw)."
     },
-    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1h1 e8h8 d1e2 f5g6 f3e5 b8d7 e5g6 h7g6 c3a2": {
+    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1g1 e8g8 d1e2 f5g6 f3e5 b8d7 e5g6 h7g6 c3a2": {
       "porQue": "Una jugada de aspecto extraño que es una manera ingeniosa de preparar e3-e4: el caballo deja c3 y sale de la clavada. 12.e4 inmediato falla ante 12...Cb6 (Shaw)."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 a7a6 e2e3": {
@@ -1807,7 +1804,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-21",
     "resultados": {
       "d2d4 d7d5 c2c4 c7c6": {
         "ok": true,
@@ -3893,15 +3890,11 @@
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
       },
-      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1h1 e8h8 d1e2": {
-        "ok": true,
-        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
-      },
-      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1h1 e8h8 d1e2 f5g6": {
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1g1 e8g8 d1e2 f5g6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
       },
-      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1h1 e8h8 d1e2 f5g6 f3e5 b8d7 e5g6 h7g6 c3a2": {
+      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 d5c4 a2a4 c8f5 e2e3 e7e6 f1c4 f8b4 e1g1 e8g8 d1e2 f5g6 f3e5 b8d7 e5g6 h7g6 c3a2": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
       },

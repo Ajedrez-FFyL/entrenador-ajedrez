@@ -160,7 +160,7 @@
       "porQue": "Lo más flexible: desarrolla sin apurarse a recuperar el peón y no ofrece blancos al contraataque."
     },
     "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1g1 a7a6": {
-      "porQue": "La línea principal: prepara ...b5 y ...Ab7, y espera un mejor momento para cambiar en d4."
+      "porQue": "La línea principal de las blancas con e3. Ahora la decisión es si impedir ...b5 con 7.a4, lo que lleva a un grupo de líneas teóricas, o seguir desarrollándose y dejarle la libertad al peón de b, que lleva a otro grupo (Shaw)."
     },
     "d2d4 d7d5 c2c4 d5c4 e2e4": {
       "porQue": "Toma el centro con los dos peones. Shaw la prefiere por lógica (y confiesa que era la que más lo complicaba cuando jugaba con negras); otra ventaja que le ve es que no obliga a memorizar tanta teoría forzada como otras líneas del Gambito de Dama, porque en las primeras jugadas las blancas tienen varias continuaciones razonables. El negro tiene cuatro respuestas respetables (...e5, ...Cf6, ...Cc6, ...c5) con planes muy distintos, pero con una idea en común: no dejar el centro blanco intacto."
@@ -562,7 +562,7 @@
       "porQue": "La línea principal: el caballo ataca el alfil y se retira sin tapar nada."
     },
     "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1g1 a7a6 a2a4": {
-      "porQue": "Impide ...b5, la expansión normal del negro. A cambio, no ayuda al desarrollo y debilita la casilla b4 (Buckley)."
+      "porQue": "Impide ...b5 y deja al negro sin su expansión en el flanco de dama. Es el camino de las blancas que prefieren control y poco riesgo (Shaw)."
     },
     "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1g1 a7a6 a2a4 b8c6": {
       "porQue": "Con b4 debilitada, el caballo rinde más en c6 que en d7: desde ahí puede saltar a b4 y presiona d4."
@@ -1317,7 +1317,7 @@
       "porQue": "Recupera el peón."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8g8 e2e3 c7c5 d4c5 e7c5 d1c2": {
-      "porQue": "Controla e4 y apunta a h7 junto con el alfil de f4."
+      "porQue": "La jugada crítica, aunque 8.cxd5 es razonable y evita mucha teoría pesada (Shaw). La dama defiende c4 y prepara el desarrollo del flanco de dama."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8g8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6": {
       "porQue": "Desarrolla."
@@ -2860,7 +2860,7 @@
       "porQue": "Recaptura."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8g8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1c1": {
-      "porQue": "Enroca largo."
+      "porQue": "Una línea con mucha teoría. Enrocar largo parece arriesgado cuando el negro puede abrir columnas tan fácilmente en ese flanco, pero las blancas cuentan con llegar antes con su ataque (Shaw)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8g8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1c1 c5e7": {
       "porQue": "Retira el alfil."
@@ -3130,7 +3130,7 @@
       "porQue": "Ataca el alfil."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8g8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1c1 c5e7 h2h4": {
-      "porQue": "Avanza contra el enroque."
+      "porQue": "Con enroques opuestos las blancas tienen que jugar con mucha energía, o el ataque negro llega primero. h4 apoya Cg5 y convierte g5 en un puesto de avanzada por razones tácticas; una alternativa igual de agresiva es 11.g4 (Shaw)."
     },
     "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8g8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1c1 c5e7 h2h4 a7a6": {
       "porQue": "Prepara ...b5."
@@ -3366,22 +3366,7 @@
     "d2d4 d7d5 c2c4 d5c4 e2e3 e7e5": {
       "porQue": "La respuesta que evita el desarrollo flexible de las blancas y suele llevar a posiciones de peón aislado en d4 (Shaw)."
     },
-    "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6": {
-      "porQue": "La línea principal de las blancas con e3. Ahora la decisión es si impedir ...b5 con 7.a4, lo que lleva a un grupo de líneas teóricas, o seguir desarrollándose y dejarle la libertad al peón de b, que lleva a otro grupo (Shaw)."
-    },
-    "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6 a2a4": {
-      "porQue": "Impide ...b5 y deja al negro sin su expansión en el flanco de dama. Es el camino de las blancas que prefieren control y poco riesgo (Shaw)."
-    },
-    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2": {
-      "porQue": "La jugada crítica, aunque 8.cxd5 es razonable y evita mucha teoría pesada (Shaw). La dama defiende c4 y prepara el desarrollo del flanco de dama."
-    },
-    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1a1": {
-      "porQue": "Una línea con mucha teoría. Enrocar largo parece arriesgado cuando el negro puede abrir columnas tan fácilmente en ese flanco, pero las blancas cuentan con llegar antes con su ataque (Shaw)."
-    },
-    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1a1 c5e7 h2h4": {
-      "porQue": "Con enroques opuestos las blancas tienen que jugar con mucha energía, o el ataque negro llega primero. h4 apoya Cg5 y convierte g5 en un puesto de avanzada por razones tácticas; una alternativa igual de agresiva es 11.g4 (Shaw)."
-    },
-    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 c4d5 f6d5 c3d5 e6d5 a2a3": {
+    "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8g8 e2e3 c7c5 d4c5 e7c5 c4d5 f6d5 c3d5 e6d5 a2a3": {
       "porQue": "Una variante mucho más tranquila: el negro queda con un peón aislado en d5, pero como puede jugar ...d4 sin dificultad, la posición suele terminar en una igualdad sin vida. Las blancas avanzan su mayoría de cuatro contra tres en el flanco de rey con h3, g4 y f4 (Shaw)."
     }
   },
@@ -3428,7 +3413,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-21",
     "resultados": {
       "d2d4 d7d5 c2c4": {
         "ok": true,
@@ -7622,27 +7607,7 @@
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
       },
-      "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6": {
-        "ok": true,
-        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
-      },
-      "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4 c7c5 e1h1 a7a6 a2a4": {
-        "ok": true,
-        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
-      },
-      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2": {
-        "ok": true,
-        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
-      },
-      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1a1": {
-        "ok": true,
-        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
-      },
-      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 d1c2 b8c6 a2a3 d8a5 e1a1 c5e7 h2h4": {
-        "ok": true,
-        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
-      },
-      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8h8 e2e3 c7c5 d4c5 e7c5 c4d5 f6d5 c3d5 e6d5 a2a3": {
+      "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 c1f4 e8g8 e2e3 c7c5 d4c5 e7c5 c4d5 f6d5 c3d5 e6d5 a2a3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
       }

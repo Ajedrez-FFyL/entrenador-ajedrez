@@ -128,7 +128,7 @@
       "porQue": "Variante Clásica: desarrollo sencillo. Después vienen Ae2 y Cd2-c4 contra d6."
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 g1f3 f8g7 f1e2 e8g8 e1g1 f8e8 f3d2": {
-      "porQue": "El caballo va a c4 a presionar d6, la debilidad del negro."
+      "porQue": "Protege e4 y, sobre todo, abre el camino del caballo a c4, donde presionará d6. FCO ve en ese traslado la idea central de las blancas en la Variante Clásica."
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 g1f3 f8g7 f1e2 e8g8 e1g1 a7a6 a2a4 c8g4": {
       "porQue": "Cambia el alfil por el caballo para aliviar la falta de espacio."
@@ -678,14 +678,11 @@
     "d2d4 g8f6 c2c4 c7c5 d4c5 e7e6 b1c3": {
       "porQue": "Desarrolla."
     },
-    "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 f1e2 f6e8": {
+    "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8g8 f1e2 f6e8": {
       "porQue": "Raetsky y Chetverik la llaman jugada clave de la Benoni Checa. El caballo deja f6 y se encamina a g7 tras ...g6, para que el negro pueda preparar ...f5. Si las blancas cambian en f5, el negro recupera con el peón g y forma una pareja de peones en e5 y f5."
     },
-    "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 h2h3 f6e8 f1d3": {
+    "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8g8 h2h3 f6e8 f1d3": {
       "porQue": "Las blancas preparan g4 para ganar espacio en el flanco de rey y dificultar ...f5. Raetsky y Chetverik recomiendan no abrir el flanco de dama ni aceptar el peón de b5. Es una carrera de ataques, y cuanto más se juega en el flanco de rey, más rápido llega el ataque."
-    },
-    "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 g1f3 f8g7 f1e2 e8h8 e1h1 f8e8 f3d2": {
-      "porQue": "Protege e4 y, sobre todo, abre el camino del caballo a c4, donde presionará d6. FCO ve en ese traslado la idea central de las blancas en la Variante Clásica."
     }
   },
   "fuentes": [
@@ -711,7 +708,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "resultados": {
       "d2d4 g8f6 c2c4 c7c5": {
         "ok": true,
@@ -1505,17 +1502,13 @@
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
       },
-      "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 f1e2 f6e8": {
+      "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8g8 f1e2 f6e8": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −1,3 para el bando que mueve"
       },
-      "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 h2h3 f6e8 f1d3": {
+      "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8g8 h2h3 f6e8 f1d3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +1,4 para el bando que mueve"
-      },
-      "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 g1f3 f8g7 f1e2 e8h8 e1h1 f8e8 f3d2": {
-        "ok": true,
-        "detalle": "Stockfish (prof. 18): +0,7 para el bando que mueve"
       }
     }
   }
