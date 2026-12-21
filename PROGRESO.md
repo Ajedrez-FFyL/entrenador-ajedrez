@@ -2,12 +2,14 @@
 
 Resumen para retomar el trabajo en cualquier sesión. El detalle de métodos y herramientas está en `CLAUDE.md`.
 
-## Fase A8 — «Sobre la apertura» en los cursos que faltan (2026-12-17, tanda chica)
+## Fase A8 — «Sobre la apertura» en los 77 cursos que faltaban (2026-12-17 a 2026-12-21)
 
-- Hechos: Alekhine, Escandinava, Pirc, Moderna y Nimzowitsch (textos de la pestaña y 14 notas de libros: 8 nuevas y 6 mejoradas). Faltan 72 cursos; la tanda grande espera la decisión de Mati.
-- Método: leer la sección de FCO y la introducción del libro de la familia, escribir con estructura y palabras propias, comparar cada texto con la fuente y reescribir lo que la siga de cerca, comprobar que las líneas citadas sean legales y correr `SOLO_NUEVAS=1 node scripts/verificar-explicaciones.ts 18 <cursos>`.
-- El control de copia de esta tanda lo hizo quien escribió los textos, no un revisor aparte.
-- Nimzowitsch no tiene `historia`: FCO no cuenta el origen del nombre.
+- Hechos los 77: tanda chica (Alekhine, Escandinava, Pirc, Moderna, Nimzowitsch) el 17/12 y los 72 restantes en 12 grupos. Cada curso tiene `organizacion`, `caracterVariantes`, `historia` cuando un libro la cuenta y 2 a 5 notas de libros nuevas o mejoradas. Los 96 cursos tienen ahora la pestaña completa.
+- Método (en `datos-privados/a8/METODO.md`, privado): leer FCO y los libros de la familia en `datos-privados/biblioteca/textos/`, escribir con estructura y palabras propias, comprobar las líneas con `datos-privados/a8/lineas.ts` y correr `SOLO_NUEVAS=1 node scripts/verificar-explicaciones.ts 18 <cursos>`. Lo que Stockfish no confirma queda como opinión del autor o con `inferior` y «Stockfish prefiere…».
+- Control de copia: en los 72, un revisor aparte (`datos-privados/a8/REVISION.md`) comparó cada texto con su fuente, reescribió lo que la seguía de cerca (entre 6 y 15 pasajes por curso) y sacó o corrigió datos sin respaldo (nombres de variantes inventados, atribuciones a un autor equivocado, fechas). La tanda chica la controló quien la escribió.
+- Siciliana general: Smith-Morra y Gran Premio salen de sus variantes porque tienen curso propio.
+- Notas con enroque: la app busca las claves con el rey a g1/c1 (`e1g1`). 51 claves de nueve cursos estaban como rey a torre (`e1h1`) y no se mostraban; se normalizaron. En Eslava, Gambito de Dama, GDR Cambio, GDR Clásico y Semieslava eran la versión de libros (tanda del 30/11) de notas cortas con la otra clave: quedó la de libros. El enroque en `caracterVariantes.jugadas` sigue como rey a torre, que la app acepta.
+- Para mirar: el `porQueNo` de cuatro-caballos que atribuye a Keiser «5...Cc6? 6.d5!» no está en su libro (Keiser trata 5...Cc6 como línea principal); evans y ataque-torre/trompowsky tienen FCO repetido en `fuentes`; Jobava, Grob, 1.e3, Mikenas e India Antigua tienen poco o ningún libro propio.
 
 ## Fase A4 — Módulo «Estrategia» (2026-11-30, PR en borrador)
 
