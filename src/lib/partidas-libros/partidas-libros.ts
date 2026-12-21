@@ -16,7 +16,19 @@ export interface PartidaLibro {
   /** Comentario después de la media jugada n (1 = después de la primera jugada de las blancas). */
   comentarios?: Record<number, string>
   fuente: Fuente
+  /**
+   * Otros libros de la biblioteca que traen la misma partida. La partida se guarda una sola vez (en
+   * `fuente`); en la lista de cada uno de estos libros aparece como referencia que lleva a ella.
+   */
+  tambienEn?: Fuente[]
 }
+
+/** Si la partida está en ese libro, sea como fuente o como referencia. */
+export const estaEnLibro = (p: PartidaLibro, titulo: string) =>
+  p.fuente.titulo === titulo || (p.tambienEn ?? []).some((f) => f.titulo === titulo)
+
+/** Todos los libros donde está la partida: primero el que la guarda. */
+export const librosDe = (p: PartidaLibro): Fuente[] => [p.fuente, ...(p.tambienEn ?? [])]
 
 let promesa: Promise<PartidaLibro[]> | undefined
 export function cargarPartidasLibros(): Promise<PartidaLibro[]> {
