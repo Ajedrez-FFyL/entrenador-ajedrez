@@ -3,6 +3,40 @@
   "nombre": "Gambito de Rey",
   "raiz": "e2e4 e7e5 f2f4",
   "resumen": "Las blancas ofrecen el peón de f para desviar el peón negro de e5 y abrir la columna f contra f7. Es una de las aperturas más agudas: con buen juego el negro iguala, pero los errores se pagan enseguida. El negro puede aceptarlo (...exf4) o rehusarlo (...Ac5, ...d5).",
+  "organizacion": "El Gambito de Rey nace con 2.f4, y el curso entero responde a una pregunta: ¿acepta el negro el peón? Las blancas quieren abrir la columna f y dominar el centro. A cambio, debilitan la diagonal h4-e1 de su rey. Para FCO, el tema único es la lucha entre la iniciativa y la ventaja material.\n\nLa rama más grande es 2...exf4, el gambito aceptado. El blanco casi siempre juega 3.Cf3, que impide ...Dh4+. El negro define el carácter de la partida con la tercera jugada. 3...g5 es la clásica y lleva al Kieseritzky, al Muzio y al Allgaier. 3...d5 es la Variante Moderna, que busca el centro. 3...d6 (Fischer) y 3...h6 (Becker) preparan ...g5 en mejores condiciones, y 3...Ae7 es la Cunningham. Las alternativas blancas son 3.Ac4, el Gambito de Alfil, y 3.Cc3.\n\nSi el negro rehúsa tiene dos caminos principales. Con 2...Ac5 llega al Gambito rehusado clásico, y con 2...d5 al Contragambito Falkbeer. Otras segundas jugadas, como 2...Cc6, 2...Df6 o 2...Dh4+, son más raras y aparecen sobre todo como trampas o errores.\n\nConviene empezar por 2...exf4 3.Cf3 y por las ideas que ordenan todo el árbol. El negro sostiene f4 con ...g5 o ...d6 y golpea el centro con ...d5. El blanco recupera con d4 y Axf4, o abre el flanco de rey con g3. Después se pasa al Falkbeer y a las líneas rehusadas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Gambito Kieseritzky: 3...g5 4.h4 g4 5.Ce5",
+      "jugadas": "e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 h2h4 g5g4 f3e5",
+      "texto": "El blanco golpea la cadena de peones con h4 y coloca el caballo en e5. El negro tiene un peón de más, pero con el flanco de rey debilitado. A cambio, las blancas cuentan con espacio y con la casilla f4 para sus piezas. Para FCO, 5...Cf6 es lo tradicional y 5...d6 una opción más reciente que gana terreno."
+    },
+    {
+      "nombre": "Gambito Muzio: 4.Ac4 g4 5.O-O",
+      "jugadas": "e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 f1c4 g5g4 e1h1 g4f3 d1f3",
+      "texto": "Acá el blanco ya no ofrece un peón sino una pieza, con la idea de abrir líneas contra el rey. FCO la ubica entre las teorías más antiguas y dice que jamás se halló una refutación. La jugada más exigente es 6...Df6, a la que sigue 7.e5!? Hoy el negro suele esquivarlo con 4...Ag7."
+    },
+    {
+      "nombre": "Variante Moderna: 3...d5",
+      "jugadas": "e2e4 e7e5 f2f4 e5f4 g1f3 d7d5 e4d5 g8f6 f1c4",
+      "texto": "El negro lucha por el centro sin debilitar su flanco de rey con jugadas como ...g5. FCO recuerda que en el siglo XX se la recomendó como vía sencilla hacia el equilibrio, y matiza esa idea. La línea actual es 5.Ac4 Cxd5, con el blanco apostando al desarrollo rápido y a ceder otro peón."
+    },
+    {
+      "nombre": "Defensa Fischer: 3...d6",
+      "jugadas": "e2e4 e7e5 f2f4 e5f4 g1f3 d7d6 d2d4 g7g5 g2g3",
+      "texto": "Con ...d6 el negro prepara ...g5 en mejores condiciones: tras 5.h4 g4 el caballo no puede ir a e5. Aun así, FCO dice que la rara retirada 6.Cg1 no apaga el ataque blanco. Shaw prefiere 5.g3 y opina que tras 5.h4 g4 el blanco ya no consigue igualar."
+    },
+    {
+      "nombre": "Contragambito Falkbeer: 2...d5",
+      "jugadas": "e2e4 e7e5 f2f4 d7d5 e4d5 e5e4 d2d3 g8f6",
+      "texto": "El negro ignora el peón y entrega otro para ocupar el centro. El peón de e4 incomoda a las blancas, que deben jugar con cuidado. Según FCO, el análisis profundo dejó la iniciativa negra algo corta, y la versión original perdió terreno. La alternativa 3...c6, de Nimzowitsch, se puso de moda hacia 1985."
+    },
+    {
+      "nombre": "Rehusado clásico: 2...Ac5",
+      "jugadas": "e2e4 e7e5 f2f4 f8c5 g1f3 d7d6 c2c3",
+      "texto": "El negro rehúsa y ubica el alfil en la diagonal a7-g1, sin salirse de lo habitual en 1.e4 e5. Según FCO, el blanco tiene dos planes. Uno es 4.c3, para seguir con d4, ganar un tiempo y cerrar esa diagonal. El otro es desarrollar con 4.Cc3 sin preocuparse por el enroque."
+    }
+  ],
+  "historia": "Según FCO, el Gambito de Rey vivió su mejor época a comienzos del siglo XIX. Entonces competía con la Italiana por ser la apertura más jugada. Después el ajedrez posicional lo fue desplazando.",
   "planesBlancas": [
     "Centro fuerte con d4 tras recuperar o ignorar el peón, desarrollo rápido y ataque sobre f7 por la columna f.",
     "Contra ...g5, minar la cadena negra con h4."
@@ -123,7 +157,7 @@
     },
     "e2e4 e7e5 f2f4 d7d5 e4d5 e5e4": {
       "inferior": true,
-      "porQue": "La idea original de Falkbeer (1851): el peón de e5 avanza como una cuña que corta en dos la posición blanca y deja débiles las casillas detrás de f4. Fue muy temida en el siglo XIX, pero hoy Stockfish prefiere 3...exf4.",
+      "porQue": "La idea original de Falkbeer (1850): el peón de e5 avanza como una cuña que corta en dos la posición blanca y deja débiles las casillas detrás de f4. Fue muy temida en el siglo XIX, pero hoy Stockfish prefiere 3...exf4.",
       "porQueNo": [
         {
           "uci": "d8d5",
@@ -212,7 +246,7 @@
       ]
     },
     "e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 f1c4 g5g4 e1g1 g4f3 d1f3 d8f6": {
-      "porQue": "La defensa clásica: la dama se opone a la del blanco y defiende f7 y f4.",
+      "porQue": "La defensa clásica: la dama se opone a la del blanco y defiende f7 y f4. FCO la tiene por la réplica más exigente al Muzio. Las blancas responden con 7.e5!?, otro peón en la hoguera, para aumentar la velocidad del ataque.",
       "porQueNo": [
         {
           "uci": "d8e7",
@@ -613,7 +647,7 @@
       "porQue": "Echa al caballo de e5."
     },
     "e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 h2h4 g5g4 f3e5 g8f6 f1c4 d7d5": {
-      "porQue": "Devuelve el peón para ganar tiempo contra el alfil."
+      "porQue": "Devuelve el peón para ganar tiempo contra el alfil. FCO insiste en que, en el Kieseritzky, el negro debe frenar la iniciativa blanca y no preocuparse por conservar el peón extra. Con 7.exd5 Ad6 se llega a una de las posiciones centrales de la línea."
     },
     "e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 h2h4 g5g4 f3e5 g8f6 f1c4 d7d5 e4d5": {
       "porQue": "Toma el peón."
@@ -1184,12 +1218,18 @@
     },
     "e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 f1c4 g5g4 f3e5 d8h4 e1f1 f4f3": {
       "porQue": "Abre el flanco de rey blanco."
+    },
+    "e2e4 e7e5 f2f4 e5f4 g1f3 d7d5 e4d5 g8f6 f1c4": {
+      "porQue": "Hoy es la línea principal según FCO. El blanco permite ...Cxd5 y juega por desarrollo, aun a costa de otro peón. Ganó terreno desde 1990, cuando se empezó a desconfiar de las viejas 5.c4 y 5.Ab5+, que provocan ...c6."
+    },
+    "e2e4 e7e5 f2f4 e5f4 g1f3 h7h6 d2d4 g7g5 g2g3": {
+      "porQue": "El blanco renuncia a recuperar el peón y busca solo la iniciativa. En esta variante el golpe g3 es clave, según FCO. Shaw lo cuenta entre sus grandes planes para las blancas, sobre todo con el rey en el flanco de dama."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«King's Gambit»"
+      "capitulo": "«King's Gambit»: aceptado (clásica, Moderna, Fischer, Becker, Cunningham, Gambito de Alfil) y rehusado (Falkbeer, 2...Ac5)"
     },
     {
       "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 2 (Quality Chess, 2012)",
@@ -1202,7 +1242,7 @@
     },
     {
       "titulo": "John Shaw — The King's Gambit (Quality Chess, 2013)",
-      "capitulo": "caps. 1 a 3, 7, 11, 13, 15, 18 y 21"
+      "capitulo": "prefacio y «Positional Themes»; caps. 1 a 3, 7, 8, 11, 13, 15, 16, 18 y 21"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -1217,7 +1257,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 f2f4": {
         "ok": true,
@@ -2558,6 +2598,14 @@
       "e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 f1c4 g5g4 f3e5 d8h4 e1f1 f4f3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +1,0 para el bando que mueve"
+      },
+      "e2e4 e7e5 f2f4 e5f4 g1f3 d7d5 e4d5 g8f6 f1c4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "e2e4 e7e5 f2f4 e5f4 g1f3 h7h6 d2d4 g7g5 g2g3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
       }
     }
   }

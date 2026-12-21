@@ -3,6 +3,35 @@
   "nombre": "Gambito Danés",
   "raiz": "e2e4 e7e5 d2d4 e5d4 c2c3",
   "resumen": "Las blancas entregan uno o dos peones para desarrollar los alfiles en c4 y b2, apuntando a f7 y g7. Si el negro acepta todo y no se defiende con precisión, el ataque es muy peligroso. La forma más simple de neutralizarlo es devolver material a tiempo con ...d5.",
+  "organizacion": "El curso arranca en 1.e4 e5 2.d4 exd4 3.c3. Todo lo que sigue depende de una decisión del negro: qué hacer con el peón que le ofrecen. Las blancas no buscan recuperarlo por la vía normal. Lo ceden a cambio de tiempo, con la idea de apuntar los dos alfiles contra el flanco de rey.\n\nLa primera elección parte el árbol en dos. Con 3...d5 el negro devuelve el peón enseguida, abre el centro y llega a una posición parecida a la Escocesa. Con 3...dxc3 acepta, y entonces las blancas pueden ofrecer un segundo peón con 4.Ac4. Si el negro vuelve a tomar (4...cxb2 5.Axb2), queda con dos peones de más frente a un blanco con dos alfiles activos.\n\nDesde esa posición el negro elige otra vez. Puede desarrollar con 5...Cf6, que para Stockfish es lo más preciso. Puede dar jaque con 5...Ab4+. O puede devolver material con 5...d5 y 6.Axd5 Cf6 7.Axf7+, una secuencia que conviene saber bien porque deja poco margen.\n\nLo que une todas las ramas es una carrera. Las blancas quieren abrir líneas antes de que el negro termine de desarrollarse, y el negro quiere devolver el material justo a tiempo. Conviene empezar por 3...d5, que FCO y Alterman presentan como una defensa simple y sólida. Después se pasa a la línea con dos peones de más, para ver cómo se frena el ataque.",
+  "caracterVariantes": [
+    {
+      "nombre": "3...d5: devolver el peón enseguida",
+      "jugadas": "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3",
+      "texto": "Es el camino más simple y el que recomiendan FCO y Alterman. El negro devuelve el peón y recibe a cambio una posición cómoda. Tras 4.exd5 Dxd5 5.cxd4 Cc6 6.Cf3 aparece una estructura conocida de la Escocesa, con un peón aislado en d4 para el blanco. Con ...Ag4 y ...Ab4+ el negro termina de desarrollarse sin sufrir. Es una partida tranquila."
+    },
+    {
+      "nombre": "Aceptar dos peones: 3...dxc3 4.Ac4 cxb2 5.Axb2",
+      "jugadas": "e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2",
+      "texto": "La posición típica del gambito. Las blancas dieron dos peones y tienen los alfiles en c4 y b2 apuntando a f7 y g7. Siguen Cc3, Cge2 o Dd2 y la apertura de la columna e o de la f. El negro está material arriba, pero su rey queda expuesto si se demora en desarrollar."
+    },
+    {
+      "nombre": "5...Cf6: la defensa más precisa",
+      "jugadas": "e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2 g8f6",
+      "texto": "Para Stockfish es la mejor quinta jugada del negro. El caballo sale con tiempo, cubre el flanco de rey y prepara ...d5 para devolver el material cuando convenga. Las blancas siguen con ventaja de desarrollo, pero ya no cuentan con una amenaza directa y el negro puede enrocar con relativa tranquilidad."
+    },
+    {
+      "nombre": "5...Ab4+: ganar un tiempo con jaque",
+      "jugadas": "e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2 f8b4",
+      "texto": "El alfil negro sale con jaque y obliga a las blancas a tapar, sin devolver material. Es la manera de ganar un tiempo en el desarrollo. Las alternativas ...De7 y ...Ch6 no sirven: el desarrollo blanco con Cc3, Cge2 o Cd2 es demasiado rápido. Las blancas siguen con la iniciativa y el negro debe ocuparse pronto de su flanco de rey."
+    },
+    {
+      "nombre": "5...d5: devolver material",
+      "jugadas": "e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2 d7d5 c4d5 g8f6 d5f7",
+      "texto": "La devolución clásica: el negro cede un peón para abrir su alfil de c8 y cortar la diagonal del alfil blanco. Tras 6.Axd5 Cf6 7.Axf7+ Rxf7 8.Dxd8 Ab4+ desaparecen las damas y se llega a un final parejo. Stockfish prefiere 5...Cf6, pero esta es la línea que más claramente neutraliza el ataque."
+    }
+  ],
+  "historia": "Según FCO, hacia 1900 el Gambito Danés (3.c3 dxc3 4.Ac4 cxb2 5.Axb2) tuvo muchos seguidores. Perdió atractivo cuando se comprobó que el negro se defiende con facilidad devolviendo el peón con 3...d5.",
   "planesBlancas": [
     "Alfiles en c4 y b2 contra el enroque negro.",
     "Desarrollo rápido y columnas abiertas."
@@ -23,7 +52,7 @@
   "trampas": [],
   "notas": {
     "e2e4 e7e5 d2d4 e5d4 c2c3": {
-      "porQue": "Gambito Danés: entrega peones para desarrollar los alfiles contra el rey negro.",
+      "porQue": "Presta uno o dos peones a cambio de piezas activas. Aguilera lo cita como ejemplo de la táctica de ceder material para ganar tiempos. Seirawan agrega que rinde sobre todo contra rivales principiantes.",
       "inferior": true
     },
     "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5": {
@@ -134,13 +163,13 @@
       "porQue": "Tapa el jaque."
     },
     "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3 c8g4 f1e2 f8b4 b1c3 g4f3": {
-      "porQue": "Cambia el alfil por el caballo."
+      "porQue": "Cambia el alfil por el caballo de f3 y prepara ...Dc4. Alterman la presenta como la idea central de su recomendación."
     },
     "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3 c8g4 f1e2 f8b4 b1c3 g4f3 e2f3": {
-      "porQue": "Recaptura."
+      "porQue": "Recupera la pieza con el alfil, que queda mirando hacia c6. Desde ahí presiona el caballo negro y prepara el cambio de damas que sigue."
     },
     "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3 c8g4 f1e2 f8b4 b1c3 g4f3 e2f3 d5c4": {
-      "porQue": "La dama presiona c3."
+      "porQue": "Con la dama en c4 el rey blanco no puede enrocar y c3 y d4 quedan bajo presión. Alterman concluye que a las blancas solo les queda cambiar damas, con un final parejo."
     },
     "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3 c8g4 f1e2 f8b4 b1c3 g4f3 e2f3 d5c4 f3c6": {
       "porQue": "Cambia el alfil por el caballo con jaque."
@@ -159,6 +188,9 @@
     },
     "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3 c8g4 f1e2 f8b4 b1c3 g4f3 e2f3 d5c4 f3c6 b7c6 d1e2 c4e2 e1e2 e8c8": {
       "porQue": "Enroca largo."
+    },
+    "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3 c8g4": {
+      "porQue": "Alterman recomienda esta clavada: desarrolla el alfil con tiempo y prepara ...Ab4+ y el cambio por el caballo de f3."
     }
   },
   "fuentes": [
@@ -175,12 +207,24 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 2 (Quality Chess, 2012)",
+      "capitulo": "«Other Systems after 1.e4 e5», parte 1, apartado «The Danish Gambit»"
+    },
+    {
+      "titulo": "Yasser Seirawan — Winning Chess Openings (Everyman)",
+      "capitulo": "cap. 3, «Classical King Pawn Openings» (Danish Gambit)"
+    },
+    {
+      "titulo": "Ricardo Aguilera — El espíritu de la apertura (3.ª ed., Madrid, 1973)",
+      "capitulo": "I, 9 «Apertura del Centro»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 d2d4 e5d4 c2c3": {
         "ok": true,
@@ -341,6 +385,10 @@
       "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3 c8g4 f1e2 f8b4 b1c3 g4f3 e2f3 d5c4 f3c6 b7c6 d1e2 c4e2 e1e2 e8c8": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,0 para el bando que mueve"
+      },
+      "e2e4 e7e5 d2d4 e5d4 c2c3 d7d5 e4d5 d8d5 c3d4 b8c6 g1f3 c8g4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
       }
     }
   }

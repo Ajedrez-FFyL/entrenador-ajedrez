@@ -3,6 +3,40 @@
   "nombre": "Otras partidas abiertas (1.e4 e5)",
   "raiz": "e2e4 e7e5",
   "resumen": "Lo que queda de 1.e4 e5 fuera de la Española y la Italiana: las terceras jugadas blancas tranquilas (Ae2, d3, g3, c4), el juego del centro con 2.d4, los intentos tempranos de dama (2.Dh5, 2.De2) y las respuestas poco comunes del negro en la segunda jugada (2...d5, 2...f6, 2...De7, 2...Df6, 2...Ac5). Cada una de las que tienen curso propio (Escocesa, Petrov, Philidor, Gambito de Rey…) se estudia en su tarjeta; acá quedan las demás.",
+  "organizacion": "Este curso reúne lo que queda de 1.e4 e5 después de separar las aperturas con tarjeta propia. Son la Española, la Italiana, la Escocesa, la Petrov, la Philidor y el Gambito de Rey, entre otras. Por eso no tiene un tema único. Se ordena según quién se aparta del camino común, y en qué jugada.\n\nEl primer grupo son las segundas jugadas blancas distintas de 2.Cf3 y de las que tienen curso propio. 2.d4 es la Partida del Centro: tras 2...exd4 el blanco recupera con 3.Dxd4, que expone la dama a ...Cc6, o desarrolla con 3.Cf3. 2.Dh5 y 2.De2 sacan la dama temprano para amenazar f7 o proteger e4. Jugadas como 2.d3, 2.c3 o 2.f3 son rarezas.\n\nEl segundo grupo son las terceras jugadas tranquilas después de 2.Cf3 Cc6: 3.Ae2, 3.d3, 3.g3 y 3.c4. Para FCO, ni 3.Ae2 ni 3.d3 ni 3.g3 despertaron jamás la atención de la teoría oficial. En el árbol, el negro suele responder con ...Cf6 y ...d5. El tercer grupo son las respuestas poco comunes del negro a 2.Cf3: 2...d5 (Contragambito Elefante), 2...f6, 2...De7, 2...Df6 y 2...Ac5. Según Stockfish, casi todas son errores, y el curso muestra cómo castigarlas.\n\nPara empezar conviene mirar la Partida del Centro, que tiene una teoría reconocible, y después los sistemas tranquilos con 3.Ae2 y 3.d3.",
+  "caracterVariantes": [
+    {
+      "nombre": "Partida del Centro: 2.d4 exd4 3.Dxd4",
+      "jugadas": "e2e4 e7e5 d2d4 e5d4 d1d4 b8c6 d4e3 g8f6 b1c3 f8b4 c1d2 e8h8 e1a1 f8e8",
+      "texto": "La dama recupera el peón en d4, y ...Cc6 la obliga a moverse otra vez. FCO y Seirawan dan la misma línea principal: 4.De3 Cf6 5.Cc3 Ab4 6.Ad2 O-O 7.O-O-O Te8. Allí el blanco tiene el centro y un posible ataque por el flanco de rey, mientras el negro apunta a e4. Alterman ve el defecto de la apertura en los tiempos que gasta la dama."
+    },
+    {
+      "nombre": "Sistema tranquilo: 3.Ae2 y 4.d3",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1e2 g8f6 d2d3 d7d5 b1d2 f8c5",
+      "texto": "El blanco desarrolla el alfil de forma modesta, defiende e4 con un peón y prepara c3 y d4. FCO ubica estas jugadas fuera de la teoría oficial. El negro ocupa el centro con ...d5 y desarrolla el alfil en c5. Son partidas de maniobras, donde cuentan los planes y los cambios de piezas más que las variantes concretas."
+    },
+    {
+      "nombre": "Fianchetto: 3.g3",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 g2g3 g8f6 d2d3 d7d5 e4d5 f6d5 f1g2 f8c5",
+      "texto": "El blanco prepara el fianchetto y sostiene e4 con d3. El negro golpea con ...d5, y después de exd5 Cxd5 Ag2 Ac5 los dos bandos enrocan y el blanco desarrolla con Cc3. FCO incluye 3.g3 entre las jugadas sin interés oficial de la teoría. Es una posición flexible, donde cada bando elige su plan según la respuesta del otro."
+    },
+    {
+      "nombre": "Dama errante: 2.Dh5",
+      "jugadas": "e2e4 e7e5 d1h5 b8c6 f1c4 g7g6 h5f3 g8f6",
+      "texto": "La dama sale temprano y amenaza Ac4 y Dxf7#. El negro tapa con 2...Cc6 y echa a la dama con ...g6. Después de 4.Df3 Cf6, el negro desarrolla ganando tiempos sobre ella y queda con ventaja de desarrollo. Stockfish juzga que 2.Dh5 es algo inferior a las segundas jugadas habituales."
+    },
+    {
+      "nombre": "Contragambito Elefante: 2...d5",
+      "jugadas": "e2e4 e7e5 g1f3 d7d5 e4d5 e5e4 d1e2 g8f6",
+      "texto": "El negro entrega un peón para abrir el centro. Después de 3.exd5 e4, el peón echa al caballo y la dama de e2 clava el peón de e4 para ganarlo con Cc3. Tras 4...Cf6 5.Cc3 Ae7 6.Cxe4, el blanco conserva un peón de más. Stockfish considera esta idea algo inferior."
+    },
+    {
+      "nombre": "Defensa Damiano: 2...f6",
+      "jugadas": "e2e4 e7e5 g1f3 f7f6 f3e5 f6e5 d1h5 g7g6 h5e5 d8e7 e5h8",
+      "texto": "Con 2...f6 el negro cree proteger e5, pero debilita la diagonal de su rey. Tras 3.Cxe5 fxe5 4.Dh5+, tapar con ...g6 pierde un peón y, después de 5.Dxe5+ De7 6.Dxh8, también la torre de h8. Para Stockfish, 2...f6 es un error, y la mejor jugada era 2...Cc6. FCO la menciona solo para dejar constancia."
+    }
+  ],
+  "historia": "Purser, Jensen y Pape ubican la primera aparición impresa del Contragambito Elefante en el Traité de Lausana, de fines del siglo XVII. Mencionan también que Staunton lo trató en su Handbook de 1847. FCO cuenta que Pedro Damiano, portugués y autor que da nombre a 2...f6, en realidad rechazaba esa jugada.",
   "planesBlancas": [
     "Ocupar el centro y desarrollar rápido: las blancas tienen la iniciativa en casi todas estas líneas.",
     "Castigar los intentos prematuros de dama del rival."
@@ -101,7 +135,7 @@
       "porQue": "Desarrolla atacando e4, que el blanco dejó sin defensa."
     },
     "e2e4 e7e5 g1f3 b8c6 f1e2": {
-      "porQue": "Desarrolla de forma modesta: prepara d4 o d3 sin comprometerse."
+      "porQue": "FCO agrupa 3.Ae2 con 3.d3 y 3.g3: nunca hubo interés oficial en ellas. Esta jugada prepara d3 o d4 sin comprometerse."
     },
     "e2e4 e7e5 g1f3 b8c6 f1e2 g8f6": {
       "porQue": "Desarrolla y ataca e4."
@@ -142,7 +176,7 @@
       "porQue": "Desarrolla atacando a la dama."
     },
     "e2e4 e7e5 d2d4 e5d4 d1d4 b8c6 d4e3": {
-      "porQue": "La dama se retira a e3, desde donde sigue mirando el centro."
+      "porQue": "Según Alterman, el gran problema de la Partida del Centro es que la dama pierde dos tiempos en el desarrollo. Desde e3 sigue vigilando el centro y permite enrocar largo."
     },
     "e2e4 e7e5 d2d4 e5d4 d1d4 b8c6 d4e3 g8f6": {
       "porQue": "Desarrolla y ataca e4."
@@ -207,7 +241,7 @@
       "inferior": true
     },
     "e2e4 e7e5 g1f3 f7f6": {
-      "porQue": "Según Stockfish es un error: era mejor 2... Cc6 (−0,3 contra −2,1, para el bando que juega).",
+      "porQue": "Según Stockfish es un error: era mejor 2... Cc6 (−0,3 contra −2,1, para el bando que juega). FCO agrega que Pedro Damiano, de quien toma el nombre la jugada, la desaconsejaba.",
       "error": true
     },
     "e2e4 e7e5 g1f3 f7f6 f3e5": {
@@ -280,7 +314,7 @@
       "porQue": "Enroca."
     },
     "e2e4 e7e5 d2d4 e5d4 d1d4 b8c6 d4e3 g8f6 b1c3 f8b4 c1d2 e8g8 e1c1": {
-      "porQue": "Enroca largo."
+      "porQue": "Como la dama ya salió, las blancas pueden enrocar largo y jugar al ataque. FCO recomienda no inquietarse por la presión sobre e4 y seguir con Ac4 o Dg3; proteger con f3 permite ...d5."
     },
     "e2e4 e7e5 d2d4 e5d4 d1d4 b8c6 d4e3 g8f6 b1c3 f8b4 c1d2 e8g8 e1c1 f8e8": {
       "porQue": "Presiona el peón de e4 por la columna e."
@@ -523,7 +557,8 @@
       "capitulo": "«Ruy Lopez» (Exchange Variation, Open Variation) e «Italian Game» (Giuoco Piano, Giuoco Pianissimo)"
     },
     {
-      "titulo": "Purser, Jensen y Pape — Elephant Gambit (Blackmar Press, 1997)"
+      "titulo": "Purser, Jensen y Pape — Elephant Gambit (Blackmar Press, 1997)",
+      "capitulo": "introducción (historia del gambito) y secciones sobre 2...d5"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -533,12 +568,24 @@
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
       "capitulo": "«Ruy Lopez» (Steinitz Defence) e «Italian Game» (Giuoco Pianissimo)"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Other 1 e4 e5 Openings» (terceras jugadas tranquilas, Damiano, Partida del Centro)"
+    },
+    {
+      "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 2 (Quality Chess, 2012)",
+      "capitulo": "«Other Systems after 1.e4 e5», apartado «The Center Game»"
+    },
+    {
+      "titulo": "Yasser Seirawan — Winning Chess Openings (Everyman)",
+      "capitulo": "cap. 3, «Classical King Pawn Openings» (Center Game)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5": {
         "ok": true,

@@ -3,6 +3,40 @@
   "nombre": "Partida Vienesa",
   "raiz": "e2e4 e7e5 b1c3",
   "resumen": "Las blancas desarrollan el caballo de dama antes que el de rey para dejar libre el peón de f: la idea original es jugar f4, un Gambito de Rey con una pieza más desarrollada. Hoy también se juega de forma tranquila con Ac4 o g3. Contra el gambito, la respuesta clave del negro es contraatacar en el centro con ...d5.",
+  "organizacion": "Todo el curso gira alrededor de una idea. Las blancas desarrollan el caballo de dama antes que el de rey para dejar libre el peón de f. Después de 1.e4 e5 2.Cc3 el negro tiene varias segundas jugadas. Según FCO, hoy las principales son 2...Cf6 y 2...Cc6. Con 2...Ac5 o 2...d6 se llega a posiciones más calmadas o a otras aperturas.\n\nContra 2...Cf6, FCO plantea tres planes blancos: 3.f4, 3.Ac4 y 3.g3. Cada uno abre una rama. Con 3.f4 d5 4.fxe5 Cxe4 se llega al Gambito Vienés. La pregunta es cómo sacar al caballo de e4: con 5.Cf3, la más segura según Lane, con 5.d3 (Oxford) o con 5.Df3. Con 3.Ac4 el negro puede tomar en e4 y enfrentar 4.Dh5. Ahí elige entre 5...Ae7, la continuación segura, y 5...Cc6, la puerta de la Frankenstein-Dracula. Con 3.g3 el juego es más lento: fianchetto y f4 más adelante.\n\nLas tres ramas comparten la tensión alrededor de f4 y e4. El negro suele responder con ...d5, y el blanco tiene que decidir si lo permite o si lo ataca. También se repite el juego con transposiciones: la Vienesa pasa con facilidad al Gambito de Rey rehusado o a la Apertura del Alfil.\n\nPara empezar conviene estudiar 3.f4 d5 4.fxe5 Cxe4 5.Cf3, que muestra el plan central de la apertura. Después se pueden mirar las ramas con 3.Ac4 y 3.g3.",
+  "caracterVariantes": [
+    {
+      "nombre": "Gambito Vienés: 3.f4 d5 4.fxe5 Cxe4 5.Cf3",
+      "jugadas": "e2e4 e7e5 b1c3 g8f6 f2f4 d7d5 f4e5 f6e4 g1f3",
+      "texto": "Las blancas abren la columna f y el negro contragolpea con ...d5. Todo gira en torno al caballo de e4, que hay que desalojar sin perder desarrollo. Lane considera 5.Cf3 la manera más segura. El plan blanco, según FCO, es sacarlo con d4 y Ad3. El negro suele responder 5...Ae7, enrocar y atacar e5 con ...f6."
+    },
+    {
+      "nombre": "Variante Oxford: 5.d3",
+      "jugadas": "e2e4 e7e5 b1c3 g8f6 f2f4 d7d5 f4e5 f6e4 d2d3 e4c3 b2c3",
+      "texto": "Con 5.d3 el blanco quiere desalojar de una vez al caballo de e4, y el juego se vuelve complicado. Lane aconseja al negro cambiar en c3 y orientarse a un medio juego más tranquilo. Para FCO, 5.d3 cede algo: después de 6.bxc3 el avance 6...d4 le quita al blanco el apoyo de d4 para su peón de e5."
+    },
+    {
+      "nombre": "3.Ac4 Cxe4 4.Dh5",
+      "jugadas": "e2e4 e7e5 b1c3 g8f6 f1c4 f6e4 d1h5 e4d6 c4b3 f8e7",
+      "texto": "El negro toma en e4 porque, si 4.Cxe4, sigue ...d5 y recupera la pieza. La respuesta peligrosa es 4.Dh5, con amenaza de mate en f7. Después de 4...Cd6 5.Ab3, el negro tiene el camino seguro con 5...Ae7. La alternativa 5...Cc6 lleva a la Frankenstein-Dracula, donde Stockfish ve ventaja blanca."
+    },
+    {
+      "nombre": "3.Ac4 Cc6 4.d3 Ac5 5.f4",
+      "jugadas": "e2e4 e7e5 b1c3 g8f6 f1c4 b8c6 d2d3 f8c5 f2f4 d7d6 g1f3",
+      "texto": "Con 5.f4 se llega a un Gambito de Rey rehusado, que también puede surgir desde la Apertura del Alfil. Lane lo ubica entre las posiciones críticas de la Vienesa. El negro suele clavar con 6...Ag4. El blanco responde con 7.Ca4, la versión moderna: ahorra el tiempo que cuesta 7.h3 y apunta al alfil de c5."
+    },
+    {
+      "nombre": "3.g3: el fianchetto",
+      "jugadas": "e2e4 e7e5 b1c3 g8f6 g2g3 d7d5 e4d5 f6d5 f1g2 d5c3",
+      "texto": "Es el plan más tranquilo. El negro golpea con ...d5 y, tras 4.exd5 Cxd5 5.Ag2, el blanco presiona el centro desde la gran diagonal. Más adelante puede minar los peones negros con d4 o con d3 y Cd2, que abre la diagonal del alfil. FCO dice que esta variante se puso de moda hacia el año 2000."
+    },
+    {
+      "nombre": "2...Cc6 3.g3: Variante Paulsen",
+      "jugadas": "e2e4 e7e5 b1c3 b8c6 g2g3 f8c5 f1g2",
+      "texto": "Con el caballo ya en c6, el negro pierde las ideas ...d5 y ...c6 contra 3.g3, como indica FCO. Lo normal es 3...Ac5 4.Ag2 Cf6, posición que también se alcanza por 2...Cf6 3.g3 Ac5 4.Ag2 Cc6. La partida es lenta y posicional, y la ruptura f4 sigue como idea central."
+    }
+  ],
+  "historia": "Según FCO, la Vienesa ganó independencia en la segunda mitad del siglo XIX, y entonces se entendía 2.Cc3 como paso previo a 3.f4. Cien años después el foco pasó a 3.Ac4, con la que Larsen cosechó buenos resultados en las décadas de 1950 y 1960. Lane cuenta que primero se llamó «partida de Hamppe», por el suizo Carl Hamppe, y que un folleto de 1893 consolidó el nombre actual.",
   "planesBlancas": [
     "Gambito vienés (f4): abrir la columna f y atacar f7.",
     "Con Ac4, presión sobre f7 y juego tranquilo con d3.",
@@ -441,6 +475,18 @@
     },
     "e2e4 e7e5 b1c3 d7d6 f2f4 g8f6 g1f3 e5f4": {
       "porQue": "Toma en f4."
+    },
+    "e2e4 e7e5 b1c3 g8f6 f1c4 b8c6 d2d3 f8c5 f2f4": {
+      "porQue": "Para Lane, es una de las posiciones más críticas de la Vienesa, y conviene conocerla antes de elegir 3.Ac4. Se trata de un Gambito de Rey rehusado, al que también se llega por la Apertura del Alfil."
+    },
+    "e2e4 e7e5 b1c3 g8f6 f1c4 b8c6 d2d3 f8c5 f2f4 d7d6 g1f3 c8g4 c3a4": {
+      "porQue": "Lane la presenta como el enfoque moderno, que ahorra el tiempo que cuesta 7.h3. El caballo va tras el alfil de c5, que impide el enroque corto. Según el mismo autor, en esta línea las blancas suelen quedar mejor."
+    },
+    "e2e4 e7e5 b1c3 g8f6 f2f4 d7d5 f4e5 f6e4 d2d3 e4c3 b2c3 d5d4": {
+      "porQue": "Con el peón en d4, el blanco no puede apuntalar e5 mediante d4. Por eso FCO ve en 5.d3 una concesión menor."
+    },
+    "e2e4 e7e5 b1c3 g8f6 f2f4 d7d5 f4e5 f6e4 g1f3 f8e7 d2d4 e8g8 f1d3 f7f5 e5f6 e7f6": {
+      "porQue": "FCO marca esta recaptura como la precisa: si las blancas toman dos veces en e4, caen en ...Te8 y pierden una pieza. Con el alfil en f6 el negro sostiene el equilibrio."
     }
   },
   "fuentes": [
@@ -450,7 +496,7 @@
     },
     {
       "titulo": "Gary Lane — Vienna Game (Everyman, 2000)",
-      "capitulo": "cap. 1 «2...Cf6 3.f4 d5» (introducción)"
+      "capitulo": "caps. 1 a 5 (introducciones y partidas: 3.f4 d5, 3.Ac4 Cxe4 y 3.Ac4 Cc6)"
     },
     {
       "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 2 (Quality Chess, 2012)",
@@ -465,12 +511,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Gary Lane — The Bishop's Opening Explained (Batsford, 2004)",
+      "capitulo": "cap. 6 «Vienna Copycat» (historia del nombre)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 b1c3": {
         "ok": true,
@@ -971,6 +1021,22 @@
       "e2e4 e7e5 b1c3 d7d6 f2f4 g8f6 g1f3 e5f4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,7 para el bando que mueve"
+      },
+      "e2e4 e7e5 b1c3 g8f6 f1c4 b8c6 d2d3 f8c5 f2f4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,0 para el bando que mueve"
+      },
+      "e2e4 e7e5 b1c3 g8f6 f1c4 b8c6 d2d3 f8c5 f2f4 d7d6 g1f3 c8g4 c3a4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "e2e4 e7e5 b1c3 g8f6 f2f4 d7d5 f4e5 f6e4 d2d3 e4c3 b2c3 d5d4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,6 para el bando que mueve"
+      },
+      "e2e4 e7e5 b1c3 g8f6 f2f4 d7d5 f4e5 f6e4 g1f3 f8e7 d2d4 e8g8 f1d3 f7f5 e5f6 e7f6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
       }
     }
   }
