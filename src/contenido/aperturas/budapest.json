@@ -3,6 +3,35 @@
   "nombre": "Gambito Budapest",
   "raiz": "d2d4 g8f6 c2c4 e7e5",
   "resumen": "El negro entrega el peón de e5 para desarrollarse rápido. Tras 3.dxe5 Cg4 ataca el peón y casi siempre lo recupera; a cambio, las blancas suelen quedarse con más espacio o con la pareja de alfiles. La línea más seria es la Rubinstein, 4.Af4, donde hay que conocer la trampa de Kieninger.",
+  "organizacion": "El curso parte de 1.d4 Cf6 2.c4 e5. El negro regala un peón para sacar a las blancas de la teoría conocida. Según FCO, el golpe táctico depende de ellas. Aparece si buscan refutar el gambito y se aferran al peón. Se diluye si lo devuelven y desarrollan con sencillez. En ese caso pueden aspirar a una pequeña ventaja de posición. Quien juega el Budapest debe sentirse cómodo, en lo técnico y en lo mental, con los dos escenarios.\n\nTras 3.dxe5, el negro elige dónde ir con el caballo. 3...Cg4 es la línea principal. 3...Ce4 es el Gambito Fajarowicz, todavía más afilado, donde el negro ni siquiera piensa en recuperar el peón.\n\nEn la línea principal, el árbol se ordena según cómo trate el blanco el peón de más. 4.Af4 es la forma más prudente de retenerlo y 4.Cf3 lo devuelve. 4.f4 lo protege de manera radical, y 4.e4 lo deja a su suerte para desarrollar rápido. Tras 4.Af4 Cc6 5.Cf3, las blancas deben decidir entre 6.Cc3, la más ambiciosa, y 6.Cbd2, un desarrollo sencillo y sólido.\n\nConviene empezar por 4.Af4 y 5.Cf3, la posición más importante según FCO, y dejar 4.e4 y el Fajarowicz para el final.",
+  "caracterVariantes": [
+    {
+      "nombre": "4.Af4 y 6.Cc3",
+      "jugadas": "d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 c1f4 b8c6 g1f3 f8b4 b1c3",
+      "texto": "Las blancas protegen el peón de más y eligen el camino más ambicioso, 6.Cc3. Si el negro cambia con 6...Axc3+ 7.bxc3 De7, tienen 8.Dd5. A cambio del peón, el negro consigue líneas abiertas para sus piezas y una estructura dañada en el flanco de dama blanco. Según FCO, es de las variantes más viejas del Budapest y todavía le falta claridad teórica."
+    },
+    {
+      "nombre": "6.Cbd2",
+      "jugadas": "d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 c1f4 b8c6 g1f3 f8b4 b1d2 d8e7 e2e3 g4e5",
+      "texto": "La opción sólida: 6.Cbd2 esquiva los peones doblados y apuesta a un desarrollo simple. Tras 6...De7 7.e3 Cgxe5, el alfil blanco de f4 está activo y el negro de b4 rinde poco. Según FCO, resulta una versión mejorada de la línea con 4.Cf3. La partida es más tranquila."
+    },
+    {
+      "nombre": "4.e4 Cxe5 5.f4",
+      "jugadas": "d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 e2e4 g4e5 f2f4 e5c6",
+      "texto": "Las blancas se desentienden del peón y apuestan a un centro amplio y a un desarrollo veloz. Tras 4...Cxe5 5.f4, con 5...Cec6 o 5...Cg6, FCO considera incierto si ese centro resultará fuerte o frágil. Es la rama más aguda de la línea principal."
+    },
+    {
+      "nombre": "4.Cf3 Ac5",
+      "jugadas": "d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 g1f3 f8c5 e2e3 b8c6 b1c3 g4e5",
+      "texto": "Es la manera modesta de devolver el peón. El negro lo recupera sin esfuerzo con 4...Ac5, y tras 5.e3 Cc6 6.Cc3 Cgxe5 la partida se aquieta. FCO nota que el negro tiene aquí menos para atacar que contra 4.e4, pero también menos de qué preocuparse. Las blancas pueden aspirar a una pequeña ventaja de posición."
+    },
+    {
+      "nombre": "Gambito Fajarowicz",
+      "jugadas": "d2d4 g8f6 c2c4 e7e5 d4e5 f6e4 g1f3 f8b4 c1d2 e4d2 b1d2 b8c6 a2a3 b4d2 d1d2",
+      "texto": "Con 3...Ce4 el negro renuncia a recuperar el peón y apuesta a amenazas difusas sobre la diagonal e1-a5. Si las blancas juegan 4.Dc2, la secuencia 4...Ab4+ 5.Cd2 d5! sería ideal para él. Según FCO, lo más sólido es 4.Cf3 con cambios de piezas, que lleva la posición a terreno normal."
+    }
+  ],
+  "historia": "Según FCO, el Gambito Budapest llegó al conocimiento general hacia 1917, cuando varios jugadores húngaros lo estrenaron con buenos resultados.",
   "planesBlancas": [
     "Defender e5 con Af4 y Cf3 el mayor tiempo posible.",
     "Ganar espacio con c5 o con el centro de peones (e4, f4)."
@@ -28,7 +57,7 @@
   ],
   "notas": {
     "d2d4 g8f6 c2c4 e7e5": {
-      "porQue": "Gambito Budapest: entrega el peón para desarrollarse rápido y presionar e5.",
+      "porQue": "FCO subraya que no es un gambito natural, porque el peón de e5 queda en el aire desde el primer momento. Pese a eso, lo considera un intento serio de tomar la iniciativa, y algunos lo eligen justamente para provocar al rival.",
       "inferior": true
     },
     "d2d4 g8f6 c2c4 e7e5 d4e5": {
@@ -48,7 +77,7 @@
       "porQue": "Ataca e5 para recuperar el peón."
     },
     "d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 c1f4": {
-      "porQue": "Variante Rubinstein: el alfil defiende e5 y se desarrolla.",
+      "porQue": "Según FCO, es la forma más sensata de retener el peón por ahora. Con 4.f4 lo protegerían a toda costa, pero la estructura blanca sufre mucho, y tras 4...Ac5 5.Ch3 d6 el negro tiene compensación suficiente.",
       "porQueNo": [
         {
           "uci": "b1d2",
@@ -78,7 +107,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 e2e4": {
-      "porQue": "Variante Alekhine: devuelve el peón para armar un centro grande."
+      "porQue": "FCO la cuenta entre las dos maneras de despreocuparse del peón para desarrollar rápido y con armonía, y la considera la más aguda. Tras 4...Cxe5 5.f4 no está claro si el centro blanco será fuerte o débil."
     },
     "d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 e2e4 g4e5 f2f4": {
       "porQue": "Gana espacio y echa al caballo; queda por ver si el centro es fuerte o débil."
@@ -93,7 +122,7 @@
       "porQue": "Conserva el peón aunque ...Axc3+ le doble los peones."
     },
     "d2d4 g8f6 c2c4 e7e5 d4e5 f6e4": {
-      "porQue": "Gambito Fajarowicz: no busca recuperar el peón sino crear amenazas sobre la diagonal e1-a5.",
+      "porQue": "Es el Gambito Fajarowicz. FCO lo califica de más agudo y más extraño que 3...Cg4. El negro no busca recuperar el peón, sino inquietar con amenazas difusas sobre la diagonal e1-a5.",
       "inferior": true
     },
     "d2d4 g8f6 c2c4 e7e5 d4e5 f6e4 a2a3": {
@@ -330,7 +359,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 Nf6 Openings», sección «Budapest Gambit»"
+      "capitulo": "«Other 1 d4 Nf6 Openings», sección «Budapest Gambit» (3.dxe5 Cg4, 4.Af4, 4.e4, 4.Cf3 y Fajarowicz)"
     },
     {
       "titulo": "Budapest Gambit (Wikipedia en inglés)",
@@ -346,7 +375,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 e7e5": {
         "ok": true,

@@ -4,6 +4,40 @@
   "nombre": "Gambito Benko",
   "raiz": "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5",
   "resumen": "Un sacrificio posicional: el negro entrega un peón por ventajas que no dependen de la táctica. Tiene las columnas a y b abiertas, ventaja de desarrollo (la torre de a8 ya está en su mejor casilla) y un plan claro: Ag7, torres en a8 y b8, dama en b6 o a5, y caballos hacia c4 o d3. Además, sin el peón de c4, el centro blanco pierde fuerza y d3 queda débil. Lo más llamativo es que los cambios no alivian a las blancas: la presión del negro sigue en el final. Por eso las blancas suelen buscar desvíos como 5.b6, 5.e3 o 5.f3.",
+  "organizacion": "El curso gira en torno a la decisión de las blancas ante 1.d4 Cf6 2.c4 c5 3.d5 b5. La respuesta principal es aceptar con 4.cxb5 a6. Desde ahí hay tres caminos. Con 5.bxa6 se llega a las líneas centrales. Con 5.b6 se devuelve el peón. Con 5.e3 o 5.f3 cambia el carácter de la partida. También se estudian 4.Cf3 y otros modos de rechazar el gambito.\n\nLa compensación negra es posicional y casi no depende de la táctica. Las columnas a y b abiertas le dan una base de ataque en el flanco de dama. Además, la torre de a8 ya está en su mejor casilla. Según FCO, lo que descubrió Benko es que el negro no tiene apuro: sus ventajas de estructura siguen vivas incluso en el final. Por eso el gambito resulta de lo más seguro entre las defensas a 1.d4. El esquema habitual es ...Ag7, torres en a8 y b8, dama en b6 o a5 y, a veces, un caballo hacia c4 o d3.\n\nContra 5.bxa6 hay dos sistemas. Con 6.Cc3 y e4, las blancas se instalan en el centro y se discute si cambiar los alfiles en f1. Con 6.g3, el fianchetto, evitan ese cambio y postergan e4. Responder 5...g6 en lugar de 5...Axa6 impide la molesta 8.b3.\n\nPara empezar conviene la línea principal 6.Cc3 d6 7.e4 y después el fianchetto. Las alternativas 5.b6, 5.e3 y 5.f3 se dejan para el final.",
+  "caracterVariantes": [
+    {
+      "nombre": "Línea principal: 6.Cc3 y e4",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5a6 c8a6 b1c3 d7d6 e2e4 a6f1 e1f1 g7g6",
+      "texto": "Las blancas aceptan el peón, desarrollan con Cc3 y ocupan el centro con e4. Si el negro cambia los alfiles con ...Axf1, el rey blanco pierde el enroque. FCO señala que no hay consenso sobre el valor de ese cambio. El negro sigue con ...g6, ...Ag7 y ...O-O mientras las columnas a y b trabajan a su favor."
+    },
+    {
+      "nombre": "Fianchetto",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5a6 c8a6 b1c3 d7d6 g1f3 g7g6 g2g3 f8g7 f1g2 e8h8 e1h1",
+      "texto": "Las blancas renuncian al cambio de alfiles y postergan e4. Según FCO, apuestan a que el negro, con todas sus piezas todavía en el tablero, coordine con algo de dificultad. Es una forma de aprovechar el espacio de la Benoni. El negro juega ...Db6 o ...Da5 y ...Tfb8. Una versión moderna lleva la torre a a6 y la dama a a8, para romper con ...e6 y incomodar al rey en g2."
+    },
+    {
+      "nombre": "5.b6",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5b6 d8b6 b1c3 d7d6 e2e4 g7g6 a2a4",
+      "texto": "Las blancas devuelven el peón enseguida. A cambio, no hay alfil negro en a6 y la columna a sigue cerrada, algo que valora quien ya sufrió contra un Benko. Con 8.a4 el negro enfrenta una disyuntiva: dejar pasar a5, que lo aprieta en el flanco de dama, o jugar ...a5 y ceder b5. De un modo u otro, el contrajuego que esperaba se le complica."
+    },
+    {
+      "nombre": "5.e3",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 e2e3 g7g6 b1c3 f8g7 a2a4 e8h8",
+      "texto": "Las blancas aceptan el peón, pero primero buscan frenar la iniciativa negra en el flanco de dama, antes de armar el centro con Cc3 y e4. Fue muy popular en los años ochenta y puede dar posiciones muy complicadas. a4 es un recurso típico para controlar b5, aunque a la larga debilita b3 y b4."
+    },
+    {
+      "nombre": "5.f3",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 f2f3 e7e6 e2e4",
+      "texto": "Se puso de moda hacia 1990, cuando la teoría de 5.e3 ya no avanzaba, y es una línea más afilada. Las blancas prefieren un centro firme a pelear por las columnas a y b. El negro puede contestar con ...e6, como en el viejo Gambito Volga: atacar d5 para quebrar el centro."
+    },
+    {
+      "nombre": "4.Cf3",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 g1f3 c8b7",
+      "texto": "Para FCO, quizá sea la mejor manera de no tomar el peón, aunque sana y poco incisiva. Las blancas esperan 4...bxc4 y luego Cc3 y e4, hacia una Benoni común. El negro tiene mejor: 4...b4 le quita c3 al caballo, y 4...g6 o 4...Ab7 mantienen la tensión. Con 4...e6 se pasa al Gambito Blumenfeld."
+    }
+  ],
+  "historia": "Según FCO, «Gambito Volga» es el nombre viejo de 3...b5, cuando la idea era seguir con ...e6 para demoler el centro blanco. Hacia 1970 Pal Benko planteó un enfoque muy distinto. Con los años el gambito dejó de ser una jugada dudosa y se volvió una apertura plena.",
   "planesBlancas": [
     "Aceptar y consolidar: e4, Cf3, enroque y defender el flanco de dama.",
     "Devolver el peón en el momento justo para liberarse."
@@ -68,10 +102,10 @@
       "inferior": true
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 e2e3": {
-      "porQue": "Acepta, pero con la idea de neutralizar el juego del negro en el flanco de dama antes de jugar e4."
+      "porQue": "Acepta el peón, pero antes de armar el centro con Cc3 y e4 busca frenar el juego negro en el flanco de dama. Según FCO, fue muy popular en los años ochenta."
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 f2f3": {
-      "porQue": "Devuelve el peón a cambio de un centro fuerte con e4.",
+      "porQue": "Se puso de moda hacia 1990, cuando la teoría de 5.e3 se estancó. Según FCO, cambia la naturaleza de la partida. El blanco apuesta a un centro firme y no a la lucha en las columnas a y b.",
       "inferior": true
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 g1f3": {
@@ -443,7 +477,7 @@
       "porQue": "Prepara el fianchetto."
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5b6 d8b6 b1c3 d7d6 e2e4 g7g6 a2a4": {
-      "porQue": "Gana espacio en el flanco de dama."
+      "porQue": "Plantea un dilema: si el negro deja pasar a5, queda apretado en el flanco de dama, y si juega ...a5, cede b5. Según FCO, de ambas maneras se queda sin el contrajuego propio del Benko."
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5b6 d8b6 b1c3 d7d6 e2e4 g7g6 a2a4 f8g7": {
       "porQue": "Completa el fianchetto."
@@ -659,12 +693,15 @@
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 f2f3 e7e6 e2e4 e6d5 e4e5 d8e7 d1e2 f6g8 b1c3 c8b7 g1h3 c5c4 c1e3": {
       "porQue": "Desarrolla."
+    },
+    "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5a6 g7g6": {
+      "porQue": "El alfil llega a g7 una jugada antes, y eso evita 5...Axa6 6.g3 d6 7.Ag2 g6 8.b3, que anula al alfil. Según FCO, es hoy la jugada más popular, y en casi todo el resto de los casos transpone a las líneas con 5...Axa6."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Benoni and Benko», sección «Benko (or Volga) Gambit»"
+      "capitulo": "«Benoni and Benko», sección «Benko (or Volga) Gambit» (4.cxb5 y las alternativas 5.b6, 5.e3, 5.f3 y 4.Cf3)"
     },
     {
       "titulo": "Benko Gambit (Wikipedia en inglés)",
@@ -680,7 +717,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5": {
         "ok": true,
@@ -1493,6 +1530,10 @@
       "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 f2f3 e7e6 e2e4 e6d5 e4e5 d8e7 d1e2 f6g8 b1c3 c8b7 g1h3 c5c4 c1e3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,5 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 c7c5 d4d5 b7b5 c4b5 a7a6 b5a6 g7g6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,6 para el bando que mueve"
       }
     }
   }

@@ -4,6 +4,40 @@
   "nombre": "Defensa Benoni Moderna",
   "raiz": "d2d4 g8f6 c2c4 c7c5",
   "resumen": "Con ...c5 el negro hace un sacrificio posicional de espacio: tras d5 las blancas tienen más terreno y, en la Benoni Moderna (...e6 y ...exd5), además una mayoría de peones en el centro. A cambio, el negro tiene la diagonal larga para el alfil de g7, una mayoría en el flanco de dama (...b5 y ...c4) y juego muy activo; tiene que jugar con energía y aprovechar cada oportunidad. El punto débil es d6. Los sistemas blancos más peligrosos son el Ataque Taimanov (f4 y Ab5+) y los Cuatro Peones. La Clásica (Cd2-c4 contra d6) y la Moderna (h3 y Ad3) son más tranquilas.",
+  "organizacion": "El curso parte de 1.d4 Cf6 2.c4 c5 y se ordena según lo que haga el negro después de 3.d5. Ese avance gana espacio. Cada respuesta negra produce una estructura de peones distinta. Con 3...e6 se llega a la Benoni Moderna y con 3...e5 a la Checa. Con 3...g6 se llega a la forma más antigua, cercana a la India de Rey. El gambito Benko (3...b5) tiene su propio curso.\n\nLa Moderna es la rama más extensa. Tras el cambio en d5, las blancas tienen mayoría en el centro. El negro tiene mayoría en el flanco de dama, y su alfil de g7 apunta a b2. Lo que ramifica las variantes es cómo desarrollan las blancas. Con e4 y f4 se llega al Ataque de los Cuatro Peones o al Ataque Taimanov. Con e4 y Cf3, a la Variante Clásica. Con Cf3 y g3, al Fianchetto.\n\nEn la Checa el centro queda cerrado. Según Raetsky y Chetverik, cada bando tiene su ruptura en cada ala: b4 y f4 para las blancas, ...b5 y ...f5 para el negro. Allí cuenta más entender la posición que recordar variantes.\n\nPara empezar conviene la Variante Clásica, cuya 7.Cf3 FCO considera probablemente el desarrollo más natural. Después viene el Fianchetto, de aspecto tranquilo, pero que a la larga rinde tanto como las líneas agudas. Los Cuatro Peones, el Taimanov y la Checa piden más precisión concreta.",
+  "caracterVariantes": [
+    {
+      "nombre": "Variante Clásica",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 g1f3 f8g7 f1e2 e8h8 e1h1 f8e8 f3d2",
+      "texto": "Las blancas completan su desarrollo en el flanco de rey y llevan el caballo de b1 a d2. Desde ahí sostiene e4 y puede viajar a c4 para presionar d6. El negro tiene dos rutas para su caballo de dama. Con ...Ca6 va hacia ...b5 y la acción en el flanco de dama. Con ...Cbd7 prepara una expansión en el flanco de rey. FCO las pone en un mismo nivel de importancia, aunque son de carácter muy distinto."
+    },
+    {
+      "nombre": "Ataque de los Cuatro Peones",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 f2f4 f8g7 g1f3 e8h8 f1e2",
+      "texto": "Las blancas ocupan el centro con e4 y f4 y apuestan a un ataque directo. Según FCO, el nombre ya deja claro que no es para dudosos. Atrae todavía más a quien se siente a gusto en teoría muy trabajada, con pocas sorpresas y mucho premio a la preparación. La posición con 8.Cf3 es clave porque también aparece en la India de Rey."
+    },
+    {
+      "nombre": "Ataque Taimanov",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 f2f4 f8g7 f1b5",
+      "texto": "Las blancas dan jaque con 8.Ab5+ antes de terminar de desarrollarse. FCO la ubica entre las líneas más duras que enfrenta la Benoni Moderna, y por eso muchos negros prefieren no llegar a ella. Si las blancas sacrifican un peón con e5, hacen falta cálculo preciso y buena base teórica."
+    },
+    {
+      "nombre": "Variante del Fianchetto",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 g1f3 g7g6 g2g3 f8g7 f1g2 e8h8 e1h1",
+      "texto": "Las blancas se desarrollan sin ostentación con Cf3, g3 y Ag2. El avance e4 llega después y con el peón cubierto por el alfil. Según FCO, el negro encuentra así pocos puntos débiles para un contraataque rápido. También es el camino de quienes juegan la Catalana (3.g3 contra 2...e6) y ahora enfrentan ...c5."
+    },
+    {
+      "nombre": "Benoni Checa",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 f1e2 f6e8",
+      "texto": "El negro cierra el centro con ...e5 y ...d6, y la lucha se traslada a los flancos. Cada bando tiene allí su ruptura: b4 y f4 para las blancas, ...b5 y ...f5 para el negro. Con ...Ae7 y ...Ce8 prepara ...g6 y ...f5, y conserva la opción de cambiar su alfil de casillas oscuras con ...Ag5."
+    },
+    {
+      "nombre": "Benoni con 3...g6",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 d4d5 g7g6 b1c3 f8g7 e2e4 d7d6 g1f3 e8h8",
+      "texto": "Es la versión más antigua de la Benoni y la más cercana a la India de Rey. Con ...g6 y ...Ag7 el negro todavía no definió su estructura. Puede ir a ...e6, ...e5 o ...b5 según cómo se desarrollen las blancas. Por eso ellas deben prever esas tres posibilidades al elegir su plan."
+    }
+  ],
+  "historia": "Según FCO, «Benoni» sale de las primeras palabras del título de un libro de aperturas de 1825 que trataba 1.d4 c5. La versión moderna con 3...e6 se hizo famosa en los años cincuenta y sesenta, por las victorias de Tal. Raetsky y Chetverik cuentan que la Checa se llama así porque Hort y Jansa la usaron con éxito en los sesenta.",
   "planesBlancas": [
     "Usar la mayoría central: e4, f4 y la ruptura e5.",
     "Frenar ...b5 con a4."
@@ -85,7 +119,7 @@
       "porQue": "Ataque de los Cuatro Peones: amenaza e5."
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 f2f4 f8g7 f1b5": {
-      "porQue": "Ataque Taimanov: el jaque obliga a una respuesta incómoda."
+      "porQue": "FCO la considera una de las líneas más peligrosas para la Benoni Moderna. Por eso muchos negros empiezan con 2...e6 y aceptan la Benoni solo si las blancas responden 3.Cf3 o 3.g3."
     },
     "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 f2f4 f8g7 f1b5 f6d7": {
       "porQue": "Prácticamente forzada: tapar con el otro caballo o con el alfil permite e5 con mucha fuerza."
@@ -643,16 +677,25 @@
     },
     "d2d4 g8f6 c2c4 c7c5 d4c5 e7e6 b1c3": {
       "porQue": "Desarrolla."
+    },
+    "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 f1e2 f6e8": {
+      "porQue": "Raetsky y Chetverik la llaman jugada clave de la Benoni Checa. El caballo deja f6 y se encamina a g7 tras ...g6, para que el negro pueda preparar ...f5. Si las blancas cambian en f5, el negro recupera con el peón g y forma una pareja de peones en e5 y f5."
+    },
+    "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 h2h3 f6e8 f1d3": {
+      "porQue": "Las blancas preparan g4 para ganar espacio en el flanco de rey y dificultar ...f5. Raetsky y Chetverik recomiendan no abrir el flanco de dama ni aceptar el peón de b5. Es una carrera de ataques, y cuanto más se juega en el flanco de rey, más rápido llega el ataque."
+    },
+    "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 g1f3 f8g7 f1e2 e8h8 e1h1 f8e8 f3d2": {
+      "porQue": "Protege e4 y, sobre todo, abre el camino del caballo a c4, donde presionará d6. FCO ve en ese traslado la idea central de las blancas en la Variante Clásica."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Benoni and Benko»"
+      "capitulo": "«Benoni and Benko» (introducción, Benoni Moderna con sus variantes y Benoni Checa)"
     },
     {
       "titulo": "Alexander Raetsky y Maxim Chetverik — Starting Out: Benoni Systems (Everyman Chess, 2005)",
-      "capitulo": "cap. 5 «Closed and Czech Benonis»"
+      "capitulo": "cap. 5 «Closed and Czech Benonis» (sección sobre la Benoni Checa, partidas 48 y 49)"
     },
     {
       "titulo": "Benoni Defense (Wikipedia en inglés)",
@@ -668,7 +711,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 c7c5": {
         "ok": true,
@@ -1461,6 +1504,18 @@
       "d2d4 g8f6 c2c4 c7c5 d4c5 e7e6 b1c3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 f1e2 f6e8": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −1,3 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 c7c5 d4d5 e7e5 b1c3 d7d6 e2e4 f8e7 g1f3 e8h8 h2h3 f6e8 f1d3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +1,4 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 c7c5 d4d5 e7e6 b1c3 e6d5 c4d5 d7d6 e2e4 g7g6 g1f3 f8g7 f1e2 e8h8 e1h1 f8e8 f3d2": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,7 para el bando que mueve"
       }
     }
   }

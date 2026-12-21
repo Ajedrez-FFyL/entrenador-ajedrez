@@ -3,6 +3,40 @@
   "nombre": "Defensa Holandesa",
   "raiz": "d2d4 f7f5",
   "resumen": "La Holandesa es a 1.d4 lo que la Siciliana a 1.e4: impide el centro ideal (aquí e4) sin buscar simetría ni cambios, y a cambio el negro se adueña de un flanco. Es una apertura para luchadores. Hay tres sistemas. El Stonewall (...d5, ...e6, ...c6) hace casi imposible e4, a cambio de dejar débil la casilla e5. La Clásica (...e6, ...Ae7, ...d6) busca ...De8-h5 o ...e5. La Leningrado (...g6, ...Ag7, ...d6) prepara ...e5 con el alfil apoyando desde g7. Contra todos, las blancas suelen hacer el fianchetto del rey.",
+  "organizacion": "El curso parte de 1.d4 f5. El negro impide e4 y busca dominar el flanco de rey, aunque deja campo libre a las blancas en el otro lado. Para FCO es una apertura de lucha, que evita la simetría y no se conforma con el equilibrio. El fianchetto con 2.g3 es hoy la forma más popular de enfrentarla. Con eso, la Holandesa es la única defensa a 1.d4 donde un esquema con c4 y Cc3 no es la línea principal.\n\nTras 2.g3 Cf6 3.Ag2, el negro elige su estructura. Con ...e6 hay dos grandes planes: el Stonewall, con peones en d5, e6 y f5, y la Holandesa Clásica, con ...d6 y ...e5. Con ...g6 se llega a la Variante Leningrado, donde el alfil de g7 apoya ...e5. Williams ofrece una regla de orientación: si las blancas logran e4 antes de que el negro juegue ...e5, suelen quedar mejor. Si el negro consigue ...e5, normalmente iguala como mínimo.\n\nHay además otras ideas blancas: el Gambito Staunton con 2.e4, 2.Cc3 y 2.Ag5, que McDonald contesta con 2...h6 3.Ah4 g5.\n\nPara empezar conviene el Stonewall y el Leningrado, que son las estructuras que definen la apertura, y después la Clásica.",
+  "caracterVariantes": [
+    {
+      "nombre": "Stonewall",
+      "jugadas": "d2d4 f7f5 g2g3 g8f6 f1g2 e7e6 g1f3 d7d5 e1h1 f8d6",
+      "texto": "Los peones de f5, d5, e6 y c6 forman un muro. Según FCO, es una estructura rígida pero muy sólida. Anula el avance e4 y exige a las blancas maniobrar con paciencia, sobre todo alrededor de e5, casilla que el negro cedió a cambio. Hoy el alfil va a d6 y no a e7. Un plan moderno fianchetta el alfil de c8, con la ruptura ...c5 como recurso."
+    },
+    {
+      "nombre": "Holandesa Clásica",
+      "jugadas": "d2d4 f7f5 c2c4 g8f6 g2g3 e7e6 f1g2 f8e7 g1f3 e8h8 e1h1 d7d6",
+      "texto": "Con ...d6 el negro conserva una estructura flexible, y puede preparar ...e5 o atacar con ...De8-h5. La lucha gira en torno a e4, que quieren las blancas, y ...e5, que quiere el negro. Según FCO, como no hay ...d5, las blancas pueden abrir el centro, y por eso la táctica pesa más que en el Stonewall."
+    },
+    {
+      "nombre": "Variante Leningrado",
+      "jugadas": "d2d4 f7f5 g2g3 g8f6 f1g2 g7g6 g1f3 f8g7 e1h1 e8h8 c2c4 d7d6 b1c3 c7c6",
+      "texto": "El alfil de g7 y la ruptura ...e5 se refuerzan mutuamente. Desde g7 el alfil la sostiene mejor que desde e7, y cuando el peón avanza suele desaparecer el de d4, lo que abre la diagonal larga. Beim juzga 7...c6 la jugada más flexible, porque no ofrece un ataque rápido a las blancas y admite varias formas de armar las piezas. A cambio, según FCO, los peones de f5 y d6 dejan una debilidad latente en e6."
+    },
+    {
+      "nombre": "Gambito Staunton",
+      "jugadas": "d2d4 f7f5 e2e4 f5e4 b1c3 g8f6 c1g5",
+      "texto": "Las blancas sacrifican un peón para abrir el juego. Según FCO, tuvo auge en el siglo XIX y a principios del XX, y después perdió terreno, aunque el negro debe saber enfrentarlo. Resulta más peligroso que el Blackmar-Diemer, porque sin el peón de f7 el rey negro queda inseguro. Contra 4.Ag5, ...Cc6 y ...e6 gozan de buena fama."
+    },
+    {
+      "nombre": "2.Ag5 h6 3.Ah4 g5",
+      "jugadas": "d2d4 f7f5 c1g5 h7h6 g5h4 g7g5 e2e3 g8f6 h4g3 d7d6",
+      "texto": "McDonald recomienda esta réplica, que a primera vista debilita el flanco de rey de manera temeraria. Su lógica es otra: el negro mueve peones antes que piezas, un principio que McDonald atribuye a Philidor. Con ...d6 y ...e6 levanta una estructura sólida y flexible, y recién entonces lanza ...f4. Además, es él quien elige la variante."
+    },
+    {
+      "nombre": "2.Cc3 Cf6 3.Ag5 d5",
+      "jugadas": "d2d4 f7f5 b1c3 g8f6 c1g5 d7d5 g5f6 e7f6",
+      "texto": "Contra 2.Cc3 hay que evitar e4. Con 2...Cf6 3.Ag5 d5 se llega a una estructura de Stonewall. Si las blancas cambian con 4.Axf6, el negro retoma ...exf6 y conserva la pareja de alfiles y un centro firme. McDonald prefiere 2...d5, porque encuentra algo estáticas estas posiciones, pero reconoce que muchos grandes maestros las defendieron con éxito."
+    }
+  ],
+  "historia": "Según FCO, el nombre se remonta probablemente a un libro de Elias Stein impreso en La Haya en 1789, que aconseja 1...f5 contra 1.d4. Botvinnik y Bronstein la convirtieron en la apertura central de su match mundial de 1951, y el Leningrado se hizo popular hacia 1980.",
   "planesBlancas": [
     "Fianchetto (g3, Ag2) para presionar e4 y la diagonal larga.",
     "e4 en el momento justo para abrir el centro contra el rey negro.",
@@ -120,7 +154,7 @@
       ]
     },
     "d2d4 f7f5 c1g5 h7h6 g5h4 g7g5": {
-      "porQue": "La continuación consecuente: el peón echa al alfil del flanco de rey.",
+      "porQue": "El alfil blanco debe retirarse, y el negro gana espacio con peones sin haber movido ninguna pieza. McDonald lo enlaza con el consejo de Philidor de subordinar las piezas a los peones. A cambio, el flanco de rey negro queda algo frágil.",
       "porQueNo": [
         {
           "uci": "g8f6",
@@ -408,7 +442,7 @@
       "porQue": "Retoma con el caballo."
     },
     "d2d4 f7f5 c2c4 g8f6 g2g3 e7e6 f1g2 f8b4 c1d2 b4d2 b1d2 b8c6": {
-      "porQue": "Desarrolla y prepara ...e5."
+      "porQue": "Prepara ...e5. Williams abre su libro con la partida Bogoljubow-Alekhine (Hastings 1922), donde esa ruptura da espacio al negro y refuerza su ataque contra el rey."
     },
     "d2d4 f7f5 c2c4 g8f6 g2g3 e7e6 f1g2 f8b4 c1d2 b4d2 b1d2 b8c6 g1f3": {
       "porQue": "Desarrolla.",
@@ -904,6 +938,12 @@
     },
     "d2d4 f7f5 d1d3 e7e6 g2g4": {
       "porQue": "Gambito: ofrece un peón."
+    },
+    "d2d4 f7f5 g2g3 g8f6 f1g2 g7g6 g1f3 f8g7 e1h1 e8h8 c2c4 d7d6 b1c3 c7c6": {
+      "porQue": "Beim la juzga la más flexible del Leningrado. No ofrece a las blancas un ataque veloz y deja al negro varias maneras de ordenar sus piezas. Según FCO, además cubre b7 frente al alfil de g2 y abre la diagonal d8-a5 para la dama."
+    },
+    "d2d4 f7f5 g2g3 g8f6 f1g2 e7e6 g1f3 f8e7 e1h1 e8h8 c2c4 d7d6": {
+      "porQue": "Williams resume la estrategia en una regla. Si las blancas imponen e4 sin que haya ...e5 y el negro debe cambiar en e4, suelen obtener ventaja. Si el negro logra ...e5, queda por lo menos igual. La estructura flexible con ...d6 apunta a ese objetivo."
     }
   },
   "fuentes": [
@@ -913,11 +953,11 @@
     },
     {
       "titulo": "Neil McDonald — Play the Dutch (Everyman, 2010)",
-      "capitulo": "Caps. 2, «White Plays 2 Nc3», y 3, «White Plays 2 Bg5» (2...h6 3.Ah4 g5)"
+      "capitulo": "Introducción y caps. 2, «White Plays 2 Nc3», y 3, «White Plays 2 Bg5» (2...h6 3.Ah4 g5)"
     },
     {
       "titulo": "Simon Williams — Play the Classical Dutch (Gambit, 2003)",
-      "capitulo": "introducción (Bogoljubow-Alekhine, Hastings 1922)"
+      "capitulo": "introducción (Bogoljubow-Alekhine, Hastings 1922; ideas estratégicas básicas: e4 y ...e5)"
     },
     {
       "titulo": "Dutch Defence (Wikipedia en inglés)",
@@ -937,7 +977,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 f7f5": {
         "ok": true,
@@ -2026,6 +2066,14 @@
       "d2d4 f7f5 d1d3 e7e6 g2g4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
+      },
+      "d2d4 f7f5 g2g3 g8f6 f1g2 g7g6 g1f3 f8g7 e1h1 e8h8 c2c4 d7d6 b1c3 c7c6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,6 para el bando que mueve"
+      },
+      "d2d4 f7f5 g2g3 g8f6 f1g2 e7e6 g1f3 f8e7 e1h1 e8h8 c2c4 d7d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,6 para el bando que mueve"
       }
     }
   }

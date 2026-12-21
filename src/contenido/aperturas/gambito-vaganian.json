@@ -3,6 +3,35 @@
   "nombre": "Gambito Vaganian",
   "raiz": "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5",
   "resumen": "Cuando las blancas evitan el Benko con 3.Cf3 (en vez de 3.d5), el negro cambia en d4 y echa al caballo con ...e5. El hueco que queda en d5 lo obliga casi siempre a jugar ...d5 aunque cueste un peón. Stockfish lo considera jugable (4...e5 pierde muy poco), y la respuesta más fuerte de las blancas es 5.Cb5, que apunta a d6 y d5.",
+  "organizacion": "El curso parte de 1.d4 Cf6 2.c4 c5 3.Cf3 cxd4 4.Cxd4 e5. Con ...e5 el negro desaloja al caballo, pero debilita d5 y d6. Si no sacrifica un peón, esa casilla le traerá molestias durante toda la partida. Alterman explica que 5.Cb5 es la mejor respuesta, porque ataca justamente esas dos casillas.\n\nDespués de 5.Cb5 d5 6.cxd5 Ac5, el negro cedió un peón a cambio de desarrollo rápido y de presión sobre f2. Lo central del curso es entender ese punto débil. El rey blanco está a tres jugadas de enrocar, y casi toda la táctica gira alrededor de ...Axf2+ o de ...Ce4.\n\nEl árbol se ordena por la séptima jugada blanca. Con 7.g3 el blanco busca una partida sana. Con 7.Ag5 o 7.d6 aparecen errores típicos, que Alterman usa para mostrar los motivos tácticos.\n\nTambién se estudian las alternativas a 5.Cb5. Con 5.Cf3, el negro juega ...Cc6 y ...Ab4. Con 5.Cc2 o 5.Cb3, juega ...d5 sin necesidad de gambito. Conviene empezar por 7.g3 y repasar después 7.Ag5 y 7.d6.",
+  "caracterVariantes": [
+    {
+      "nombre": "La posición del gambito",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5",
+      "texto": "El negro entrega el peón y se desarrolla con ...Ac5, que apunta a f2 y a la diagonal del rey. Alterman atribuye la idea a Vaganian, que la jugó por primera vez en 1977. El peón extra blanco en d5 pesa poco si el negro termina el desarrollo antes y el rey blanco queda en el centro."
+    },
+    {
+      "nombre": "7.g3",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5 g2g3 e8h8 b5c3",
+      "texto": "Las blancas fianchettan el alfil, una idea coherente: en g2 cuida el peón de d5 y resguarda al rey. Pero Alterman muestra que 8.Ag2? pierde por 8...Db6!, que ataca a la vez f2 y b5. La jugada correcta es 8.C5c3, que lleva a otra de las partidas del capítulo."
+    },
+    {
+      "nombre": "7.Ag5 Ce4",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5 c1g5 f6e4",
+      "texto": "Esta clavada se vuelve contra quien la juega. Según Alterman, 7...Ce4! rinde más que 7...Axf2+, porque el alfil de g5 queda sin defensa y f2 sigue amenazado. De ahí sale una lección: ante dos maneras de explotar un tema táctico, conviene calcular las dos, porque la diferencia puede ser enorme."
+    },
+    {
+      "nombre": "7.d6 O-O",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5 d5d6 e8h8 e2e3",
+      "texto": "El avance amenaza la torre de a8 y por eso seduce. Alterman lo cuestiona: el negro responde 7...O-O! y, si las blancas insisten con 8.Cc7?, sigue 8...e4 con ataque. Lo más sencillo para ellas es 8.e3, que devuelve el peón a cambio de una pequeña ventaja de posición."
+    },
+    {
+      "nombre": "5.Cf3 Cc6",
+      "jugadas": "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4f3 b8c6 b1c3 f8b4",
+      "texto": "Con 5.Cf3 las blancas tampoco mejoran mucho. El negro juega ...Cc6 y, tras 6.Cc3, la clavada ...Ab4 le asegura e4 y d5, lo que prepara ...d5. Para Alterman, 5.Cc2 y 5.Cb3 son aún más débiles, porque dejan jugar ...d5 en el acto."
+    }
+  ],
+  "historia": "Según Alterman, Rafael Vaganian estrenó la idea en 1977, en una época en que muchos rivales esquivaban su Benko con 3.Cf3. A comienzos de los ochenta la tomó Kasparov, y después la usaron Topalov, Polgar y Sutovsky.",
   "planesBlancas": [
     "5.Cb5 para presionar d6 y controlar d5.",
     "Cc3, Ag5 y Cd5 para ocupar el hueco."
@@ -23,7 +52,7 @@
   "trampas": [],
   "notas": {
     "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5": {
-      "porQue": "El peón echa al caballo con ganancia de tiempo, pero deja d5 debilitada: el negro queda casi comprometido a jugar ...d5 pronto, aunque cueste un peón."
+      "porQue": "Alterman la presenta como el punto de partida del gambito. El peón negro expulsa al caballo, pero el hueco que deja en d5 casi obliga a sacrificar un peón."
     },
     "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5": {
       "porQue": "La más fuerte: el caballo apunta a d6 y a d5, justo las casillas que debilitó ...e5.",
@@ -39,10 +68,10 @@
       ]
     },
     "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5": {
-      "porQue": "El gambito: el peón blanco que llegue a d5 ya no deja el hueco como puesto avanzado, y las piezas negras se liberan. Sin esta jugada, el negro tendría problemas."
+      "porQue": "Aquí está el gambito en sí. Las alternativas son peores: 5...Cc6 deja 6.Cd6+, y 5...d6 deja 6.Ag5, con un caballo blanco camino a d5. Sacrificando el peón, el negro elimina ese puesto de avanzada."
     },
     "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5": {
-      "porQue": "La jugada de Vaganian (1977): el alfil apunta a f2 y el rey blanco está a tres jugadas del enroque. Aparecen enseguida temas como ...Axf2+ y ...Ce4.",
+      "porQue": "Con esta jugada el negro apunta a f2, mientras el rey blanco tarda tres jugadas en enrocar. De ese contraste nacen los temas tácticos típicos, como ...Axf2+ y ...Ce4. Alterman atribuye la jugada a Vaganian, en 1977.",
       "porQueNo": [
         {
           "uci": "f6d5",
@@ -134,12 +163,15 @@
     },
     "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5 b5c3 e8g8 g2g3 f6g4": {
       "porQue": "El caballo salta a g4."
+    },
+    "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5 c1g5 f6e4": {
+      "porQue": "Según Alterman, es la forma correcta de castigar 7.Ag5: el alfil blanco carece de defensa. Rinde más que la captura inmediata en f2, y la comparación enseña a calcular las dos opciones antes de elegir."
     }
   },
   "fuentes": [
     {
       "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 1 (Quality Chess, 2011)",
-      "capitulo": "Cap. 3, «The Vaganian Gambit»"
+      "capitulo": "Cap. 3, «The Vaganian Gambit» (introducción y partidas 32 a 35)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -150,7 +182,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5": {
         "ok": true,
@@ -287,6 +319,10 @@
       "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5 b5c3 e8g8 g2g3 f6g4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 c7c5 g1f3 c5d4 f3d4 e7e5 d4b5 d7d5 c4d5 f8c5 c1g5 f6e4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,7 para el bando que mueve"
       }
     }
   }

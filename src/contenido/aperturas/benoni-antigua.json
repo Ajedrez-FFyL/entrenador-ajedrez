@@ -3,6 +3,30 @@
   "nombre": "Benoni Antigua",
   "raiz": "d2d4 c7c5",
   "resumen": "El negro ataca d4 con el peón de c antes de desarrollar nada. Lo más fuerte es 2.d5, que gana espacio; entonces el negro elige entre cerrar el centro con 2...e5 (la Benoni Antigua propiamente dicha, con una estructura parecida a la de la Benoni Checa), atacar la cabeza del peón con 2...e6, o pasar a una Benoni Moderna con ...Cf6 y c4. Stockfish le da al blanco una ventaja clara de espacio en todas estas líneas.",
+  "organizacion": "Este curso sale de 1.d4 c5, antes de que el negro desarrolle el caballo. Según Stockfish, lo más fuerte es 2.d5, que gana espacio y deja al peón de c5 sin pareja. El curso se ordena entonces por lo que hace el negro, con tres ideas que llevan a estructuras distintas.\n\nCon 2...e5 se obtiene la Benoni Antigua propiamente dicha. El centro queda cerrado y el negro piensa en ...d6, ...Ae7 y ...f5, como en la Benoni Checa. Con 2...e6 busca cambiar en d5 y, después de c4, se llega a la estructura de la Benoni Moderna. Con 2...d6 o 2...Cf6 retrasa la decisión: las blancas pueden volver a una Benoni Moderna con c4 o jugar e4 sin ese avance.\n\nFuera de 2.d5 hay otras jugadas, todas menos precisas según Stockfish: 2.dxc5, 2.Cf3, 2.c4 y 2.b4. Conviene empezar por 2.d5 e5 y 2.d5 e6, que muestran las dos estructuras básicas, y dejar esas desviaciones para el final.",
+  "caracterVariantes": [
+    {
+      "nombre": "Benoni Antigua con 2...e5",
+      "jugadas": "d2d4 c7c5 d4d5 e7e5 e2e4 d7d6 b1c3 f8e7",
+      "texto": "El negro cierra el centro con la cadena c5, d6 y e5. Su alfil de casillas oscuras queda encerrado por los propios peones, y por eso busca cambiarlo con ...Ag5 tras ...Ae7. Las blancas tienen mucho espacio y eligen el flanco de ataque. En el de rey juegan h3 y g4, o f4. En el de dama, a4 y Cd2-c4."
+    },
+    {
+      "nombre": "2...e6 y c4",
+      "jugadas": "d2d4 c7c5 d4d5 e7e6 c2c4 e6d5 c4d5 d7d6",
+      "texto": "El negro ataca la cabeza del peón y cambia en d5. Con c4 y la recaptura cxd5 se llega a la Benoni Moderna, con mayoría blanca en el centro y mayoría negra en el flanco de dama. ...d6 frena el avance del peón blanco y prepara ...g6, ...Ag7 y ...Cf6."
+    },
+    {
+      "nombre": "2...d6 y ...Cf6",
+      "jugadas": "d2d4 c7c5 d4d5 d7d6 e2e4 g8f6 b1c3 g7g6 g1f3 f8g7",
+      "texto": "El negro sostiene c5 y vigila e5, y deja que las blancas ocupen el centro con e4. Es lo que la Benoni concede a cambio de la mayoría en el flanco de dama. Después ataca e4 con ...Cf6 y arma el fianchetto. Es una Benoni en la que las blancas todavía no jugaron c4."
+    },
+    {
+      "nombre": "2.dxc5",
+      "jugadas": "d2d4 c7c5 d4c5 b8a6 e2e4",
+      "texto": "Tomar el peón es posible, pero Stockfish prefiere 2.d5. El negro intenta recuperarlo con ...Ca6 y ...Cxc5. Las blancas ocupan el centro con e4 para no perder el peón gratis."
+    }
+  ],
+  "historia": "Según FCO, 1.d4 c5 es una forma primitiva de la Benoni, desplazada hace mucho por el orden moderno 1.d4 Cf6 2.c4 c5. El mismo libro cuenta que el nombre sale del título de un libro de aperturas de 1825 que trataba 1.d4 c5.",
   "planesBlancas": [
     "2.d5 y e4: espacio y un centro sólido.",
     "Contra la estructura cerrada (...e5), preparar f4 o el avance en el flanco de dama con c4, a3 y b4."
@@ -36,14 +60,14 @@
       ]
     },
     "d2d4 c7c5 d4d5 e7e5": {
-      "porQue": "La Benoni Antigua propiamente dicha: cierra el centro y planea ...d6, ...Ae7 y ...f5. Stockfish prefiere 2...e6, que deja el centro más abierto.",
+      "porQue": "Según FCO, sirve para comprobar si los planes de la Benoni funcionan sin ...Cf6. Cierra el centro y piensa en ...d6, ...Ae7 y ...f5. Stockfish prefiere 2...e6, que deja el centro más abierto.",
       "inferior": true
     },
     "d2d4 c7c5 d4d5 e7e5 e2e4 d7d6 b1c3": {
       "porQue": "Desarrollo sencillo; Ce2-g3 o Ad3 son igual de buenos. Con tanto espacio, el blanco puede elegir el flanco donde atacar."
     },
     "d2d4 c7c5 d4d5 g8f6": {
-      "porQue": "Con c4, se llega a una Benoni Moderna o a un Benko."
+      "porQue": "Es el camino hacia la Benoni actual: para FCO, el orden moderno es 1.d4 Cf6 2.c4 c5, y 1...c5 quedó como una forma primitiva. Con 3.c4 se llega a una Benoni Moderna o a un Benko."
     },
     "d2d4 c7c5 d4d5 e7e6": {
       "porQue": "Ataca la cabeza del peón enseguida, para cambiar en d5 y abrir el juego."
@@ -239,6 +263,10 @@
   },
   "fuentes": [
     {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Benoni and Benko» (introducción) y «Other 1 d4 Openings» (1...c5)"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -247,7 +275,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 c7c5 d4d5": {
         "ok": true,
