@@ -3,6 +3,35 @@
   "nombre": "Gambito Letón",
   "raiz": "e2e4 e7e5 g1f3 f7f5",
   "resumen": "Un contragambito muy arriesgado: el negro ataca e4 con el peón de f aunque eso debilita su rey. Stockfish le da a las blancas una ventaja clara después de 3.Cxe5. Vale la pena conocerlo porque en partidas rápidas sorprende; la clave para las blancas es aprovechar la diagonal h5-e8 con Dh5+.",
+  "organizacion": "Con 2...f5 el negro arma una especie de Gambito de Rey a la inversa. Ataca e4 y, a cambio, debilita su propio flanco de rey. El curso se organiza por la tercera jugada de las blancas, porque casi todo lo demás sale de esa elección.\n\n3.Cxe5 es la más natural. El negro contesta 3...Df6, que evita Dh5+ y ataca el caballo. De ahí se abren dos ramas. Una es 4.d4 d6 5.Cc4 fxe4 6.Cc3 Dg6, con 7.f3 que recomienda Aguilera. La otra es 4.Cc4, la variante de Leonhardt, que según Kosten es hoy la preferida de las blancas. 3.Ac4 fxe4 4.Cxe5 lleva a dos caminos opuestos: 4...Dg5, el peón envenenado de g2, y 4...d5, la variante Svedenborg. 3.exf5 e4 es otro plan, y 3.d4 y 3.Cc3 tienen menos peso.\n\nLo común es que el negro necesita ganar el peón de e4 y mientras tanto sobrevivir con piezas sin desarrollar. Las blancas, cuando pueden elegir, optan por el desarrollo rápido. Según Larsen, casi no se ve en partidas de maestros. Kosten agrega que hoy su teoría se nutre sobre todo del juego por correspondencia.\n\nPara empezar conviene 3.Cxe5 Df6, que enseña las tácticas básicas, y después la variante 3.Ac4 fxe4 4.Cxe5, que concentra las trampas más afiladas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Línea principal (4.d4 d6 5.Cc4)",
+      "jugadas": "e2e4 e7e5 g1f3 f7f5 f3e5 d8f6 d2d4 d7d6 e5c4 f5e4 b1c3 f6g6 f2f3",
+      "texto": "Es la línea con la que Kosten abre su estudio del gambito. El caballo se retira a c4, el negro captura en e4 y la dama en g6 presiona g2 y sostiene el peón. Aguilera juega 7.f3, aunque admite que 7.Ce3, 7.Ac4 y 7.d5 también sirven. Según el curso, Stockfish da unos +1,7 a las blancas."
+    },
+    {
+      "nombre": "Leonhardt (4.Cc4)",
+      "jugadas": "e2e4 e7e5 g1f3 f7f5 f3e5 d8f6 e5c4 f5e4 b1c3 f6g6 d2d3",
+      "texto": "Es una idea del maestro genovés Leonhardt (1877-1934), aunque Cozio ya la citaba en 1760, según Kosten. Aquí el blanco dispone de d3 para presionar e4, de modo que prefiere desarrollar rápido sus piezas antes que seguir un plan estratégico. Kosten la señala como la línea más elegida hoy por las blancas."
+    },
+    {
+      "nombre": "Peón envenenado (3.Ac4 fxe4 4.Cxe5 Dg5)",
+      "jugadas": "e2e4 e7e5 g1f3 f7f5 f1c4 f5e4 f3e5 d8g5",
+      "texto": "La dama ataca el caballo de e5 y el peón de g2. Kosten la ubica entre las líneas más agudas y estudiadas de todas las aperturas. En correspondencia hoy se prefiere 4...d5, pero sobre el tablero puede rendir puntos, porque el blanco debe moverse por un laberinto de variantes. Bilguer la proponía como mejor respuesta a 3.Ac4."
+    },
+    {
+      "nombre": "Svedenborg (4...d5)",
+      "jugadas": "e2e4 e7e5 g1f3 f7f5 f1c4 f5e4 f3e5 d7d5",
+      "texto": "Con 4...d5 el negro ocupa el centro y cierra la diagonal del alfil blanco, que obliga a 5.Dh5+ g6 6.Cxg6. Kosten la rastrea hasta Polerio (hacia 1575) y dice que el noruego Svedenborg la retomó en 1970 con una mejora. Según el curso, Stockfish la prefiere y la posición queda equilibrada, aunque exige precisión."
+    },
+    {
+      "nombre": "3.exf5 e4",
+      "jugadas": "e2e4 e7e5 g1f3 f7f5 e4f5 e5e4 f3e5 g8f6 f1e2",
+      "texto": "Capturar el peón es posible, pero tras ...e4 el caballo blanco pierde su casilla y el negro gana espacio. Para Kosten, 5.Ae2 es la réplica más exigente porque amenaza Dh5+, mientras que 5.g4 le parece dudosa. El negro sigue con ...Ae7 antes de enrocar. Según el curso, tomar en e4 es peligroso para él."
+    }
+  ],
+  "historia": "Según Kosten, la primera mención de 2...f5 está en Damiano (1512), y durante siglos se la llamó Contragambito del Greco. Hacia 1900 el letón Karlis Betins la jugó y estudió con éxito. En 1937, un congreso de la FIDE adoptó el nombre actual en homenaje a los jugadores letones.",
   "planesBlancas": [
     "Cxe5 y Dh5+ aprovechando el rey debilitado.",
     "d4 y desarrollo rápido; el centro se abre a favor de las blancas."
@@ -70,10 +99,10 @@
       ]
     },
     "e2e4 e7e5 g1f3 f7f5 f3e5 d8f6 e5c4": {
-      "porQue": "El caballo se retira con tiempo y deja libre el peón de d."
+      "porQue": "Esta variante lleva el nombre de Leonhardt, un maestro genovés. En lugar de ganar espacio con 4.d4, el blanco guarda d3 para presionar e4 y apuesta a un desarrollo rápido. Según Kosten, hoy es su opción más frecuente."
     },
     "e2e4 e7e5 g1f3 f7f5 e4f5 e5e4 f3e5 g8f6 f1e2": {
-      "porQue": "Tomar el peón también es peligroso para el negro: su peón de e4 queda muy expuesto."
+      "porQue": "Kosten la juzga la réplica más exigente, pues amenaza Dh5+ y el peón de e4 queda sin apoyo cómodo. Mantener el peón con 5.g4 le parece dudoso. Por eso incluso tomar en e4 es arriesgado para el negro."
     },
     "e2e4 e7e5 g1f3 f7f5 f3e5 d8f6 e5c4 f5e4 b1c3 f6g6 d2d3": {
       "porQue": "Abre líneas aprovechando la ventaja de desarrollo."
@@ -174,7 +203,7 @@
       "porQue": "Toma el peón."
     },
     "e2e4 e7e5 g1f3 f7f5 f1c4 f5e4 f3e5 d8g5": {
-      "porQue": "Ataca el caballo de e5 y el peón de g2."
+      "porQue": "Es la variante del peón envenenado de g2. Kosten la considera de las más filosas y analizadas que existen. Hoy en correspondencia se juega más 4...d5, pero esta puede incomodar mucho a un blanco que no domine la teoría. Bilguer la dio como mejor respuesta a 3.Ac4."
     },
     "e2e4 e7e5 g1f3 f7f5 f1c4 f5e4 f3e5 d8g5 e5f7": {
       "porQue": "Según Stockfish es un error: era mejor 5. d4 (+0,6 contra −0,5, para el bando que juega).",
@@ -221,7 +250,7 @@
       "porQue": "Desarrolla y ataca e4."
     },
     "e2e4 e7e5 g1f3 f7f5 f3e5 d8f6 d2d4 d7d6 e5c4 f5e4 b1c3 f6g6": {
-      "porQue": "Defiende e4 y presiona g2."
+      "porQue": "Según Kosten, la dama en g6 deja al negro decidir más tarde dónde ubicar sus piezas menores. Las blancas, en cambio, necesitan tiempo para defender g2. Después de 6.Cc3 desaparece el recurso de c4, que sí existe tras 6.Ae2 o 6.Ce3."
     },
     "e2e4 e7e5 g1f3 f7f5 b1c3": {
       "porQue": "Desarrolla y defiende e4."
@@ -303,11 +332,11 @@
     },
     {
       "titulo": "Tony Kosten — The Latvian Gambit Lives! (Batsford, 2001)",
-      "capitulo": "caps. 7 (3.Ac4 fxe4 4.Cxe5 Dg5) y 8 «Svedenborg's variation 4...d5»"
+      "capitulo": "introducción, caps. 1 (3.Cxe5 Df6), 5 (4.Cc4 de Leonhardt), 7 (3.Ac4 fxe4 4.Cxe5 Dg5), 8 «Svedenborg's variation 4...d5» y 10 (3.exf5)"
     },
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 e4 e5 Openings», sección «Latvian Gambit»"
+      "capitulo": "«Other 1 e4 e5 Openings», sección «Latvian Gambit» (pp. 339-340)"
     },
     {
       "titulo": "Latvian Gambit (Wikipedia en inglés)",
@@ -318,12 +347,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Bent Larsen — Teoría y práctica en los juegos abiertos (Hache-Efe, Buenos Aires, 1979)",
+      "capitulo": "cap. 1 «Cómo encarar el juego» (observación sobre el gambito letón)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 g1f3 f7f5 f3e5": {
         "ok": true,

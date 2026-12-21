@@ -3,6 +3,35 @@
   "nombre": "Ataque Indio de Rey",
   "raiz": "e2e4 e7e6 d2d3",
   "resumen": "Las blancas juegan con colores invertidos el esquema de la India de Rey: d3, Cd2, Cgf3, g3, Ag2, enroque y, cuando el negro se compromete, e5 para ganar espacio en el flanco de rey. Es un sistema más que una variante: se puede usar contra la Francesa, la Siciliana con ...e6 o tras 1.Cf3 y 2.g3. Lo bueno es que no hay que memorizar mucha teoría; el precio es que el negro iguala sin problemas si juega con naturalidad.",
+  "organizacion": "El Ataque Indio de Rey es un sistema, no una variante. Las blancas despliegan casi siempre las mismas piezas: peones en d3 y g3, caballos en d2 y f3, alfil en g2 y enroque corto. Después miran cómo se ubica el negro para decidir el momento de e4-e5. Para Shamkovich es la India de Rey vista desde el otro bando, con un tiempo de ventaja.\n\nEste curso parte de 1.e4 e6 2.d3, así que el negro suele responder con ...d5. Las ramas se ordenan por el esquema que elige. Con ...Cf6, ...c5 y ...Cc6 se llega al esquema francés, el más estudiado. Con ...c5, ...Cc6, ...g6 y ...Ag7 el negro adopta un esquema siciliano. Las ramas con ...Cc6 o ...b6 tempranos dejan al blanco jugar e5 enseguida.\n\nEl plan blanco es parecido en todas: atacar en el flanco de rey con Te1, e5, Cf1 y a veces h4. Mientras tanto, el negro avanza peones del lado de dama. La carrera depende del orden de jugadas. Un e5 apresurado puede salir mal si el negro lo golpea con ...g5.\n\nPara empezar, estudiá la posición base del esquema francés, tras O-O O-O y Te1. Después compará cómo cambian los planes en el esquema siciliano.",
+  "caracterVariantes": [
+    {
+      "nombre": "Esquema francés",
+      "jugadas": "e2e4 e7e6 d2d3 d7d5 b1d2 g8f6 g1f3 c7c5 g2g3 b8c6 f1g2 f8e7 e1h1 e8h8 f1e1",
+      "texto": "Chernin, autor de este capítulo en el libro de Hall y Cartier, la toma como punto de partida de la estrategia de ambos bandos. El negro empuja peones en el flanco de dama. El blanco busca el ataque con Te1, e5, Cf1, h4 y Af4. Según Chernin, Fischer vigilaba también ese otro flanco, con a3 a tiempo y c4 cuando convenía."
+    },
+    {
+      "nombre": "Plan clásico de Botvinnik",
+      "jugadas": "e2e4 e7e6 d2d3 d7d5 b1d2 g8f6 g1f3 c7c5 g2g3 b8c6 f1g2 f8e7 e1h1 e8h8 f1e1 a8b8 e4e5 f6d7 d2f1 b7b5",
+      "texto": "Es la partida Botvinnik-Uhlmann, Moscú 1956, que abre la introducción de Shamkovich. Tras e5 el blanco reagrupa un caballo en f1 y suma piezas contra el rey, mientras el negro se expande con ...b5. Shamkovich la propone como ejemplo del método clásico: preparar e4-e5 sin apuro y recién entonces concentrar las fuerzas sobre el flanco de rey."
+    },
+    {
+      "nombre": "Esquema siciliano con ...g6",
+      "jugadas": "e2e4 e7e6 d2d3 d7d5 b1d2 c7c5 g1f3 b8c6 g2g3 g7g6 f1g2 f8g7 e1h1 g8e7 f1e1",
+      "texto": "Para Hall y Cartier, el negro se arriesga si enroca pronto: e5 le quita espacio al flanco de rey. Su recurso principal es ...g5, que socava ese peón, y por eso el blanco suele prevenirlo con h4 o con De2. Proponen 8.De2 como alternativa a 8.Te1 y consideran un e5 sin esa precaución una imprecisión típica."
+    },
+    {
+      "nombre": "Contra ...Cc6, e5 inmediato",
+      "jugadas": "e2e4 e7e6 d2d3 d7d5 b1d2 g8f6 g1f3 b8c6 e4e5",
+      "texto": "Si el negro saca el caballo a c6 antes de ...c5, el blanco puede jugar e5 enseguida. El caballo de f6 debe retirarse y el blanco gana espacio sin gastar tiempos en d4. La cadena d3-e4-e5 queda como base del ataque. Es una forma de aprovechar el esquema más pasivo del negro, que ahora debe buscar contrajuego contra esa cadena de peones."
+    },
+    {
+      "nombre": "Contra ...b6, e5 inmediato",
+      "jugadas": "e2e4 e7e6 d2d3 d7d5 b1d2 g8f6 g1f3 b7b6 e4e5",
+      "texto": "Con ...b6 el negro prepara el fianchetto de dama, pero tarda. El blanco aprovecha para empujar e5 y echar al caballo antes de que se organice. Tras ...Cfd7 las blancas juegan d4 y el negro responde con ...c5. La partida adopta una estructura parecida a la Francesa de Avance, con más espacio para el blanco y un centro cerrado."
+    }
+  ],
+  "historia": "Shamkovich explica que los maestros empezaron a jugarlo hacia 1950, atraídos por los buenos resultados que daba la India de Rey con negras. En su opinión, Botvinnik, Stein y Fischer fundaron la teoría moderna del sistema.",
   "planesBlancas": [
     "Te1 y e5: con el peón en e5 el negro pierde el caballo de f6 como defensor y las blancas atacan en el flanco de rey (h4, Cf1-h2-g4, Af4).",
     "Si el negro cambia en e4, juego de piezas contra un centro abierto."
@@ -165,7 +194,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 e7e6 d2d3 d7d5 b1d2 c7c5 g1f3 b8c6 g2g3 g7g6 f1g2 f8g7 e1g1 g8e7 f1e1": {
-      "porQue": "La torre apoya e4-e5."
+      "porQue": "Es la jugada habitual que describen Hall y Cartier, con De2 como alternativa. La torre apoya el avance e5 y deja libre f1 para el caballo."
     },
     "e2e4 e7e6 d2d3 d7d5 b1d2 c7c5 g1f3 b8c6 g2g3 g7g6 f1g2 f8g7 e1g1 g8e7 f1e1 b7b6": {
       "porQue": "Prepara ...Ab7."
@@ -203,6 +232,15 @@
     },
     "e2e4 e7e6 d2d3 d7d5 b1d2 g8f6 g1f3 b8c6 f1e2 f8e7": {
       "porQue": "Desarrolla."
+    },
+    "e2e4 e7e6 d2d3 d7d5 b1d2 c7c5 g1f3 b8c6 g2g3 g7g6 f1g2 f8g7 e1g1 g8e7 d1e2": {
+      "porQue": "Hall y Cartier la presentan como una alternativa prometedora a 8.Te1. La dama apoya el avance e5."
+    },
+    "e2e4 e7e6 d2d3 d7d5 b1d2 c7c5 g1f3 b8c6 g2g3 g7g6 f1g2 f8g7 e1g1 g8e7 f1e1 e8g8 h2h4": {
+      "porQue": "Hall y Cartier prefieren esta jugada al empuje inmediato de e5, porque frena ...g5 y deja preparar el avance sin esa réplica."
+    },
+    "e2e4 e7e6 d2d3 d7d5 b1d2 g8f6 g1f3 c7c5 g2g3 b8c6 f1g2 f8e7 e1g1 e8g8 f1e1 a7a5 a2a3": {
+      "porQue": "Chernin atribuye a Fischer este recurso preventivo. Si el negro llegara a ...a3, el caballo se instalaría en b4 y el peón de a2 sería un blanco permanente."
     }
   },
   "fuentes": [
@@ -228,7 +266,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e6 d2d3 d7d5": {
         "ok": true,
@@ -437,6 +475,18 @@
       "e2e4 e7e6 d2d3 d7d5 b1d2 g8f6 g1f3 b8c6 f1e2 f8e7": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,3 para el bando que mueve"
+      },
+      "e2e4 e7e6 d2d3 d7d5 b1d2 c7c5 g1f3 b8c6 g2g3 g7g6 f1g2 f8g7 e1g1 g8e7 d1e2": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
+      },
+      "e2e4 e7e6 d2d3 d7d5 b1d2 c7c5 g1f3 b8c6 g2g3 g7g6 f1g2 f8g7 e1g1 g8e7 f1e1 e8g8 h2h4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,0 para el bando que mueve"
+      },
+      "e2e4 e7e6 d2d3 d7d5 b1d2 g8f6 g1f3 c7c5 g2g3 b8c6 f1g2 f8e7 e1g1 e8g8 f1e1 a7a5 a2a3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,0 para el bando que mueve"
       }
     }
   }

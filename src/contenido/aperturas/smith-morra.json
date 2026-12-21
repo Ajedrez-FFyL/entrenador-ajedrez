@@ -3,6 +3,35 @@
   "nombre": "Gambito Smith-Morra",
   "raiz": "e2e4 c7c5 d2d4 c5d4 c2c3",
   "resumen": "Las blancas entregan un peón para desarrollarse rápido: caballos en c3 y f3, alfil en c4, enroque, dama en e2 y torres en c1 y d1 por las columnas abiertas. Es popular en el ajedrez de club. El negro tiene que desarrollarse con cuidado; hay que conocer la trampa siberiana.",
+  "organizacion": "El Smith-Morra empieza con 1.e4 c5 2.d4 cxd4 3.c3: las blancas ofrecen un peón para desarrollarse rápido. El árbol se parte entonces en dos ramas grandes, según el negro acepte con 3...dxc3 4.Cxc3 o rehúse.\n\nSi acepta, las blancas siguen un plan casi fijo: Cf3, Ac4, enroque, De2 y torres a d1 y c1. Sus rupturas son e5 o Cd5. Las ramas se distinguen por cómo se ordena el negro. Con ...d6 y ...e6 controla e5. Con ...e6 y ...a6 cuida la casilla b5. Con ...Cc6, ...e6 y ...Dc7 se llega a la línea siberiana, que esconde una trampa conocida. También hay un fianchetto con ...g6.\n\nRehusar cambia el tipo de partida. Rogozenko recomienda 3...Cf6, que tras 4.e5 Cd5 desemboca en una Alapin. Con 3...d5 las blancas quedan con peón de dama aislado. Esa estructura también sale de la Panov del Caro-Kann. 3...d3, 3...e5 y 3...Da5 completan las ramas rehusadas.\n\nPara empezar a estudiar, conviene recorrer la línea con ...Cc6, ...e6 y ...a6, y compararla después con la siberiana. Seirawan avisa que la teoría desconfía del gambito. Sufrirlo en una partida real es otra cosa: el negro tiene que ir con pies de plomo.",
+  "caracterVariantes": [
+    {
+      "nombre": "Variante siberiana, ...Dc7",
+      "jugadas": "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 e7e6 f1c4 d8c7",
+      "texto": "Con la dama en c7 el negro evita que Ag5 le clave el caballo de f6. Esta línea contiene la trampa siberiana: tras 7.O-O Cf6 8.De2 Cg4, 9.h3?? pierde por 9...Cd4. Lo correcto es 9.Td1, con iniciativa por la columna d."
+    },
+    {
+      "nombre": "...Cc6, ...e6 y ...a6",
+      "jugadas": "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 e7e6 f1c4 a7a6 e1g1",
+      "texto": "Con ...a6 el negro gasta un tiempo para tapar b5, y así el caballo blanco ya no puede saltar a d6, según Seirawan. Las blancas completan el desarrollo con De2, Ag5 y torre a d1, y buscan el momento justo para e5."
+    },
+    {
+      "nombre": "...Cc6, ...d6 y ...e6",
+      "jugadas": "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 d7d6 f1c4 e7e6 e1g1 g8f6 d1e2",
+      "texto": "Con ...d6 y ...e6 el negro vigila e5. Las blancas aplican el esquema típico del gambito: Ac4, enroque, De2 y Td1. Aramil estudia el avance ...a6 y ...b5, que le gana tiempo al alfil, y cree que así el negro casi asegura el peón extra."
+    },
+    {
+      "nombre": "Rehusar con 3...Cf6",
+      "jugadas": "e2e4 c7c5 d2d4 c5d4 c2c3 g8f6 e4e5 f6d5",
+      "texto": "Para Rogozenko es la mejor respuesta: no encontró una manera clara de aceptar el peón y a la vez frenar la iniciativa blanca. Tras 4.e5 Cd5 el juego pasa a una Alapin, donde en su opinión las blancas no consiguen ventaja. El negro evita así la teoría propia del gambito."
+    },
+    {
+      "nombre": "Rehusar con 3...d5",
+      "jugadas": "e2e4 c7c5 d2d4 c5d4 c2c3 d7d5 e4d5 d8d5 c3d4 g8f6 b1c3 d5d8",
+      "texto": "Tras 4.exd5 Dxd5 5.cxd4 Cf6 6.Cc3 Dd8 las blancas quedan con peón de dama aislado, igual que en la Alapin o la Panov del Caro-Kann. Para Seirawan, cada bando tiene las ventajas y los defectos de siempre en esa estructura. Stockfish prefiere aceptar con 3...dxc3."
+    }
+  ],
+  "historia": "Aramil cuenta que el gambito lleva los apellidos de Ken Smith y Pierre Morra. Ambos lo estudiaron y lo difundieron durante años, hasta en libros.",
   "planesBlancas": [
     "Desarrollo rápido y torres en las columnas c y d.",
     "Presión sobre d6 y f7; Cd5 o e5 en el momento justo."
@@ -41,7 +70,7 @@
       ]
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3": {
-      "porQue": "Gambito Smith-Morra: entrega el peón para desarrollarse rápido."
+      "porQue": "FCO la ve como una Alapin al revés: aquí el blanco juega d4 primero y c3 después. A cambio del peón obtiene columnas abiertas y alfiles activos, mientras el negro necesita varias jugadas de peón para desarrollarse. FCO advierte que es terreno para especialistas."
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3": {
       "porQue": "Aceptar: el negro se queda con el peón y tiene que desarrollarse con cuidado.",
@@ -57,7 +86,7 @@
       ]
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3 g8f6": {
-      "porQue": "Rehúsa: ataca e4 y lleva a estructuras de la Alapin."
+      "porQue": "Es la jugada que recomienda Rogozenko: a su juicio no hay una manera clara de aceptar el peón y neutralizar la iniciativa blanca. Tras 4.e5 Cd5 se llega a una Alapin, donde las blancas no tendrían ventaja."
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3": {
       "porQue": "Desarrollo con tiempo: las columnas c y d quedan abiertas para las torres."
@@ -154,7 +183,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 e7e6": {
-      "porQue": "Cierra la diagonal del alfil de f1 hacia f7."
+      "porQue": "Según Seirawan, este peón tapa la diagonal a2-g8, algo imposible en el Gambito Danés, y de paso priva de d5 al caballo de c3. La defensa se vuelve más llevadera."
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 e7e6 g1f3": {
       "porQue": "Desarrolla."
@@ -304,7 +333,7 @@
       "porQue": "Prepara el fianchetto."
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 e7e6 g1f3 d7d6 f1c4 g8f6 e1g1 a7a6": {
-      "porQue": "Le quita b5 a las piezas blancas."
+      "porQue": "Con ...a6 y luego ...b5 el negro gana espacio atacando al alfil. En el análisis de Aramil, después de Ab3, ...Cbd7 y ...Ab7 casi retiene el peón extra, aunque no puede descuidarse."
     },
     "e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 e7e6 g1f3 a7a6": {
       "porQue": "Le quita b5 a las piezas blancas."
@@ -468,12 +497,28 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Sicilian Defence», introducción (planes A, B y C, y el Gambito Morra tras 2.d4)"
+    },
+    {
+      "titulo": "Dorian Rogozenko — Anti-Sicilians: A Guide for Black (Gambit, 2003)",
+      "capitulo": "cap. 1 «Early Deviations», línea F: 2.d4 cxd4 3.c3"
+    },
+    {
+      "titulo": "Yasser Seirawan — Winning Chess Openings (Everyman)",
+      "capitulo": "cap. 5 «Modern King Pawn Defenses», sección «Smith-Morra Gambit»"
+    },
+    {
+      "titulo": "William Aramil — The Complete Idiot's Guide to Chess Openings (Alpha Books, 2008)",
+      "capitulo": "cap. 6 «The Dynamic Sicilian», sección «Smith-Morra»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 d2d4 c5d4": {
         "ok": true,

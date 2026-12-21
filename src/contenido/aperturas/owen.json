@@ -3,6 +3,35 @@
   "nombre": "Defensa Owen",
   "raiz": "e2e4 b7b6",
   "resumen": "El negro hace el fianchetto del alfil de dama para presionar e4 desde b7. Es una defensa poco común y algo pasiva: las blancas ocupan el centro con d4 y defienden e4 con Ad3 o Cc3. Hay que tener cuidado con ...f5, que abre el rey negro a una trampa conocida.",
+  "organizacion": "El negro responde a 1.e4 con ...b6 y deja que las blancas ocupen el centro con 2.d4, mientras el alfil de b7 presiona e4. Casi todo el árbol parte de ahí. Lo que cambia es cómo defienden las blancas ese peón: con 3.Ad3, la jugada principal, o con 3.Cc3, que invita a la clavada ...Ab4.\n\nFrente a 3.Ad3 el negro suele jugar 3...e6 y ...c5, con una estructura cerrada que recuerda a la Francesa. La alternativa es 3...Cf6, que presiona e4 desde el comienzo; es el terreno de Blatny, y Bauer considera 4.De2 la mejor respuesta blanca. Frente a 3.Cc3 e6 4.Cf3, la clavada ...Ab4 es el recurso central, aunque Bauer admite que no asegura la igualdad. En cambio 3...f5? pierde por un sacrificio de torre tras exf5 Axg2 Dh5+.\n\nOtras ramas son marginales: según Stockfish, 3.Cf3 y 3.Ag5 son errores de las blancas, y 3.f3 e5 también se considera un desvío. Contra el Ataque Austriaco con f4, el negro tiene una respuesta tomada del Hipopótamo: ...g6 y ...f5.\n\nPara empezar a estudiar conviene aprender 3.Ad3 e6 y reconocer el esquema que sale de ahí: ...c5, ...Cf6 y presión sobre e4.",
+  "caracterVariantes": [
+    {
+      "nombre": "3.Ad3 e6 y ...c5",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 f1d3 e7e6 g1f3 c7c5 c2c3",
+      "texto": "Con c3 las blancas consolidan el centro y el alfil de d3 sostiene e4. Bauer ve al negro algo pasivo, como en una Francesa. Basman señala que los caballos son el problema, porque quedan expuestos a e5 y d5, y propone ...d6 y ...Cd7, con ...g5 como contrajuego."
+    },
+    {
+      "nombre": "3.Ad3 Cf6 y 4.De2",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 f1d3 g8f6 d1e2",
+      "texto": "Es la especialidad de Blatny: el negro apunta a e4 desde el principio. Según Bauer, 4.De2 es lo mejor, y otras jugadas obligan a las blancas a ceder algo. Blatny continúa con ...c6 y ...e5; otro plan es ...e6 y ...c5."
+    },
+    {
+      "nombre": "3.Cc3 e6 4.Cf3 Ab4",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 b1c3 e7e6 g1f3 f8b4",
+      "texto": "Con ...Ab4 el negro clava el caballo que defiende e4 y aumenta la presión. Para Bauer es la segunda línea principal, y tras 5.Ad3 Cf6 6.Ag5 h6 la posición es compleja y quizá no iguale del todo. La partida Glek-Polak salió bien para el negro, que además puede desviarse antes."
+    },
+    {
+      "nombre": "Ataque Austriaco y ...g6, ...f5",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 f1d3 g7g6 f2f4 f7f5",
+      "texto": "Si las blancas arman f4, el negro contesta con el esquema del Hipopótamo: ...g6 y ...f5. El peón de f5 frena el avance blanco y presiona e4, y tomar en f5 abre la diagonal del alfil de b7 hacia g2. Stockfish prefiere Cd2 para sostener el peón."
+    },
+    {
+      "nombre": "3...f5?, el error clásico",
+      "jugadas": "e2e4 b7b6 d2d4 c8b7 f1d3 f7f5 e4f5 b7g2 d1h5 g7g6 f5g6",
+      "texto": "Bauer la llama suicida: tras 4.exf5 Axg2 5.Dh5+ las blancas ganan con un sacrificio de torre. Basman cuenta que un analista ruso la dejó sin defensa, y que sin ...e6 el negro no puede llevar la dama a e7. Lo sensato es 3...e6."
+    }
+  ],
+  "historia": "Basman cuenta que a mediados de los setenta, mientras se rehabilitaba la Defensa Inglesa, varios maestros ingleses volvieron a probar 1.e4 b6. Él la usó entre 1974 y 1976 y se la recomendó a Tony Miles. Una partida de Miles contra un sistema simple con c3 la hizo caer en desuso, y en su apéndice propone mejoras.",
   "planesBlancas": [
     "Centro con d4 y e4, defendido por Ad3, Cc3 o Cd2.",
     "Desarrollo rápido y juego contra el rey negro si se debilita."
@@ -28,7 +57,7 @@
   ],
   "notas": {
     "e2e4 b7b6": {
-      "porQue": "Fianchetto del alfil de dama contra e4.",
+      "porQue": "Bauer cuenta como puntos a favor la poca teoría y los rivales sin preparación. En contra, el negro necesita varios tiempos más para enrocar largo. Además, para presionar e4 suele tener que mover también el peón de c.",
       "inferior": true
     },
     "e2e4 b7b6 d2d4": {
@@ -57,7 +86,7 @@
       ]
     },
     "e2e4 b7b6 d2d4 c8b7 f1d3 e7e6": {
-      "porQue": "Desarrollo sólido: prepara ...c5 o ...Cf6.",
+      "porQue": "Según Bauer, es la jugada más frecuente en este punto. Da un juego algo pasivo pero jugable, que recuerda a la Francesa, y también puede salir por el orden ...e6 y ...b6.",
       "porQueNo": [
         {
           "uci": "f7f5",
@@ -70,7 +99,7 @@
       ]
     },
     "e2e4 b7b6 d2d4 c8b7 f1d3 e7e6 g1f3 c7c5 c2c3": {
-      "porQue": "Consolida el centro: c3 sostiene d4 y el alfil de b7 choca contra e4."
+      "porQue": "Basman llama a c3 la marca del sistema blanco. Ve el problema negro en los caballos de f6 y c6, expuestos a los golpes e5 y d5. Como remedio sugiere ...d6 y ...Cd7, y como contrajuego ...g5, o bien enrocar corto."
     },
     "e2e4 b7b6 d2d4 c8b7 f1d3 g8f6": {
       "porQue": "La especialidad de Blatny que menciona Bauer como alternativa a 3...e6: ataca e4 enseguida."
@@ -208,11 +237,11 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 e4 Openings», 1...b6"
+      "capitulo": "«Other 1 e4 Openings», introducción del capítulo y 1...b6"
     },
     {
       "titulo": "Christian Bauer — Play 1...b6 (Everyman Chess, 2005)",
-      "capitulo": "cap. 1 «1.e4 b6», introducción"
+      "capitulo": "Introducción del libro y cap. 1 «1.e4 b6» (introducción y partidas 1, 2, 6, 8 y 9)"
     },
     {
       "titulo": "Owen's Defence (Wikipedia en inglés)",
@@ -227,12 +256,16 @@
     {
       "titulo": "Alessio De Santis — The Hippopotamus Defence (New In Chess, 2019)",
       "capitulo": "Cap. 8 (el semi-Hipopótamo)"
+    },
+    {
+      "titulo": "Michael Basman — Play the St. George (Pergamon)",
+      "capitulo": "Parte I, cap. 1 y Apéndice II, «Owen's Defence. Rehabilitating 1...b6»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 b7b6": {
         "ok": true,

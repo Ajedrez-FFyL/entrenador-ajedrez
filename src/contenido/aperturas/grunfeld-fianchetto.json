@@ -3,6 +3,35 @@
   "nombre": "Grünfeld con fianchetto (Neo-Grünfeld)",
   "raiz": "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5",
   "resumen": "La Grünfeld contra el fianchetto del rey blanco: 1.d4 Cf6 2.c4 g6 3.g3 Ag7 4.Ag2 d5. El blanco no se apura con Cc3 y refuerza su enroque; el alfil de g2 presiona d5, el punto clave del negro. Beliavsky y Mikhalchishin la consideran la forma más fiable de enfrentar la Grünfeld, y recuerdan que uno de los primeros en elegirla fue Rubinstein.",
+  "organizacion": "Contra el fianchetto del rey blanco, el negro sigue su plan de la Grünfeld con 4...d5 y mantiene la tensión sobre el centro. El árbol se ordena por la respuesta del blanco. Con 5.cxd5 Cxd5 6.e4 intenta ganar espacio y echar al caballo. El alfil de g2 pierde así presión sobre d5. Con 5.Cf3 prefiere desarrollar y enrocar. Ahí el negro elige entre ...c6, que sostiene d5 con un peón, ...dxc4 para activar las piezas, o ...c5 para atacar d4.\n\nLas ideas se repiten de línea en línea. El blanco busca que su alfil de g2 quede bien ubicado, y el negro necesita que su alfil de g7 no choque contra un peón en d4. Si el negro elige ...c6 y toma en d5 con el peón, aparecen posiciones simétricas, tranquilas y parejas. Los autores del libro advierten que la simetría favorece apenas al blanco, que mueve primero, y por eso el negro debería romperla pronto.\n\nPara estudiarla conviene empezar por 5.Cf3, que es la línea más natural. Después hay que mirar 5.cxd5 con 6.e4, que es más afilada y tiene teoría concreta. Cada línea enseña una estructura distinta del mismo repertorio.",
+  "caracterVariantes": [
+    {
+      "nombre": "Cambio con 6.e4",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 c4d5 f6d5 e2e4 d5b6",
+      "texto": "El blanco echa al caballo y arma el centro. Con ...Cb6 el negro libera la diagonal del alfil y presiona con ...c5 o ...e5. Si el caballo blanco va a e2, no tapa la diagonal del alfil de g2. Según Beliavsky y Mikhalchishin, Rubinstein la jugó contra Réti en 1926 y Vaganian y Akopian la reavivaron mucho después."
+    },
+    {
+      "nombre": "6...Cb4",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 c4d5 f6d5 e2e4 d5b4",
+      "texto": "El caballo salta a b4 y fuerza a las blancas a definirse. Si estas juegan 7.d5, el caballo queda lejos de la acción y el negro suele responder ...c6. FCO muestra que 7.Ce2? falla por 7...Axd4, con la horquilla ...Cc2+ de fondo. Es una variante aguda, que se decide por la iniciativa."
+    },
+    {
+      "nombre": "Variante sólida (5.Cf3 O-O 6.O-O c6)",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 g1f3 e8g8 e1g1 c7c6",
+      "texto": "El negro sostiene d5 con un peón, en una estructura parecida a la Eslava. Si las blancas cambian y el negro retoma con el peón, la posición resulta simétrica. FCO la ve a la vez aburrida y crítica para las blancas. Según Beliavsky y Mikhalchishin, quien mueve primero lleva una pizca de ventaja, así que el negro debe romper la simetría pronto."
+    },
+    {
+      "nombre": "6...dxc4",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 g1f3 e8g8 e1g1 d5c4",
+      "texto": "El negro toma en c4 y cede el centro para desarrollar sus piezas con tiempo. Las blancas recuperan el peón con Ca3 o con Da4, y con 7.Ca3 el caballo toma en c4 sin sacar la dama. A veces el negro puede devolver el peón con ...c3 para desarmar el centro blanco, y entonces recapturar con ...c5 y ...Cc6."
+    },
+    {
+      "nombre": "6...c5",
+      "jugadas": "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 g1f3 e8g8 e1g1 c7c5",
+      "texto": "El negro ataca d4 al estilo de la Grünfeld, aprovechando que el alfil de g7 ya mira la gran diagonal. Si las blancas toman en c5, el negro tendrá que gastar tiempo en recuperar el peón, por ejemplo con ...Ca6. Es la manera más directa de buscar actividad."
+    }
+  ],
+  "historia": "Beliavsky y Mikhalchishin cuentan que Rubinstein fue de los primeros en elegir el fianchetto contra la Grünfeld. Al revisar una partida suya contra Réti (Semmering, 1926) hallaron la idea de 6.e4, de donde parte la variante del cambio. Los autores consideran esta estructura la forma más confiable de enfrentar la defensa.",
   "planesBlancas": [
     "Cambiar en d5 y armar el centro con e4, llevando el caballo de g1 a e2 para no tapar al alfil de g2.",
     "Jugar Cf3 y el enroque, y presionar d5 (Db3) o el flanco de dama."
@@ -31,7 +60,7 @@
       "porQue": "La variante del cambio con fianchetto: el blanco toma en d5 y prepara e4 para echar al caballo con tiempo."
     },
     "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 c4d5 f6d5 e2e4": {
-      "porQue": "Echa al caballo y arma el centro de peones. El caballo de g1 irá a e2, donde no tapa al alfil de g2 (Beliavsky y Mikhalchishin, cap. 1)."
+      "porQue": "Según Beliavsky y Mikhalchishin, la idea nació en la partida Rubinstein-Réti (Semmering, 1926). El blanco gana espacio con un peón firme en d5 y echa al caballo. El caballo de g1 irá a e2, donde no tapa el alfil de g2, y el negro debe elegir entre ...Cb6 y ...Cb4."
     },
     "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 c4d5 f6d5 e2e4 d5b6": {
       "porQue": "Lo habitual: desde b6 el caballo deja libre la diagonal del alfil de g7 y puede presionar c4 o d5."
@@ -73,7 +102,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 c4d5 f6d5 e2e4 d5b4 d4d5": {
-      "porQue": "Le quita al caballo la casilla d5 y amenaza a3: el caballo de b4 se queda sin buen destino.",
+      "porQue": "Beliavsky y Mikhalchishin lo ven como la respuesta natural: toma la casilla d5 y deja al caballo de b4 sin buen destino. Si en cambio el blanco juega 7.Ce2?, FCO enseña que pierde material por 7...Axd4.",
       "porQueNo": [
         {
           "uci": "g1f3",
@@ -82,7 +111,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 g1f3 e8g8 e1g1 c7c6 c4d5 c6d5 b1c3": {
-      "porQue": "Una estructura simétrica, tranquila y pareja: el blanco intentará aprovechar su tiempo de más con Ce5 o Af4."
+      "porQue": "Estructura simétrica y sin riesgos. Los autores del libro recomiendan que el negro se aparte pronto de la simetría, porque el blanco, que mueve primero, empieza el ataque con un matiz a favor. FCO resume el dilema blanco: la línea es a la vez crítica y aburrida."
     },
     "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5 g1f3 e8g8 e1g1 d5c4 b1a3": {
       "porQue": "Lo más preciso: el caballo recupera el peón de c4 sin que la dama salga temprano."
@@ -559,18 +588,22 @@
   "fuentes": [
     {
       "titulo": "Alexander Beliavsky y Adrian Mikhalchishin — Fianchetto Grünfeld (trad. Ken Neat, Cadogan, 1998)",
-      "capitulo": "introducción, cap. 1 «Exchange Variation with 6.e4» y caps. 5-6 «Solid Variation»"
+      "capitulo": "introducción, cap. 1 «Exchange Variation with 6.e4» y caps. 5-6 «Solid Variation»; partida Rubinstein-Réti (Semmering, 1926)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Grünfeld Defence»: líneas con 3.g3"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 g7g6 g2g3 f8g7 f1g2 d7d5": {
         "ok": true,

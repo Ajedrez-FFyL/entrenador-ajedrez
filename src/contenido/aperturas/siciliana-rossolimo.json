@@ -3,6 +3,40 @@
   "nombre": "Siciliana Rossolimo",
   "raiz": "e2e4 c7c5 g1f3 b8c6 f1b5",
   "resumen": "En lugar de abrir el juego con d4, las blancas sacan el alfil a b5. El tema central es el cambio en c6: no siempre conviene hacerlo, y cuando se hace no siempre está claro si el negro debe retomar con el peón de b o con el de d. Contra 3...g6, las blancas eligen entre el plan clásico (enroque, Te1 y c3 con d4) y el cambio inmediato en c6. Si el negro retoma hacia afuera (...dxc6), la columna d abierta hace menos atractivo d4 y las blancas juegan d3, h3, Cc3, Ae3 y Dd2 para cambiar el alfil de g7 con Ah6.",
+  "organizacion": "La Rossolimo (3.Ab5 contra 2...Cc6) deja al blanco desarrollar su flanco de rey sin apuro y decidir después qué hacer en el centro. El árbol del curso se arma según cómo el negro se ocupa del alfil.\n\nTodo gira alrededor de una pregunta: ¿conviene cambiar en c6? Y si se cambia, ¿con qué peón retoma el negro? Con 3...g6, lo más seguido, el blanco puede enrocar y esperar, con c3 y d4 o con Te1, o cambiar enseguida. Con 3...e6 y ...Cge7 el negro casi invita al cambio, y con 3...d6 prepara ...Ad7 para no quedar con peones doblados.\n\nSi retoma con el peón de b, quedan doblados los peones de c. El blanco busca entonces abrir el centro con e5 o con b4. Si retoma con el de d, la columna d queda abierta y el avance d4 rinde menos. Entonces se juega d3, h3, Cc3, Ae3 y Dd2, con Ah6 contra el alfil de g7.\n\nConviene estudiar primero 3...g6 con las dos recapturas, que concentran la teoría principal. Después vienen 3...e6 y 3...d6, cuyos planes se parecen entre sí.",
+  "caracterVariantes": [
+    {
+      "nombre": "3...g6 4.Axc6 bxc6 5.O-O Ag7 6.Te1",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 b7c6 e1h1 f8g7 f1e1",
+      "texto": "Los peones doblados del negro son el blanco de las piezas blancas, con Te1 y la ruptura e5. Según Jones, el negro tiene tres esquemas. Uno es ...f6 con ...Ch6, pasivo pero difícil de romper. Otro es ...e5 para pelear el centro. El tercero es ...Cf6, que permite ganar tiempo con e5 y c4. Contra 6...d6, 7.e5 da ventaja de estructura."
+    },
+    {
+      "nombre": "6...e5 7.b4",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 b7c6 e1h1 f8g7 f1e1 e7e5 b2b4",
+      "texto": "Fischer ideó este sacrificio posicional de peón, y Jones lo recomienda. Tras 7...cxb4 8.a3 se abren la columna a para la torre y la gran diagonal para el alfil de c1. Lo habitual es 7.c3. La jugada 6...e5 se vio unas doscientas veces."
+    },
+    {
+      "nombre": "3...g6 4.Axc6 dxc6",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 d7c6 d2d3 f8g7 h2h3 g8f6 b1c3 e8h8 c1e3",
+      "texto": "La recaptura más jugada, más del doble que ...bxc6. Como la columna d queda abierta, c3 y d4 rinden menos. El blanco prefiere un plan más lento: d3, h3, Cc3, Ae3 y Dd2, con la idea de Ah6 contra el alfil de g7. Jones juzga al negro algo peor, pero sólido."
+    },
+    {
+      "nombre": "3...g6 4.O-O Ag7 5.c3",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 e1h1 f8g7 c2c3 g8f6 d2d4 c5d4 c3d4",
+      "texto": "Plan tradicional: enrocar y preparar d4 con c3, manteniendo el alfil en b5. FCO considera algo más flexible 5.Te1. El cambio en c6 queda siempre como posibilidad, algo que incomoda a muchos jugadores de Siciliana. Si el negro responde ...Cf6, las blancas siguen con d4 y abren el juego."
+    },
+    {
+      "nombre": "3...e6 4.O-O Cge7",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 f1b5 e7e6 e1h1 g8e7 f1e1 a7a6 b5f1",
+      "texto": "El negro prepara ...a6 y casi invita al cambio, porque retomaría con el caballo. Las blancas tienen dos modos de seguir. Pueden abrir el centro ya, con Axc6 y d4, apoyadas en su mejor desarrollo. O retiran el alfil a f1 y preparan c3 y d4. FCO añade que 4.Axc6 también se acepta hoy."
+    },
+    {
+      "nombre": "3...d6 4.O-O Ad7",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 f1b5 d7d6 e1h1 c8d7 f1e1 g8f6 c2c3 a7a6 b5f1",
+      "texto": "Clava el caballo propio, pero prepara ...Ad7 para desclavarlo. Tras 5.Te1 Cf6 6.c3 a6 el blanco debe elegir. Durante un tiempo se jugó el sacrificio de peón 7.Axc6 con d4. Después se prefirió el retroceso 7.Af1, según FCO, y el negro suele contestar con ...Ag4."
+    }
+  ],
+  "historia": "El nombre viene de Nicolas Rossolimo, que la jugó a mediados del siglo XX, pero según Rogozenko 3.Ab5 se había usado casi cien años antes (Löwenthal, Winawer, Alapin).",
   "planesBlancas": [
     "Axc6 para doblar peones y jugar contra ellos.",
     "Enroque, Te1, c3 y d4."
@@ -63,7 +97,7 @@
       "porQue": "Dobla los peones del negro a cambio de la pareja de alfiles."
     },
     "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 d7c6": {
-      "porQue": "Retoma hacia afuera: abre la diagonal del alfil de c8 y la columna d.",
+      "porQue": "Retoma hacia afuera: abre la diagonal del alfil de c8 y la columna d. Jones cree que el negro queda algo peor, aunque sólido.",
       "porQueNo": [
         {
           "uci": "g8f6",
@@ -111,13 +145,13 @@
       "porQue": "La forma clásica: prepara d4. 5.Te1 es más flexible."
     },
     "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 b7c6 e1g1 f8g7": {
-      "porQue": "Completa el fianchetto."
+      "porQue": "Completa el fianchetto. Después de 6.Te1, Jones ve tres planes negros: ...f6 con ...Ch6, ...e5 y ...Cf6."
     },
     "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 d7c6 d2d3 f8g7": {
       "porQue": "Completa el fianchetto."
     },
     "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 d7c6 d2d3 f8g7 h2h3": {
-      "porQue": "Le quita g4 al alfil y al caballo negros."
+      "porQue": "Frena ...Ag4 y permite Cc3 y Ae3 sin temer ...Cg4. Por eso Jones juega primero 5.d3: con 5.h3 de entrada, ...e5 molesta."
     },
     "e2e4 c7c5 g1f3 b8c6 f1b5 e7e6 e1g1": {
       "porQue": "Enroca y prepara Te1 y c3."
@@ -176,7 +210,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 d7c6 d2d3 f8g7 h2h3 g8f6 b1c3 e8g8 c1e3": {
-      "porQue": "Desarrolla."
+      "porQue": "Con Ae3 y Dd2 se amenaza Ah6, pero Jones evita la carrera de peones de esas líneas con enroque largo. Elige un plan más tranquilo con a3 y b4, para abrir la columna a y presionar a7."
     },
     "e2e4 c7c5 g1f3 b8c6 f1b5 g7g6 b5c6 d7c6 d2d3 f8g7 h2h3 g8f6 b1c3 e8g8 c1e3 b7b6": {
       "porQue": "Prepara ...Aa6."
@@ -395,11 +429,11 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «2 Nf3 Nc6» (Rossolimo Variation)"
+      "capitulo": "«Sicilian Defence», sección «2 Nf3 Nc6» (Rossolimo Variation; p. 401 a 403 y 411)"
     },
     {
       "titulo": "Gawain Jones — How to Beat the Sicilian Defence (Everyman, 2011)",
-      "capitulo": "Cap. 5, «Rossolimo Variation: 3...g6 4.Bxc6 bxc6»"
+      "capitulo": "Introducción y caps. 5 y 6, «Rossolimo Variation: 3...g6 4.Axc6 bxc6» y «4.Axc6 dxc6»"
     },
     {
       "titulo": "Sicilian Defence (Wikipedia en inglés)",
@@ -410,12 +444,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Dorian Rogozenko — Anti-Sicilians: A Guide for Black (Gambit, 2003)",
+      "capitulo": "cap. 6 «3 Bb5(+) Lines», introducción a la Rossolimo (p. 135)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 b8c6 f1b5": {
         "ok": true,

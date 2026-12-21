@@ -3,6 +3,40 @@
   "nombre": "Defensa Moderna",
   "raiz": "e2e4 g7g6",
   "resumen": "Pariente de la Pirc: el negro hace el fianchetto antes de sacar el caballo a f6. Así evita que e5 eche al caballo y conserva más opciones (...d6, ...c6, ...a6 y ...b5), pero deja a las blancas todavía más libertad en el centro.",
+  "organizacion": "La Moderna empieza igual que la Pirc, pero el negro demora ...Cf6. Esa diferencia explica todo el curso: sin caballo en f6 no hay e5 que lo eche, el alfil de g7 presiona d4 desde el principio y el caballo de g8 todavía puede ir a f6, e7 o h6. A cambio, las blancas no están obligadas a defender e4 y pueden elegir libremente: 3.Cc3, 3.Cf3, 3.c3 o 3.c4, que lleva a aperturas de peón dama.\n\nLa rama más importante es 3.Cc3, y se divide por la respuesta negra. Con 3...d6 se mantiene la puerta abierta a la Pirc, pero lo propio de la Moderna es seguir sin ...Cf6: con ...a6 y ...b5, el sistema que defiende Tiger Hillarp Persson en su libro, o con ...c6. Con 3...c6 el plan es otro, ...d5 y un centro de casillas blancas; el sistema Gurgenidze (4.f4 d5 5.e5 h5) es el ejemplo más claro. Con 3...c5 el negro va directo contra d4 y la partida puede transponer a una Siciliana o a una Benoni.\n\nContra cada esquema blanco (f4, Cf3, Ae3, Ac4) la pregunta es la misma: ¿transponer a la Pirc o aprovechar que el caballo sigue en g8? Davies, que la jugó durante años, prefiere atacar d4 con ...c5 o ...e5 antes que cerrar el centro. Es una apertura de planes más que de jugadas forzadas, y eso tiene dos caras: hay menos para memorizar, pero el negro tiene que saber en qué momento romper.",
+  "caracterVariantes": [
+    {
+      "nombre": "3...d6 con ...a6 y ...b5",
+      "jugadas": "e2e4 g7g6 d2d4 f8g7 b1c3 d7d6 c1e3 a7a6",
+      "texto": "El sistema de Persson. El negro gana espacio en el flanco de dama, pone el alfil en b7 contra e4 y rompe con ...c5 cuando está listo. El autor advierte que necesita el caballo blanco en c3: si las blancas ya jugaron c3, ni ...b5 gana un tiempo ni ...c5 molesta tanto. Deja partidas desequilibradas, buenas para jugar a ganar."
+    },
+    {
+      "nombre": "3...c6 con ...d5",
+      "jugadas": "e2e4 g7g6 d2d4 f8g7 b1c3 c7c6",
+      "texto": "Prepara ...d5 y cambia el tipo de juego: en vez de una Pirc aparece una estructura cercana a la Caro-Kann. Si las blancas avanzan a e5, el negro frena el flanco de rey y busca ...c5; si sostienen el centro con Cf3 y h3, la tensión dura más."
+    },
+    {
+      "nombre": "Sistema Gurgenidze (4.f4 d5 5.e5 h5)",
+      "jugadas": "e2e4 g7g6 d2d4 f8g7 b1c3 c7c6 f2f4 d7d5 e4e5 h7h5",
+      "texto": "Centro cerrado y lucha por las casillas blancas. El negro impide g4, lleva el caballo a h6 y f5, y suele cambiar su alfil de c8 en f3. El juego es lento y posicional. Con el flanco de rey trabado, las rupturas llegan por el otro lado: ...c5 para el negro, c4 para las blancas."
+    },
+    {
+      "nombre": "Ataque Austriaco (4.f4)",
+      "jugadas": "e2e4 g7g6 d2d4 f8g7 b1c3 d7d6 f2f4",
+      "texto": "Las blancas ocupan el centro con tres peones. Además de pasar a la Pirc con 4...Cf6, el negro tiene caminos propios: 4...c6, 4...a6, 4...Cc6 y el esquema de Davies con ...e6, ...Ce7 y ...b6. Hay que tener claro el contraataque; si el negro solo espera, f5 o e5 llegan con fuerza."
+    },
+    {
+      "nombre": "3...c5, el ataque directo a d4",
+      "jugadas": "e2e4 g7g6 d2d4 f8g7 b1c3 c7c5",
+      "texto": "El «Sniper» de Storey. Si 4.Cf3 cxd4 se entra en un Dragón Acelerado; si 4.d5, en una estructura de Benoni. La línea propia es 4.dxc5 Axc3+, donde el negro entrega el alfil del fianchetto a cambio de arruinar los peones del flanco de dama blanco."
+    },
+    {
+      "nombre": "3.c3, el centro firme",
+      "jugadas": "e2e4 g7g6 d2d4 f8g7 c2c3",
+      "texto": "Las blancas refuerzan d4 y reducen el alcance del alfil de g7. Siguen con Cf3, Ad3 y O-O, un esquema que la Pirc dificulta porque ahí el caballo suele ir a c3 para cuidar e4. El negro prepara ...e5 si quiere igualar o juega ...c5 si busca más desequilibrio."
+    }
+  ],
+  "historia": "Davies cuenta que Louis Paulsen ya jugaba 1...g6 en el siglo XIX, pero que la defensa ganó prestigio recién en el XX: en la década de 1960 la usaron los campeones mundiales Botvinnik, Petrosian y Smyslov. En 1972 Raymond Keene y George Botterill le dedicaron un libro que influyó mucho en los jugadores británicos.",
   "planesBlancas": [
     "Armar el centro con e4, d4 y Cc3 y desarrollarse con Ae3, Dd2 y a veces el enroque largo.",
     "Atacar con h4-h5 o f4 si el negro tarda en desafiar el centro."
@@ -167,7 +201,7 @@
       "porQue": "Retoma con el peón: el blanco queda con la pareja de alfiles pero con los peones del flanco de dama rotos."
     },
     "e2e4 g7g6 d2d4 f8g7 c2c4": {
-      "porQue": "Arma un centro amplio con c4, al estilo de la India de Rey."
+      "porQue": "Cambia el tipo de partida: con peones en c4, d4 y e4 se sale de las defensas contra 1.e4 y se entra en el terreno de la India de Rey y sus parientes. Es la principal concesión de 1...g6 frente a 1...d6."
     },
     "e2e4 g7g6 d2d4 f8g7 c2c4 c7c5": {
       "porQue": "Golpea en d4 antes de que el blanco complete el desarrollo."
@@ -797,12 +831,18 @@
     },
     "e2e4 g7g6 d2d4 f8g7 c2c3 d7d6 g1f3 g8f6 f1d3 e8g8 e1g1 b8c6 f1e1 e7e5 h2h3 f8e8 d4d5 c6e7 c3c4": {
       "porQue": "Gana espacio en el flanco de dama."
+    },
+    "e2e4 g7g6 d2d4 f8g7 b1c3 d7d6 f2f4 b8c6": {
+      "porQue": "Presiona d4 enseguida. Si 5.d5, el caballo salta a d4; por eso lo crítico es 5.Ae3, que sostiene el peón antes de seguir con Cf3 y Ae2."
+    },
+    "e2e4 g7g6 d2d4 f8g7 b1c3 d7d6 g1f3 c8g4": {
+      "porQue": "Clava al defensor de d4, pero acá las blancas tienen un recurso que no aparece en la Pirc Clásica: 5.Ae3 Cc6 6.Ab5, que alivia la presión sobre d4."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 e4 Openings», sección «Modern Defence»"
+      "capitulo": "«Other 1 e4 Openings», sección «Modern Defence» (p. 462 a 465)"
     },
     {
       "titulo": "Andrew Soltis — Black to Play and Win with 1...g6 (Chess Digest, 1988)",
@@ -834,7 +874,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-17",
     "resultados": {
       "e2e4 g7g6": {
         "ok": true,
@@ -1795,6 +1835,14 @@
       "e2e4 g7g6 d2d4 f8g7 c2c3 d7d6 g1f3 g8f6 f1d3 e8g8 e1g1 b8c6 f1e1 e7e5 h2h3 f8e8 d4d5 c6e7 c3c4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,7 para el bando que mueve"
+      },
+      "e2e4 g7g6 d2d4 f8g7 b1c3 d7d6 f2f4 b8c6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
+      },
+      "e2e4 g7g6 d2d4 f8g7 b1c3 d7d6 g1f3 c8g4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,8 para el bando que mueve"
       }
     }
   }

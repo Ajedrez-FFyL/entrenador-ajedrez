@@ -3,6 +3,35 @@
   "nombre": "Defensa San Jorge",
   "raiz": "e2e4 a7a6",
   "resumen": "Una defensa irregular: 1...a6 y ...b5 para fianchetar el alfil de dama y controlar las casillas blancas, con los peones d7, e6 y f7 como fortaleza del rey. Se hizo famosa cuando Tony Miles le ganó con ella a Karpov, campeón del mundo, en 1980. Stockfish considera 1...a6 jugable (pierde poco), aunque 2...b5 ya concede algo más de ventaja a las blancas.",
+  "organizacion": "En la Defensa San Jorge el negro juega ...a6 y ...b5. Gana espacio en el flanco de dama y presiona e4 con el alfil de b7. Los peones de d7, e6 y f7 cubren al rey, y el enroque se decide según cómo evolucione la partida. Las blancas ocupan el centro con 2.d4, y el árbol se ordena según cómo intenten frenar ...b5.\n\nLa línea central es 3.Cf3 Ab7 4.Ad3, donde el negro elige entre dos formaciones. Con ...e6 y ...Cf6 arma la estructura que usó Miles contra Karpov. Con ...d6, ...g6 y ...Ag7 arma un esquema de tipo Pirc, que Lichess llama Variante San Jorge. Con ...e6 y ...c5 se llega a la Variante Polaca. Las blancas pueden también atacar b5 de inmediato con 3.a4 o con 3.c4. Esta última es el ataque de los tres peones, donde el negro debe jugar con energía.\n\nFuera de 2...b5, el Gambito Zilbermints, 2...e5, contesta con un golpe central inmediato. Para empezar a estudiar, basta con aprender la formación ...Ab7, ...e6 y ...Cf6 contra Cf3 y Ad3. De ahí salen casi todas las ideas del curso: presión sobre e4, ruptura ...c5 y enroque corto o largo. Stockfish considera jugable 1...a6, aunque 2...b5 ya cede algo de ventaja a las blancas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Formación de Miles, ...Cf6 y ...e6",
+      "jugadas": "e2e4 a7a6 d2d4 b7b5 g1f3 c8b7 f1d3 g8f6 d1e2 e7e6 a2a4 c7c5",
+      "texto": "Es la línea de Miles contra Karpov en Skara, 1980: ...Cf6, ...e6 y luego ...c5 en lugar de defender b5. Frente a De2 y a4, el negro contraataca en el centro, y Stockfish lo considera lo mejor. Basman reproduce el comentario de Miles, donde Karpov se precipita con Cg5 y Ah7+ y después comete un error con 23.Dd3."
+    },
+    {
+      "nombre": "Variante San Jorge, ...d6 y ...g6",
+      "jugadas": "e2e4 a7a6 d2d4 b7b5 g1f3 c8b7 f1d3 d7d6 e1g1 g7g6 c2c3 f8g7",
+      "texto": "El negro monta un esquema parecido a la Pirc: ...d6, ...g6 y ...Ag7. Los alfiles en b7 y g7 apuntan a las casillas blancas. Las blancas enrocan y juegan c3, que sostiene d4 pero cierra la diagonal de g7. Es un juego lento, de maniobras, donde el contrajuego llega más tarde."
+    },
+    {
+      "nombre": "Variante Polaca, ...e6 y ...c5",
+      "jugadas": "e2e4 a7a6 d2d4 b7b5 g1f3 c8b7 f1d3 e7e6 e1g1 c7c5 c2c3",
+      "texto": "El peón de e6 completa la muralla de d7, e6 y f7 y abre el alfil de f8. El negro enroca antes de decidir en el centro y golpea después con ...c5, mientras las blancas sostienen d4 con c3. El juego es posicional: el negro cede algo de espacio a cambio de una estructura sólida y presión sobre e4."
+    },
+    {
+      "nombre": "Ataque de los tres peones, 3.c4",
+      "jugadas": "e2e4 a7a6 d2d4 b7b5 c2c4 c8b7 d1c2",
+      "texto": "Con e4, d4 y c4 las blancas atacan b5 y se disputan d5. El alfil negro no toma nada: sigue presionando e4 desde b7, y tras Dc2 los tres peones siguen en pie. Según Basman, el negro necesita reaccionar con rapidez, porque un avance a d5 dejaría al alfil de b7 sin salida."
+    },
+    {
+      "nombre": "3.a4, ataque inmediato a b5",
+      "jugadas": "e2e4 a7a6 d2d4 b7b5 a2a4 c8b7 b1d2",
+      "texto": "Con a4 las blancas atacan b5 enseguida y obligan al negro a decidir antes de completar su esquema. Si el negro avanza ...b4, le quita c3 al caballo blanco, aunque el peón queda algo adelantado. La alternativa es ...Ab7, y Stockfish responde con Cd2 para sostener e4 sin tapar el peón de c."
+    }
+  ],
+  "historia": "Basman cuenta que un inglés apellidado Baker la jugó un siglo atrás, y que la versión moderna aparece en una partida de 1978. Después de que Miles venciera a Karpov en 1980, el equipo inglés la bautizó «Defensa Birmingham». Basman prefirió «San Jorge», por su origen inglés y porque se la usó en circunstancias de retirada heroica.",
   "planesBlancas": [
     "Ocupar el centro con e4 y d4 y atacar b5 con a4 o c4.",
     "Avanzar e5 para quitarle al caballo negro la casilla f6."
@@ -23,7 +52,7 @@
   "trampas": [],
   "notas": {
     "e2e4 a7a6": {
-      "porQue": "El primer paso del sistema: ...a6 prepara ...b5 y el fianchetto del alfil de dama. Stockfish la considera jugable."
+      "porQue": "Basman la ve como el comienzo de un sistema que sirve tanto contra 1.e4 como contra 1.d4. Lo componen ...e6, ...b5 y el alfil en b7. Stockfish la considera jugable."
     },
     "e2e4 a7a6 d2d4 b7b5": {
       "inferior": true,
@@ -124,7 +153,7 @@
       "inferior": true
     },
     "e2e4 a7a6 d2d4 b7b5 g1f3 c8b7 f1d3 g8f6": {
-      "porQue": "Desarrolla y ataca e4."
+      "porQue": "Basman destaca que, con el peón en b5, las blancas no pueden expulsar de d5 al caballo con c4. Por eso el caballo de f6 tiene un refugio si llega e5."
     },
     "e2e4 a7a6 d2d4 b7b5 g1f3 c8b7 f1d3 g8f6 d1e2": {
       "porQue": "Defiende e4.",
@@ -144,7 +173,7 @@
       "porQue": "Completa el fianchetto."
     },
     "e2e4 a7a6 d2d4 b7b5 c2c4": {
-      "porQue": "Ataca el peón de b5.",
+      "porQue": "Con c4 las blancas arman un frente de tres peones, que apunta a d5 y puede encerrar al alfil de b7. Basman recomienda responder con decisión, aun a costa de un peón del ala, para jugar por la gran diagonal.",
       "inferior": true
     },
     "e2e4 a7a6 d2d4 b7b5 g1f3 c8b7 f1d3 e7e6 e1g1 c7c5": {
@@ -164,7 +193,7 @@
   "fuentes": [
     {
       "titulo": "Michael Basman — Play the St. George (Pergamon)",
-      "capitulo": "Parte I, cap. 1, «Introduction» (Karpov–Miles, Skara 1980), y cap. 4, «The Three Pawns Attack»"
+      "capitulo": "Parte I, cap. 1, «Introduction» (Karpov–Miles, Skara 1980), cap. 2 «Theory of the System», cap. 4, «The Three Pawns Attack» y la introducción de la Parte II"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -175,7 +204,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 a7a6": {
         "ok": true,

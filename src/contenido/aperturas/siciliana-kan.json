@@ -3,6 +3,40 @@
   "nombre": "Siciliana Kan (Paulsen)",
   "raiz": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6",
   "resumen": "La interpretación más antigua de la Siciliana todavía vigente, inventada por Louis Paulsen en el siglo XIX: ...e6 y ...a6 sin comprometer los caballos ni el alfil de rey. Suele seguir ...Dc7, ...b5 y ...Ab7, y muchas veces termina en una estructura de erizo. FCO destaca 5.Ad3 como la única prueba que separa de verdad a la Kan del resto de los sistemas con ...e6, porque fija el alfil y deja abierto c4.",
+  "organizacion": "En la Kan el negro juega 4...a6 y posterga casi todas las decisiones: no define ni sus caballos ni su alfil de rey. El árbol se parte entonces por la quinta jugada blanca, que es la que obliga a tomar partido.\n\nCon 5.Cc3 el blanco desarrolla sin compromisos y el negro conserva todo su abanico. Puede ir a ...Dc7, plantear ...b5 con ...Ab7, o transponer con ...Cc6 a la Taimanov y con ...d6 a la Scheveningen. Con 5.Ad3 el alfil se define antes y el caballo de d4 queda sin apoyo. Las respuestas negras apuntan justo a ese caballo, con ...Cc6, ...Ac5, ...Ce7 o ...g6. También sirve desarrollar con ...Cf6 y ...Dc7.\n\nCon 5.c4 el blanco busca espacio al estilo Maroczy, y el negro lo contesta con ...Cf6 y ...Dc7 para quitarle e5. Las líneas con g3 son un recurso aparte.\n\nPara estudiar conviene empezar por 5.Cc3, porque ...Dc7 y ...b5 con ...Ab7 vuelven a aparecer en las demás ramas. Después va 5.Ad3, la que más aleja a la Kan del resto de los sistemas con ...e6, y por último 5.c4. En todas hay que tener claro adónde irá el alfil de rey: b4, c5 o e7.",
+  "caracterVariantes": [
+    {
+      "nombre": "5.Ad3",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3",
+      "texto": "El alfil blanco se instala en d3 y deja c4 libre para un peón. El precio es que el caballo de d4 queda sin protección. Eso le da al negro varios modos de hostigarlo: ...Cc6, ...Ac5, ...Ce7 o ...g6. FCO la considera el intento que más aísla a la Kan de la red de sistemas con ...e6."
+    },
+    {
+      "nombre": "5.Ad3 Cf6 6.O-O Dc7",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3 g8f6 e1h1 d8c7",
+      "texto": "FCO la presenta como la opción más moderna contra 5.Ad3. El negro no decide todavía dónde irá su alfil de rey y deja en pie ...Cc6 y ...Ac5. Sirve a quien ya maneja el erizo pero quiere esperar antes de cerrar la diagonal. Si 7.c4 Cc6 8.Cxc6 dxc6, ...e5 y ...Ac5 apuntan al hueco de d4."
+    },
+    {
+      "nombre": "5.Ad3 Ac5 6.Cb3",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3 f8c5 d4b3 c5e7",
+      "texto": "Con ...Ac5 el negro echa al caballo a b3. Hoy se prefiere retirar enseguida el alfil a e7. Así da por buena la ganancia de tiempo. Deja que el blanco elija entre un erizo con c4 o una Scheveningen de contornos borrosos con Cc3. Antes se jugaba 6...Aa7, y entonces las blancas buscaban De2, Ae3 y el cambio de ese alfil."
+    },
+    {
+      "nombre": "5.Cc3 Dc7",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 b1c3 d8c7",
+      "texto": "Es la respuesta más flexible. La dama cubre e5 y carga sobre la columna c sin comprometer nada. El alfil puede ir a b4, c5 o e7 según lo que haga el blanco. Tras 6.Ad3, ...Cc6 lleva a la Taimanov. Contra 6.Ae2 sirve ...b5 con ...Ab7. Frente a 6.g3, la clavada ...Ab4 es lo que más molesta."
+    },
+    {
+      "nombre": "5.Cc3 b5",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 b1c3 b7b5",
+      "texto": "Es el plan más frontal: ...Ab7 y ...b4 para hostigar e4. Las blancas lo frenan con 6.Ad3. En la línea principal, 6...Db6 7.Ae3 Ac5, FCO destaca 8.Dg4. Es un hallazgo de alrededor del 2000 que lleva a un caos táctico, donde el negro corre riesgos aun con dos piezas de más."
+    },
+    {
+      "nombre": "5.c4",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 c2c4 g8f6 b1c3 d8c7",
+      "texto": "Las blancas toman espacio con una estructura Maroczy y quieren evitar ...b5 y ...d5. Tras 5...Cf6 6.Cc3 Dc7, el negro impide e5 y mantiene en suspenso el destino del alfil: b4 si viene Ae2, c5 si viene Ad3. FCO la juzga más útil que contra la Taimanov, aunque sin gran peligro para el negro."
+    }
+  ],
+  "historia": "Según FCO, la Paulsen (o Kan) fue la línea principal de la Siciliana durante el siglo XIX, y la creó Louis Paulsen (1833-91).",
   "planesBlancas": [
     "Ad3, O-O y c4 para una estructura Maroczy contra el erizo.",
     "Con Cc3, desarrollo normal; el negro puede pasar a la Taimanov o a la Scheveningen."
@@ -49,7 +83,7 @@
       ]
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3 g8f6 e1g1 d8c7": {
-      "porQue": "El esquema más moderno: deja abierta la diagonal a3-f8 y sigue amenazando ...Cc6 o ...Ac5."
+      "porQue": "Esquema moderno: la diagonal a3-f8 sigue abierta y quedan en pie ...Cc6 y ...Ac5. Según FCO, 6.e5 no era posible por 6...Da5+. Lo eligen quienes ya juegan erizos pero no quieren encerrar el alfil todavía."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3 b8c6 d4c6": {
       "porQue": "La prueba crítica contra 5...Cc6: si ...bxc6, O-O y c4 contra el centro negro."
@@ -122,7 +156,7 @@
       "porQue": "Defiende e4."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 c2c4 g8f6 b1c3 f8b4": {
-      "porQue": "Clava el caballo que defiende e4."
+      "porQue": "Clava el caballo que defiende e4. Durante años se tuvo por crítica la continuación 7.Ad3 Cc6. Según FCO, hoy muchos prefieren 6...Dc7, que de paso evita e5."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 c2c4 g8f6 b1c3 f8b4 f1d3": {
       "porQue": "Defiende e4."
@@ -149,7 +183,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3 f8c5 d4b3 c5a7 d1e2": {
-      "porQue": "Desarrolla la dama."
+      "porQue": "Prepara Ae3 para cambiar el alfil de a7. Tras 7...Cc6 8.Ae3 Axe3 9.Dxe3 d6, la discusión teórica fue de qué lado enrocar, según FCO."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3 f8c5 d4b3 c5a7 d1e2 b8c6": {
       "porQue": "Desarrolla."
@@ -288,7 +322,7 @@
       "porQue": "Cambia alfiles."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3 g8f6 e1g1 d8c7 d1e2": {
-      "porQue": "Desarrolla la dama."
+      "porQue": "La versión cautelosa, según FCO: primero De2 y recién tras ...d6 el avance c4. Si se juega 7.c4 de entrada, 7...Cc6 8.Cxc6 dxc6 deja el hueco de d4 y alienta ...e5 y ...Ac5."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3 g8f6 e1g1 d8c7 d1e2 d7d6": {
       "porQue": "Sostiene la estructura."
@@ -497,7 +531,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «Paulsen Variation»"
+      "capitulo": "«Sicilian Defence», 2...e6: introducción, «Paulsen Variation» y «Scheveningen Variation» (p. 421 a 427)"
     },
     {
       "titulo": "Sicilian Defence, Kan Variation (Wikipedia en inglés)",
@@ -517,7 +551,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 a7a6 f1d3": {
         "ok": true,

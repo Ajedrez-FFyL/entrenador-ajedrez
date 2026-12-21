@@ -3,6 +3,35 @@
   "nombre": "Apertura Van Geet (1.Cc3)",
   "raiz": "b1c3",
   "resumen": "También llamada Apertura Dunst. El caballo sale antes que los peones: controla d5 y e4 y deja abierta la elección entre e4 y d4. Su defecto es que tapa el peón de c, así que el blanco no puede jugar c4 como en el Gambito de Dama. Stockfish la considera algo inferior a 1.e4 o 1.d4, pero sana. Contra 1...d5 lo más sólido es 2.d4, que lleva a esquemas del Veresov o del Jobava; 2.e4 es más dudosa, porque 2...d4 echa al caballo.",
+  "organizacion": "Pese a parecer una apertura de flanco, FCO la trata como un 1.e4 encubierto. El caballo de c3 deja pasar ...d5 y hasta lo provoca. Las blancas quieren jugar e4 y pelear dentro del centro, no desde afuera. El curso se ordena según cómo responde el negro a esa idea.\n\nLa rama principal es 1...d5. El blanco elige entre 2.d4, la vía sólida que lleva a esquemas del Veresov (Ag5) o del Jobava (Af4), y 2.e4, más afilada. Tras 2.e4, la respuesta 2...d4 echa al caballo. En cambio 2...dxe4 3.Cxe4 es el punto de partida típico, con transposiciones a la Alekhine, la Caro-Kann o la Francesa.\n\nLas ramas 1...e5 y 1...c5 comparten un tema. Con 2.e4 el blanco podría pasar a la Vienesa o a la Siciliana Cerrada. Van Geet deja esas puertas entreabiertas y prefiere 2.Cf3 seguido de d4. Las respuestas poco comunes (...f5, ...g6, ...d6, ...Cf6) reúnen gambitos y avances de peones de flanco.\n\nPara empezar a estudiar conviene recorrer 1...d5 2.d4 y 2.e4 dxe4. Después se ven 1...e5 y 1...c5, que muestran la idea de guardar las transposiciones para el momento justo.",
+  "caracterVariantes": [
+    {
+      "nombre": "Esquema Veresov: 1...d5 2.d4 Cf6 3.Ag5",
+      "jugadas": "b1c3 d7d5 d2d4 g8f6 c1g5",
+      "texto": "Con 2.d4 el blanco pasa a un esquema de la Veresov (Ag5) o de la Jobava (Af4), pero con el caballo ya en c3. Es el camino más seguro contra 1...d5: se ocupa el centro y el desarrollo es tranquilo. Se resigna parte de la sorpresa, pero se esquivan los líos de 2.e4."
+    },
+    {
+      "nombre": "Línea crítica: 2.e4 d4 3.Nce2 e5 4.Cg3",
+      "jugadas": "b1c3 d7d5 e2e4 d5d4 c3e2 e7e5 e2g3",
+      "texto": "Tras 2...d4 el caballo se retira a e2 y de ahí a g3. FCO ve aquí una posición crítica y no encuentra consenso sobre cuál es la mejor jugada negra. Si el negro elige 3...e5 o 3...Cd7, aparece 4.Ac4 contra f7 y conviene calcular con cuidado."
+    },
+    {
+      "nombre": "Posición típica: 2...dxe4 3.Cxe4",
+      "jugadas": "b1c3 d7d5 e2e4 d5e4 c3e4",
+      "texto": "El caballo recupera el peón y la partida queda en territorio de 1.e4. FCO la toma como el arranque principal del sistema. Según el libro, muchas jugadas negras transponen: 2...Cf6 a una rama menor de la Alekhine, 2...c6 a la Caro-Kann y 2...e6 a la Francesa."
+    },
+    {
+      "nombre": "Contra 1...e5: 2.Cf3 y 3.d4",
+      "jugadas": "b1c3 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4",
+      "texto": "Contra 1...e5, Van Geet descarta 2.e4 (Vienesa) y abre el centro con 2.Cf3 y 3.d4. No hay un plan estratégico profundo: se juega con atención táctica, rapidez de desarrollo e iniciativa propia. Según FCO, 4...g6 es riesgosa porque 5.Cd5 amenaza 6.Cb5."
+    },
+    {
+      "nombre": "Contra 1...c5: 2.Cf3 y 3.d4",
+      "jugadas": "b1c3 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 e7e5 d4b5 d7d6 c3d5",
+      "texto": "Contra 1...c5, 2.e4 daría una Siciliana Cerrada, pero Van Geet juega 2.Cf3 Cc6 3.d4 cxd4 4.Cxd4. Hay emboscadas para ambos bandos, y un descuido se paga caro: FCO muestra que tras 4...e5? 5.Cdb5 d6? decide 6.Cd5!, pues c7 queda indefenso."
+    }
+  ],
+  "historia": "Según FCO, 1.Cc3 pasó décadas relegada porque nadie la defendía ni la entendía bien. El interés llegó con los buenos resultados del maestro holandés Dick van Geet, tanto en partidas de torneo como por correspondencia.",
   "planesBlancas": [
     "d4 y Ag5 o Af4: transponer a sistemas conocidos con el caballo ya en c3.",
     "e4, Cf3 y d4 para llegar a aperturas abiertas."
@@ -22,7 +51,7 @@
   "trampas": [],
   "notas": {
     "b1c3": {
-      "porQue": "El caballo sale antes que los peones: controla d5 y e4 y deja abierta la elección entre e4 y d4. Tapa el peón de c, así que no habrá c4 como en el Gambito de Dama.",
+      "porQue": "El caballo sale antes que los peones: controla d5 y e4 y deja abierta la elección entre e4 y d4. Tapa el peón de c, así que no habrá c4 como en el Gambito de Dama. Para FCO no es de flanco: invita a ...d5 en lugar de impedirlo y apunta a e4.",
       "inferior": true
     },
     "b1c3 d7d5": {
@@ -55,7 +84,7 @@
       ]
     },
     "b1c3 d7d5 e2e4 d5e4 c3e4": {
-      "porQue": "Recupera el peón y queda con un desarrollo cómodo.",
+      "porQue": "Recupera el peón y queda con un desarrollo cómodo. FCO la considera el arranque principal de la apertura. Con ...Cf6, ...c6 o ...e6 se transpone a la Alekhine, la Caro-Kann o la Francesa.",
       "porQueNo": [
         {
           "uci": "f2f3",
@@ -67,7 +96,7 @@
       "porQue": "Ocupa el centro: es una Nimzowitsch (1.e4 Cc6) con colores invertidos."
     },
     "b1c3 e7e5 g1f3": {
-      "porQue": "Desarrolla atacando e5. Si ...Cc6, d4 o e4 llevan a posiciones conocidas.",
+      "porQue": "Van Geet evita 2.e4 y la Vienesa. Según FCO, prefiere abrir el centro con Cf3 y d4, guardando las transposiciones para más tarde.",
       "porQueNo": [
         {
           "uci": "e2e3",
@@ -247,7 +276,7 @@
       "porQue": "Ocupa el centro."
     },
     "b1c3 d7d5 e2e4 d5d4 c3e2 e7e5 e2g3": {
-      "porQue": "El caballo va a g3."
+      "porQue": "El libro considera crítica esta posición: contra 3...e5 y 3...Cd7 sigue 4.Ac4 con presión sobre f7, y el negro camina sobre hielo fino."
     },
     "b1c3 d7d5 e2e4 d5d4 c3e2 e7e5 e2g3 c8e6": {
       "porQue": "Desarrolla."
@@ -325,6 +354,10 @@
   },
   "fuentes": [
     {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Other Flank Openings», 1 Cc3 (Van Geet Opening) (pp. 266-268)"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -333,7 +366,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "b1c3": {
         "ok": true,

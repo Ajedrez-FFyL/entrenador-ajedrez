@@ -3,6 +3,35 @@
   "nombre": "Gambito Blackmar-Diemer",
   "raiz": "d2d4 d7d5 e2e4",
   "resumen": "Las blancas entregan el peón de e4 y después ofrecen el de f3 para abrir la columna f y desarrollarse rápido. Es popular en el ajedrez de club; Stockfish lo considera dudoso: con 2.e4 las blancas pierden buena parte de su ventaja inicial. El negro puede aceptar y defenderse con el fianchetto (...g6) o rehusar con ...Af5.",
+  "organizacion": "El curso presenta el Gambito Blackmar-Diemer desde las dos puntas. Las blancas entregan el peón de e4 con 2.e4 y después ofrecen el de f3 para abrir la columna f y desarrollarse deprisa. Para Cox, el gambito es débil en términos objetivos. La mejor respuesta es capturar con 4...exf3, aunque el negro debe defenderse con exactitud.\n\nEl árbol se ordena por lo que hace el negro. La rama principal acepta con 2...dxe4 3.Cc3 Cf6 4.f3 exf3 5.Cxf3. Ahí el negro elige entre ...e6 (la Defensa Euwe), ...g6, ...c6, ...Ag4 y ...Af5. Otra rama rehúsa con 4...Af5 o con 4...c6. Cox prefiere impedir la posición que buscan las blancas con 3...e5, el Contragambito Lemberger, que juzga totalmente sólido. También figuran las alternativas blancas 3.f3, 3.Ac4 y 3.Ae3, y la entrada por 1.d4 Cf6 2.Cc3 d5 3.e4.\n\nPara empezar a estudiar conviene recorrer 3...Cf6 4.f3 exf3 5.Cxf3 y ver las defensas más seguras (...e6, ...g6 y ...c6). Después se compara con el Lemberger como forma de esquivar el gambito.",
+  "caracterVariantes": [
+    {
+      "nombre": "Defensa Euwe: 5...e6",
+      "jugadas": "d2d4 d7d5 e2e4 d5e4 b1c3 g8f6 f2f3 e4f3 g1f3 e7e6 f1d3",
+      "texto": "El negro encierra el alfil de c8, pero no le da al blanco casillas claras para atacar. Las blancas desarrollan con Ad3 y, después de enrocar, buscan De1-h4 o Ag5 contra el enroque. Es una defensa sólida: el negro conserva el peón extra con una estructura segura."
+    },
+    {
+      "nombre": "Con fianchetto: 5...g6",
+      "jugadas": "d2d4 d7d5 e2e4 d5e4 b1c3 g8f6 f2f3 e4f3 g1f3 g7g6 f1c4 f8g7 e1h1 e8h8",
+      "texto": "El negro fianchetta: el alfil defiende al rey y presiona d4. Las blancas desarrollan con Ac4, que apunta a f7, enrocan y mandan la dama a h4 por e1 para atacar. Según Stockfish, 5...g6 es la mejor respuesta, y por eso conviene conocerla primero."
+    },
+    {
+      "nombre": "Defensa Teichmann: 5...Ag4",
+      "jugadas": "d2d4 d7d5 e2e4 d5e4 b1c3 g8f6 f2f3 e4f3 g1f3 c8g4 h2h3 g4f3 d1f3 c7c6",
+      "texto": "El negro clava el caballo que defiende d4. Si el blanco pregunta con 6.h3, tras ...Axf3 y Dxf3 la dama presiona b7 y el negro responde con ...c6. Stockfish prefiere el fianchetto 5...g6, pero ...Ag4 es una alternativa conocida. Tras el cambio en f3, el blanco queda con el par de alfiles."
+    },
+    {
+      "nombre": "Contragambito Lemberger: 3...e5",
+      "jugadas": "d2d4 d7d5 e2e4 d5e4 b1c3 e7e5 g1e2",
+      "texto": "Con 3...e5 el negro devuelve el peón de otra manera y no deja que se arme la posición que buscan las blancas. Cox lo ve sólido y hace notar que, bien mirado, el negro no ofrece ningún gambito. Para Stockfish, lo más preciso contra el Lemberger es 4.Cge2."
+    },
+    {
+      "nombre": "Con 4.Ag5",
+      "jugadas": "d2d4 d7d5 e2e4 d5e4 b1c3 g8f6 c1g5 c8f5 g5f6 e7f6",
+      "texto": "Con 4.Ag5 el blanco clava el caballo que defiende e4. Tras 4...Af5 5.Axf6 exf6 el negro abre el alfil de f8 y conserva el peón extra. A cambio queda con peones doblados en f6 y f7. Es una alternativa a 4.f3 que no ofrece el segundo peón."
+    }
+  ],
+  "historia": "Según Cox, Blackmar jugaba 3.f3 en el siglo XIX y Diemer lo mejoró con 3.Cc3, si bien no fue el primero en intentarlo. FCO añade que casi nadie lo juega, aunque unos pocos aficionados fervorosos le dedicaron mucho análisis.",
   "planesBlancas": [
     "Columna f abierta, Ad3, De1-h4 y ataque contra el enroque.",
     "Desarrollo rápido a cambio del peón."
@@ -145,7 +174,7 @@
       "error": true
     },
     "d2d4 d7d5 e2e4 d5e4 b1c3 e7e5": {
-      "porQue": "Ataca d4 de inmediato.",
+      "porQue": "Es el Contragambito Lemberger. Cox lo recomienda para esquivar la posición que quieren las blancas, y lo califica de sano aunque el negro, en rigor, no gambitea nada.",
       "inferior": true
     },
     "d2d4 d7d5 e2e4 d5e4 b1c3 g8f6 f2f3 c7c6": {
@@ -295,7 +324,7 @@
       "porQue": "Desarrolla antes de f3."
     },
     "d2d4 g8f6 b1c3 d7d5 e2e4": {
-      "porQue": "Ofrece el peón como en el Blackmar-Diemer.",
+      "porQue": "Ofrece el peón como en el Blackmar-Diemer. Contra este orden de jugadas Cox recomienda la Defensa Hübsch, con 3...Cxe4 4.Cxe4 dxe4. Según él, es posicionalmente confiable: tras f3 el negro responde ...e5.",
       "inferior": true
     },
     "d2d4 d7d5 e2e4 d5e4 b1c3 g8f6 f2f3 e4f3 g1f3 g7g6 f1c4 f8g7 h2h4": {
@@ -314,16 +343,19 @@
     },
     "d2d4 d7d5 e2e4 d5e4 b1c3 c7c5 d4d5": {
       "porQue": "Gana espacio."
+    },
+    "d2d4 d7d5 e2e4 d5e4 b1c3 e7e5 g1e2 c8f5": {
+      "porQue": "Según Cox, con 4...Af5 se llega a un final sin damas donde el negro tendría opciones de jugar por la ventaja. Es una opinión del autor, no una evaluación del motor."
     }
   },
   "fuentes": [
     {
       "titulo": "John Cox — Dealing with d4 Deviations (Everyman Chess, 2005)",
-      "capitulo": "cap. 8 «The Blackmar-Diemer Gambit»"
+      "capitulo": "cap. 8 «The Blackmar-Diemer Gambit» (pp. 111-118)"
     },
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 d5 Openings», introducción (Blackmar-Diemer Gambit)"
+      "capitulo": "«Other 1 d4 d5 Openings», introducción (Blackmar-Diemer Gambit) (p. 46)"
     },
     {
       "titulo": "Blackmar–Diemer Gambit (Wikipedia en inglés)",
@@ -339,7 +371,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 d7d5 e2e4 d5e4": {
         "ok": true,
@@ -668,6 +700,10 @@
       "d2d4 d7d5 e2e4 d5e4 b1c3 c7c5 d4d5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "d2d4 d7d5 e2e4 d5e4 b1c3 e7e5 g1e2 c8f5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,0 para el bando que mueve"
       }
     }
   }

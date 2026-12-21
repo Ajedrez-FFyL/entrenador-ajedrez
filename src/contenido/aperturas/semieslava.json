@@ -275,13 +275,7 @@
       "porQue": "El blanco pone su rey a salvo. El negro tiene que buscar contrajuego enseguida."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8c8 e1g1 c6c5": {
-      "porQue": "La forma normal de buscar contrajuego: el negro enfrenta al blanco en el centro y en el flanco de dama, donde tiene una gran mayoría de peones (Schandorff).",
-      "porQueNo": [
-        {
-          "uci": "e6e5",
-          "texto": "...e5? dxe5 Txd1 Tfxd1: un sacrificio posicional de dama tras el cual el blanco domina el tablero (Schandorff)."
-        }
-      ]
+      "porQue": "Una posición clásica de la Botvinnik: el negro tiene piezas activas y una mayoría peligrosa en el flanco de dama; la desventaja es el rey expuesto y el peón h pasado blanco (Shaw)."
     },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8c8 e1g1 c6c5 d4d5": {
       "porQue": "Cierra la diagonal del alfil de b7 y mantiene el centro.",
@@ -1005,9 +999,6 @@
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 e5f6": {
       "porQue": "El orden de jugadas normal para llegar a la línea principal; con 11.g3 se puede llegar a líneas muy distintas y también teóricas, aunque en la partida de Shaw se transpone a la misma (Rogozenko-Tella)."
     },
-    "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8a8 e1h1 c6c5": {
-      "porQue": "Una posición clásica de la Botvinnik: el negro tiene piezas activas y una mayoría peligrosa en el flanco de dama; la desventaja es el rey expuesto y el peón h pasado blanco (Shaw)."
-    },
     "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 h8g8": {
       "porQue": "Evita que las blancas vuelvan a la línea principal con ...Ab7, Ag2 y exf6 (Shaw, partida Ravi-Harikrishna)."
     },
@@ -1058,7 +1049,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-21",
     "resultados": {
       "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6": {
         "ok": true,
@@ -1299,10 +1290,6 @@
       "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8c8 e1g1 c6c5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,7 para el bando que mueve"
-      },
-      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8c8 e1g1 e6e5 (por qué no)": {
-        "ok": true,
-        "detalle": "Pierde 16 puntos de chances: −0,7 → −2,5. Refutación: dxe5 Cxe5 De2 Cd3 Ce4 Dd4"
       },
       "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8c8 e1g1 c6c5 d4d5": {
         "ok": true,
@@ -2239,10 +2226,6 @@
       "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 e5f6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,5 para el bando que mueve"
-      },
-      "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 c8b7 f1g2 d8b6 e5f6 e8a8 e1h1 c6c5": {
-        "ok": true,
-        "detalle": "Stockfish (prof. 18): −0,7 para el bando que mueve"
       },
       "d2d4 d7d5 c2c4 c7c6 g1f3 g8f6 b1c3 e7e6 c1g5 d5c4 e2e4 b7b5 e4e5 h7h6 g5h4 g7g5 f3g5 h6g5 h4g5 b8d7 g2g3 h8g8": {
         "ok": true,

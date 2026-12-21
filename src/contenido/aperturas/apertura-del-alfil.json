@@ -3,6 +3,40 @@
   "nombre": "Apertura del Alfil",
   "raiz": "e2e4 e7e5 f1c4",
   "resumen": "1.e4 e5 2.Ac4: el blanco saca el alfil antes que el caballo, apuntando a f7, y deja abiertas varias transposiciones (a la Vienesa con Cc3, a la Italiana con Cf3, incluso al Gambito Evans). Muy antigua (ya aparece en el manuscrito de Lucena, 1497), la renovó Bent Larsen en los años sesenta. Hoy algunos jugadores fuertes la usan para evitar la Petrov: después de 2...Cf6 3.d3 el negro no tiene la simetría de 2.Cf3 Cf6.",
+  "organizacion": "La Apertura del Alfil parte de 1.e4 e5 2.Ac4. El blanco todavía no se comprometió con el caballo de rey, y por eso el árbol se organiza según la respuesta del negro. Eso explica las transposiciones. Según lo que juegue el negro, se puede pasar a una Italiana lenta, a la Vienesa o a un Gambito de Rey rehusado.\n\nLa rama principal es 2...Cf6, y ahí el blanco elige entre tres caminos. 3.d3 es la forma moderna de jugar la apertura. El negro responde con 3...c6 (defensa Paulsen), 3...Cc6, que lleva a una Italiana cerrada, o 3...Ae7. Con 3.Cc3 se pasa a la Vienesa, y después de 3...Cxe4 hay que conocer 4.Dh5. Con 3.d4 se entra en el Gambito Urusov, que cuesta un peón a cambio de desarrollo. Otras jugadas, como 3.f4 o 3.Ce2, aparecen en el curso como errores.\n\nSi el negro responde 2...Ac5, copia al blanco. Entonces el blanco puede castigar con 3.Cc3 Cc6 4.Dg4, que ataca g7, o elegir 3.c3 y 3.b4. Contra 2...c6 Lane recomienda abrir el centro con 3.d4. Para Stockfish, 2...b5, 2...f5 y 2...d5 son errores.\n\nPara empezar conviene estudiar 2...Cf6 3.d3, con sus tres respuestas. Según FCO, es el sistema que convirtió a la apertura en una alternativa posicional a la Ruy López. Las transposiciones a la Vienesa y el gambito Urusov se miran después.",
+  "caracterVariantes": [
+    {
+      "nombre": "3.d3 c6: Defensa Paulsen",
+      "jugadas": "e2e4 e7e5 f1c4 g8f6 d2d3 c7c6 g1f3 d7d5 c4b3",
+      "texto": "Con 3...c6 el negro se propone levantar un centro de peones con ...d5. Después de 4.Cf3 d5, el alfil blanco se retira a b3 y las blancas tratan de minar ese centro. Lane la considera una defensa sólida, donde el blanco conserva algo más de espacio. Según él, aún la juegan grandes maestros como Bacrot y Fressinet."
+    },
+    {
+      "nombre": "3.d3 Cc6: Italiana cerrada",
+      "jugadas": "e2e4 e7e5 f1c4 g8f6 d2d3 b8c6 g1f3 f8c5 c2c3",
+      "texto": "Es el esquema de espera de la Italiana. Las blancas desarrollan con calma y reservan d4 para más adelante, sin recorrer la teoría de 5.d4. Lane recuerda que se volvió muy popular desde que Karpov lo jugó contra Korchnoi en el match de 1981. Atrae a quien busca una posición confiable, pero con ataque en el medio juego."
+    },
+    {
+      "nombre": "Gambito Urusov: 3.d4",
+      "jugadas": "e2e4 e7e5 f1c4 g8f6 d2d4 e5d4 g1f3 f6e4 d1d4 e4f6 c1g5",
+      "texto": "Las blancas dan un peón y juegan por la iniciativa, con espacio y desarrollo como compensación. La línea sigue 4.Cf3 Cxe4 5.Dxd4 Cf6 6.Ag5, y luego vienen Cc3 y el enroque largo. Lane cuenta que 4...Cxe4 aparece mucho entre aficionados, por viejos libros favorables al negro. Los expertos, en cambio, la miran con recelo."
+    },
+    {
+      "nombre": "3.Cc3: transposición a la Vienesa",
+      "jugadas": "e2e4 e7e5 f1c4 g8f6 b1c3 f6e4 d1h5 e4d6 c4b3 f8e7",
+      "texto": "Con 3.Cc3 el blanco pasa a la Vienesa. Si el negro toma en e4, la dama sale a h5 con amenaza de mate en f7 y el caballo debe volver a d6. Después de 5.Ab3, la continuación segura es 5...Ae7. Para Stockfish, 5...Cc6 es un error."
+    },
+    {
+      "nombre": "2...Ac5 y la dama en g4",
+      "jugadas": "e2e4 e7e5 f1c4 f8c5 b1c3 b8c6 d1g4",
+      "texto": "Si el negro copia el desarrollo blanco con 2...Ac5, hay una réplica ingeniosa: 3.Cc3 Cc6 4.Dg4, con la dama sobre g7. Lane marca 4...Df6? como error clásico, porque 5.Cd5! da a las blancas un ataque decisivo, y aun así mucha gente cae en esa trampa."
+    },
+    {
+      "nombre": "2...c6: 3.d4 d5 4.exd5 cxd5 5.Ab5+",
+      "jugadas": "e2e4 e7e5 f1c4 c7c6 d2d4 d7d5 e4d5 c6d5 c4b5",
+      "texto": "Para Lane, 2...c6 es la mejor de las respuestas raras, y las blancas deben contestar 3.d4. Si 3...exd4, la dama recupera en d4 sin molestias: no hay caballo en c6 para echarla. Con 3...d5 4.exd5 cxd5, el blanco desarrolla con tiempo mediante 5.Ab5+."
+    }
+  ],
+  "historia": "Según Lane, ya la menciona Lucena en un manuscrito de 1497. El tratamiento moderno se debe al danés Bent Larsen, que la impulsó en la década de 1960. FCO agrega que Philidor la prefería a 2.Cf3 y que 3.d3 la convirtió en una alternativa posicional a la Ruy López.",
   "planesBlancas": [
     "Presionar f7 con el alfil y, según la respuesta, jugar d3 y Cf3 (estilo Italiana lenta) o Cc3 y f4 (estilo Vienesa).",
     "Aprovechar las imitaciones del negro: con el alfil en c5, la dama puede saltar a g4 o h5 contra g7 y f7."
@@ -150,7 +184,7 @@
       "porQue": "Toma el peón de e4, que quedó sin defensa."
     },
     "e2e4 e7e5 f1c4 g8f6 d2d3 c7c6 g1f3 d7d5 c4b3": {
-      "porQue": "El alfil se retira a b3, donde sigue presionando d5."
+      "porQue": "Lane la considera una idea sutil y nada obvia, propia de quien conoce la línea. En cambio, 5.exd5 libera la tensión central y conduce a un juego igualado."
     },
     "e2e4 e7e5 f1c4 g8f6 d2d3 b8c6": {
       "porQue": "Desarrolla y defiende e5."
@@ -408,7 +442,7 @@
       "error": true
     },
     "e2e4 e7e5 f1c4 g8f6 d2d3 b8c6 g1f3 f8c5 c2c3": {
-      "porQue": "Prepara d4."
+      "porQue": "Con 5.c3 el blanco evita la teoría de 5.d4 y guarda el avance del peón d para más tarde. Lane lo recomienda por sencillo: primero se desarrollan las piezas."
     },
     "e2e4 e7e5 f1c4 g8f6 d2d3 b8c6 g1f3 f8c5 c2c3 d7d6 c4b3": {
       "porQue": "Retira el alfil."
@@ -480,7 +514,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 e7e5 f1c4 g8f6 d2d4 e5d4 g1f3 f6e4 d1d4 e4f6 c1g5": {
-      "porQue": "Desarrolla y clava el caballo de f6."
+      "porQue": "La clavada prepara Cc3, O-O-O y The1, el plan que FCO da para el blanco. Según Lane, a cambio del peón el blanco recibe desarrollo, espacio e iniciativa."
     },
     "e2e4 e7e5 f1c4 g8f6 f2f3 f8c5 g1e2 b8c6 b2b4": {
       "porQue": "Según Stockfish es un error: era mejor 5. Cbc3 (−0,8 contra −2,0, para el bando que juega).",
@@ -537,12 +571,15 @@
     "e2e4 e7e5 f1c4 g8f6 g1e2": {
       "porQue": "Según Stockfish es un error: era mejor 3. Cc3 (+0,0 contra −1,4, para el bando que juega).",
       "error": true
+    },
+    "e2e4 e7e5 f1c4 g8f6 d2d3 b8c6 b1c3 f8c5 f2f4 d7d6 g1f3 c8g4 c3a4": {
+      "porQue": "El caballo busca cambiar el alfil de c5, que impide el enroque corto blanco. Lane la jugó contra Jackson en 1989: tras 7...Axf3 8.Dxf3 Cd4 9.Dd1 b5 sacrificó con 10.Axf7+ y ganó."
     }
   },
   "fuentes": [
     {
       "titulo": "Gary Lane — The Bishop's Opening Explained (Batsford, 2004)",
-      "capitulo": "introducción y cap. 6 «Vienna Copycat»"
+      "capitulo": "introducción y caps. 1 a 6, 8 y 11"
     },
     {
       "titulo": "Jeroen Bosch (ed.) — Secrets of Opening Surprises 6 (New In Chess, 2007)",
@@ -552,12 +589,20 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Other 1 e4 e5 Openings», sección «Bishop's Opening»"
+    },
+    {
+      "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 2 (Quality Chess, 2012)",
+      "capitulo": "«Other Systems after 1.e4 e5», apartado «The Bishop's Opening»"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 f1c4": {
         "ok": true,
@@ -1170,6 +1215,10 @@
       "e2e4 e7e5 f1c4 g8f6 g1e2": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) confirma el error: pierde 0.249"
+      },
+      "e2e4 e7e5 f1c4 g8f6 d2d3 b8c6 b1c3 f8c5 f2f4 d7d6 g1f3 c8g4 c3a4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,4 para el bando que mueve"
       }
     }
   }

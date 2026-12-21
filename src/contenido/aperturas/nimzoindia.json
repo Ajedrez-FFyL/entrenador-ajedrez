@@ -3,6 +3,35 @@
   "nombre": "Defensa Nimzoindia",
   "raiz": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4",
   "resumen": "El negro impide e4 clavando el caballo, pero sin comprometer sus peones: según lo que hagan las blancas, puede armar el centro con ...d5, ...c5, ...b6 o ...d6. La gran pregunta de la Nimzoindia es el cambio en c3: las blancas obtienen la pareja de alfiles y a veces un centro fuerte, a cambio de peones doblados. Cada sistema responde distinto. La Sämisch (4.a3) acepta los peones doblados y busca e4. La Clásica (4.Dc2) quiere los alfiles sin doblar peones. La Rubinstein (4.e3) desarrolla y deja que el negro decida. La Leningrado (4.Ag5) contraclava.",
+  "organizacion": "El curso arranca con 3...Ab4, que clava el caballo de c3 para impedir e4. Se ordena según cómo resuelven las blancas esa clavada en la jugada 4. Con 4.Dc2 y 4.e3 evitan o postergan los peones doblados. Con 4.a3 los aceptan a cambio de los dos alfiles. Con 4.Ag5 contraclavan, y con 4.Cf3, 4.g3 o 4.f3 combinan ideas de otros sistemas.\n\nDel lado negro la pregunta se repite en cada rama: cambiar el alfil en c3 o retirarlo. Si lo cambia, las blancas se quedan con la pareja de alfiles y a veces con un centro grande. Si lo retira, pierde un tiempo pero conserva la pieza. De ahí salen dos estilos. Uno disputa e4 con piezas y peones claros (...b6 con ...Ab7, o ...d5). El otro arma una cadena oscura (...c5, ...d6, ...e5) para cerrar el juego y quitarles diagonales a los alfiles rivales.\n\nPara estudiarla conviene empezar por la Rubinstein (4.e3 O-O). Ahí aparecen, en versión tranquila, muchos de los motivos: la lucha por e4, la recaptura en c3, el golpe ...c5 y el peón aislado de d4. Después viene la Clásica, que usa ideas parecidas con la dama en c2. Las líneas agudas (Sämisch, 4.f3 y Leningrado) conviene dejarlas para el final, porque tienen más teoría concreta.",
+  "caracterVariantes": [
+    {
+      "nombre": "Clásica (4.Dc2)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 d1c2",
+      "texto": "Las blancas preparan a3 para retomar en c3 con la dama. Así se quedan con los dos alfiles sin peones doblados, aunque el flanco de rey se desarrolla más lento. El negro puede elegir entre ...O-O, ...d5 y ...c5, y busca sacar partido de ese tiempo. Según FCO, tras un período de desconfianza volvió a ser muy temida desde 1990."
+    },
+    {
+      "nombre": "Rubinstein (4.e3)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3",
+      "texto": "Las blancas no se apuran por la clavada: juegan Ad3 y llevan el caballo a e2 o f3. Según dónde quede, el cambio en c3 favorece a uno u otro bando. El negro puede armar ...b6 con ...Ab7, jugar ...c5 (variante Hübner) o enrocar y preparar ...d5. Según FCO, es la línea principal histórica de la defensa."
+    },
+    {
+      "nombre": "Sämisch (4.a3)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 a2a3 b4c3 b2c3",
+      "texto": "Con a3 las blancas aceptan los peones doblados a cambio de los dos alfiles y de un centro amplio, que piensan reforzar con f3 y e4. El negro responde con ...c5 y ...Cc6, y después presiona c4 con ...b6, ...Aa6 y ...Ca5. FCO advierte que el equilibrio es delicado: la pareja de alfiles puede ser una gran ventaja o una carga."
+    },
+    {
+      "nombre": "Leningrado (4.Ag5)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 c1g5 h7h6 g5h4 c7c5",
+      "texto": "En vez de resolver su propia clavada, las blancas clavan a su vez el caballo de f6. Según FCO, la única respuesta del todo aceptable es ...c5, y casi nunca se juega otra cosa. Después hay dos caminos: cambiar en c3 y armar ...d6 y ...e5, o el sacrificio de peón ...b5. Spassky y Timman la popularizaron, según FCO."
+    },
+    {
+      "nombre": "Kasparov-Romanishin (4.Cf3 c5 5.g3)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 g1f3 c7c5 g2g3",
+      "texto": "Sin decidir todavía dónde pondrán el alfil de rey, las blancas se acercan a un esquema de Catalana. El negro suele jugar ...Cc6 y ...Ce4 para presionar c3, y puede dejar al rival con peones doblados sin haber cedido su alfil. Según FCO, 4.Cf3 casi no se jugaba hasta que Kasparov lo usó contra Karpov en 1985."
+    }
+  ],
+  "historia": "Según FCO, Aron Nimzowitsch la hizo famosa en los años diez del siglo XX, aunque ya se había jugado antes. Hubo épocas en que 3.Cc3 casi desapareció, pero las blancas siempre volvieron con recursos nuevos, como 4.Dc2 y 4.f3 en los noventa.",
   "planesBlancas": [
     "Evitar los peones doblados recapturando con la dama (4.Dc2) o desarrollar con calma (4.e3) y aceptar el cambio en condiciones favorables.",
     "Si el negro cambia en c3, aprovechar la pareja de alfiles abriendo el juego y empujar el centro con e4.",
@@ -265,7 +294,7 @@
       "porQue": "Toma en c4 para que el alfil de d3 pierda un tiempo al recuperarlo."
     },
     "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3 e8g8 g1e2": {
-      "porQue": "Desarrolla el caballo por e2 para poder retomar en c3 con una pieza."
+      "porQue": "Según Sielecki, cambiar en c3 apura el desarrollo blanco: el caballo de e2 estorba al alfil de f1 y tendría que moverse otra vez antes de enrocar. Por eso el negro prefiere esperar y no capturar enseguida."
     },
     "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3 e8g8 g1e2 f8e8 a2a3": {
       "porQue": "Pregunta al alfil."
@@ -369,10 +398,10 @@
       "porQue": "Mantiene la clavada."
     },
     "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 c1g5 h7h6 g5h4 c7c5 d4d5": {
-      "porQue": "Avanza y gana espacio."
+      "porQue": "Ward la considera jugable porque las blancas pueden sostener el peón de d5 con f3 y e4. Capturar con 6...Cxd5? sale mal: tras 7.Axd8 el negro no consigue compensar la pérdida de la dama."
     },
     "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 c1g5 h7h6 g5h4 c7c5 d4d5 b7b5": {
-      "porQue": "Ataca el peón de c4, base de la cadena, con un gambito."
+      "porQue": "Un sacrificio de peón: tras 7.dxe6 fxe6 8.cxb5 el negro abre líneas y obtiene una mayoría central. Según FCO, el terreno es peligroso para los dos bandos y se juega más con cálculo que con principios."
     },
     "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3 e8g8 f1d3 d7d5 g1f3 c7c5 e1g1": {
       "porQue": "Enroca: es la posición principal de la Rubinstein."
@@ -1496,16 +1525,19 @@
     },
     "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3 b7b6 g1e2 c8a6 a2a3 b4e7 e2f4 d7d5 c4d5 a6f1 d5e6": {
       "porQue": "Toma en e6."
+    },
+    "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 a2a3 b4c3 b2c3 c7c5 e2e3 e8g8 f1d3 b8c6 g1e2 b7b6 e3e4 f6e8": {
+      "porQue": "FCO atribuye la idea a Capablanca. El caballo sale de la clavada de g5 y despeja el camino del peón de f. Después el negro puede presionar c4 con ...Aa6 y ...Ca5 (o ...Cd6 si hace falta). Sielecki la incluye en su repertorio y la combina con ...f5 si las blancas juegan f4."
     }
   },
   "fuentes": [
     {
       "titulo": "Chris Ward — Starting Out: The Nimzo-Indian (Everyman, 2002)",
-      "capitulo": "cap. 1, «The Rubinstein Variation: 4 e3 b6»"
+      "capitulo": "introducción y caps. 1 («Rubinstein Variation: 4 e3 b6»), 10 («Samisch Variation: 4 a3») y 11 («Leningrad Variation: 4 Bg5»)"
     },
     {
       "titulo": "Christof Sielecki — Opening Repertoire: Nimzo and Bogo Indian (Everyman, 2015)",
-      "capitulo": "caps. 3 (4.f3), 4 (Kasparov-Romanishin, 4.Cf3 y 5.g3) y 6 (Reshevsky, 4.e3 O-O 5.Ce2), con sus resúmenes"
+      "capitulo": "caps. 2 (Sämisch), 3 (4.f3), 4 (Kasparov-Romanishin, 4.Cf3 y 5.g3), 6 (Reshevsky, 4.e3 O-O 5.Ce2) y 9 (introducción a la Clásica), con sus resúmenes"
     },
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
@@ -1529,7 +1561,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 e7e6": {
         "ok": true,
@@ -3446,6 +3478,10 @@
       "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3 b7b6 g1e2 c8a6 a2a3 b4e7 e2f4 d7d5 c4d5 a6f1 d5e6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 a2a3 b4c3 b2c3 c7c5 e2e3 e8g8 f1d3 b8c6 g1e2 b7b6 e3e4 f6e8": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
       }
     }
   }

@@ -3,6 +3,35 @@
   "nombre": "Sistema Londres",
   "raiz": "d2d4 d7d5 c1f4",
   "resumen": "Un sistema más que una apertura: las blancas arman casi siempre la misma pirámide (d4, Af4, e3, Cf3, c3, Cbd2, Ad3), con el alfil de casillas negras afuera antes de e3. Es sólido y fácil de aprender. Su punto sensible es b2: con el alfil fuera de c1, la respuesta más incómoda es ...c5 con ...Db6.",
+  "organizacion": "El Londres es un esquema de desarrollo más que una teoría para memorizar. El blanco saca el alfil de casillas negras a f4 antes de jugar e3. Después arma casi siempre la misma pirámide, con peones en c3, d4 y e3. Por eso el árbol de este curso no se parte por jugadas del blanco, sino por lo que hace el negro.\n\nLa primera decisión es qué hacer con d4. Con 2...Cf6 el negro desarrolla y espera; con 2...c5 ataca el peón enseguida. Las dos ramas convergen en la misma idea: ...Cc6 y ...Db6 apuntan a b2, la casilla que el alfil dejó sin custodia. El blanco responde con c3 y con Db3 o Dc2, y según el caso ofrece o evita el cambio de damas.\n\nLa segunda decisión es dónde poner el alfil de casillas blancas. Si sale a f5 antes de ...e6, el blanco lo molesta con Cf3, Cbd2 y Ch4. Si el negro se encierra con ...e6, el esquema blanco rinde más, y aparecen Ad3 y Ce5 como armas contra el flanco de rey. FCO señala justamente que el Londres funciona mejor cuando el negro ya jugó ...e6.\n\nConviene empezar por 2...Cf6 3.e3 c5 4.c3 Cc6 5.Cd2, que muestra la pirámide completa. Después se estudia 2...c5 con la dama en b3. Las ramas agudas, con ...c4 y ...e5, se dejan para el final.",
+  "caracterVariantes": [
+    {
+      "nombre": "Pirámide clásica contra 2...Cf6",
+      "jugadas": "d2d4 d7d5 c1f4 g8f6 e2e3 c7c5 c2c3 b8c6 b1d2",
+      "texto": "Es la posición de referencia del curso. El blanco completa la cadena c3, d4 y e3 y saca el caballo de b1 a d2, sin comprometer todavía el de g1. El negro presiona d4 con ...c5 y ...Cc6 y amenaza ...Db6. La guía de Lemos destaca la importancia de jugar Cd2 pronto. De acá el blanco sigue con Cgf3 y Ad3, en una partida tranquila."
+    },
+    {
+      "nombre": "2...c5 y ...Db6 contra b2",
+      "jugadas": "d2d4 d7d5 c1f4 c7c5 e2e3 b8c6 c2c3 d8b6 d1b3",
+      "texto": "El negro ataca d4 sin demora y apunta a b2 con la dama. El blanco la defiende con Db3 y ofrece cambiar damas; también sirven Dc2 o b3. Si el negro no cambia, la columna b se vuelve el escenario de un duelo de damas, al que Lemos dedica un video. Es la idea que más incomoda al esquema, porque el alfil ya no cubre b2."
+    },
+    {
+      "nombre": "Alfil a f5 y caballo a h4",
+      "jugadas": "d2d4 d7d5 c1f4 g8f6 e2e3 c7c5 c2c3 b8c6 b1d2 c8f5 g1f3 d8b6 f3h4 f5d7 d1b3 c5c4 b3c2 f6h5",
+      "texto": "El negro saca su alfil de casillas blancas antes de ...e6 y presiona b2. El blanco contesta con Ch4, que obliga al alfil a retroceder, y con Db3. Tras ...c4 y Dc2, el negro ataca el alfil de f4 con ...Ch5. Es una línea de maniobras con piezas menores, donde el alfil de f4 puede terminar cambiándose por el caballo."
+    },
+    {
+      "nombre": "...e6 y ...Ch5 contra el alfil",
+      "jugadas": "d2d4 d7d5 c1f4 g8f6 e2e3 c7c5 c2c3 b8c6 b1d2 e7e6 g1f3 c5d4 e3d4 f6h5 f4e3 f8d6 f3e5 g7g6 e5d3",
+      "texto": "Aquí el negro se encierra con ...e6, pero cambia en d4 y ataca el alfil con ...Ch5. El blanco lo repliega a e3 y ocupa e5 con el caballo. Quedan peones simétricos en el centro, c3 y d4 contra d5 y e6. El negro prepara ...g6 para sostener su estructura, y el caballo blanco acaba reubicándose en d3."
+    },
+    {
+      "nombre": "Línea aguda con ...c4 y ...e5",
+      "jugadas": "d2d4 d7d5 c1f4 c7c5 e2e3 b8c6 c2c3 d8b6 d1b3 c5c4 b3c2 e7e5 d4e5 c8f5 c2c1 g7g5 f4g3",
+      "texto": "El negro rechaza el cambio de damas con ...c4 y rompe el centro con ...e5. Si el blanco toma, ...Af5 y ...g5 expulsan al alfil de f4 y la dama termina retirada en c1. Es una rama de tácticas abiertas, donde seguir el esquema por inercia no alcanza y conviene calcular."
+    }
+  ],
+  "historia": "La guía de Lemos para ICC cuenta que el sistema se armó a partir de tres líneas. Son 1.d4 d5 2.Cf3 Cf6 3.Af4, 1.d4 Cf6 2.Cf3 e6 3.Af4 y 1.d4 Cf6 2.Cf3 g6 3.Af4. Agrega que el torneo de Londres de 1922 lo hizo conocido.",
   "planesBlancas": [
     "Completar la pirámide y llevar el caballo a e5, apoyado por d4 y el alfil de f4.",
     "Ataque en el flanco de rey con Dh5, Tf3 o g4 en algunas líneas.",
@@ -116,7 +145,7 @@
       "porQue": "El Londres rinde más cuando el negro ya encerró su alfil de dama con ...e6."
     },
     "d2d4 d7d5 g1f3 e7e6 c1f4 c7c5 e2e3 d8b6": {
-      "porQue": "Presiona b2 para que la dama blanca tenga que ir a c1, donde queda pasiva."
+      "porQue": "Según FCO, ...Db6 es una buena idea del negro: busca que el blanco juegue la pasiva Dc1 para cubrir b2."
     },
     "d2d4 d7d5 g1f3 g8f6 c1f4 c8f5": {
       "porQue": "Contra el Londres, sacar el alfil antes de ...e6 le da al negro un juego cómodo."
@@ -238,7 +267,7 @@
       "porQue": "Retira el alfil."
     },
     "d2d4 d7d5 c1f4 g8f6 e2e3 c7c5 c2c3 b8c6 b1d2": {
-      "porQue": "Desarrolla."
+      "porQue": "La guía de Lemos destaca la importancia de jugar Cd2 temprano. La ilustra con una partida donde el blanco termina atacando con Df3 y Dh3."
     },
     "d2d4 d7d5 c1f4 g8f6 e2e3 c7c5 c2c3 b8c6 b1d2 c8f5": {
       "porQue": "Desarrolla."
@@ -247,7 +276,7 @@
       "porQue": "Desarrolla."
     },
     "d2d4 d7d5 c1f4 g8f6 e2e3 c7c5 c2c3 b8c6 b1d2 c8f5 g1f3 d8b6": {
-      "porQue": "La dama presiona b2."
+      "porQue": "El duelo de damas sobre la columna b es un tema típico del Londres. Lemos le dedica un video a cómo evaluar las posiciones que salen de él."
     },
     "d2d4 d7d5 c1f4 g8f6 e2e3 c7c5 c2c3 b8c6 b1d2 c8f5 g1f3 d8b6 f3h4": {
       "porQue": "El caballo ataca el alfil de f5."
@@ -340,11 +369,15 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 d5 Openings», sección «Queen's Pawn Game» (London System)"
+      "capitulo": "«Other 1 d4 d5 Openings», pp. 51-53: sección «Queen's Pawn Game» (Londres tras 2.Cf3 Cf6 3.Af4 y 3.Ag5)"
     },
     {
       "titulo": "John Cox — Dealing with d4 Deviations (Everyman Chess, 2005)",
-      "capitulo": "cap. 5 «The London System», línea A (3...c5 4.c3 cxd4 5.cxd4 b5!?)"
+      "capitulo": "cap. 5 «The London System», introducción y líneas A (1...Cf6 2.Cf3 e6 3.Af4 c5) y B (3...d5)"
+    },
+    {
+      "titulo": "Damian Lemos — The London System (guía del curso en video de ICC)",
+      "capitulo": "introducción y reseñas de los videos 1 a 5"
     },
     {
       "titulo": "London System (Wikipedia en inglés)",
@@ -360,7 +393,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 d7d5 c1f4": {
         "ok": true,

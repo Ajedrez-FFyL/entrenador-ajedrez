@@ -3,6 +3,30 @@
   "nombre": "Defensa Checa (Pribyl)",
   "raiz": "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6",
   "resumen": "Una Pirc sin fianchetto: tras 1.e4 d6 2.d4 Cf6 3.Cc3, el negro juega 3...c6 para preparar ...b5, ...Da5 o ...e5. Es flexible y poco teórica, pero cede espacio: el blanco elige entre f4 agresivo, el esquema Ae3-Dd2 o un desarrollo tranquilo con Cf3 y Ae2.",
+  "organizacion": "La Variante Checa es una Pirc sin fianchetto. El negro juega ...c6 en lugar de ...g6 y deja el alfil de g7 para más adelante. Para Nunn es un plan algo riesgoso y forzado, aunque con algunos seguidores. Las ideas del negro son ...Da5 para clavar el caballo de c3, ...b5 para ganar espacio y ...e5 para golpear el centro. El árbol se ordena por la cuarta jugada blanca.\n\nLa rama principal es 4.f4, que Nunn juzga crítica. El negro contesta 4...Da5, con clavada y amenaza sobre e4, y tras 5.Ad3 e5 el juego se vuelve agudo. FCO admite que el plan luce ingenuo, pero reconoce que las blancas sufren para neutralizarlo. El blanco que no quiere afrontarlo puede jugar 4.Cf3, 4.Ae3 con Dd2 y enroque largo, o 4.a4 para frenar ...b5.\n\nAunque la defensa tiene nombre propio, los esquemas del blanco son los de la Pirc. Por eso conviene conocer también el Ataque Austríaco (f4) y el sistema con Ae3.\n\nPara empezar a estudiar conviene recorrer 4.f4 Da5 5.Ad3 e5, que muestra el plan central. Después se ven las líneas tranquilas con 4.Cf3, 4.Ae3 y 4.a4.",
+  "caracterVariantes": [
+    {
+      "nombre": "Línea principal: 4.f4 Da5 5.Ad3 e5",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 f2f4 d8a5 f1d3 e7e5 g1f3 c8g4",
+      "texto": "El negro clava el caballo de c3 con la dama, amenaza ...Cxe4 y prepara ...e5. FCO la ubica como línea principal y de juego agudo: la idea negra parece simple, pero las blancas tienen dificultades para frenarla. Las blancas defienden e4 con Ad3 y desarrollan con Cf3, mientras el alfil de g4 clava a su vez ese caballo."
+    },
+    {
+      "nombre": "Con 4.Cf3 Ag4",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 g1f3 c8g4 f1e2 e7e6",
+      "texto": "El negro saca el alfil antes de cerrar con ...e6. FCO compara esta idea con la de 1.d4 d6 2.Cf3 Ag4 3.e4 Cf6 4.Cc3 e6, que plantea problemas posicionales parecidos. Las blancas desarrollan con Ae2 y O-O, y el negro completa sus piezas con ...Ae7."
+    },
+    {
+      "nombre": "Sistema con Ae3 y f3",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 c1e3 b8d7 f2f3 e7e5 d1d2",
+      "texto": "Es el esquema de Ae3, Dd2 y f3, que prepara el enroque largo y un avance en el flanco de rey. El negro prepara ...e5 con el caballo de d7. Su plan es golpear el centro con ...e5 y ganar espacio en el flanco de dama con ...b5."
+    },
+    {
+      "nombre": "Con 4.a4 y ...Da5",
+      "jugadas": "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 a2a4 d8a5 c1d2 e7e5 d4e5 d6e5 c3d5",
+      "texto": "Con 4.a4 el blanco frena ...b5, pero deja la clavada con ...Da5. Nunn registra una partida breve, Casper-Pribyl (Jurmala 1987), que siguió 4...Da5 5.Ad2 e5 6.dxe5 dxe5 7.Cd5. Tras varios cambios de piezas, según el libro, los jugadores firmaron tablas muy pronto, sin que el blanco lograra nada."
+    }
+  ],
+  "historia": "Según FCO, la Variante Checa se llama así por un grupo de jugadores checos que difundió 3...c6 durante los años ochenta.",
   "planesBlancas": [
     "Ganar espacio con f4 y e5.",
     "Ae3, Dd2 y f3 para enrocar largo y avanzar en el flanco de rey."
@@ -30,7 +54,7 @@
       "porQue": "Gana espacio en el flanco de rey."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 f2f4 d8a5": {
-      "porQue": "Clava el caballo y presiona e4."
+      "porQue": "FCO la llama poco ortodoxa y potente: clava el caballo de c3, amenaza ...Cxe4 y deja lista ...e5. Las blancas no encuentran fácil una respuesta."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 f2f4 d8a5 f1d3": {
       "porQue": "Defiende e4."
@@ -43,7 +67,7 @@
       "inferior": true
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 g1f3 c8g4": {
-      "porQue": "Clava el caballo de f3.",
+      "porQue": "Según FCO, esta clavada crea para las blancas dificultades posicionales parecidas a las de 1.d4 d6 2.Cf3 Ag4 3.e4 Cf6 4.Cc3 e6.",
       "inferior": true
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 g1f3 c8g4 f1e2": {
@@ -106,7 +130,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 f2f4 d8a5 f1d3 e7e5 g1f3 c8g4": {
-      "porQue": "Clava el caballo de f3."
+      "porQue": "Con este alfil, que clava el caballo de f3, FCO describe la línea principal de la variante, de juego agudo, antes de que las blancas terminen de desarrollarse."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 f2f4 d8a5 f1d3 e7e5 g1f3 c8g4 c1e3": {
       "porQue": "Desarrolla."
@@ -224,7 +248,7 @@
       "porQue": "El caballo se instala en d5."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 a2a4 d8a5 c1d2 e7e5 d4e5": {
-      "porQue": "Toma en e5."
+      "porQue": "Nunn menciona la partida Casper-Pribyl (Jurmala 1987): tras 6...dxe5 7.Cd5 hubo cambios de piezas y el empate llegó rápido."
     },
     "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6 a2a4 d8a5 f1d3": {
       "porQue": "Desarrolla."
@@ -241,6 +265,14 @@
   },
   "fuentes": [
     {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Pirc Defence», variantes ...c6 y ...Cbd7 (p. 454)"
+    },
+    {
+      "titulo": "John Nunn — The Complete Pirc (Batsford, 1989)",
+      "capitulo": "«Black plays an early ...c6», línea A (3...c6) (pp. 198-199)"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -249,7 +281,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 d7d6 d2d4 g8f6 b1c3 c7c6": {
         "ok": true,

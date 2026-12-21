@@ -3,6 +3,35 @@
   "nombre": "Siciliana de los Cuatro Caballos",
   "raiz": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6",
   "resumen": "Una variante más vieja que la Clásica: el negro deja libre la diagonal a3-f8 para su alfil de rey, que puede ir a b4 o c5, a cambio de un agujero en d6. Eso obliga a las blancas a actuar enseguida: contra una jugada rutinaria como 6.Ae2, la clavada 6...Ab4 es molesta. Las dos líneas serias son 6.Cdb5, que apunta a d6, y 6.Cxc6 bxc6 7.e5, la preferida de Stockfish. También sirve como camino indirecto al Sveshnikov (6.Cdb5 d6 7.Af4 e5) evitando la Rossolimo.",
+  "organizacion": "El curso parte de la posición con ...Cc6 y ...Cf6 sin ...d6. Esa omisión es la clave: el alfil de rey tiene abierta la diagonal a3-f8, pero ningún peón vigila la casilla d6.\n\nLas blancas tienen que decidir ya, y las ramas son tres. 6.Cdb5 apunta directo contra d6. 6.Cxc6 bxc6 7.e5 cambia la estructura y prepara c4 para echar al caballo de d5. Los desarrollos de rutina no inquietan al negro. 6.Ae2 se topa con 6...Ab4, y 6.a3 transpone a líneas tranquilas de la Taimanov o la Scheveningen.\n\nContra 6.Cdb5 el negro tiene dos caminos. Con 6...Ab4 juega a lo más combativo, y el blanco elige entre la agudísima 7.Af4 y la reposada 7.a3. Con 6...d6 tapa el agujero y se encamina a la Sveshnikov, sorteando la Rossolimo.\n\nPara empezar a estudiar conviene 6.Cdb5, que concentra las ideas del curso. Después viene 6.Cxc6, la línea que Stockfish prefiere, y al final los desarrollos tranquilos.",
+  "caracterVariantes": [
+    {
+      "nombre": "6.Cdb5 Ab4 7.a3",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4b5 f8b4 a2a3 b4c3 b5c3 d7d5",
+      "texto": "Es la forma serena de enfrentar 6...Ab4. Se cambia en c3 y el negro aprovecha para plantar su peón en d4: 7...Axc3+ 8.Cxc3 d5 9.exd5 exd5 10.Ad3 O-O 11.O-O d4. Es una línea muy antigua que, según FCO, sigue sin cerrarse."
+    },
+    {
+      "nombre": "6.Cdb5 Ab4 7.Af4",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4b5 f8b4 c1f4 f6e4 d1f3 d7d5 b5c7 e8f8",
+      "texto": "Es la rama más afilada. Tras 7...Cxe4 8.Df3 d5 9.Cc7+ Rf8 10.O-O-O Axc3 11.bxc3, el negro ha perdido el enroque. Según FCO, ni los misterios de esta línea ni los de 7.a3 se resolvieron todavía, y por eso sigue siendo tan discutida."
+    },
+    {
+      "nombre": "6.Cxc6 bxc6 7.e5",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4c6 b7c6 e4e5 f6d5 c3e4 d8c7",
+      "texto": "Desde los años setenta es un serio rival de 6.Cdb5, según FCO, y Stockfish también la prefiere. Después de 7.e5 Cd5 8.Ce4, al negro no le conviene esperar a que c4 expulse al caballo. Su opción más popular es 8...Dc7, que ataca e5. Tras 9.f4 Db6 10.c4 se abre un juego agudo, con ...Ce3 o ...Ab4+."
+    },
+    {
+      "nombre": "6.Cdb5 d6 7.Af4 e5",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4b5 d7d6 c1f4 e6e5 f4g5",
+      "texto": "Sirve para llegar a la Sveshnikov sin pasar por 7.Cd5 ni por la Rossolimo (3.Ab5 contra 2...Cc6). Con 8.Ag5 se alcanza la misma posición que tras 5...e5 6.Cdb5 d6 7.Ag5. FCO advierte que los atajos traen sus propias complicaciones, de modo que conviene conocer ambos órdenes de jugadas."
+    },
+    {
+      "nombre": "6.Ae2 Ab4",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1e2 f8b4 e1h1 b4c3 b2c3 f6e4",
+      "texto": "Una jugada normal que sale mal parada. Contra 6...Ab4, el blanco queda casi obligado a un sacrificio de peón: 7.O-O Axc3 8.bxc3 Cxe4, que FCO tilda de especulativo. Si intenta defender e4 con 7.f3, resulta fuerte 7...d5. Por eso conviene actuar con energía."
+    }
+  ],
+  "historia": "Según FCO, la Cuatro Caballos es anterior a la Clásica, y desde los años setenta 6.Cxc6 pasó a ser una alternativa de peso a 6.Cdb5.",
   "planesBlancas": [
     "Aprovechar d6: Cdb5 y Af4, o Cd6+ si el negro se descuida.",
     "6.Cxc6 bxc6 7.e5 Cd5 8.Ce4, con c4 para echar al caballo del centro."
@@ -26,7 +55,7 @@
       "porQue": "Para Stockfish la más fuerte, y una alternativa importante a 6.Cdb5 desde los años 70: tras 6...bxc6 7.e5! Cd5 8.Ce4, el negro tiene que actuar antes de que llegue c4."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4c6 b7c6 e4e5 f6d5": {
-      "porQue": "La única buena: el caballo se centraliza.",
+      "porQue": "La única buena: el caballo se centraliza. Si el negro no reacciona pronto, c4 echará a ese caballo y las blancas se afirmarán en el centro, según FCO.",
       "porQueNo": [
         {
           "uci": "f6g8",
@@ -141,7 +170,7 @@
       "porQue": "Desarrolla de forma sólida."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4b5 f8b4 c1f4": {
-      "porQue": "Apunta a c7 y d6, las casillas de entrada del caballo de b5."
+      "porQue": "Apunta a c7 y d6, las casillas de entrada del caballo de b5. Es la variante más afilada. FCO dice que sus misterios siguen sin resolverse."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4b5 f8b4 c1f4 f6e4": {
       "porQue": "Toma el peón de e4 con contraataque."
@@ -153,7 +182,7 @@
       "porQue": "Defiende el caballo de e4."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4b5 f8b4 a2a3 b4c3 b5c3 d7d5 e4d5": {
-      "porQue": "Cambia en d5."
+      "porQue": "Cambia en d5. Tras 9...exd5 10.Ad3 O-O 11.O-O d4, el peón negro queda dominante. FCO apunta que esta línea es muy antigua y todavía discutida."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4b5 f8b4 a2a3 b4c3 b5c3 d7d5 e4d5 e6d5": {
       "porQue": "Retoma con el peón: queda con un peón aislado pero piezas activas."
@@ -369,7 +398,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», «Four Knights Variation»"
+      "capitulo": "«Sicilian Defence», 2...Cc6, «Four Knights Variation» (p. 403 y 410 a 411) y 2...e6, introducción (p. 421 y 422)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -380,7 +409,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 d4c6": {
         "ok": true,

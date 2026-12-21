@@ -3,6 +3,35 @@
   "nombre": "Defensa Horwitz (1.d4 e6): Inglesa y Canguro",
   "raiz": "d2d4 e7e6",
   "resumen": "Una primera jugada flexible: el negro espera para elegir entre ...d5 (Gambito de Dama), ...f5 (Holandesa), ...Ab4+ (Canguro) o ...b6 (Defensa Inglesa). Contra 2.e4 se llega a la Francesa. La Defensa Inglesa (2.c4 b6) deja que el blanco ocupe el centro con e4 y lo ataca con ...Ab7 y a veces ...Ab4+ y ...f5; es provocativa, y el blanco queda algo mejor. Este archivo también reúne la Defensa Inglesa con 1...b6 y la Defensa Polaca (1...b5).",
+  "organizacion": "La Defensa Horwitz (1.d4 e6) es una espera flexible. Según FCO, su valor está en que el negro puede pasar a distintas aperturas de 1.d4. Rinde más cuanto más repertorio se maneja. Si el blanco juega 2.e4, la partida es una Francesa.\n\nEl árbol se divide según la segunda jugada blanca. Con 2.c4 hay tres transposiciones. 2...d5 va al Gambito de Dama, 2...Cf6 a la familia de las Indias (Nimzoindia, Bogoindia, India de Dama) y 2...f5 a la Holandesa. Dos ramas son propias: 2...Ab4+ (la Canguro) y 2...b6 (la Defensa Inglesa). Esta última deja que el blanco forme el centro e4-c4 para atacarlo después. Con 2.Cf3 el blanco evita esas dos ramas.\n\nEl archivo suma además dos primeras jugadas de espíritu parecido: 1.d4 b6 (Defensa Inglesa) y 1.d4 b5 (Defensa Polaca), donde lo habitual es 2.e4.\n\nPara empezar a estudiar conviene recorrer 2.c4 b6 3.e4 Ab7 y 2.c4 Ab4+ 3.Ad2, que son las ramas más propias. Después se ve cómo se transpone a otras aperturas con 2...d5 y 2...Cf6.",
+  "caracterVariantes": [
+    {
+      "nombre": "Defensa Inglesa: 2.c4 b6 3.e4 Ab7",
+      "jugadas": "d2d4 e7e6 c2c4 b7b6 e2e4 c8b7 f1d3 f7f5 e4f5 f8b4 e1f1",
+      "texto": "El negro permite que el blanco levante peones en e4 y c4 para atacarlos después. Según FCO, tras 4.Ad3 f5 5.exf5 Ab4+ el blanco no tiene más que 6.Rf1. El libro la recomienda a quienes marcan tendencia más que a quienes la siguen, y pide entrega total."
+    },
+    {
+      "nombre": "Canguro: 2...Ab4+ 3.Ad2",
+      "jugadas": "d2d4 e7e6 c2c4 f8b4 c1d2 b4d2 d1d2 b7b6 b1c3 c8b7 e2e4 g8h6",
+      "texto": "Para FCO la Canguro se parece a la Bogoindia pero es más dinámica, ya que faltan Cf3 y ...Cf6. A comienzos de los noventa Miles probó 4.Dxd2 b6 5.Cc3 Ab7 6.e4 Ch6: el negro deja avanzar e4 y recién entonces golpea con ...f5."
+    },
+    {
+      "nombre": "Holandesa: 2...f5",
+      "jugadas": "d2d4 e7e6 c2c4 f7f5 g2g3 g8f6 f1g2",
+      "texto": "Con ...f5 se llega a una Holandesa donde el blanco ya comprometió c4. FCO observa que varios holandeses empiezan con 1...e6 para limitar así las opciones blancas. Después suele venir g3 y el fianchetto del alfil de rey, con un juego parecido al de una Holandesa corriente."
+    },
+    {
+      "nombre": "Francesa: 2.e4 d5",
+      "jugadas": "d2d4 e7e6 e2e4 d7d5 b1c3 g8f6",
+      "texto": "Con 2.e4 se entra en la Francesa y la teoría de 1.d4 ya no aporta nada, como recuerda FCO. Por eso quien elige 1...e6 tiene que conocer también la Francesa. Sigue 2...d5 y las jugadas habituales de esa defensa, con una estructura de peones conocida."
+    },
+    {
+      "nombre": "Nimzoindia: 2...Cf6 3.Cc3 Ab4",
+      "jugadas": "d2d4 e7e6 c2c4 g8f6 b1c3 f8b4",
+      "texto": "Con 2...Cf6 el negro puede transponer a la familia de las Indias: Nimzoindia con 3.Cc3 Ab4, Bogoindia o India de Dama. Tras 3.Cc3 Ab4 las blancas eligen su sistema, como en cualquier Nimzoindia. FCO señala que con 2.Cf3 el blanco evita las dos ramas propias de 2.c4."
+    }
+  ],
+  "historia": "Según FCO, la Defensa Inglesa (2...b6) se difundió en Gran Bretaña durante los años setenta, con partidas de Speelman, Miles y Short. En 1979 Miles sorprendió con 4...f5 contra 4.f3, a lo que sigue 5.exf5 Ch6.",
   "planesBlancas": [
     "c4 y e4: ocupar el centro con tres peones si el negro no juega ...d5.",
     "Defender e4 con piezas (Ad3, Cc3, f3) frente a la presión del alfil de b7."
@@ -29,10 +58,10 @@
       "porQue": "Transpone a la Defensa Francesa (1.e4 e6 2.d4)."
     },
     "d2d4 e7e6 c2c4": {
-      "porQue": "Lo más ambicioso: si el negro no juega ...d5, el blanco se queda con el centro."
+      "porQue": "FCO la presenta como la principal contra 1...e6, junto con 2.e4. Tras 2.c4, el negro puede transponer al Gambito de Dama (...d5), a las Indias (...Cf6) o a la Holandesa (...f5), o jugar sus ramas propias ...Ab4+ y ...b6."
     },
     "d2d4 e7e6 c2c4 b7b6": {
-      "porQue": "Defensa Inglesa: el alfil irá a b7 para presionar e4 antes de que el blanco lo ocupe."
+      "porQue": "Según FCO, la Defensa Inglesa estira los principios clásicos al máximo. El negro deja formar el centro e4-c4 y lo ataca luego, lo que pide carácter combativo y entrega total."
     },
     "d2d4 e7e6 c2c4 b7b6 e2e4": {
       "porQue": "Ocupa el centro igual: el blanco acepta que e4 quede bajo presión."
@@ -47,7 +76,7 @@
       ]
     },
     "d2d4 e7e6 c2c4 b7b6 e2e4 c8b7 f1d3": {
-      "porQue": "Defiende e4 con una pieza.",
+      "porQue": "Defiende e4 con una pieza. Contra 4...f5 5.exf5 Ab4+, FCO sostiene que el blanco debe jugar 6.Rf1. El negro cede un peón a cambio de la iniciativa.",
       "porQueNo": [
         {
           "uci": "d4d5",
@@ -56,7 +85,7 @@
       ]
     },
     "d2d4 e7e6 c2c4 f8b4": {
-      "porQue": "Defensa Canguro: un jaque que puede transponer a la Bogoindia o a la Nimzoindia."
+      "porQue": "Defensa Canguro: un jaque que puede transponer a la Bogoindia o a la Nimzoindia. FCO la ve cercana a la Bogoindia, aunque más dinámica por faltar aún Cf3 y ...Cf6."
     },
     "d2d4 e7e6 c2c4 f8b4 c1d2": {
       "porQue": "Ofrece el cambio de alfiles.",
@@ -845,6 +874,10 @@
   },
   "fuentes": [
     {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Other 1 d4 Openings», 1...e6 (Horwitz) y English Defence (pp. 185-190)"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -853,7 +886,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 e7e6": {
         "ok": true,

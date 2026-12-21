@@ -4,6 +4,35 @@
   "nombre": "Defensa Bogoindia",
   "raiz": "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4",
   "resumen": "El jaque en b4 es flexible y sólido: el negro se reserva cuatro planes (...d5 como en el Gambito de Dama, ...b6 como en la India de Dama, ...d6 con ...e5 y ...c5) y casi siempre cambia el alfil en d2, lo que alivia la presión típica de la apertura. Si algo sale mal, el negro suele quedar algo pasivo, no perdido. Las blancas responden con 4.Ad2, que acepta los cambios, o con 4.Cbd2, que busca a3 para quedarse con la pareja de alfiles sin peones doblados.",
+  "organizacion": "La Bogoindia empieza con el jaque 3...Ab4+, y el árbol se reparte según cómo lo tapen las blancas. Con 4.Ad2 ofrecen el cambio de alfiles. Con 4.Cbd2 quieren a3 y la pareja de alfiles sin tocar su estructura, como en la Clásica de la Nimzoindia. Con 4.Cc3 se pasa a una Nimzoindia, y 4.Cfd2 es una rareza. Para el negro lo atractivo es la elasticidad. Puede jugar ...d5 como en un Gambito de Dama, ...b6 como en la India de Dama, ...d6 con ...e5, o ...c5.\n\nTres preguntas se repiten en casi todas las ramas. ¿Cambia el negro en d2 o retira el alfil a e7? ¿Con qué pieza recaptura el blanco, con la dama o con el caballo de b1? ¿Y se llega a una estructura de Catalana, con g3, o a una de Gambito de Dama, con e3? Sielecki construye su repertorio sobre una cadena de peones oscuros (...a5, ...d6, ...e5). Ese plan se apoya más en ideas y comprensión que en variantes memorizadas.\n\nPara estudiarla, conviene empezar por 4.Ad2 y sus tres respuestas (...Axd2+, ...a5 y ...De7), que muestran las ideas de la apertura. Después va 4.Cbd2, la prueba más seria, y al final 4.Cc3, que es una Nimzoindia con la jugada Cf3 ya hecha.",
+  "caracterVariantes": [
+    {
+      "nombre": "Cambio en d2 (4.Ad2 Axd2+)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 c1d2 b4d2",
+      "texto": "Es el camino más simple. Si las blancas retoman con la dama, el negro sigue con ...d5 y se llega a un esquema de Gambito de Dama o de Catalana. Si lo hacen con el caballo, conviene ...d6 con ...e5 o ...c5. Sielecki la califica de sólida, pero advierte que la igualdad resultante suele ser estéril para quien busca ganar."
+    },
+    {
+      "nombre": "4...a5",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 c1d2 a7a5",
+      "texto": "El negro conserva el alfil y prepara ...d6, ...Cbd7 y ...e5, con peones en casillas oscuras. Si las blancas cambian en b4, la recaptura ...axb4 le da la columna a. Si retiran el alfil a c1 o e3, el de b4 queda amenazado, y por eso el negro debe estar atento a la captura en d4. Es el esquema que Sielecki elige para su repertorio."
+    },
+    {
+      "nombre": "4...De7",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 c1d2 d8e7",
+      "texto": "Es la jugada tradicional: defiende al alfil y prepara el cambio en d2. Según Sielecki, durante un tiempo el negro sufrió con 5.g3 Cc6 6.Cc3. Hoy la práctica sugiere cambiar antes en d2 y recién entonces jugar ...Cc6, una posición interesante y de resultado incierto."
+    },
+    {
+      "nombre": "Cbd2 (4.Cbd2)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 b1d2",
+      "texto": "Las blancas quieren jugar a3 para quedarse con la pareja de alfiles sin deformar su estructura. Sielecki la ve como la prueba más seria de la Bogoindia. Con ...O-O y ...Ae7 el negro prepara ...d5. Con ...d6 sigue un plan más tranquilo y con menos teoría. Según FCO, la duda es si el tiempo que da a3 compensa que el caballo quede torpe en d2."
+    },
+    {
+      "nombre": "4...c5",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 c1d2 c7c5",
+      "texto": "FCO la presenta como un arma incisiva: crea problemas posicionales al rival sin exponer al negro a riesgos. Si las blancas cambian en b4, la recaptura ...cxb4 deja un peón doblado lejos del centro y el negro sigue con ...d6 y ...e5. También puede transponer a una India de Dama con g3 y ...b6. Las blancas no pueden responder con d5."
+    }
+  ],
+  "historia": "Según FCO, Efim Bogoljubow la llevó a la élite en los años veinte. Después, durante unos cincuenta años, se la vio como una desviación extraña, sin propósito estratégico claro. Con el tiempo se reconoció que ofrece muchas ideas y mucha flexibilidad.",
   "planesBlancas": [
     "Interponer con Ad2 (para cambiar alfiles) o Cbd2, y ganar espacio en el centro."
   ],
@@ -43,7 +72,7 @@
       "porQue": "El cambio simple: después ...d5 lleva a estructuras del Gambito de Dama o la Catalana."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 c1d2 a7a5": {
-      "porQue": "Si Axb4 axb4, el negro gana la columna a y control del centro."
+      "porQue": "Es la jugada que Sielecki elige en su repertorio. Conduce con naturalidad a su estructura oscura (...d6, ...Cbd7, ...e5) y evita el cambio inmediato en d2, que le parece sólido pero poco fértil. El alfil de b4 sigue en juego, y las blancas deben decidir qué hacer con el de d2."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 c1d2 c7c5": {
       "porQue": "Provocador: tras Axb4 cxb4 el negro juega ...d6 y ...e5, con una posición flexible."
@@ -129,7 +158,7 @@
       "porQue": "Completa el fianchetto."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 c1d2 a7a5 g2g3 d7d6": {
-      "porQue": "Prepara ...e5."
+      "porQue": "Es el último paso para armar el centro oscuro. Sielecki avisa del peligro que sigue a 7.O-O e5: las blancas pueden retirar el alfil a c1 o e3 y dejar sin retirada al de b4. Por eso el negro tiene que capturar en d4 a tiempo."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 c1d2 a7a5 g2g3 d7d6 f1g2": {
       "porQue": "Completa el fianchetto."
@@ -554,16 +583,19 @@
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 b1c3 b7b6 c1g5 h7h6 g5h4 c8b7": {
       "porQue": "Desarrolla."
+    },
+    "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 b1d2 e8g8 a2a3 b4e7 e2e4 d7d5 e4e5 f6d7 f1d3 c7c5 h2h4": {
+      "porQue": "Una jugada muy agresiva que pasó casi inadvertida hasta 2012, cuando partidas de Ding Liren y de Cheparinov revelaron sus peligros. Sielecki sostiene que hoy las esperanzas blancas contra 4...O-O se concentran casi solo aquí. El negro puede resistir, pero el juego es cortante y exige estudio cuidadoso."
     }
   },
   "fuentes": [
     {
       "titulo": "Christof Sielecki — Opening Repertoire: Nimzo and Bogo Indian (Everyman, 2015)",
-      "capitulo": "caps. 12 «Bogo-Indian with 4.Ad2 a5» y 13 «Bogo-Indian with 4.Cbd2»"
+      "capitulo": "caps. 12 «Bogo-Indian with 4.Ad2 a5» y 13 «Bogo-Indian with 4.Cbd2», con introducciones, resúmenes y partidas 32 y 42"
     },
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Bogo-Indian Defence»"
+      "capitulo": "«Bogo-Indian Defence»: introducción y secciones 4.Ad2 y 4.Cbd2"
     },
     {
       "titulo": "Bogo-Indian Defence (Wikipedia en inglés)",
@@ -579,7 +611,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4": {
         "ok": true,
@@ -1280,6 +1312,10 @@
       "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 b1c3 b7b6 c1g5 h7h6 g5h4 c8b7": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 e7e6 g1f3 f8b4 b1d2 e8g8 a2a3 b4e7 e2e4 d7d5 e4e5 f6d7 f1d3 c7c5 h2h4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,7 para el bando que mueve"
       }
     }
   }

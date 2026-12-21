@@ -3,6 +3,40 @@
   "nombre": "Apertura Veresov",
   "raiz": "d2d4 g8f6 b1c3 d7d5 c1g5",
   "resumen": "Richter-Veresov: las blancas renuncian a c4 y bloquean su peón de c con el caballo para buscar e4 cuanto antes. Es una apertura de 1.d4 con espíritu de 1.e4, con poca teoría. FCO señala que hoy se prefiere preparar e4 con Cf3 en lugar del viejo f3, que estorba el desarrollo.",
+  "organizacion": "La Richter-Veresov es un 1.d4 con espíritu de 1.e4. El blanco renuncia a c4, bloquea su peón de c con el caballo y busca jugar e4 cuanto antes. Bellin ve dos ideas de fondo: estropear la estructura negra con Axf6 y ganar espacio con e3-e4.\n\nEl árbol gira alrededor de 3.Ag5, que clava el caballo de f6. La respuesta del negro reparte las ramas. Con 3...Cbd7 mantiene la estructura intacta si el blanco cambia, y es la línea principal. Con 3...h6 le pregunta enseguida al alfil. Con 3...c5, 3...c6 y 3...Af5 elige planes más específicos. Con 3...e6 se transpone a una Francesa tras 4.e4.\n\nEn cada rama el blanco decide cómo preparar e4. Puede usar f3, el plan clásico que FCO ve hoy menos atractivo porque estorba el desarrollo. Puede usar Cf3, la forma moderna, o e3 con Ad3. Si el negro frena e4, queda el plan de Axf6 y de atacar los peones doblados.\n\nPara empezar conviene 3...Cbd7 4.Cf3 h6 5.Ah4 e6 6.e3, el esquema moderno. Después se estudia 3...h6 4.Axf6 exf6 5.e3, que Bellin analiza en su capítulo 2. La trampa a conocer es 3...c6 4.f3 Db6, que ataca b2.",
+  "caracterVariantes": [
+    {
+      "nombre": "Esquema moderno con 3...Cbd7 y Cf3",
+      "jugadas": "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 g1f3 h7h6 g5h4 e7e6 e2e3 f8e7",
+      "texto": "El negro deja que Axf6 se conteste con el caballo, y el blanco prepara e4 con Cf3, sin el viejo f3. Si el blanco mantiene la clavada con Ah4, el negro arma ...e6 y ...Ae7. Después sigue e3 y el desarrollo normal. Según FCO, esta forma desplazó a f3 en la práctica moderna."
+    },
+    {
+      "nombre": "Plan clásico con f3 y e4",
+      "jugadas": "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 f2f3 c7c5 e2e4 c5d4",
+      "texto": "Es la manera que popularizó Richter: f3 sostiene e4 y el blanco ocupa el centro rápidamente. El negro lo golpea con ...c5 y cambia en d4. El costo, según FCO, es que f3 ocupa la casilla natural del caballo de g1 y tapa la diagonal de la dama."
+    },
+    {
+      "nombre": "...g6 y fianchetto negro",
+      "jugadas": "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 g1f3 g7g6 e2e3 f8g7 f1d3",
+      "texto": "El negro opta por un esquema sólido con fianchetto. El blanco continúa con e3, Ad3 y el enroque. Según FCO, tras ...c5 sigue Tc1, para dejar lista la ruptura e4. Es una partida de maniobra, donde el negro presiona d4 desde el fianchetto y el blanco prepara su centro."
+    },
+    {
+      "nombre": "3...c5 y Axf6",
+      "jugadas": "d2d4 g8f6 b1c3 d7d5 c1g5 c7c5 g5f6 g7f6 e2e4 d5e4",
+      "texto": "El negro ataca d4 y acepta peones doblados a cambio de la pareja de alfiles. El blanco ocupa el centro con e4 y el negro captura el peón. En esta línea, 6.d5 es un error según Stockfish: 6.dxc5 es mejor. FCO señala que contra 4.Axf6 gxf6 la jugada 5.e3 plantea al negro un problema difícil."
+    },
+    {
+      "nombre": "3...h6 y Axf6 con e3",
+      "jugadas": "d2d4 g8f6 b1c3 d7d5 c1g5 h7h6 g5f6 e7f6 e2e3 c7c6 f1d3",
+      "texto": "Bellin la analiza en su capítulo 2. El blanco cambia en f6, el negro retoma con el peón de e y se queda con la pareja de alfiles. Para Bellin, el blanco debe jugar cerrado: centro estable, enroque largo y una avalancha de peones contra el rey negro."
+    },
+    {
+      "nombre": "3...c6 y 4.f3 Db6",
+      "jugadas": "d2d4 g8f6 b1c3 d7d5 c1g5 c7c6 f2f3 d8b6",
+      "texto": "Es la trampa de la apertura. Con 4.f3 el negro responde ...Db6, que ataca b2 porque el alfil de g5 dejó el flanco de dama sin guardia. Según Bellin, es un buen argumento contra 4.f3. Por eso conviene empezar con Dd2, que prepara f3 sin dejar b2 colgando."
+    }
+  ],
+  "historia": "Según Bellin, la Veresov llegó al ajedrez internacional con Marshall, en Monte Carlo 1902. Kurt Richter la hizo popular en los años veinte y treinta, sobre todo con f3. Bellin defiende que Gavriil Veresov, que la jugó durante unos cuarenta años desde 1938, merece darle nombre.",
   "planesBlancas": [
     "Jugar e4, preparado con Cf3, e3 y Ad3 o con f3.",
     "Si el negro juega pasivo, Axf6 para dañarle la estructura."
@@ -23,7 +57,7 @@
   "trampas": [],
   "notas": {
     "d2d4 g8f6 b1c3 d7d5 c1g5": {
-      "porQue": "Clava el caballo de f6, que es el que defiende e4."
+      "porQue": "Según Bellin, la Veresov se apoya en dos ideas: Axf6 para estropearle los peones al negro y e3-e4 para ocupar más centro."
     },
     "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7": {
       "porQue": "La respuesta principal: deja que Axf6 se conteste con el caballo.",
@@ -131,7 +165,7 @@
       "porQue": "La dama se activa."
     },
     "b1c3 d7d5 d2d4 g8f6 c1g5 b8d7 f2f3": {
-      "porQue": "Prepara e4."
+      "porQue": "f3 apoya e4, pero FCO la ve hoy como un lastre: ocupa la casilla del caballo de g1 y cierra la diagonal de la dama. Además el negro tiene varias respuestas cómodas, por eso se prefiere 4.Cf3."
     },
     "b1c3 d7d5 d2d4 g8f6 c1g5 b8d7 f2f3 c7c5": {
       "porQue": "Golpea el centro."
@@ -167,7 +201,7 @@
       "porQue": "Clava el caballo de c3."
     },
     "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 g1f3 h7h6 g5h4 e7e6": {
-      "porQue": "Sostiene la estructura."
+      "porQue": "FCO lo presenta como la opción filosa frente a ...g6. Si el blanco acepta el desafío con 6.e4, pierde un peón tras ...g5, Ag3 y ...Cxe4, a cambio de una compensación incierta."
     },
     "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 g1f3 h7h6 g5h4 e7e6 e2e3": {
       "porQue": "Sostiene la estructura."
@@ -191,7 +225,7 @@
       "porQue": "Completa el fianchetto."
     },
     "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 g1f3 g7g6 e2e3 f8g7 f1d3": {
-      "porQue": "Desarrolla."
+      "porQue": "FCO propone este plan contra ...g6: enrocar, esperar ...c5 y entonces Tc1, para tener lista la ruptura e4."
     },
     "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 g1f3 g7g6 e2e3 f8g7 f1d3 e8g8": {
       "porQue": "Enroca."
@@ -310,16 +344,19 @@
     },
     "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 e2e3": {
       "porQue": "Sostiene la estructura."
+    },
+    "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 f2f3": {
+      "porQue": "f3 apoya e4, pero FCO la ve hoy como un lastre: ocupa la casilla del caballo de g1 y cierra la diagonal de la dama. Además el negro tiene varias respuestas cómodas, por eso se prefiere 4.Cf3."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 d5 Openings», sección «Richter-Veresov Opening»"
+      "capitulo": "«Other 1 d4 d5 Openings», pp. 55-56: sección «Richter-Veresov Opening»"
     },
     {
       "titulo": "Robert Bellin — Queen's Pawn: Veresov System (Batsford, 1983)",
-      "capitulo": "cap. 2 (línea A: 3...h6), cap. 3 (3...c6 y 4.f3 Db6) y cap. 4 (3...Cbd7 4.e3 e6)"
+      "capitulo": "introducción (historia y temas) y cap. 2 (línea A: 3...h6), cap. 3 (3...c6 y 4.f3 Db6) y cap. 4 (3...Cbd7 4.e3 e6)"
     },
     {
       "titulo": "Richter–Veresov Attack (Wikipedia en inglés)",
@@ -335,7 +372,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 b1c3 d7d5 c1g5": {
         "ok": true,
@@ -712,6 +749,10 @@
       "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 e2e3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "d2d4 g8f6 b1c3 d7d5 c1g5 b8d7 f2f3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,4 para el bando que mueve"
       }
     }
   }

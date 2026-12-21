@@ -3,6 +3,40 @@
   "nombre": "Siciliana Taimanov",
   "raiz": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6",
   "resumen": "Con ...e6 y ...Cc6, el negro no apura ...Cf6 ni ...d6: deja abiertas las casillas del alfil de rey (b4 o c5) y la posibilidad de pasar a una Scheveningen cuando le convenga. Es la opción de los jugadores posicionales que quieren evitar la teoría ultrafilosa de la Najdorf o la Sveshnikov sin caer en algo aburrido. La respuesta más agresiva de las blancas hoy es el Ataque Inglés: Ae3, Dd2, enroque largo, f3 y g4.",
+  "organizacion": "La Taimanov nace con 4...Cc6 después de ...e6. El negro retrasa ...Cf6 y ...d6, y su alfil de rey conserva la diagonal a3-f8 hasta ver qué hace el blanco. En el árbol se nota: tras 5.Cc3 casi todo pasa por ...Dc7 y ...a6, en el orden que convenga.\n\nLas ramas se parten por el plan blanco. El esquema clásico, con Ae2, O-O, Ae3 y f4, suele desembocar en una Scheveningen si el negro juega ...d6. El Ataque Inglés enroca largo y lanza los peones f y g contra el rey. Hoy es la línea que más exige al negro. Con g3 o con el cambio en c6 el juego es más posicional. Y 5.Cb5 seguido de c4 da estructuras de erizo o de Maroczy.\n\nConviene empezar por el esquema clásico con ...Dc7, ...a6 y ...Cf6, que sirve de base para el resto. Después se estudian los recursos negros contra cada plan: el cambio ...Cxd4 con ...b5, la clavada ...Ab4 y la salida ...Ac5. FCO la ubica entre las favoritas de los jugadores de estilo posicional.",
+  "caracterVariantes": [
+    {
+      "nombre": "Clásica con Ae2 y O-O",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 d8c7 f1e2 a7a6 e1h1 g8f6 c1e3",
+      "texto": "La manera tradicional de jugar con blancas. Tras 8.Ae3, el negro puede pasar a la Scheveningen con 8...Ae7 y 9.f4 d6. También puede elegir la salida aguda 8...Ab4, que presiona e4 por la clavada. Esa línea se estudia desde hace décadas, según FCO."
+    },
+    {
+      "nombre": "Ataque Inglés",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 d8c7 c1e3 a7a6 d1d2",
+      "texto": "Es el plan de la Najdorf trasplantado: Ae3, Dd2, enroque largo y avance de los peones f y g. Los especialistas negros lo encuentran incómodo. Tras 8.O-O-O Ab4 9.f3 se ensayaron ...Ce5, ...Ca5 y ...Ce7, sin que aparezca un camino claro."
+    },
+    {
+      "nombre": "...a6 y ...Cge7",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 a7a6 f1e2 g8e7 c1e3 c6d4 d1d4 b7b5",
+      "texto": "Es la que Taimanov reconocía como suya, según FCO. Con ...a6 en el tablero, el caballo de rey va a e7 sin temer Cdb5. Cambia en d4 y el otro caballo se recompone en c6. El negro se descomprime y trabaja luego por el flanco de dama con ...b5, ...Ab7 y ...Tc8."
+    },
+    {
+      "nombre": "5.Cb5 y c4",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 d4b5 d7d6 c2c4 g8f6 b1c3 a7a6 b5a3",
+      "texto": "Con 5.Cb5 el blanco prepara c4 una vez que viene ...d6, y obtiene una estructura de erizo. El costo es que el caballo tiene que volver a a3, con lo cual pierde tiempo. Valorar estas posiciones es cuestión de preferencias, dice FCO."
+    },
+    {
+      "nombre": "6.Cxc6 tras ...a6",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 a7a6 d4c6 b7c6 f1d3",
+      "texto": "Es el modo directo de probar 5...a6, que tras el cambio resulta poco útil. Según FCO, 6...dxc6 es poco atractivo por 7.Dxd8+ Rxd8 8.Af4. Por eso el negro retoma con el peón de b y las blancas siguen con 7.Ad3."
+    },
+    {
+      "nombre": "Fianchetto con g3",
+      "jugadas": "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 d8c7 g2g3 a7a6 f1g2 g8f6 e1h1 c6d4 d1d4 f8c5",
+      "texto": "Es una línea sin grandes riesgos para el negro: según FCO, el blanco apenas lleva ventaja de desarrollo. Con g3 y Ag2 se respalda e4. El negro cambia en d4 y coloca el alfil en c5, ganando un tiempo contra la dama. Después viene ...d6 y a veces ...e5."
+    }
+  ],
+  "historia": "Para FCO, la Taimanov se hizo popular en los años sesenta y derivó de la Paulsen, bastante anterior, con la que suele confundirse. El propio Mark Taimanov solo llamaba suya a la versión con ...Cge7.",
   "planesBlancas": [
     "Desarrollo clásico (Ae2, O-O, Ae3, f4) o Ataque Inglés (Ae3, Dd2, O-O-O, f3, g4).",
     "Con Cb5 y c4, armar una estructura de tipo erizo con ventaja de espacio."
@@ -161,7 +195,7 @@
       "porQue": "Desarrolla y prepara el enroque."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 d4b5 d7d6 c2c4 g8f6 b1c3 a7a6 b5a3 f8e7 f1e2": {
-      "porQue": "Desarrolla."
+      "porQue": "Aquí el negro armará un erizo con ...O-O, ...b6 y ...Ab7. Tiene menos espacio, pero ninguna debilidad, y ...b5 o ...d5 quedan como posibilidades. FCO remite al erizo de la Inglesa Simétrica."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 d4b5 d7d6 c2c4 g8f6 b1c3 a7a6 b5a3 f8e7 f1e2 e8g8": {
       "porQue": "Enroca: el negro espera el momento para ...b5 o ...d5."
@@ -258,7 +292,7 @@
       "porQue": "Desarrolla."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 a7a6 f1e2 g8e7 c1e3 c6d4 d1d4 b7b5 e1g1": {
-      "porQue": "Enroca."
+      "porQue": "Sin el caballo de d4 el blanco juega libremente, porque el negro ya no presiona e4. La compensación está en el flanco de dama, con ...Ab7, ...Tc8 y ...Dc7. El blanco puede apuntar a d6, por ejemplo con Af4."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 a7a6 f1e2 g8e7 c1e3 c6d4 d1d4 b7b5 e1g1 e7c6": {
       "porQue": "El caballo vuelve a c6 con ataque a la dama."
@@ -495,7 +529,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 d8c7 c1e3 a7a6 d1d2 g8f6 f2f3": {
-      "porQue": "Refuerza e4."
+      "porQue": "Asegura e4 y prepara g4. El orden más seguido es 8.O-O-O Ab4 9.f3, y ahí el negro probó ...Ce5, ...Ca5 y ...Ce7."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 d8c7 c1e3 a7a6 d1d2 g8f6 f2f3 b7b5": {
       "porQue": "Gana espacio en el flanco de dama."
@@ -565,7 +599,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 d8c7 c1e3 a7a6 f1d3 g8f6 e1g1 c6e5": {
-      "porQue": "El caballo ocupa e5."
+      "porQue": "Es la opción más seguida contra 8.O-O. Tras 9.h3 Ac5, el negro suele seguir con ...b5 y ...Ab7, para tener la iniciativa en el flanco de dama. Según FCO también se probaron ...Ad6, ...Cxd4 y ...h5."
     },
     "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3 d8c7 c1e3 a7a6 f1d3 g8f6 e1g1 c6e5 h2h3": {
       "porQue": "Le quita g4 a las piezas negras."
@@ -668,7 +702,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «Taimanov Variation»"
+      "capitulo": "«Sicilian Defence», 2...e6: introducción y «Taimanov Variation» (p. 421 a 425)"
     },
     {
       "titulo": "Sicilian Defence, Taimanov Variation (Wikipedia en inglés)",
@@ -688,7 +722,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3": {
         "ok": true,

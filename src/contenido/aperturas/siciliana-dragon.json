@@ -3,6 +3,35 @@
   "nombre": "Siciliana Dragón",
   "raiz": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6",
   "resumen": "El negro hace el fianchetto del alfil de rey: desde g7 apunta al centro y al flanco de dama. El orden 2...d6 lleva al Dragón de forma segura, pero también le da a las blancas su arma más peligrosa: el Ataque Yugoslavo (Ae3, f3, Dd2, enroque largo, Ah6 y h4-h5), con ataques en flancos opuestos. El negro contraataca por la columna c, a veces con el sacrificio de calidad ...Txc3, y si las blancas enrocan largo antes de jugar Ac4, golpea en el centro con ...d5.",
+  "organizacion": "La clave del Dragón es el fianchetto: el negro ubica el alfil en g7, enroca corto y contraataca por la columna c y la diagonal larga. Casi todas sus partidas giran en torno a esa idea, con el sacrificio de calidad ...Txc3 como recurso típico. Si las blancas enrocan largo antes de jugar Ac4, tiene además la ruptura ...d5.\n\nLo que cambia es la sexta jugada blanca, y el árbol se ordena por ella. Hay dos caminos. El agudo es 6.Ae3, que lleva al Ataque Yugoslavo, la rama más larga del curso. 6.Ac4 suele terminar ahí por otro orden o en un plan distinto. El reposado reúne 6.Ae2 (Dragón Clásico), 6.g3 y 6.f4, esta última una de las armas más viejas contra el Dragón.\n\nEn el Yugoslavo los reyes quedan en alas opuestas. Las blancas atacan con Ah6 y h4-h5, el negro por la columna c, y cada tiempo perdido se paga. Según FCO, ese esquema existe porque el negro eligió 2...d6: con el orden de la vieja Clásica las blancas ya habrían jugado Ae2.\n\nConviene empezar por el Dragón Clásico y por 6.g3, que muestran las ideas negras con poca teoría. Con eso claro, el Yugoslavo se entiende mucho mejor.",
+  "caracterVariantes": [
+    {
+      "nombre": "Yugoslavo con 9.Ac4",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 c1e3 f8g7 f2f3 e8h8 d1d2 b8c6 f1c4",
+      "texto": "Es el corazón del Ataque Yugoslavo. El alfil de c4 impide ...d5 y apunta a f7. Las blancas se preparan para enrocar largo y lanzar h4-h5, con Ah6 para cambiar al mejor defensor. El negro juega ...Ad7 y ...Tc8 y ataca por la columna c, a veces con ...Txc3. Es una carrera entre ataques en flancos opuestos, y FCO lo describe como un complejo muy analizado."
+    },
+    {
+      "nombre": "Yugoslavo con 9.O-O-O y ...d5",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 c1e3 f8g7 f2f3 e8h8 d1d2 b8c6 e1a1 d6d5",
+      "texto": "Enrocar largo enseguida permite ...d5, que parece imposible. Si 10.exd5 Cxd5 11.Cxc6 bxc6 12.Cxd5 cxd5 13.Dxd5, viene 13...Dc7. El negro queda sin un peón, pero con las columnas b y c y la diagonal larga como compensación. Por eso las blancas suelen elegir 12.Ad4, para cambiar el alfil de g7."
+    },
+    {
+      "nombre": "Dragón Clásico (6.Ae2)",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 f1e2 f8g7 e1h1",
+      "texto": "Es la versión tranquila: las blancas desarrollan con Ae2 y enrocan corto, y se llega a la misma posición que daba la vieja Clásica. FCO aclara que hoy nadie la ve como la forma más afilada de enfrentar al Dragón. Las blancas siguen con Ae3 y Cb3, a veces con f4 y f5. Las partidas suelen ser más posicionales que en el Yugoslavo."
+    },
+    {
+      "nombre": "Variante con 6.g3",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 g2g3 b8c6 f1g2 c6d4 d1d4 f8g7",
+      "texto": "Es la opción más sólida de las blancas. El alfil de g2 protege e4 y desanima ...d5, y las blancas esperan cobrar su ventaja de espacio en el mediojuego. El negro suele cambiar caballos en d4 y, tras enrocar, ...Ae6 amenaza ...Cd5 y expulsa a la dama. Para evitarlo, las blancas retiran antes el caballo con Cde2, porque 7.Ae3 falla por 7...Cg4."
+    },
+    {
+      "nombre": "Variante con 6.f4",
+      "jugadas": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 f2f4 b8d7",
+      "texto": "Aquí las blancas quieren castigar que el negro descuidó el centro: si 6...Ag7, entonces 7.e5. Por eso lo habitual es 6...Cc6 o 6...Cbd7, que vigilan e5. Es una de las armas más antiguas contra el Dragón. Son partidas de espacio, en las que las blancas juegan con su centro de peones."
+    }
+  ],
+  "historia": "Según FCO, el nombre «Dragón» se aplicó durante años a cualquier esquema con ...g6. Hacia 1940, 2...d6 se presentaba como una vía más directa al fianchetto y se la llamó Variante Moderna. Con el tiempo, esa ruta le dio a las blancas el Ataque Yugoslavo, que domina la teoría desde hace más de cincuenta años.",
   "planesBlancas": [
     "Ataque Yugoslavo: Ae3, f3, Dd2, enroque largo, h4-h5 y Ah6.",
     "Ac4 para impedir ...d5 y apuntar a f7."
@@ -31,7 +60,7 @@
       "porQue": "Dragón: el alfil irá a g7, sobre el centro y la diagonal larga."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 c1e3": {
-      "porQue": "Prepara Dd2, f3 y enroque largo: el Ataque Yugoslavo.",
+      "porQue": "Con Ae3 empieza el Ataque Yugoslavo: siguen f3, Dd2, O-O-O, Ah6 y h4-h5. Según FCO, esto es posible porque el negro eligió 2...d6: con el orden de la vieja Clásica, las blancas ya habrían jugado Ae2. El resultado es una carrera de ataques con teoría muy profunda.",
       "porQueNo": [
         {
           "uci": "f2f4",
@@ -98,7 +127,7 @@
       ]
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 c1e3 f8g7 f2f3 e8g8 d1d2 b8c6 e1c1": {
-      "porQue": "Enroque largo inmediato: si ...d5, el juego se abre enseguida."
+      "porQue": "Con 9.O-O-O las blancas aceptan el golpe ...d5. Parece una imprudencia, pero según FCO funciona. Tras 10.exd5 Cxd5 11.Cxc6 bxc6 12.Cxd5 cxd5 13.Dxd5 Dc7, el negro compensa el peón con las columnas b y c y la diagonal larga. Las blancas suelen evitarlo con 12.Ad4."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 c1e3 f8g7 f2f3 e8g8 d1d2 b8c6 e1c1 d6d5": {
       "porQue": "El contragolpe típico contra el enroque largo inmediato: si las blancas ganan el peón de d5, el negro obtiene las columnas b y c y la diagonal larga."
@@ -187,7 +216,7 @@
       "inferior": true
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 g2g3 b8c6": {
-      "porQue": "Desarrolla y presiona d4."
+      "porQue": "Contra 6.g3 la jugada central es 6...Cc6, para cambiar caballos en d4 y ubicar luego el alfil en e6 con amenaza de ...Cd5. FCO advierte que 7.Ae3 falla por 7...Cg4, así que las blancas deben retirar el caballo o aceptar el cambio."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 g2g3 b8c6 f1g2": {
       "porQue": "Completa el fianchetto."
@@ -206,7 +235,7 @@
       "inferior": true
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 f2f4 b8d7": {
-      "porQue": "Controla e5 para frenar el avance del peón."
+      "porQue": "Contra 6.f4 el negro evita 6...Ag7 por 7.e5. FCO cuenta que casi todos prefieren 6...Cc6 o 6...Cbd7, dos jugadas que vigilan e5."
     },
     "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 f1c4": {
       "porQue": "Desarrolla el alfil apuntando a f7."
@@ -635,7 +664,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «Dragon Variation»"
+      "capitulo": "«Sicilian Defence», pp. 433-446: introducción a 2...d6 y sección «Dragon Variation» (Yugoslavo, Clásico, 6 f4, 6 g3, 6 Ac4)"
     },
     {
       "titulo": "Sicilian Defence, Dragon Variation (Wikipedia en inglés)",
@@ -655,7 +684,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6": {
         "ok": true,

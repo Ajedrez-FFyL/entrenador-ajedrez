@@ -3,6 +3,35 @@
   "nombre": "Gambito Vienés (con 2...Cc6)",
   "raiz": "e2e4 e7e5 b1c3 b8c6 f2f4",
   "resumen": "Después de 1.e4 e5 2.Cc3 Cc6, el blanco juega 3.f4 como en el Gambito de Rey, pero con el caballo ya en c3. Si el negro toma (3...exf4), el blanco elige entre gambitos muy agudos: 4.Cf3 con ...g5 (Hamppe-Allgaier con h4 y Cg5, Hamppe-Muzio con Ac4 y O-O, Pierce con d4) o 4.d4, el Gambito Steinitz, donde el rey blanco sale a e2 tras ...Dh4+. El negro también puede rehusar con ...Ac5 o ...d6.",
+  "organizacion": "El curso parte de 1.e4 e5 2.Cc3 Cc6 3.f4. Es un Gambito de Rey con el caballo de dama ya desarrollado y el caballo negro en c6. Esa diferencia le quita opciones al negro. Según FCO, tras 3...exf4 4.Cf3 el negro no dispone de ...d5, la respuesta típica del Gambito de Rey, porque enseguida vendrían d4 y d5.\n\nLa primera decisión parte el árbol: tomar o no el peón. Si el negro toma con 3...exf4, el blanco elige entre 4.d4 y 4.Cf3. Con 4.d4 juega el Gambito Steinitz, donde el rey sale a e2 tras 4...Dh4+. 4.Cf3 es la rama principal. Después de 4...g5 el blanco decide cómo atacar la cadena de peones. Puede jugar 5.h4 y Cg5 (Hamppe-Allgaier), 5.Ac4 y O-O (Hamppe-Muzio) o 5.d4 (Pierce).\n\nSi el negro rehúsa con 3...Ac5 o 3...d6, la partida se parece a un Gambito de Rey rehusado y es bastante más tranquila.\n\nTodas las ramas agudas comparten un patrón. El negro sostiene f4 con ...g5, y el blanco paga una pieza o un peón para abrir la columna f y ganar desarrollo. Conviene empezar por 4.Cf3 g5 y por las tres maneras de atacar la cadena, y dejar para después el Steinitz y las defensas rehusadas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Gambito Hamppe-Allgaier",
+      "jugadas": "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 g7g5 h2h4 g5g4 f3g5 h7h6 g5f7 e8f7 d2d4",
+      "texto": "El blanco entrega el caballo en f7 para sacar al rey negro de su casilla y ocupa el centro con d4. Las líneas principales siguen con 8...d5 y con 8...f3. Hoy casi no se juega, pero FCO la considera instructiva para entender cómo se compensan iniciativa y material."
+    },
+    {
+      "nombre": "Gambito Hamppe-Muzio",
+      "jugadas": "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 g7g5 f1c4 g5g4 e1h1 g4f3 d1f3",
+      "texto": "El alfil sale a c4 contra f7 y el blanco ofrece el caballo de f3 para abrir la columna f. La dama recupera en f3 y apunta a f4 y a f7. El negro tiene una pieza de más y necesita desarrollarse rápido. Stockfish considera que 7...Ce5 es un error y prefiere 7...Ac5+."
+    },
+    {
+      "nombre": "Gambito Pierce",
+      "jugadas": "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 g7g5 d2d4 g5g4 f1c4 g4f3 d1f3",
+      "texto": "El blanco ocupa el centro antes de atacar y, después de ...g4, sacrifica el caballo con Ac4 en busca de iniciativa y mate. FCO indica que 7.O-O falla ante 7...Cxd4, así que corresponde 7.Dxf3. En la práctica actual casi no aparece."
+    },
+    {
+      "nombre": "Gambito Steinitz",
+      "jugadas": "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 d2d4 d8h4 e1e2 d7d5",
+      "texto": "El blanco toma el centro y acepta que el rey salga a e2. Con la dama en h4 y el rey en el centro, el negro busca abrir líneas con ...d5 o con ...d6 y ...Ag4. FCO cuenta que en el siglo XIX gozó de gran popularidad y que luego perdió crédito."
+    },
+    {
+      "nombre": "Rehusar el gambito: 3...Ac5",
+      "jugadas": "e2e4 e7e5 b1c3 b8c6 f2f4 f8c5 f4e5 d7d6",
+      "texto": "El negro no toma el peón y desarrolla el alfil hacia la diagonal a7-g1. Si las blancas toman en e5, el negro ofrece un peón con ...d6 para abrir líneas. Es una forma más tranquila de jugar contra el gambito, parecida a un Gambito de Rey rehusado."
+    }
+  ],
+  "historia": "Según FCO, el interés por 2.Cc3 nació hacia 1850, a raíz de una discusión teórica sobre 2...Ac5. Durante décadas se la tomó como paso previo a 3.f4. El mismo libro agrega que 4.d4 era muy popular en el siglo XIX y recibió el nombre de Steinitz.",
   "planesBlancas": [
     "Abrir la columna f y atacar f7 con Ac4, O-O y la dama.",
     "Ocupar el centro con d4 y recuperar el peón de f4 con Axf4."
@@ -29,10 +58,10 @@
       "porQue": "Acepta el peón."
     },
     "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3": {
-      "porQue": "Desarrolla e impide ...Dh4+."
+      "porQue": "Cubre contra ...Dh4+ y apunta a d4 seguido de d5, que expulsaría al caballo de c6. FCO ve ahí el motivo por el que ...d5 no es una opción para el negro."
     },
     "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 g7g5": {
-      "porQue": "Sostiene el peón de f4."
+      "porQue": "Sostiene el peón de f4 y amenaza ...g4 contra el caballo. Según FCO, el negro casi no tiene otra alternativa razonable."
     },
     "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 g7g5 h2h4": {
       "porQue": "Ataca la cadena de peones.",
@@ -129,7 +158,7 @@
       "inferior": true
     },
     "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 d2d4": {
-      "porQue": "Ocupa el centro y permite el jaque: es el Gambito Steinitz."
+      "porQue": "Las blancas ocupan el centro y toleran perder el enroque tras 4...Dh4+. FCO recuerda que esta línea, bautizada con el nombre del primer campeón mundial, fue una de las favoritas del siglo XIX."
     },
     "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 d2d4 d8h4": {
       "porQue": "Da jaque."
@@ -187,6 +216,9 @@
     },
     "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 d7d6 d2d4": {
       "porQue": "Ocupa el centro."
+    },
+    "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 g7g5 d2d4 g5g4 f1c4 g4f3 d1f3": {
+      "porQue": "Recaptura con la dama. FCO descarta 7.O-O porque 7...Cxd4 la refuta."
     }
   },
   "fuentes": [
@@ -194,12 +226,16 @@
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Other 1 e4 e5 Openings», sección «Vienna Game» (3.f4 Nc6, Steinitz, Pierce y Hamppe-Allgaier)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 b1c3 b8c6 f2f4": {
         "ok": true,
@@ -400,6 +436,10 @@
       "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 d7d6 d2d4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
+      },
+      "e2e4 e7e5 b1c3 b8c6 f2f4 e5f4 g1f3 g7g5 d2d4 g5g4 f1c4 g4f3 d1f3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −1,2 para el bando que mueve"
       }
     }
   }

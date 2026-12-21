@@ -3,6 +3,35 @@
   "nombre": "Siciliana Sveshnikov",
   "raiz": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5",
   "resumen": "Con 5...e5 el negro echa al caballo de d4 con tiempo, a cambio de un agujero en d5 y un peón retrasado en d6. En la línea principal (Cdb5, Ag5, Ca3, ...b5) el caballo blanco queda en a3 y el negro gana espacio. La clave de la Sveshnikov es que, tras Axf6 gxf6, los peones doblados de f no son una debilidad sino un arma: ...f5 golpea el centro y la columna g puede servir para atacar. Si las blancas ocupan d5 sin cambiar en f6 (9.Cd5), el juego se calma y el alfil negro de casillas negras encuentra la diagonal c1-h6.",
+  "organizacion": "La idea que organiza el curso es que los peones f doblados no son un defecto sino un ariete contra el centro blanco. Además, la columna g abierta puede servir de base de ataque. Todo parte de 5...e5. El negro expulsa al caballo de d4, fija el centro y acepta un agujero en d5 y un peón retrasado en d6.\n\nLas blancas casi siempre juegan 6.Cdb5, que amenaza Cd6+ y obliga a 6...d6. Según FCO, 6.Cf5 sale mal por 6...d5. Después se abren tres caminos. 7.Ag5 es el principal. 7.Cd5 cambia la estructura y apuesta por la mayoría del ala de dama. 7.a4 trata de impedir ...b5.\n\nCon 7.Ag5 a6 8.Ca3 b5 se llega a la posición básica. Ahí las blancas eligen entre la tranquila 9.Cd5 y la crítica 9.Axf6 gxf6, que permite sacrificios en b5. Contra 9.Axf6, el negro puede seguir con la ruptura clásica 10.Cd5 f5, o con 10...Ag7, una alternativa confiable desde 1985 aproximadamente.\n\nPara estudiar, conviene empezar por 9.Cd5, la rama más serena, y pasar después a la línea principal con 9.Axf6.",
+  "caracterVariantes": [
+    {
+      "nombre": "Línea principal (9.Axf6 gxf6 10.Cd5 f5)",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 c1g5 a7a6 b5a3 b7b5 g5f6 g7f6 c3d5 f6f5",
+      "texto": "Es la rama más afilada. El negro avanza ...f5 para presionar e4 y usa los peones dobles como ariete. Las blancas pueden sacrificar una pieza en b5, simplificar con exf5 o desarrollar con 11.Ad3. Cada camino exige mucha teoría y análisis concreto."
+    },
+    {
+      "nombre": "10...Ag7 en lugar de 10...f5",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 c1g5 a7a6 b5a3 b7b5 g5f6 g7f6 c3d5 f8g7",
+      "texto": "Con 10...Ag7 el negro no renuncia a ...f5, pero primero desarrolla el alfil. Eso lo libra de los sacrificios en b5: si 11.Axb5 axb5 12.Cxb5, puede enrocar. Recién ahora tiene sentido ...Ce7, porque antes 10...Ce7?? perdía por 11.Cxf6. Según FCO, es una opción confiable desde hacia 1985."
+    },
+    {
+      "nombre": "9.Cd5 sin cambiar en f6",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 c1g5 a7a6 b5a3 b7b5 c3d5 f8e7",
+      "texto": "Es el camino de quienes prefieren evitar el caos de la línea principal: las blancas buscan una pequeña ventaja posicional controlable. El negro juega ...Ae7. Si las blancas cambian en f6 y el negro recaptura con el alfil, este pasa a g5 por la diagonal c1-h6. Para FCO, es un defecto del plan blanco. FCO afirma que, con pocos conceptos estratégicos, el negro tiene poco que temer."
+    },
+    {
+      "nombre": "7.Cd5 (cambio en d5)",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 c3d5 f6d5 e4d5 c6b8",
+      "texto": "Con 7.Cd5 las blancas aceptan cambiar su caballo y modifican la estructura. Tras 7...Cxd5 8.exd5 Cb8, apuestan a que la mayoría de peones del ala de dama valga más que la ventaja central negra. Una continuación característica es 9.c4 Ae7 10.Ad3 a6 11.Cc3 O-O 12.O-O f5."
+    },
+    {
+      "nombre": "7.a4 (sin ...b5)",
+      "jugadas": "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 a2a4 a7a6 b5a3 c8e6",
+      "texto": "Las blancas intentan evitar la Sveshnikov impidiendo ...b5 con a4 y Ca3, y planean Cc4-e3 para controlar d5. Pero, según FCO, el negro no corre peligro inmediato: puede desarrollarse con ...Ae6 y ...Tc8 e incluso saltar a d4 con el caballo. Es un plan sólido que no incomoda demasiado."
+    }
+  ],
+  "historia": "Según FCO, la variante se conoció mucho tiempo como Pelikan y hoy lleva el nombre de Sveshnikov, aunque él mismo la llama Chelyabinsk. Se la miraba como una rareza antigua. Hacia 1975, los análisis y resultados de Evgeny Sveshnikov la pusieron de moda.",
   "planesBlancas": [
     "Dominar d5 con un caballo (Ag5xf6 y Cd5).",
     "Devolver el caballo de a3 al juego por c2 o c4."
@@ -36,7 +65,7 @@
       ]
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5": {
-      "porQue": "Sveshnikov: echa al caballo con tiempo. A cambio quedan el agujero en d5 y el peón de d6 retrasado.",
+      "porQue": "5...e5 fija el centro de inmediato y deja un agujero en d5. Según FCO, se la consideró un resto del siglo XX temprano hasta que en los años setenta se la empezó a entender. Con más de treinta años de experiencia, la regla práctica es que el negro responde a cada golpe blanco con otro.",
       "porQueNo": [
         {
           "uci": "d8b6",
@@ -65,7 +94,7 @@
       ]
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 c1g5": {
-      "porQue": "Clava el caballo para cambiarlo y dominar d5."
+      "porQue": "7.Ag5 desarrolla, refuerza el control de d5 y amenaza Axf6 para arruinar los peones negros. Pero FCO advierte que esa valoración está superada. Los peones f doblados son la clave de la Sveshnikov: funcionan como un arma y no como una carga."
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 c3d5": {
       "porQue": "La otra línea principal: ocupa d5 enseguida, con juego más tranquilo."
@@ -185,7 +214,7 @@
       "porQue": "Enroca."
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 c1g5 a7a6 b5a3 b7b5 g5f6 g7f6 c3d5 f8g7": {
-      "porQue": "Desarrolla."
+      "porQue": "10...Ag7 pospone ...f5 pero evita los sacrificios en b5: tras 11.Axb5 axb5 12.Cxb5, el negro simplemente enroca. FCO la considera una opción fiable desde alrededor de 1985. Con el alfil ya en g7, ...Ce7 se vuelve útil; antes habría perdido por 11.Cxf6."
     },
     "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6 c1g5 a7a6 b5a3 b7b5 g5f6 g7f6 c3d5 f8g7 f1d3": {
       "porQue": "Desarrolla."
@@ -428,7 +457,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «Sveshnikov Variation»"
+      "capitulo": "«Sicilian Defence», pp. 403 y 412-417: «Sveshnikov Variation» (9.Axf6, 9.Cd5, 7.Cd5, 7.a4)"
     },
     {
       "titulo": "Sicilian Defence, Sveshnikov Variation (Wikipedia en inglés)",
@@ -444,7 +473,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3": {
         "ok": true,

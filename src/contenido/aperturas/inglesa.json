@@ -3,6 +3,40 @@
   "nombre": "Apertura Inglesa",
   "raiz": "c2c4",
   "resumen": "Apertura de flanco: con 1.c4 las blancas controlan d5 desde el costado en vez de ocuparlo. Suele llevar a posiciones de maniobra, con el alfil de rey en fianchetto (g3 y Ag2). Contra 1...e5 es una Siciliana invertida: la Siciliana del negro, pero con un tiempo de más para las blancas.",
+  "organizacion": "La Inglesa es una apertura de flanco: las blancas influyen sobre el centro desde un costado y postergan la decisión de ocuparlo. Por eso el curso se ordena según la respuesta del negro a 1.c4, que fija el carácter de la partida. Las ramas más numerosas son 1...Cf6 y 1...e6, donde el negro suele buscar una estructura de Gambito de Dama. Siguen 1...e5, 1...c5 y 1...c6.\n\nCon 1...e5 el negro ocupa el centro y las blancas lo atacan desde la banda. Es una Siciliana invertida, con un tiempo de más para el blanco. Con 1...c5 la partida es simétrica. El blanco decide entre el plan de flanco (Cc3, g3, Ag2) y abrir el centro con d4. Con 1...Cf6 el rumbo depende de si elige 2.Cc3 o 2.Cf3, que enfrentan de modo distinto los planes del negro.\n\nLo que une las ramas son las transposiciones. Una misma posición puede salir de 1.c4 o de 1.Cf3, y según FCO muchas líneas terminan en una Catalana, una Tarrasch o una Grünfeld. Conviene estudiar el árbol como un conjunto de esquemas y no como listas de jugadas.\n\nPara empezar, recorré 1...e5 2.Cc3 Cf6 3.Cf3 Cc6 4.g3, la rama que mejor muestra el estilo de la apertura. Después pasá a 1...c5 y a 1...Cf6 2.Cf3 e6 3.g3 d5. Con esas tres se entienden las ideas que se repiten en todo el curso. Son el control de d5, el fianchetto de rey y la ruptura con b4 o con d4 cuando llega el momento.",
+  "caracterVariantes": [
+    {
+      "nombre": "Cuatro Caballos con 4.g3",
+      "jugadas": "c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 g2g3",
+      "texto": "Según FCO, 4.d4 dominó esta posición hasta 1970, 4.e3 marcó la década siguiente y 4.g3 se impuso desde mediados de los ochenta. Con esta jugada el blanco posterga d4 y usa el alfil de g2 para reforzar su influencia central, en el espíritu de flanco puro. Entre las respuestas del negro figuran 4...d5, 4...Ab4, 4...Ac5 y 4...Cd4."
+    },
+    {
+      "nombre": "Sistema Botvinnik",
+      "jugadas": "c2c4 e7e5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 e2e4",
+      "texto": "Según Kosten, Botvinnik convirtió en sistema unas ideas de Nimzowitsch. Con peones en c4, e4 y g3 y el caballo de rey en e2, el blanco cede control de d4 y gana dominio de d5. Puede forzar d4 y quedarse con más espacio, o mantener el centro cerrado y atacar por el flanco con f4 o b4-b5. Hay poca teoría concreta y mucho juego posicional."
+    },
+    {
+      "nombre": "Sistema Keres con 2.g3",
+      "jugadas": "c2c4 e7e5 g2g3 g8f6 f1g2 c7c6 d2d4",
+      "texto": "El nombre recuerda a Keres, que usó ...c6 para preparar ...d5 y construir un centro firme. Kosten destaca que el orden con g3 antes de Cc3 le ahorra al blanco un caballo mal ubicado. En la línea 4...exd4 5.Dxd4 d5 6.cxd5 cxd5, el negro queda con un peón aislado. El blanco lo bloquea con una pieza en d4 y busca simplificar hacia un final."
+    },
+    {
+      "nombre": "Variante Rubinstein",
+      "jugadas": "c2c4 c7c5 b1c3 g8f6 g2g3 d7d5 c4d5 f6d5 f1g2 d5c7",
+      "texto": "Para Watson, es la más ambiciosa entre las estrategias consolidadas del negro en la Simétrica. Tras tres movidas del caballo hasta c7, el negro cede desarrollo y busca dominar d4 con ...e5 y ...Cc6. FCO la compara con una Maroczy de colores cambiados: si el blanco no reacciona, termina en esa posición. Por eso actúa pronto, por ejemplo con un cambio en c6 que deja peones doblados."
+    },
+    {
+      "nombre": "El Erizo",
+      "jugadas": "c2c4 c7c5 g1f3 g8f6 b1c3 e7e6 g2g3 b7b6 f1g2 c8b7 e1h1 f8e7",
+      "texto": "El negro se encierra detrás de sus peones de a6, d6 y e6, como un erizo que se hace bola. La posición parece pasiva, pero guarda las rupturas ...b5 y ...d5, y el blanco no puede perderlas de vista. FCO recomienda aprender primero los planes y recién después las variantes. Los blancos suelen presionar d6 con Ag5 o con b3 y Aa3. El caballo negro se ubica en d7, listo para saltar a c5."
+    },
+    {
+      "nombre": "1...Cf6 2.Cf3 e6 3.g3 d5",
+      "jugadas": "c2c4 g8f6 g1f3 e7e6 g2g3 d7d5 f1g2",
+      "texto": "Con 2.Cf3 el blanco no se expone a 2...e5. Para FCO, esta posición es tan teoría de la Réti como de la Inglesa, y sirve de puerta lateral a otras aperturas. Si no le interesa seguir en el flanco, tras Ag2 y O-O puede pasar a una Catalana con d4. Si mantiene la estrategia de flanco, el juego es tranquilo y de maniobra."
+    }
+  ],
+  "historia": "FCO atribuye el nombre a Howard Staunton, gran jugador de mediados del siglo XIX que abría con 1.c4 cuando 1.e4 era lo habitual. La apertura no se valoró en serio hasta alrededor de 1920, con los hipermodernos. Suba cuenta en su introducción que el Erizo tenía mala fama. Karpov y Andersson lo descubrieron a fines de los años sesenta.",
   "planesBlancas": [
     "Controlar d5 con Cc3, el peón de c4 y el alfil de g2.",
     "Expandirse en el flanco de dama con Tb1, b4 y b5.",
@@ -623,7 +657,7 @@
       "porQue": "El caballo va a g5, desde donde ataca el peón de e4."
     },
     "c2c4 e7e5 b1c3 b8c6 g2g3 g7g6 f1g2": {
-      "porQue": "Completa el fianchetto."
+      "porQue": "Completa el fianchetto y vigila d5. Kosten ve la Inglesa como una lucha por el control de esa casilla, y el alfil de g2 refuerza la presión."
     },
     "c2c4 e7e5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 e2e3": {
       "porQue": "Prepara Cge2, para no tapar el alfil de g2 con el caballo."
@@ -3607,6 +3641,16 @@
     },
     "c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 a2a3": {
       "porQue": "Le quita b4 a las piezas negras."
+    },
+    "c2c4 e7e5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 e2e4": {
+      "porQue": "Asegura d5, pero el peón encierra al alfil de g2. Kosten propone abrir la diagonal con exf5 cuando el negro debe recapturar con peón, alfil o torre. Si puede hacerlo con el caballo, no conviene, porque en f5 vigilaría d4."
+    },
+    "c2c4 e7e5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 e2e3 d7d6 g1e2 c8e6 c3d5": {
+      "porQue": "Según Kosten, el caballo debe ir a d5 justo cuando el alfil negro sale a e6: y no hay captura cómoda. Con el caballo se pierde una pieza, y con el alfil se cede el par. Stockfish prefiere 7.d4.",
+      "inferior": true
+    },
+    "c2c4 e7e5 g2g3 g8f6 f1g2 c7c6 d2d4": {
+      "porQue": "Con el caballo de rey todavía en casa, el blanco puede romper en el centro de inmediato. Kosten señala que 2.Cc3 Cf6 3.g3 c6 4.d4 es peor, porque el caballo de c3 queda mal ubicado."
     }
   },
   "fuentes": [
@@ -3619,7 +3663,8 @@
       "capitulo": "cap. 2 «Grand Prix Attack Reversed» y cap. 6 «The Keres System»"
     },
     {
-      "titulo": "Mihai Suba — The Hedgehog (Batsford, 2000)"
+      "titulo": "Mihai Suba — The Hedgehog (Batsford, 2000)",
+      "capitulo": "introducción y cap. 1 «History»"
     },
     {
       "titulo": "English Opening (Wikipedia en inglés)",
@@ -3643,7 +3688,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "c2c4": {
         "ok": true,
@@ -8324,6 +8369,18 @@
       "c2c4 e7e5 b1c3 g8f6 g1f3 b8c6 a2a3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "c2c4 e7e5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 e2e4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "c2c4 e7e5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 e2e3 d7d6 g1e2 c8e6 c3d5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18) prefiere d4: +0,7 contra +0,2 (marcada como inferior pero jugable)"
+      },
+      "c2c4 e7e5 g2g3 g8f6 f1g2 c7c6 d2d4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
       }
     }
   }

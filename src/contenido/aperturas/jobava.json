@@ -3,6 +3,39 @@
   "nombre": "Sistema Rapport-Jobava",
   "raiz": "d2d4 d7d5 b1c3 g8f6 c1f4",
   "resumen": "Una versión agresiva del Sistema Londres que popularizaron Baadur Jobava y Richard Rapport: con el caballo en c3 en lugar del peón, el blanco amenaza Cb5 contra c7 (que el alfil de f4 también apunta) y puede enrocar largo para atacar con h4-h5 o g4. Exige menos teoría que las aperturas principales y le plantea al negro problemas concretos desde la tercera jugada. Para Stockfish la posición es pareja: el negro tiene varias respuestas sanas (...c5, ...e6, ...Af5, ...g6, ...a6), pero tiene que vigilar la casilla c7.",
+  "organizacion": "El Jobava es un Londres con el caballo en c3 en lugar del peón. Ese cambio altera la lógica del esquema. Sin c3, el caballo y el alfil de f4 apuntan juntos a c7, y Cb5 es una amenaza real desde la tercera jugada. El árbol se parte según cómo resuelve el negro ese problema.\n\nLas respuestas principales son cinco. Con ...c5 el negro ataca d4 y distrae al blanco de sus planes. Con ...e6 permite Cb5, pero tiene recursos: ...Ca6 para cubrir c7, o el jaque ...Ab4 con retirada a a5. Con ...Af5 desarrolla el alfil y espera. Con ...g6 elige el fianchetto. Con ...a6 le quita la casilla b5 al caballo.\n\nEn casi todas las ramas el blanco sostiene d4 con e3 y desarrolla con Cf3. Las ideas agresivas dependen de la respuesta. Contra ...g6 aparece el avance h4, y contra ...a6 el avance g4. En general el blanco puede enrocar largo para lanzar sus peones.\n\nConviene empezar por ...e6 con Cb5 y ...Ca6, que es la posición más característica. Después se estudia ...Af5 con Ad3, que se parece al Londres tradicional. Las ramas con ...g6 y ...a6 son más agudas y se dejan para el final.",
+  "caracterVariantes": [
+    {
+      "nombre": "...c5 y ...Ag4 contra d4",
+      "jugadas": "d2d4 d7d5 b1c3 g8f6 c1f4 c7c5 e2e3 c5d4 e3d4 c8g4 f2f3 g4d7",
+      "texto": "El negro ataca d4 enseguida y, después de los cambios, clava el caballo que viene a f3 con ...Ag4. El blanco le pregunta al alfil con f3, que lo obliga a retirarse a d7. Queda un peón blanco en d4 que hay que vigilar, con la columna e semiabierta. Cb5 sigue siendo un recurso latente en el fondo."
+    },
+    {
+      "nombre": "...e6 y ...Ca6 contra Cb5",
+      "jugadas": "d2d4 d7d5 b1c3 g8f6 c1f4 e7e6 c3b5 b8a6 e2e3 f8e7 g1f3 e8h8",
+      "texto": "Es la posición más característica del curso. El caballo de b5 amenaza Cxc7+, y el negro lo cubre con un caballo que queda feo en a6. El blanco sostiene d4 con e3 y desarrolla. Después el negro echa al caballo de b5 con ...c6. Cb5 obliga al negro a defenderse desde el principio."
+    },
+    {
+      "nombre": "...e6 y jaque con ...Ab4",
+      "jugadas": "d2d4 d7d5 b1c3 g8f6 c1f4 e7e6 c3b5 f8b4 c2c3 b4a5 a2a4 a7a6",
+      "texto": "El negro responde a la amenaza dando jaque, y tras c3 retira el alfil a a5, donde cubre c7. El blanco sostiene su caballo con a4 y el negro lo expulsa con ...a6. Es una línea de tiempos, donde cada bando gasta jugadas con la misma pieza."
+    },
+    {
+      "nombre": "...Af5 y Ad3",
+      "jugadas": "d2d4 d7d5 b1c3 g8f6 c1f4 c8f5 e2e3 e7e6 f1d3 f5g6",
+      "texto": "El negro saca el alfil antes de ...e6. Con e3 y Ad3, el blanco ofrece cambiar los alfiles de casillas blancas, y ...Ag6 evita el cambio. Es la rama más parecida a un Londres tradicional. La diferencia es que el caballo de c3 mantiene viva la amenaza Cb5 si el negro descuida c7."
+    },
+    {
+      "nombre": "...g6 y el avance h4",
+      "jugadas": "d2d4 d7d5 b1c3 g8f6 c1f4 g7g6 e2e3 f8g7 h2h4 h7h5 g1f3 c8g4",
+      "texto": "Contra el fianchetto, el blanco sigue con e3 y Cf3 y puede lanzar el peón h contra el enroque. El negro frena con ...h5 y clava el caballo de f3 con ...Ag4. Es una partida más agresiva, donde el blanco ataca el flanco de rey y el negro intenta que ese ataque no se consolide."
+    },
+    {
+      "nombre": "...a6 y el avance g4",
+      "jugadas": "d2d4 d7d5 b1c3 g8f6 c1f4 a7a6 e2e3 e7e6 g2g4 c7c5 g4g5 f6d7",
+      "texto": "Con ...a6 el negro quita la casilla b5 al caballo. El blanco cambia de plan y juega g4, ganando espacio en el flanco de rey. Tras ...c5 sigue con g5, que echa al caballo de f6. Es una de las ramas más afiladas, porque el blanco compromete peones de su propio flanco de rey."
+    }
+  ],
   "planesBlancas": [
     "Cb5 contra c7, apoyado por el alfil de f4.",
     "e3, Cf3 o f3, y según el caso enroque largo con h4 y g4."
@@ -127,7 +160,7 @@
       "porQue": "Tapa el jaque y echa al alfil."
     },
     "d2d4 d7d5 b1c3 g8f6 c1f4 g7g6": {
-      "porQue": "Prepara el fianchetto."
+      "porQue": "Con 4.Cf3 se llega al Ataque Barry. Según Dembo, ese esquema es poco flexible, porque el caballo de c3 le recorta opciones al blanco. El curso prefiere empezar con 4.e3 y tener h4 en reserva."
     },
     "d2d4 d7d5 b1c3 g8f6 c1f4 c8f5": {
       "porQue": "Desarrolla."
@@ -345,6 +378,10 @@
   },
   "fuentes": [
     {
+      "titulo": "Yelena Dembo — Fighting the Anti-King's Indians (Everyman, 2008)",
+      "capitulo": "cap. 3 «The Barry Attack», solo como pariente: 3.Af4 g6 4.Cf3 pasa a esa apertura"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -353,7 +390,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 d7d5 b1c3 g8f6 c1f4": {
         "ok": true,

@@ -3,6 +3,30 @@
   "nombre": "Apertura Grob (1.g4)",
   "raiz": "g2g4",
   "resumen": "El peón de g avanza dos casillas para fianchettar el alfil y presionar la diagonal larga, sobre todo b7 y d5. El precio es alto: el flanco de rey queda debilitado (la diagonal e1-h4 se abre y f3 y h3 quedan flojos) y el peón de g4 es un blanco fácil. Para Stockfish es la peor de las primeras jugadas que se ven en la práctica: tras 1...d5 el negro queda más de un peón mejor. Se usa sobre todo en partidas rápidas, por el efecto sorpresa.",
+  "organizacion": "El curso gira en torno a una decisión del negro: cómo responder al avance 1.g4. La respuesta que domina el árbol es 1...d5, que ocupa el centro y deja al alfil de c8 apuntando al peón de g4. Después de 2.Ag2 el negro elige entre tomar el peón con 2...Axg4, sostener d5 con 2...c6 o atacar el peón con 2...h5. Cuando el blanco prefiere 2.h3, el negro se queda con el centro mediante ...e5.\n\nLa segunda rama es 1...e5, que abre la diagonal de la dama hacia h4. Stockfish prefiere 1...d5, de modo que esta línea es jugable pero menos precisa. Las respuestas ...g5 y ...f5 aparecen marcadas como errores.\n\nLo que une las líneas es el destino de un solo peón. Según el caso, g4 es un gambito, una debilidad o el comienzo de un ataque. Aramil agrupa 1.g4 entre las jugadas que no pelean por el centro. No las da por refutadas, pero ve fácil para el negro igualar.\n\nPara empezar a estudiar conviene recorrer 1...d5 2.Ag2 Axg4 3.c4 y ver por qué el negro puede cerrar la diagonal larga con ...c6. Después se ven 2.h3 y 1...e5.",
+  "caracterVariantes": [
+    {
+      "nombre": "Gambito Grob aceptado: 2...Axg4 3.c4",
+      "jugadas": "g2g4 d7d5 f1g2 c8g4 c2c4 c7c6",
+      "texto": "El negro toma en g4 y las blancas atacan d5 con c4, con el alfil de g2 detrás mirando hacia b7. Si el negro sostiene d5 con ...c6, la diagonal larga queda cerrada y el blanco se queda con un peón menos y poca presión. Para Stockfish el negro queda claramente mejor, de modo que esta línea sirve sobre todo como arma de sorpresa."
+    },
+    {
+      "nombre": "Rechazo con 2...c6",
+      "jugadas": "g2g4 d7d5 f1g2 c7c6 c2c4",
+      "texto": "El negro sostiene d5 antes de tomar y rechaza el gambito. Conserva un centro sólido y deja las tensiones para después. Stockfish prefiere ...Axg4 o ...Cc6, que sacan más provecho del avance g4, pero ...c6 es jugable. Las blancas siguen con c4 para atacar d5 desde el flanco."
+    },
+    {
+      "nombre": "Sostén con 2.h3",
+      "jugadas": "g2g4 d7d5 h2h3 e7e5 f1g2 c7c6 d2d4",
+      "texto": "En lugar de ofrecer el peón, el blanco lo sostiene con h3, a costa de un nuevo avance en el flanco de rey. El negro ocupa el centro con dos peones; ...h5, que ataca g4 de inmediato, es igual de fuerte. Después Ag2 y d4 golpean el centro negro, aunque las blancas ya movieron dos peones del flanco de rey."
+    },
+    {
+      "nombre": "Respuesta 1...e5",
+      "jugadas": "g2g4 e7e5 f1g2 d7d5 d2d4",
+      "texto": "Con ...e5 el negro ocupa el centro y abre la diagonal de la dama hacia h4. Stockfish prefiere 1...d5, pero el plan es jugable. Si el blanco rompe con d4 y el negro toma, conviene recapturar con la dama. Según Stockfish, 4.c3 es un error y 4.Dxd4 era lo correcto."
+    }
+  ],
+  "historia": "Aramil atribuye 1.g4 al maestro internacional Henri Grob, quien la estudió a fondo y la practicó sobre todo en partidas por correspondencia.",
   "planesBlancas": [
     "Ag2 contra d5 y b7; si el negro toma en g4, c4 y Db3 para abrir la diagonal larga.",
     "h3 para sostener el peón de g4 cuando no se quiere entregar."
@@ -28,7 +52,7 @@
   ],
   "notas": {
     "g2g4 d7d5": {
-      "porQue": "La respuesta más fuerte: ocupa el centro y el alfil de c8 ya apunta a g4. Para Stockfish, el negro queda más de un peón mejor.",
+      "porQue": "La respuesta más fuerte: ocupa el centro y el alfil de c8 ya apunta a g4. Para Stockfish, el negro queda más de un peón mejor. Para Aramil, g4 no compite por el centro, y por eso el negro lo toma sin trabajo con ...d5.",
       "porQueNo": [
         {
           "uci": "f7f5",
@@ -79,7 +103,7 @@
       ]
     },
     "g2g4 d7d5 f1g2 c7c6": {
-      "porQue": "Sostiene d5 antes de tomar: el negro rechaza el gambito y se queda con un centro sólido. Stockfish prefiere ...Axg4 o ...Cc6, que sacan más provecho de g4.",
+      "porQue": "Sostiene d5 antes de tomar: el negro rechaza el gambito y se queda con un centro sólido. Stockfish prefiere ...Axg4 o ...Cc6, que sacan más provecho de g4. Aramil advierte que, ante un juego negro preciso, el blanco suele terminar algo apretado.",
       "inferior": true
     },
     "g2g4 d7d5 h2h3": {
@@ -209,6 +233,10 @@
   },
   "fuentes": [
     {
+      "titulo": "William Aramil — The Complete Idiot’s Guide to Chess Openings (Alpha Books, 2008)",
+      "capitulo": "cap. 13, «The Long Shots» (p. 169)"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -217,7 +245,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "g2g4 d7d5": {
         "ok": true,

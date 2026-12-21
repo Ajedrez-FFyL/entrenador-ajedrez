@@ -4,6 +4,40 @@
   "nombre": "Partida de los cuatro caballos",
   "raiz": "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6",
   "resumen": "Desarrollo clásico y simétrico: los cuatro caballos salen hacia el centro. Es sólida y fácil de jugar. Las blancas eligen entre la versión española (Ab5) y la escocesa (d4).",
+  "organizacion": "El curso parte de una posición simétrica y se ordena por la cuarta jugada de las blancas, que decide el carácter de la partida. Pinski recomienda cada sistema según el tipo de juego que se busque, y esa clasificación sirve de guía para el árbol.\n\nCon 4.Ab5 las blancas toman la idea de la Española. El negro responde con la simétrica 4...Ab4 o con el contraataque de Rubinstein, 4...Cd4. Con 4.d4 exd4 5.Cxd4 se llega a la Escocesa de cuatro caballos, en la que el negro clava en c3 con ...Ab4. La alternativa 5.Cd5 es el Gambito Belgrado, mucho más agudo. 4.g3 es el sistema Glek, cerrado y lento. 4.Cxe5 es el Gambito Halloween: Pinski lo ve como un truco para partidas relámpago, y Keiser le dedica un estudio completo. 4.a3 es una jugada de espera sin teoría.\n\nLo que tienen en común: el centro se define pronto y el caballo de c3 es el blanco de la clavada ...Ab4. Según FCO, 3.Cc3 resulta atractiva porque deja al negro casi sin otra respuesta que 3...Cf6. Pinski ve igualdad en todos los sistemas, así que el resultado depende de quién llegó más preparado.\n\nPara empezar conviene la Española simétrica y la Escocesa, que enseñan los temas básicos. Después van el sistema Glek y el Gambito Belgrado.",
+  "caracterVariantes": [
+    {
+      "nombre": "Española simétrica (4.Ab5 Ab4)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f1b5 f8b4 e1h1 e8h8 d2d3 d7d6 c1g5",
+      "texto": "Las blancas enrocan, juegan d3 y clavan el caballo de f6. Es una lucha de maniobras largas y poca prisa. Si el negro cambia en c3, las blancas arman el centro con d4 sin temer ...exd4, destaca FCO. Sus peones doblados, en cambio, frenan el juego por el flanco de dama. Cada bando busca un defecto en el esquema del otro."
+    },
+    {
+      "nombre": "Rubinstein (4.Ab5 Cd4)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f1b5 c6d4 b5a4 f8c5",
+      "texto": "El negro no defiende e5: instala un caballo activo en d4 y juega por la iniciativa, a veces con un peón menos. FCO sostiene que esta idea desalentó a las blancas hacia 1920 y que la variante revivió recién al reanalizarse, a fines del siglo XX. Entre las novedades figura 5...c6, con la clavada ...Ag4 si 6.Cxe5 d6. Exige calcular con precisión."
+    },
+    {
+      "nombre": "Escocesa (4.d4 exd4 5.Cxd4 Ab4)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 d2d4 e5d4 f3d4 f8b4 d4c6 b7c6 f1d3 d7d5",
+      "texto": "Las blancas cambian los caballos en c6 y el negro replica con ...d5. Queda un centro compacto, con mejor estructura para las blancas y los dos alfiles para el negro. Pocas veces hay sorpresas. Pinski cuenta que Lautier intentó reanimarla en los noventa con 11.Ca4, aunque no demostró ventaja real. Por eso su fama de tablas persiste."
+    },
+    {
+      "nombre": "Gambito Belgrado (4.d4 exd4 5.Cd5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 d2d4 e5d4 c3d5",
+      "texto": "Con 5.Cd5 las blancas ceden un peón y esquivan la clavada ...Ab4, a cambio de enredos tácticos. Según Pinski, se la ve sobre todo en partidas de club. El negro puede declinar con 5...Ae7, un desarrollo sano según FCO. La ruta más peligrosa es 5...Cxe4 6.De2 f5 7.Cg5 d3, que FCO llama muy traicionera."
+    },
+    {
+      "nombre": "Sistema Glek (4.g3)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 g2g3 f8c5 f1g2 d7d6",
+      "texto": "El blanco desarrolla con g3 y Ag2 y posterga la lucha central hasta jugar d4 o f4, a veces con h3 y g4. Parece modesto, pero según Pinski puede convertirse en iniciativa seria, y el negro debe ir bien preparado. Contra 4...Ac5 lo normal es ...d6 y luego ...a6. FCO la llama una variante relativamente reciente."
+    },
+    {
+      "nombre": "Gambito Halloween (4.Cxe5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f3e5 c6e5 d2d4 e5g6 e4e5",
+      "texto": "Las blancas sacrifican un caballo por un peón y planean acorralar a los caballos negros con d4 y e5. Según Keiser, Cordel ya lo analizó en 1888 y Schlenker lo bautizó Halloween en 1993. Tras 5...Cg6 el negro conserva la pieza de más; el curso informa que Stockfish le da ventaja clara. Pinski lo ve como un engaño de partidas relámpago."
+    }
+  ],
+  "historia": "FCO la hace remontar al siglo XVI como mínimo. Tras su auge a principios del XX, perdió prestigio por asociarse con tablas. Hacia 1990 volvió al nivel más alto. Pinski atribuye la idea 4...Cd4 a Akiba Rubinstein y asocia el sistema 4.g3 con el gran maestro Igor Glek.",
   "planesBlancas": [
     "Española de cuatro caballos: Ab5, enroque y d3, juego tranquilo.",
     "Escocesa de cuatro caballos: d4 para abrir el centro."
@@ -78,7 +112,7 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f1b5 f8b4 e1g1 e8g8 d2d3 d7d6 c1g5 b4c3": {
-      "porQue": "Elimina el caballo antes de que salte a d5; los peones doblados blancos le quitan juego en el flanco de dama."
+      "porQue": "El negro cambia en c3 antes de que el caballo salte a d5. Tras bxc3, las blancas mandan en el centro: FCO señala que ...exd4 ya no los inquieta, porque cxd4 les da una gran formación. El precio son los peones doblados, que frenan el avance por el flanco de dama."
     },
     "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f1b5 c6d4 b5a4": {
       "porQue": "La retirada habitual en la práctica: mantiene el alfil en la diagonal. Stockfish prefiere simplificar con Cxd4.",
@@ -95,7 +129,7 @@
       "inferior": true
     },
     "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 d2d4 e5d4 c3d5": {
-      "porQue": "Gambito Belgrado: evita la clavada ...Ab4 a costa de complicaciones muy agudas."
+      "porQue": "Gambito Belgrado: evita la clavada ...Ab4 a costa de un peón. Pinski dice que lo juegan sobre todo aficionados de club, con la idea de complicar sin importar el costo. El negro puede esquivarlo con 5...Ae7, un desarrollo sano, según FCO."
     },
     "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 g2g3": {
       "porQue": "El enfoque moderno: fianchetto, inspirado en la Vienesa con g3."
@@ -705,20 +739,26 @@
     },
     "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 d2d4 e5d4 f3d4 f8b4 d4c6 b7c6 f1d3 d7d5": {
       "porQue": "Ocupa el centro."
+    },
+    "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f1b5 c6d4 b5a4 c7c6": {
+      "porQue": "5...c6 fue una de las ideas recuperadas por FCO en el reanálisis de 4...Cd4. Si 6.Cxe5 d6 7.Cf3 Ag4, la clavada del caballo de f3 incomoda. Además, el flanco de dama blanco se traba porque los caballos obstruyen el peón d."
+    },
+    "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 g2g3 f8c5 f1g2 d7d6": {
+      "porQue": "Con ...d6 el negro prepara ...a6, para que el alfil de c5 tenga la salida a7. Pinski advierte que, de lo contrario, Ca4 le cuesta el par de alfiles y deja al blanco algo mejor."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Four Knights Game»"
+      "capitulo": "«Four Knights Game» (pp. 318-321 y 315-317, Escocesa de cuatro caballos)"
     },
     {
       "titulo": "Jan Pinski — The Four Knights (Everyman Chess, 2003)",
-      "capitulo": "introducción (recomendaciones por sistema) y cap. 12 «Unusual Fourth Moves by White» (4.a3)"
+      "capitulo": "introducción (recomendaciones por sistema), caps. 1 y 2 (4.Ab5), 4 (Escocesa), 8 (Belgrado), 9 (sistema Glek) y 12 «Unusual Fourth Moves by White» (4.a3)"
     },
     {
       "titulo": "Paul Keiser — Critical Lines in the Halloween Gambit (UON 13, 2005)",
-      "capitulo": "Línea principal 4.Cxe5 Cxe5 5.d4"
+      "capitulo": "introducción, modelo de partida y línea principal 4.Cxe5 Cxe5 5.d4"
     },
     {
       "titulo": "Four Knights Game (Wikipedia en inglés)",
@@ -726,7 +766,8 @@
       "licencia": "CC BY-SA 4.0"
     },
     {
-      "titulo": "Paul Keiser — Critical Lines in the Halloween Gambit (Unorthodox Openings Newsletter n.º 13, 2005)"
+      "titulo": "Paul Keiser — Critical Lines in the Halloween Gambit (Unorthodox Openings Newsletter n.º 13, 2005)",
+      "capitulo": "introducción, modelo de partida y línea principal 4.Cxe5 Cxe5 5.d4"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -737,7 +778,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 b1c3": {
         "ok": true,
@@ -1606,6 +1647,14 @@
       "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 d2d4 e5d4 f3d4 f8b4 d4c6 b7c6 f1d3 d7d5": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f1b5 c6d4 b5a4 c7c6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,5 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 g2g3 f8c5 f1g2 d7d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,2 para el bando que mueve"
       }
     }
   }

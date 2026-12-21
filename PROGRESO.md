@@ -2,6 +2,15 @@
 
 Resumen para retomar el trabajo en cualquier sesión. El detalle de métodos y herramientas está en `CLAUDE.md`.
 
+## Fase A8 — «Sobre la apertura» en los 77 cursos que faltaban (2026-12-17 a 2026-12-21)
+
+- Hechos los 77: tanda chica (Alekhine, Escandinava, Pirc, Moderna, Nimzowitsch) el 17/12 y los 72 restantes en 12 grupos. Cada curso tiene `organizacion`, `caracterVariantes`, `historia` cuando un libro la cuenta y 2 a 5 notas de libros nuevas o mejoradas. Los 96 cursos tienen ahora la pestaña completa.
+- Método (en `datos-privados/a8/METODO.md`, privado): leer FCO y los libros de la familia en `datos-privados/biblioteca/textos/`, escribir con estructura y palabras propias, comprobar las líneas con `datos-privados/a8/lineas.ts` y correr `SOLO_NUEVAS=1 node scripts/verificar-explicaciones.ts 18 <cursos>`. Lo que Stockfish no confirma queda como opinión del autor o con `inferior` y «Stockfish prefiere…».
+- Control de copia: en los 72, un revisor aparte (`datos-privados/a8/REVISION.md`) comparó cada texto con su fuente, reescribió lo que la seguía de cerca (entre 6 y 15 pasajes por curso) y sacó o corrigió datos sin respaldo (nombres de variantes inventados, atribuciones a un autor equivocado, fechas). La tanda chica la controló quien la escribió.
+- Siciliana general: Smith-Morra y Gran Premio salen de sus variantes porque tienen curso propio.
+- Notas con enroque: la app busca las claves con el rey a g1/c1 (`e1g1`). 51 claves de nueve cursos estaban como rey a torre (`e1h1`) y no se mostraban; se normalizaron. En Eslava, Gambito de Dama, GDR Cambio, GDR Clásico y Semieslava eran la versión de libros (tanda del 30/11) de notas cortas con la otra clave: quedó la de libros. El enroque en `caracterVariantes.jugadas` sigue como rey a torre, que la app acepta.
+- Para mirar: el `porQueNo` de cuatro-caballos que atribuye a Keiser «5...Cc6? 6.d5!» no está en su libro (Keiser trata 5...Cc6 como línea principal); evans y ataque-torre/trompowsky tienen FCO repetido en `fuentes`; Jobava, Grob, 1.e3, Mikenas e India Antigua tienen poco o ningún libro propio.
+
 ## Fase A7, piloto con un libro: Chernev, *Practical Chess Endings* (L138) (2026-12-20)
 - Libro: Irving Chernev, *Practical Chess Endings* (Dover, 1969; 1.ª ed. 1961), 300 finales, todos «blancas juegan y ganan». Texto con capa digital (descriptiva inglesa) y diagramas como imagen.
 - Lectura de diagramas (scripts privados en `datos-privados/biblioteca/chernev_pce*.py|ts`): la zona del diagrama se renderiza desde la página (en 15 diagramas las piezas están dibujadas encima de la imagen del tablero), se limpia el rayado de las casillas oscuras con aperturas morfológicas horizontal y vertical, y las casillas ocupadas se agrupan con k-means (30 grupos, etiquetados una vez mirando la lámina). 300 de 300 posiciones con un rey por bando y sin peones en la primera u octava fila.

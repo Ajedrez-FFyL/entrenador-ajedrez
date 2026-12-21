@@ -3,6 +3,35 @@
   "nombre": "Gambito Blumenfeld",
   "raiz": "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5",
   "resumen": "Pariente del Benko pero con otra lógica: tras 1.d4 Cf6 2.c4 e6 3.Cf3 c5 4.d5, el negro ofrece el peón de b para bombardear el centro blanco desde todos los lados y quedarse él con los peones centrales (...exd5, ...d5). Lo popularizó la victoria de Alekhine sobre Tarrasch en 1922. Para Stockfish 4...b5 es la mejor jugada del negro en esa posición; las blancas tienen que elegir entre aceptar, declinar con 5.Ag5 o reforzar el centro con 5.e4.",
+  "organizacion": "El curso parte de 1.d4 Cf6 2.c4 e6 3.Cf3 c5 4.d5 b5. El negro entrega un peón para hostigar los peones centrales blancos y quedarse él con el centro. Según Alterman, no hay que apurarse: primero se ubican las piezas en casillas activas y recién después se busca la ruptura. El árbol se ordena por cómo responden las blancas al gambito.\n\nHay dos grandes caminos. Con 5.dxe6 fxe6 6.cxb5 d5, el negro consigue un trío de peones centrales que solo avanza si las piezas lo respaldan. Su despliegue típico incluye alfiles en d6 y b7, caballo en d7 y enroque, y después ...e5 seguido de ...d4 o ...e4. Rechazar con 5.Ag5, en cambio, desarma el gambito de forma indirecta: clava el caballo de f6 y prepara e4. Entre 1923 y 1930 casi no se vio otra jugada.\n\nTras 5.Ag5 exd5 6.cxd5 d6 se llega a una estructura de Benoni con ...b5 ya jugado. Las blancas buscan a4 para disputar c4, y el negro intenta ...c4 o avanzar peones en el flanco de dama.\n\nHay respuestas más pasivas, como 5.a4 o 5.Cc3, que el negro contesta con ...b4. Conviene empezar por 5.dxe6, que muestra la idea del gambito, y seguir con 5.Ag5, que Alterman considera la mejor respuesta blanca.",
+  "caracterVariantes": [
+    {
+      "nombre": "5.dxe6 y 7.e3",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 d5e6 f7e6 c4b5 d7d5 e2e3 f8d6",
+      "texto": "Las blancas se llevan el peón y desarrollan con calma. El negro domina el centro con ...fxe6 y ...d5, pero esos peones no avanzan sin respaldo. Primero completa el desarrollo y enroca, y solo entonces juega ...e5, como hizo Alekhine contra Tarrasch en Bad Pistyan 1922."
+    },
+    {
+      "nombre": "7.Cc3 y e4",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 d5e6 f7e6 c4b5 d7d5 b1c3 f8d6 e2e4",
+      "texto": "Otra reacción blanca es disputar el centro enseguida con e4. En un ejemplo de Alterman, 7...Ad6?! cae ante 8.e4! d4 9.e5, que deja en ruinas la posición del rey negro. Son mejores 7...Cbd7 o 7...Ab7. Conviene conocer el truco: las blancas no siempre se conforman con el peón."
+    },
+    {
+      "nombre": "5.Ag5 exd5 6.cxd5 d6",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 c1g5 e6d5 c4d5 d7d6",
+      "texto": "Es la respuesta que Alterman considera mejor para las blancas. Clava el caballo y prepara e4. Tras 5...exd5 6.cxd5 d6 hay una estructura de Benoni con ...b5 ya jugado, que da al negro chances en el flanco de dama. Conviene demorar ...Ab7, porque tras e4 el alfil chocaría con el centro blanco. Las blancas quieren a4 para disputar c4."
+    },
+    {
+      "nombre": "5.Ag5 h6",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 c1g5 h7h6 g5f6 d8f6 d1c2 e6d5 c4d5 d7d6 e2e4",
+      "texto": "Otra forma de responder a la clavada: 5...h6 interroga al alfil de inmediato. Las blancas cambian con 6.Axf6 Dxf6 y siguen con 7.Dc2, la línea teórica habitual, que según Alterman les da una ligera ventaja. Tras ...exd5 y cxd5 reaparece la estructura de Benoni, con e4 y a4 como ideas blancas."
+    },
+    {
+      "nombre": "5.Dc2 bxc4",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 d1c2 b5c4 e2e4 e6d5 e4d5 f6d5",
+      "texto": "Con 5.Dc2 las blancas se preparan para e4 y ponen una pequeña trampa: tras 5...exd5? 6.cxd5 Cxd5?? sigue 7.De4+ y cae una torre. Alterman recomienda 5...bxc4!, y después de 6.e4 exd5 7.exd5 Cxd5 el negro conserva un peón de más con desarrollo sano."
+    }
+  ],
+  "historia": "Según Alterman, el gambito lo inventó el maestro soviético Benjamin Blumenfeld entre 1918 y 1920. Se hizo famoso recién con la victoria de Alekhine sobre Tarrasch en Bad Pistyan 1922.",
   "planesBlancas": [
     "Mantener el peón de d5 y la ventaja de espacio (5.e4 o 5.Ag5).",
     "Si el negro gana el centro, atacar los peones e6 y d5 con Cc3 y e4."
@@ -44,7 +73,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 c1g5": {
-      "porQue": "La que Alterman considera más fuerte: clava el caballo y ataca la defensa de d5, sin aceptar el peón."
+      "porQue": "Rechaza el gambito sin capturar nada: las blancas desarrollan una pieza, clavan el caballo y aflojan así la presión sobre su centro. Según Alterman, entre 1923 y 1930 casi no se probó otra jugada, y sigue siendo la mejor respuesta blanca."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 c1g5 e6d5": {
       "porQue": "La mejor: el negro toma enseguida en d5 para no dejarse atar.",
@@ -78,7 +107,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 d5e6 f7e6 c4b5 d7d5": {
-      "porQue": "El centro de peones e6-d5 por el peón: el negro sigue con ...Ad6, ...O-O y ...Ab7."
+      "porQue": "El negro ya tiene sus peones en el centro, y el peón extra de las blancas solo pesaría en un final lejano. Según Alterman, el trío no avanza sin el apoyo de las piezas."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 d5e6 f7e6 c4b5 d7d5 b1c3": {
       "porQue": "Lo más fuerte para Stockfish: presiona d5 de inmediato."
@@ -191,12 +220,22 @@
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 c1g5 e6d5 c4d5 h7h6 g5f6 d8f6 d1c2 d7d6 e2e4 a7a6 a2a4 b5b4 b1d2": {
       "porQue": "Desarrolla."
+    },
+    "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 a2a4 b5b4": {
+      "porQue": "Con 5...b4! el negro le quita c3 al caballo, y con eso desbarata 5...bxc4 6.Cc3, la idea con que las blancas querían controlar d5. A ellas les cuesta sostener el centro mientras llega ...Ab7."
+    },
+    "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 c1g5 e6d5 c4d5 d7d6": {
+      "porQue": "Como ya jugó ...b5, el negro apunta a ...c4 con ...Cbd7-c5, o a empujar sus peones del flanco de dama. Alterman aconseja retrasar ...Ab7, que tras e4 quedaría tapado por el centro blanco. Las blancas buscan a4 para pelear por c4."
     }
   },
   "fuentes": [
     {
+      "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
+      "capitulo": "«Benoni and Benko» (párrafo sobre el Gambito Blumenfeld)"
+    },
+    {
       "titulo": "Boris Alterman — The Alterman Gambit Guide: Black Gambits 1 (Quality Chess, 2011)",
-      "capitulo": "Cap. 2, «The Blumenfeld Gambit»"
+      "capitulo": "Cap. 2, «The Blumenfeld Gambit» (introducción, 5.dxe6, 5.Ag5 y partidas 21 a 27)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
@@ -207,7 +246,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5": {
         "ok": true,
@@ -396,6 +435,14 @@
       "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 c1g5 e6d5 c4d5 h7h6 g5f6 d8f6 d1c2 d7d6 e2e4 a7a6 a2a4 b5b4 b1d2": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,9 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 a2a4 b5b4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,1 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 e7e6 g1f3 c7c5 d4d5 b7b5 c1g5 e6d5 c4d5 d7d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,7 para el bando que mueve"
       }
     }
   }

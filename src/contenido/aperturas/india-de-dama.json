@@ -9,6 +9,35 @@
   "nombre": "Defensa India de Dama",
   "raiz": "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6",
   "resumen": "Con 3.Cf3 las blancas evitan la clavada de la Nimzoindia, y el negro responde ...b6 para pelear por e4 y d5 con el alfil en la diagonal larga. Durante mucho tiempo tuvo fama de pacífica, hasta que Kasparov convirtió 4.a3 y 4.Cc3 Ab4 5.Ag5 en armas peligrosas. Un tema que se repite: el avance d5 de las blancas, que corta al alfil de b7 de la lucha por e4. Contra 4.g3, la respuesta 4...Aa6 ataca c4 y obliga a las blancas a decidir enseguida cómo defenderlo.",
+  "organizacion": "Tras 3.Cf3 b6 el negro prepara el fianchetto de dama para vigilar e4 y d5 desde la diagonal larga sin comprometer ningún peón central. El árbol se ordena según el plan de las blancas en la jugada 4. Con 4.g3 disputan esa diagonal con su propio alfil, y el negro elige entre el clásico ...Ab7 y el más agresivo ...Aa6, que apunta a c4. Con 4.a3 (sistema Petrosian) evitan ...Ab4 para jugar Cc3 sin clavada. Con 4.Cc3 Ab4 5.Ag5 mezclan Nimzoindia e India de Dama. Con 4.e3 dejan la lucha para el medio juego.\n\nDos temas cruzan todas las ramas. El primero es el control de e4: el negro lo asegura con ...Ab7, ...Ce4 o ...f5, y las blancas con Dc2, Dd3 o cambiando caballos. El segundo es el avance d4-d5, que encierra al alfil de b7 y da espacio si las blancas lo sostienen. Por eso condiciona cuándo puede jugarse ...c5.\n\nConviene empezar por 4.g3 Ab7 y sus dos continuaciones, ...Ab4+ y ...Ae7, porque ahí se ven las ideas básicas de la defensa. Después sigue 4.e3, de tensión más baja, y al final 4.g3 Aa6, 4.a3 y la línea con Ag5, donde la teoría pesa más.",
+  "caracterVariantes": [
+    {
+      "nombre": "Clásica (4.g3 Ab7)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8b7 f1g2",
+      "texto": "Los dos alfiles largos se enfrentan en la gran diagonal. El negro puede seguir con ...Ae7 y enrocar, o con ...Ab4+ para desviar al alfil de c1. Las blancas buscan Cc3 y Dc2 para dominar e4, o el empuje d5. Según FCO, es la línea madre de la defensa desde sus comienzos y todavía da lugar a novedades."
+    },
+    {
+      "nombre": "Alfil deslizado (4.g3 Aa6)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8a6",
+      "texto": "El alfil negro presiona c4 desde la otra diagonal, y las blancas tienen que elegir cómo cubrirlo: b3, Da4 o Cbd2. Con ...Ab4+ y ...Ae7 el negro desvía al alfil de c1 a d2, y con ...c6 y ...d5 pelea por el centro. FCO cuenta que a fines de los setenta esta jugada reemplazó a ...Ab7 como respuesta principal."
+    },
+    {
+      "nombre": "Sistema Petrosian (4.a3)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 a2a3 c8b7 b1c3 d7d5",
+      "texto": "Con a3 las blancas descartan la clavada ...Ab4 y preparan Cc3 y e4. El negro responde con ...d5, y el choque central se define según cómo recaptura tras cxd5: con el peón (sólido) o con el caballo (más dinámico). FCO cuenta que la estrenó Petrosian y que Kasparov la hizo muy peligrosa en los años ochenta."
+    },
+    {
+      "nombre": "Mezcla con la Nimzoindia (4.Cc3 Ab4 5.Ag5)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 b1c3 f8b4 c1g5",
+      "texto": "Las blancas clavan el caballo de f6 en respuesta a la clavada rival. Como el negro ya jugó ...b6, no puede defenderse como en la Nimzoindia. Según FCO, tiene dos caminos: romper la clavada con ...h6 y ...g5 (y luego ...Ce4), o cambiar en c3 y apoyarse en ...d6 y ...e5. Es una mezcla explosiva de las dos defensas."
+    },
+    {
+      "nombre": "Desarrollo sobrio (4.e3)",
+      "jugadas": "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 e2e3 c8b7 f1d3 c7c5",
+      "texto": "Las blancas terminan de desarrollar el flanco de rey y dejan para más adelante la pelea por e4 y d5. El negro acompaña con la misma serenidad. Según FCO, el orden de jugadas es muy impreciso y por eso la teoría quedó poco definida. Con ...c5, ...d5 y el cambio en d4, el negro suele llegar a una posición con peón aislado de dama blanco."
+    }
+  ],
+  "historia": "FCO recuerda que hasta fines de los años setenta la India de Dama tenía fama de apertura pacífica. Algunos manuales la daban por tablas. La imagen cambió cuando Kasparov, a comienzos de los ochenta, convirtió 3.Cf3 en un arma con 4.a3, 4.Cc3 Ab4 5.Ag5 y 4.g3.",
   "planesBlancas": [
     "Fianchetto propio (g3, Ag2) para disputar la diagonal larga.",
     "Ganar el centro con Cc3 y e4 si el negro descuida e4."
@@ -56,7 +85,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8a6 b2b3": {
-      "porQue": "Defiende c4 con un peón."
+      "porQue": "Cubre c4 con un peón, sin comprometer piezas. Según FCO, 5.Da4 pareció más enérgica, pero tras 5...Ab7 6.Ag2 c5 el negro ya no teme d5. Contra 5.b3, en cambio, al negro le quedan muchos planes, desde ...Ab4+ hasta ...d5, ...b5 o ...Ab7."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8a6 b2b3 f8b4": {
       "porQue": "Jaque que obliga a Ad2: después el alfil vuelve a e7 y las blancas quedaron con el alfil en d2, menos activo.",
@@ -83,7 +112,7 @@
       "porQue": "Prepara ...d5 para poder retomar con el peón de c."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 a2a3": {
-      "porQue": "Sistema Petrosian: impide ...Ab4 para poder jugar Cc3 sin la clavada."
+      "porQue": "Según FCO, la estrenó Petrosian y la explotó Kasparov. No es una jugada perdida: quita ...Ab4 de la partida, y así Cc3 y e4 llegan sin molestias. En los ochenta 4...Aa6 incomodó a las blancas, y por eso Kasparov probó antes 4.Cc3."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 a2a3 c8b7 b1c3 d7d5": {
       "porQue": "Pelea por el centro: tras cxd5 el negro elige entre ...exd5, sólido, y ...Cxd5, más dinámico."
@@ -92,7 +121,7 @@
       "porQue": "Mezcla de India de Dama y Nimzoindia: muy agudo si el negro rompe la clavada con ...h6 y ...g5."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 e2e3": {
-      "porQue": "Desarrollo tranquilo: la lucha se posterga al medio juego."
+      "porQue": "Una jugada serena con contenido: las blancas terminan de desarrollarse y postergan la discusión por e4 y d5. Según FCO, el orden de jugadas casi no está fijado y por eso la teoría quedó poco definida. Los medios juegos resultantes, en cambio, son tensos."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8b7 f1g2 f8e7 e1g1 e8g8 b1c3 f6e4 d1c2": {
       "porQue": "La forma más prudente: tras ...Cxc3 Dxc3, el negro puede jugar ...c5 sin temer d5, o armarse con ...f5, ...Af6, ...d6 y ...Cd7."
@@ -184,7 +213,7 @@
       "porQue": "Desarrolla y prepara e4 para ganar el centro."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8b7 f1g2 f8e7 e1g1 e8g8 d4d5": {
-      "porQue": "Avanza para cortar la diagonal del alfil de b7 a cambio de un peón."
+      "porQue": "Según FCO, el avance d5 es uno de los grandes motivos de la India de Dama: encierra al alfil de b7 y da espacio si las blancas lo consolidan. Aquí cuesta un peón, pero tras 7...exd5 8.Ch4 c6 9.cxd5 Cxd5 10.Cf5 y e4 las blancas arman un buen ataque."
     },
     "d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 g2g3 c8b7 f1g2 f8e7 e1g1 e8g8 d4d5 e6d5": {
       "porQue": "Toma el peón."
@@ -1124,13 +1153,13 @@
     },
     {
       "titulo": "Alexander Khalifman — Opening for Black According to Karpov (trad. Natalia Alexeeva; Sofía, 2001)",
-      "capitulo": "Parte 3, «Queen's Indian Defence», cap. 16 (4.Ag5 Ab7)"
+      "capitulo": "Parte 3, «Queen's Indian Defence»: introducción y caps. 12 (4.g3 Aa6), 13 (4.a3 Ab7 5.Cc3 d5, Petrosian) y 16 (4.Ag5 Ab7)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 c2c4 e7e6 g1f3": {
         "ok": true,

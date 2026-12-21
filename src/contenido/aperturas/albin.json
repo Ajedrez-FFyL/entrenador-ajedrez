@@ -3,6 +3,35 @@
   "nombre": "Contragambito Albin",
   "raiz": "d2d4 d7d5 c2c4 e7e5",
   "resumen": "El negro entrega el peón de e5 para clavar una cuña en d4 (tras 3.dxe5 d4). Esa cuña quita c3 y e3 a las blancas y les incomoda el desarrollo. Las blancas se quedan con el peón y se desarrollan con Cf3, g3, Ag2 y Cd2. El error más famoso es 4.e3?, que cae en la trampa de Lasker.",
+  "organizacion": "El Albin es un gambito. El negro entrega el peón de e5 y a cambio clava un peón en d4 que estorba el desarrollo blanco. Por eso el curso se ordena según cómo responden las blancas a esa cuña y qué hacen con el peón de más.\n\nEl tronco común es 3.dxe5 d4 4.Cf3 Cc6, que FCO toma como punto de partida del gambito. Desde ahí las blancas tienen tres caminos. 5.g3 es el tradicional y usa la gran diagonal que dejó libre ...d4. 5.a3 prepara b4 y Ab2 para atacar el peón avanzado. 5.Cbd2 apunta a b3 con la misma intención.\n\nEl negro tiene dos maneras de compensar el peón. Una es recuperarlo con ...Cge7 y ...Cg6. La otra es enrocar largo y lanzar el ataque con ...Ah3 y ...h5. Contra a3 y b4, la primera se vuelve más lenta.\n\nHay además dos desvíos en la cuarta jugada. 4.e3 es un error conocido, por la trampa de Lasker. 4.a3, idea de Shereshevsky, devuelve el peón a cambio de un final algo más cómodo. Para empezar conviene recorrer 4.Cf3 Cc6 5.g3 y entender qué hace cada bando con la cuña. Después viene 5.a3, que Schandorff juzga un arma directa y peligrosa.",
+  "caracterVariantes": [
+    {
+      "nombre": "Fianchetto con 5.g3",
+      "jugadas": "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 g2g3",
+      "texto": "Es la línea tradicional. Con ...d4 el negro dejó abierta la diagonal larga, y las blancas la ocupan con Ag2 mientras piensan en b4. El negro suele sacar el alfil a e6 o g4. Puede enrocar largo y empujar ...h5 tras ...Ah3, o recuperar el peón con ...Cge7 y ...Cg6. FCO aclara que no hace falta mucha teoría para jugarla."
+    },
+    {
+      "nombre": "5.a3 y b4",
+      "jugadas": "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 a2a3",
+      "texto": "Schandorff la prefiere a 5.g3. Las blancas buscan b4 y Ab2 para atacar el peón de d4. Morozevich respondió 5...Cge7 6.b4 Cg6, yendo por el peón de e5. Si el negro frena b4 con 5...a5, pierde un tiempo: las blancas amenazan Cbd2 y Cb3."
+    },
+    {
+      "nombre": "5.Cbd2",
+      "jugadas": "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 b1d2",
+      "texto": "El caballo se encamina a b3 para presionar el peón de d4 y deja libres los peones del flanco de dama. El negro suele clavar el caballo de f3 con ...Ag4, y las blancas contestan con h3 y a3 para preparar b4. Es una partida de maniobras alrededor de la cuña."
+    },
+    {
+      "nombre": "4.e3 y la trampa de Lasker",
+      "jugadas": "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 e2e3 f8b4 c1d2 d4e3",
+      "texto": "Es el error más conocido de las blancas. Después de 4...Ab4+ 5.Ad2 dxe3, si toman la pieza con 6.Axb4?? viene 6...exf2+ 7.Re2 fxg1=C+ y el negro gana. La respuesta correcta es 6.fxe3. Según Stockfish, 4.Cf3 es mucho mejor que 4.e3."
+    },
+    {
+      "nombre": "4.a3, la idea de Shereshevsky",
+      "jugadas": "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 a2a3",
+      "texto": "Parece tímida: no desarrolla ninguna pieza y solo vigila b4. Su plan es soltar el peón con e3 y cambiar damas. Así llega a un final algo mejor, con el rey negro en el centro. Según SOS 6, resulta incómoda de enfrentar en la práctica."
+    }
+  ],
+  "historia": "Schandorff lo ubica en la época romántica. Cuenta que volvió a escena cuando Morozevich lo sacó de pronto en la práctica.",
   "planesBlancas": [
     "Fianchetto (g3, Ag2) y Cbd2 para rodear el peón de d4.",
     "Conservar el peón extra de e5 y cambiar piezas."
@@ -117,7 +146,7 @@
       "porQue": "El caballo defiende c4, que el alfil atacaba, y va a b3 para atacar d4."
     },
     "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 a2a3 a7a5": {
-      "porQue": "Impide b4, que era el plan de 5.a3."
+      "porQue": "Frena b4 a costa de un tiempo. Las blancas siguen con Cbd2 y Cb3 contra d4. Con h3, h4 y h5 impiden ...g6, que el negro necesitaba para recuperar el peón (Schandorff)."
     },
     "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 b1d2 c8g4": {
       "porQue": "Clava el caballo de f3, que presiona d4."
@@ -190,7 +219,7 @@
       "porQue": "Completa el fianchetto."
     },
     "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 g2g3 c8e6 b1d2 d8d7 f1g2 e6h3": {
-      "porQue": "Ofrece cambiar el alfil de g2."
+      "porQue": "Para FCO es la vía más decidida: tras el cambio de alfiles, enroque largo y ...h5. La recuperación con ...Cge7 y ...Cg6 le fue mejor a las blancas en la práctica, con Cg5 o Db3."
     },
     "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 g2g3 c8e6 b1d2 d8d7 f1g2 e8c8": {
       "porQue": "Enroca largo."
@@ -213,17 +242,20 @@
       "porQue": "Desarrolla la dama."
     },
     "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3 b8c6 b1d2 c8g4 a2a3 d8e7 h2h3": {
-      "porQue": "Le pregunta al alfil."
+      "porQue": "Le pregunta al alfil. Si se retira a h5, Da4 acompaña el avance b4. Así las blancas atacan la cuña por el flanco de dama, donde enrocó el negro (Schandorff)."
     },
     "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 e2e4": {
       "porQue": "Ocupa el centro.",
       "inferior": true
+    },
+    "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 a2a3": {
+      "porQue": "Idea de Shereshevsky, que recoge SOS. Deja caer el peón de e5 sin desarrollar nada. Después de e3 y ...dxe3, las damas se cambian con el rey negro todavía en el centro."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 d4 d5 Openings», sección «Albin Counter-Gambit»"
+      "capitulo": "«Other 1 d4 d5 Openings», sección «Albin Counter-Gambit» y comentarios sobre 3.e3 e5 (pp. 47 a 50)"
     },
     {
       "titulo": "Albin Countergambit (Wikipedia en inglés)",
@@ -232,18 +264,22 @@
     },
     {
       "titulo": "Lars Schandorff — Playing the Queen's Gambit: A Grandmaster Guide (Quality Chess, 2009)",
-      "capitulo": "cap. 8, «Minor Lines»"
+      "capitulo": "cap. 8, «Minor Lines», sección «The Albin Counter-Gambit» y partida 60 (pp. 220 a 223)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Jeroen Bosch (ed.) — Secrets of Opening Surprises 6 (New In Chess, 2007)",
+      "capitulo": "actualización «Shereshevsky's Albin» (4.a3)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 d7d5 c2c4 e7e5": {
         "ok": true,
@@ -468,6 +504,10 @@
       "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 e2e4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) prefiere Cf3: +0,7 contra +0,0 (marcada como inferior pero jugable)"
+      },
+      "d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 a2a3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,6 para el bando que mueve"
       }
     }
   }

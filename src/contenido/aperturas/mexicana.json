@@ -3,6 +3,40 @@
   "nombre": "Defensa Mexicana (Tango)",
   "raiz": "d2d4 g8f6 c2c4 b8c6",
   "resumen": "El \"Tango de los caballos negros\": ...Cf6 y ...Cc6 contra 1.d4 y 2.c4. Inventada por Carlos Torre, es una apertura joven en la práctica magistral. La idea es jugar ...e5 (por ejemplo, si 3.Cc3) o, si las blancas avanzan 3.d5, ...Ce5 y ...e6 para atacar el centro. Tras 3.Cf3, la respuesta más sólida es ...e6, que puede llevar a la Nimzoindia.",
+  "organizacion": "El curso parte de 1.d4 Cf6 2.c4 Cc6, la defensa que Palliser llama el Tango. El negro busca un centro de casillas oscuras, con ...e5 y a menudo ...d6, y quiere desarrollarse rápido sin conceder mucho. Palliser la ve como una India de Rey acelerada. El caballo de dama sale a g6, listo para actuar en el flanco de rey, y el alfil de casillas oscuras gana actividad en c5.\n\nEl árbol se ordena por la tercera jugada blanca. Con 3.Cc3 e5 las blancas definen el centro: 4.d5 es lo más habitual y 4.Cf3 la alternativa. Tras 4.d5 Ce7 pueden jugar de forma clásica con e4, fianchettear o desalojar el caballo de g6 con h4. Con 3.d5 Ce5 el avance es ambicioso, pero el caballo ya apunta a c4. Con 3.Cf3 e6 hay tres jugadas principales: 4.Cc3, 4.g3 y 4.a3.\n\nContra 4.Cc3 Ab4, el negro llega a una Nimzoindia con el caballo ya en c6. Contra 4.g3 puede elegir una Bogoindia o la Catalana más afilada con 4...d5. Contra 4.a3, queda con una estructura tipo India de Rey que no transpone a líneas teóricas conocidas.\n\nConviene empezar por 3.Cc3 e5 4.d5 Ce7 5.e4 Cg6, la posición más natural del Tango, y después 3.Cf3 e6.",
+  "caracterVariantes": [
+    {
+      "nombre": "3.Cc3 e5 4.d5 Ce7 5.e4",
+      "jugadas": "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 e2e4 e7g6",
+      "texto": "Las blancas se desarrollan como contra la India de Rey, pero el negro ya tiene el caballo en g6, listo para atacar. Su alfil de casillas oscuras sale a c5. Según Palliser, a las blancas les cuesta hallar un plan convincente, y por eso muchos jugadores fuertes eligen otros sistemas."
+    },
+    {
+      "nombre": "Fianchetto con 5.g3",
+      "jugadas": "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 g2g3 e7g6 f1g2 f8c5 e2e3 e8h8",
+      "texto": "Con el fianchetto las blancas intentan frenar al alfil de casillas oscuras y al caballo de g6. Este ya no puede ir a f4 ni a h4. Palliser lo ilustra con Zhu Chen-Christiansen (Seattle 2001). El negro enroca, juega ...a6 para reservar una retirada al alfil y luego ...b5, que traba el plan blanco de b4 y c5. Su ataque en el flanco de rey suele ser veloz."
+    },
+    {
+      "nombre": "3.d5 Ce5",
+      "jugadas": "d2d4 g8f6 c2c4 b8c6 d4d5 c6e5 b1c3 e7e6",
+      "texto": "Palliser bautiza este avance como «la embestida». Las blancas ganan espacio, pero el centro que levantan es incómodo de sostener. El caballo negro, en vez de retroceder, salta a e5 y apunta a c4. Como c4 deja floja la diagonal a5-e1, el negro puede desarrollarse con tempo con ...Ab4+. Su mejor plan es contraatacar rápido, antes de que las blancas consoliden."
+    },
+    {
+      "nombre": "3.Cf3 e6 4.a3",
+      "jugadas": "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 a2a3 d7d6",
+      "texto": "Las blancas evitan ...Ab4, la jugada que llevaría a una Nimzoindia. El negro responde con ...d6 y ...e5. Llega así a una estructura de India de Rey que no se parece a ninguna línea teórica conocida. Palliser aclara que 4.a3 no refuta el Tango, como se dijo a veces: el negro logra una posición desequilibrada y en igualdad de condiciones."
+    },
+    {
+      "nombre": "3.Cf3 e6 4.Cc3 Ab4 5.Dc2",
+      "jugadas": "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 b1c3 f8b4 d1c2 d7d6",
+      "texto": "Es una Nimzoindia con el caballo ya en c6. Palliser advierte que solo después de 5.Dc2 se vuelve a la teoría conocida; en las demás líneas incluso jugadores fuertes pueden pasar apuros. Aun así, el negro arma su centro de casillas oscuras con ...d6 y ...e5."
+    },
+    {
+      "nombre": "3.Cf3 e6 4.g3 d5",
+      "jugadas": "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 g2g3 d7d5",
+      "texto": "Tras 4.g3 el negro decide entre una Bogoindia y una Catalana. Orlov y otros prefieren 4...Ab4+, más sólido pero algo pasivo. Benjamin, Christiansen y Simmelink han elegido la Catalana afilada con 4...d5. Según Palliser, eso desconcierta a quien contaba con una ventaja cómoda. A las blancas les conviene pasar a una línea aguda de la Catalana abierta."
+    }
+  ],
+  "historia": "Según Palliser, el Oxford Companion clasifica 2...Cc6 como Defensa Kevitz-Trajkovic, por los nombres de Alexander Kevitz y Mihailo Trajkovic, dos de sus primeros practicantes. En un principio se la llamó Mexicana, porque Carlos Torre la estrenó en un torneo internacional. El apodo «Tango» viene del entrenador moldavo Vecheslav Chebanenko, y su alumno Georgi Orlov la difundió con un folleto y un libro de 1998.",
   "planesBlancas": [
     "Mantener el centro con Cf3 y Cc3 y aprovechar que el caballo de c6 tapa el peón de c negro.",
     "Si el negro juega ...e5, d5 para ganar espacio con tiempo."
@@ -63,7 +97,7 @@
       ]
     },
     "d2d4 g8f6 c2c4 b8c6 d4d5 c6e5": {
-      "porQue": "Contra \"la embestida\" 3.d5, el caballo va al centro y ataca c4: el negro sigue con ...e6 para minar d5.",
+      "porQue": "En lugar de retroceder, el caballo salta a e5 y ataca c4. Según Palliser, el avance blanco deja un centro difícil de defender. Además debilita la diagonal a5-e1, lo que permite desarrollar con tempo mediante ...Ab4+.",
       "porQueNo": [
         {
           "uci": "c6a5",
@@ -96,7 +130,7 @@
       "porQue": "El negro ocupa el centro: una estructura de Gambito de Dama en la que el caballo de c6 ya no puede apoyar la ruptura ...c5, pero sí ...e5 más adelante."
     },
     "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 e2e4 e7g6": {
-      "porQue": "El caballo llega a su casilla: desde g6 controla f4 y defiende e5, y el alfil de f8 queda libre para ir a c5 o b4."
+      "porQue": "Con el caballo en g6, la presión sobre el flanco de rey ya está montada. El alfil de casillas oscuras puede salir a c5 con mucha actividad. Según Palliser, es una India de Rey con las piezas mejor ubicadas, y las blancas tienen dificultades para dar con un buen plan."
     },
     "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 g1f3 e5e4": {
       "porQue": "Contra 4.Cf3 (bastante menos fuerte que 4.d5), lo mejor según Stockfish: gana espacio echando al caballo.",
@@ -268,6 +302,12 @@
     },
     "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 b1c3 f8b4 d1c2 d7d6 c1g5 h7h6 g5d2 e8g8 a2a3 b4c3 d2c3 d8e7 e2e3": {
       "porQue": "Sostiene la estructura."
+    },
+    "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 g2g3 e7g6 f1g2 f8c5 e2e3 e8g8 g1e2 a7a6": {
+      "porQue": "Palliser la señala con una exclamación. Reserva una casilla de retirada para el alfil, que de otro modo podría ser cazado tras ...d6 y Ca4. Además prepara ...b5, que frena la expansión blanca en el flanco de dama."
+    },
+    "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 g2g3 d7d5": {
+      "porQue": "Palliser considera que 4...d5 descoloca a quien juega 4.g3 confiando en una ventaja cómoda. Para las blancas, lo más recomendable es pasar a una de las líneas más agudas de la Catalana abierta. Más tranquila es la Bogoindia con 4...Ab4+."
     }
   },
   "fuentes": [
@@ -277,7 +317,7 @@
     },
     {
       "titulo": "Richard Palliser — Tango! A Dynamic Answer to 1 d4 (Everyman, 2005)",
-      "capitulo": "Introducción y caps. 1 («The Dark-squared Centre») y 3 («The Lunge»)"
+      "capitulo": "Introducción y caps. 1 («The Dark-squared Centre»), 3 («The Lunge»), 4 («The Menagerie») y 8 («The Fianchetto»)"
     },
     {
       "titulo": "Black Knights' Tango (Wikipedia en inglés)",
@@ -293,7 +333,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-21",
     "resultados": {
       "d2d4 g8f6 c2c4 b8c6": {
         "ok": true,
@@ -582,6 +622,14 @@
       "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 b1c3 f8b4 d1c2 d7d6 c1g5 h7h6 g5d2 e8g8 a2a3 b4c3 d2c3 d8e7 e2e3": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): +0,5 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 b1c3 e7e5 d4d5 c6e7 g2g3 e7g6 f1g2 f8c5 e2e3 e8g8 g1e2 a7a6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,1 para el bando que mueve"
+      },
+      "d2d4 g8f6 c2c4 b8c6 g1f3 e7e6 g2g3 d7d5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,2 para el bando que mueve"
       }
     }
   }

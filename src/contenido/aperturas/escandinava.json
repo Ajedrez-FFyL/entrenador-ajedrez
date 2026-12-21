@@ -3,6 +3,40 @@
   "nombre": "Defensa Escandinava",
   "raiz": "e2e4 d7d5",
   "resumen": "El negro ataca e4 desde la primera jugada. Tras 2.exd5 Dxd5 la dama queda en el centro y las blancas ganan un tiempo con Cc3; a cambio, el negro tiene un desarrollo fácil y una estructura sólida, parecida a la de la Caro-Kann, con el alfil de c8 afuera.",
+  "organizacion": "La Escandinava decide la partida en la segunda jugada. Después de 2.exd5 el centro blanco ya perdió el peón de e4, y el curso se divide según con qué pieza recupera el negro.\n\nCon 2...Dxd5 la dama sale temprano y 3.Cc3 la ataca. Las líneas se separan por la casilla a la que va: 3...Da5 es la clásica; 3...Dd6, más nueva, la deja cerca del centro; 3...Dd8 la devuelve a casa. En las tres la estructura termina pareciéndose a la de la Caro-Kann: peones negros en c6 y e6, alfil de c8 afuera, peón blanco en d4 con más espacio. La pregunta que ordena las sublíneas es dónde se ubica ese alfil, en f5 o en g4.\n\nCon 2...Cf6 el negro evita exponer la dama y cuenta con recuperar el peón con el caballo. El tema pasa a ser el avance c4, que gana un tiempo contra el caballo pero deja en c4 y d4 dos peones que el negro puede atacar. De ahí salen los esquemas con ...g6, ...Ag4 y ...Af5 tras 3.d4 Cxd5. Dos ramas cambian el tono y ofrecen material: la Portuguesa (3.d4 Ag4) y el gambito 3.c4 e6.\n\nLas blancas casi no tienen forma de esquivar el tema: avanzar con 2.e5 le deja al negro una Caro-Kann del Avance con el alfil afuera y sin haber gastado un tiempo en ...c6. Por eso alcanza con dominar un sistema de cada lado; lo que se aprende de la estructura sirve en casi todas las líneas.",
+  "caracterVariantes": [
+    {
+      "nombre": "3...Da5, la línea clásica",
+      "jugadas": "e2e4 d7d5 e4d5 d8d5 b1c3 d5a5",
+      "texto": "La dama queda activa y, en cuanto las blancas juegan d4, clava el caballo de c3. El precio es que puede quedar incómoda: ...c6 le abre la retirada y por eso aparece en casi todas las líneas. Juego de piezas con una estructura firme y poco margen para atacar d4 de manera directa."
+    },
+    {
+      "nombre": "3...Da5 con ...Ag4",
+      "jugadas": "e2e4 d7d5 e4d5 d8d5 b1c3 d5a5 d2d4 g8f6 g1f3 c8g4",
+      "texto": "La versión más filosa de la línea clásica. Si el negro mantiene la clavada con 6.h3 Ah5, las blancas pueden lanzarse con 7.g4 Ag6 8.Ce5 y después h4: ganan espacio, pero debilitan su propio flanco de rey."
+    },
+    {
+      "nombre": "3...Da5 con ...Af5",
+      "jugadas": "e2e4 d7d5 e4d5 d8d5 b1c3 d5a5 d2d4 g8f6 g1f3 c8f5",
+      "texto": "Más contenida que ...Ag4. Lo normal es 6.Ac4 c6 7.Ad2 e6, y las blancas aprovechan el alfil en d2 para mover el caballo de c3 con ataque a la dama. Suelen enrocar largo y buscar la ruptura d5 antes de que el negro termine de acomodarse."
+    },
+    {
+      "nombre": "3...Dd6, la línea de Tiviakov",
+      "jugadas": "e2e4 d7d5 e4d5 d8d5 b1c3 d5d6",
+      "texto": "La dama controla casillas centrales y no estorba. El negro prepara la salida del alfil de c8 con ...c6 o ...a6, y a veces el enroque largo. Es menos comprometida que 3...Da5; el punto a vigilar es el salto Ce5, que le quita g4 al alfil."
+    },
+    {
+      "nombre": "2...Cf6 3.d4 Cxd5",
+      "jugadas": "e2e4 d7d5 e4d5 g8f6 d2d4 f6d5",
+      "texto": "El caballo recupera el peón y las blancas deciden si lo echan con c4. Con ...g6 el negro invita a ese avance para atacar el centro desde g7; con ...Ag4 presiona d4 sin dar tantos objetivos; con ...Af5 busca un desarrollo sencillo. Se parece a una Alekhine sin el peón blanco en e5."
+    },
+    {
+      "nombre": "Portuguesa (3.d4 Ag4)",
+      "jugadas": "e2e4 d7d5 e4d5 g8f6 d2d4 c8g4",
+      "texto": "El negro deja el peón de d5 para después. Contra las jugadas tranquilas recupera con la dama y enroca largo. Contra 4.f3 Af5 5.c4 ofrece un segundo peón con 5...e6 y juega a la ventaja de desarrollo y a la debilidad de e3. Es práctica y difícil de defender en el tablero, aunque Stockfish prefiere a las blancas."
+    }
+  ],
+  "historia": "FCO recuerda que la respuesta 4...e5 contra 3.Cc3 Da5 4.d4 se apoyó durante años en una partida entre Morphy y Anderssen de 1858; hoy se considera que el centro abierto favorece al bando mejor desarrollado, el blanco. La Portuguesa es mucho más nueva: el mismo libro la ubica a partir de 1990, aproximadamente.",
   "planesBlancas": [
     "Ganar tiempo atacando a la dama negra (Cc3, Ad2, Cf3-e5) y desarrollar más rápido.",
     "Ocupar el centro con d4 y usar la ventaja de espacio.",
@@ -719,12 +753,22 @@
     "e2e4 d7d5 b1c3 d5e4 f1c4": {
       "porQue": "Según Stockfish es un error: era mejor 3. Cxe4 (+0,1 contra −0,9, para el bando que juega).",
       "error": true
+    },
+    "e2e4 d7d5 e4d5 g8f6 c2c4": {
+      "porQue": "Intenta conservar el peón. La respuesta habitual es 3...c6: si las blancas toman, el negro obtiene desarrollo y casillas débiles en d3 y d4, así que suelen preferir 4.d4, que pasa al Ataque Panov de la Caro-Kann. Stockfish prefiere 3.d4 directamente.",
+      "inferior": true
+    },
+    "e2e4 d7d5 e4d5 g8f6 f1b5": {
+      "porQue": "Jaque con una idea posicional: si 3...Ad7, el alfil negro queda en una casilla modesta y ya no molesta a d4. Las blancas pueden volver con 4.Ae2 o complicar con 4.Ac4."
+    },
+    "e2e4 d7d5 e4d5 d8d5 g1f3": {
+      "porQue": "Desarrolla el flanco de rey y se guarda el ataque a la dama para más adelante, con Cc3 o con c4. Evita la teoría de 3.Cc3."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Other 1 e4 Openings», sección «Scandinavian Defence»"
+      "capitulo": "«Other 1 e4 Openings», sección «Scandinavian Defence» (p. 465 a 468)"
     },
     {
       "titulo": "Selby Anderson — Center Counter Defense: The Portuguese Variation (Pickard & Son, 1997)",
@@ -748,7 +792,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-17",
     "resultados": {
       "e2e4 d7d5": {
         "ok": true,
@@ -1605,6 +1649,18 @@
       "e2e4 d7d5 b1c3 d5e4 f1c4": {
         "ok": true,
         "detalle": "Stockfish (prof. 18) confirma el error: pierde 0.190"
+      },
+      "e2e4 d7d5 e4d5 g8f6 c2c4": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18) prefiere d4: +0,7 contra +0,1 (marcada como inferior pero jugable)"
+      },
+      "e2e4 d7d5 e4d5 g8f6 f1b5": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
+      },
+      "e2e4 d7d5 e4d5 d8d5 g1f3": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): +0,3 para el bando que mueve"
       }
     }
   }

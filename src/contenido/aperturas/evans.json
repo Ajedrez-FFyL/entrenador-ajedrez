@@ -3,6 +3,35 @@
   "nombre": "Gambito Evans",
   "raiz": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4",
   "resumen": "Dentro de la Italiana, las blancas entregan el peón de b para desviar al alfil de c5 y ganar tiempos: c3 y d4 arman un centro de peones y abren líneas contra el rey negro. No tiene refutación conocida; el negro suele devolver material en algún momento.",
+  "organizacion": "El Evans parte de un solo gesto: con 4.b4 las blancas entregan un peón. Así ganan un tiempo contra el alfil de c5 y pueden jugar c3 y d4 enseguida. Por eso el curso se ordena primero por lo que hace el negro con ese peón. Después, por la casilla a la que lleva el alfil.\n\nAceptar con 4...Axb4 es lo más directo y ocupa casi todo el árbol. Tras 5.c3 el alfil elige entre a5, c5, e7 y d6. Aguilera da por mejores las dos primeras. La retirada a e7 es, para FCO, un recurso para quien casi nunca se topa con este gambito. Kasparov la enfrentó en 1995 con 7.Ae2. Rehusar con 4...Ab6 es la opción calmada, pero FCO aclara que 4.b4 sigue en pie.\n\nCasi todas las ramas se parecen en lo esencial. Las blancas arman un centro de peones con 6.d4 y enrocan pronto. No se apuran por recuperar el peón: apuntan a f7 con el alfil de c4 y la dama en b3. El negro busca el momento justo para devolver material y consolidar el centro, que Aguilera presenta como el recurso general contra los gambitos.\n\nPara estudiar conviene empezar por 5...Aa5 6.d4 d6 7.Db3, que muestra el espíritu del gambito. Después sigue la Posición Normal del siglo XIX, con el alfil en c5, y por último las líneas con ...Ae7 y las rehusadas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Posición Normal (5...Ac5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4c5 d2d4 e5d4 e1h1 d7d6 c3d4 c5b6",
+      "texto": "Según FCO, fue la posición de referencia durante todo el siglo XIX. Las blancas tienen un centro de peones amplio y el negro, un peón de más. No recuperan material enseguida: desarrollan con Cc3 y buscan abrir líneas contra f7 y e5. El negro intenta consolidarse con ...Ab6 y ...Cf6, y devolver el peón cuando le convenga."
+    },
+    {
+      "nombre": "7.Db3 contra ...d6 (5...Aa5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5 d2d4 d7d6 d1b3",
+      "texto": "Con 6...d6 el negro entrega un peón para asegurar el centro. Las blancas pueden simplificar con 7.dxe5, pero 7.Db3, que presiona f7, expresa mejor la idea del gambito, según FCO. Hoy se estudian de nuevo las dos. Suele seguir ...Dd7 y, tras un cambio en e5, Aa3 para impedir el enroque negro."
+    },
+    {
+      "nombre": "6...exd4 7.Db3 (5...Aa5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5 d2d4 e5d4 d1b3",
+      "texto": "Es el curso más agresivo: antes de recuperar nada en el centro, la dama y el alfil de c4 miran hacia f7. El negro suele defender con ...De7 o ...Df6 y llevar el alfil a b6. Salen partidas tácticas en las que el peón de más pesa menos que el desarrollo. Según la nota del curso, es la primera elección de Stockfish."
+    },
+    {
+      "nombre": "Kasparov contra 5...Ae7 (6.d4 Ca5 7.Ae2)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4e7 d2d4 c6a5 c4e2",
+      "texto": "Con el alfil en e7, el negro busca eliminar la pieza de c4 mediante 6...Ca5. Si las blancas aceptan ese cambio con 7.Cxe5, la posición queda simple y casi igual, según FCO. Kasparov jugó 7.Ae2 en 1995: conservó el alfil y mantuvo la iniciativa en vez de simplificar."
+    },
+    {
+      "nombre": "Gambito rehusado (4...Ab6)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b6 a2a4 a7a6 b1c3",
+      "texto": "El negro se queda con el peón y la partida se aquieta. Las blancas ya ganaron espacio en el flanco de dama con b4. Ahora amenazan a5 para atrapar al alfil, así que ...a6 le da a esa pieza la casilla a7. Aguilera da como línea principal 6.Cc3 d6 7.Cb5 Aa7 8.d3 h6 9.O-O Cf6, y cree que rehusar concede ventaja a las blancas."
+    }
+  ],
+  "historia": "Según FCO, el capitán William Evans (1790-1872) lo ideó y los matches Labourdonnais-McDonnell de 1834 lo difundieron. Estuvo medio siglo entre las aperturas más admiradas y se abandonó hacia el final del siglo XIX. Aguilera lo fecha en 1824 y repite la anécdota del capitán de navío. Según FCO, un siglo después se lo redescubrió, y Kasparov lo jugó en 1995.",
   "planesBlancas": [
     "c3 y d4 con tiempo sobre el alfil.",
     "Abrir líneas: Db3 contra f7, alfil a a3, enroque rápido."
@@ -58,22 +87,22 @@
       ]
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5 d2d4": {
-      "porQue": "Ofrece otro peón para abrir el centro."
+      "porQue": "Las blancas ofrecen otro peón para abrir el centro. Según Aguilera, enrocar enseguida sería una muestra de temor al propio ataque: con 6...d6 el negro afirma su centro sin apuro."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5 d2d4 d7d6": {
-      "porQue": "La defensa moderna: devuelve material para consolidar el centro."
+      "porQue": "La defensa sólida: el negro devuelve un peón para afirmar el centro. Con 7.dxe5 dxe5 8.Dxd8+ Cxd8 9.Cxe5 las blancas lo recobran, pero sin damas. Para FCO, lo más fiel al gambito es 7.Db3."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5 d2d4 d7d6 d1b3": {
       "porQue": "El espíritu del gambito: presiona f7 en lugar de recuperar el peón."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4e7 d2d4 c6a5": {
-      "porQue": "Busca cambiar el alfil de c4."
+      "porQue": "Busca cambiar el alfil de c4, la pieza que más presiona f7. Tras 7.Cxe5 Cxc4 8.Cxc4 d5 queda una posición sencilla y pareja, según FCO. Por eso Kasparov probó otra cosa."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4e7 d2d4 c6a5 c4e2": {
       "porQue": "Conserva el alfil y sigue jugando por la iniciativa, sin recuperar el peón."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b6": {
-      "porQue": "Rehusar el gambito: el negro conserva una posición más simple, pero eso no refuta 4.b4, que ganó espacio en el flanco de dama."
+      "porQue": "Rehusar calma la posición, pero FCO no lo considera una refutación de 4.b4. Aguilera opina peor: para él, las blancas quedan con clara ventaja y el negro no gana nada a cambio."
     },
     "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4c5 d2d4 e5d4 e1g1": {
       "porQue": "El tratamiento dinámico típico del Evans: las blancas no se apuran a recuperar el peón, primero ponen el rey a salvo y desarrollan."
@@ -397,7 +426,7 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Italian Game», sección «Evans Gambit»"
+      "capitulo": "«Italian Game», sección «Evans Gambit» (pp. 303-305)"
     },
     {
       "titulo": "Evans Gambit (Wikipedia en inglés)",
@@ -411,13 +440,21 @@
     },
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Italian Game», «Evans Gambit»"
+      "capitulo": "«Italian Game», sección «Evans Gambit» (pp. 303-305)"
+    },
+    {
+      "titulo": "Ricardo Aguilera — El espíritu de la apertura (3.ª ed., Madrid, 1973)",
+      "capitulo": "lección 14.ª «Gambito Evans»"
+    },
+    {
+      "titulo": "Ricardo Aguilera — El error en la apertura (5.ª ed., Fundamentos, Madrid, 1988)",
+      "capitulo": "capítulo «Gambito Evans» (variantes aceptada y rehusada)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4": {
         "ok": true,

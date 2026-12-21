@@ -3,6 +3,40 @@
   "nombre": "Siciliana Cerrada",
   "raiz": "e2e4 c7c5 b1c3",
   "resumen": "Las blancas no abren el centro con d4: con 2.Cc3 juegan g3, Ag2, d3 y más tarde f4, con ataque en el flanco de rey. El negro suele hacer el fianchetto y buscar juego en el flanco de dama con ...Tb8 y ...b5.",
+  "organizacion": "El curso parte de 1.e4 c5 2.Cc3, una jugada que no compromete a las blancas. Pueden cerrar el juego con g3 y d3, o girar hacia una Siciliana abierta con Cf3 y d4. Casi todo el árbol sale de la línea clásica 2...Cc6 3.g3 g6 4.Ag2 Ag7 5.d3 d6.\n\nDesde ahí las blancas deciden hacia dónde jugar. Con 6.f4 reúnen sus piezas contra el flanco de rey y siguen con Cf3 y O-O. Con 6.Ae3 y Dd2 apuntan a Ah6 para cambiar alfiles, o a un avance central más adelante. El negro tiene dos esquemas. Con ...e5 ocupa el centro y deja el caballo en e7. Con ...e6 y ...Cge7 puede frenar con ...f5 el avance de peones blancos. En el flanco de dama suele sumar ...Tb8 y ...b5.\n\nHay cuatro desvíos con carácter propio. 3.Cge2 posterga la elección entre g3 y d4. 3.f4 es el Ataque Grand Prix, que tiene su propio curso. 3.Ab5 busca cambiar el alfil por el caballo o retirarse a c4. Por último, 2...e6 3.g3 d5 lleva a otro tipo de partida.\n\nPara empezar a estudiar conviene aprender el esquema g3, Ag2 y d3, común a casi todas las ramas, y después comparar f4 con Ae3.",
+  "caracterVariantes": [
+    {
+      "nombre": "Clásica con 6.f4 y 6...e6",
+      "jugadas": "e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6 f2f4 e7e6 g1f3 g8e7",
+      "texto": "Con f4 las blancas juntan sus piezas contra el rey rival: Cf3, O-O y Ae3, con e5 o f5 como rupturas posibles. El negro se arma con ...e6, ...Cge7 y O-O, y si ve venir g4 frena con ...f5. Son partidas de maniobra, con caballos que buscan d4 y f5."
+    },
+    {
+      "nombre": "6.f4 e5",
+      "jugadas": "e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6 f2f4 e7e5 g1f3 g8e7",
+      "texto": "Con ...e5 el negro ocupa el centro y coloca el caballo en e7. Ante 7.Cf3 logra un juego sólido y el caballo salta a d4. Según FCO, la prueba más seria es 7.Ch3. Quedan abiertas la columna f y la diagonal de la dama, y las blancas pueden ofrecer un peón con f5."
+    },
+    {
+      "nombre": "5...e6 y ...Cd4",
+      "jugadas": "e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 e7e6 c1e3 c6d4 c3e2",
+      "texto": "Sin gastar tiempo en ...d6, el negro lleva el caballo a d4. Las blancas sacan el alfil a e3 y responden con Cce2, para cambiar esa pieza o echarla con c3. No hay tensión inmediata y se juega por maniobras; el negro suele seguir con ...b6 y ...Ab7."
+    },
+    {
+      "nombre": "Ae3, Dd2 y ...Tb8",
+      "jugadas": "e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6 c1e3 a8b8 d1d2 b7b5 f2f4 b5b4 c3d1",
+      "texto": "Con Ae3 y Dd2 las blancas dejan por ahora el peón f en casa y apuntan a Ah6 contra el enroque. El negro contesta en el otro ala con ...Tb8 y ...b5, y ante f4 juega ...b4 para atacar el caballo de c3. Cada bando ataca por un lado, y gana el que llegue antes."
+    },
+    {
+      "nombre": "3.Cge2, orden ambiguo",
+      "jugadas": "e2e4 c7c5 b1c3 b8c6 g1e2 c6d4",
+      "texto": "Las blancas aplazan la elección entre g3 y d4. Contra 3...Cd4, que Stockfish prefiere, tras Cxd4 cxd4 el peón negro ataca al caballo de c3 y la Siciliana abierta queda lejos. Para Rogozenko solo rinde frente a rivales que confunden el orden de jugadas."
+    },
+    {
+      "nombre": "3.Ab5 y retirada a c4",
+      "jugadas": "e2e4 c7c5 b1c3 b8c6 f1b5 c6d4 b5c4 e7e6",
+      "texto": "Según FCO, es una idea nueva: durante años nadie jugaba Ab5 si el negro podía responder ...Cd4. Hoy el alfil se retira a c4 y las blancas siguen con Cf3 o Cge2, O-O y d3. Es una partida tranquila, con el alfil mirando a f7."
+    }
+  ],
+  "historia": "Según Rogozenko, en los años noventa la Cerrada perdió público porque Smyslov, Hort y sobre todo Spassky, sus grandes defensores, dejaron de jugarla. FCO recuerda que Spassky le dio fama al plan con f4 en la década de 1960.",
   "planesBlancas": [
     "f4-f5 y ataque en el flanco de rey.",
     "Fianchetto del rey y d3 para un centro sólido."
@@ -23,7 +57,7 @@
   "trampas": [],
   "notas": {
     "e2e4 c7c5 b1c3": {
-      "porQue": "Siciliana Cerrada: sin d4; se prepara g3, Ag2, d3 y f4."
+      "porQue": "Con 2.Cc3 las blancas no se comprometen: pueden cerrar el juego con g3 o girar hacia la Siciliana abierta con Cf3 y d4. Según FCO, esa ambigüedad obliga al negro a elegir con cuidado su defensa."
     },
     "e2e4 c7c5 b1c3 b8c6": {
       "porQue": "Desarrollo flexible.",
@@ -35,7 +69,7 @@
       ]
     },
     "e2e4 c7c5 b1c3 b8c6 g2g3": {
-      "porQue": "Fianchetto: el alfil de g2 apoya e4 y la diagonal larga."
+      "porQue": "Comparada con el Ataque Indio de Rey, aquí el caballo está en c3 y f3 queda libre. El alfil de g2 mira sin trabas al centro y ...d5 se vuelve mucho más difícil. Según FCO, eso distingue a la Cerrada."
     },
     "e2e4 c7c5 b1c3 b8c6 f2f4": {
       "porQue": "Grand Prix: f4 prepara Cf3 y ataque en el flanco de rey."
@@ -100,7 +134,7 @@
       "porQue": "La respuesta más común: el caballo se instala en d4 y amenaza cambiar el alfil."
     },
     "e2e4 c7c5 b1c3 b8c6 f1b5 c6d4 b5c4": {
-      "porQue": "Jones prefiere volver a c4, donde el alfil apunta a f7: parece que se pierde un tiempo, pero el caballo de d4 también se movió dos veces y el blanco puede usarlo para acelerar el desarrollo (Cf3, 0-0, Cxd4)."
+      "porQue": "Jones elige retirar el alfil a c4, desde donde mira a f7. Parece una pérdida de tiempo, pero el caballo negro también movió dos veces. Las blancas pueden aprovechar su posición en d4 para desarrollarse rápido."
     },
     "e2e4 c7c5 b1c3 b8c6 f1b5 c6d4 b5c4 e7e6": {
       "porQue": "Cierra la diagonal del alfil de c4. La alternativa 4...g6 casi desapareció de la elite después de partidas como Svidler-Leko (Dortmund 2004)."
@@ -152,7 +186,7 @@
       "porQue": "Avanza en el flanco de rey."
     },
     "e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6 f2f4 e7e5 g1h3 g8e7 e1g1": {
-      "porQue": "Enroca."
+      "porQue": "Tras 7.Ch3 la columna f y la diagonal d1-h5 siguen abiertas. Con el enroque las blancas se preparan para 9.f5, y si el negro captura con ...gxf5 llega 10.Dh5, con peligro para su rey. FCO la considera la jugada más crítica."
     },
     "e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6 f2f4 e7e5 g1h3 g8e7 e1g1 c6d4": {
       "porQue": "El caballo ocupa d4."
@@ -391,7 +425,7 @@
       "porQue": "El caballo ocupa d4."
     },
     "e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6 f2f4 e7e6 g1f3 g8e7 e1g1 e8g8 c1e3 c6d4 e4e5": {
-      "porQue": "Gana espacio."
+      "porQue": "Es en realidad un sacrificio de peón. Si el negro se lo queda con ...dxe5 y ...Axe5, Ce4 amenaza c3 y las blancas recuperan el material con mejor centro, según FCO."
     },
     "e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6 f2f4 e7e6 g1f3 g8e7 e1g1 e8g8 c1e3 c6d4 e4e5 e7f5": {
       "porQue": "El caballo se reubica."
@@ -463,11 +497,11 @@
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Sicilian Defence», sección «Closed Sicilian»"
+      "capitulo": "«Sicilian Defence», introducción (planes A, B y C) y sección «Closed Sicilian» (2.Cc3, 3.g3, 3.f4, 3.Cge2 y 3.Ab5)"
     },
     {
       "titulo": "Dorian Rogozenko — Anti-Sicilians: A Guide for Black (Gambit, 2003)",
-      "capitulo": "cap. 2 «The Grand Prix Attack» (líneas A: 2.f4 y B1: 2.Cc3 Cc6 3.f4) y cap. 3 «The Closed Sicilian» (línea A: 3.Cge2)"
+      "capitulo": "cap. 2 «The Grand Prix Attack» (líneas A: 2.f4 y B1: 2.Cc3 Cc6 3.f4) y cap. 3 «The Closed Sicilian» (introducción y líneas A y B: 3.Cge2 y 3.g3)"
     },
     {
       "titulo": "Sicilian Defence (Wikipedia en inglés)",
@@ -476,7 +510,7 @@
     },
     {
       "titulo": "EDAMI — La Variante Cerrada de la Siciliana (pack n.º 28, 2006)",
-      "capitulo": "clase 10, «La teoría del Sistema Cerrado»"
+      "capitulo": "presentación y clase 10, «La teoría del Sistema Cerrado»"
     },
     {
       "titulo": "Gawain Jones — Starting Out: Sicilian Grand Prix Attack (Everyman, 2008)",
@@ -491,7 +525,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 c7c5 b1c3": {
         "ok": true,

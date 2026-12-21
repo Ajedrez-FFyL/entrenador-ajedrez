@@ -3,6 +3,35 @@
   "nombre": "Londres contra la India de Rey",
   "raiz": "d2d4 g8f6 g1f3 g7g6 c1f4",
   "resumen": "El Sistema Londres contra un fianchetto negro: el blanco juega Af4, e3, h3, Ae2 o Ad3 y c3, sin c4. El negro elige entre ...d6 con ...e5 (esquema de India de Rey), ...c5 para atacar d4 o ...Ch5 para cazar el alfil de f4.",
+  "organizacion": "Este curso trata el Londres contra el fianchetto de rey negro: 1.d4 Cf6 2.Cf3 g6 3.Af4. Es el mismo esquema de siempre, con e3, h3, Ae2 o Ad3 y c3, sin c4. La diferencia es que el negro puede disputar e5 y atacar el alfil con ...Ch5.\n\nEl árbol se parte por lo que el negro hace después de 4...Ag7 5.e3. Con ...d6 prepara ...e5 y controla esa casilla. Con ...c5 ataca d4 de inmediato. Con ...Ch5 intenta cazar el alfil de f4. Cada rama tiene su respuesta: h3 le da al alfil la casilla h2, c3 sostiene d4 y Ag5 con Ah4 mantiene el alfil activo.\n\nDembo escribe desde el lado negro y su plan gira alrededor de b2. Quiere llegar a ...Db6. Antes coloca el alfil en e6, para que Db3 no cambie las damas. ...d6 sirve de base: controla e5 y deja lista la salida ...Ch5. Por eso el blanco debe tener presentes dos puntos: b2 y la casilla e5.\n\nPara empezar conviene 5.e3 d6 6.h3 O-O 7.Ae2, que fija el orden de jugadas. Después se estudia ...c5 con c3 y Db3, y al final ...Ch5, que es la rama más puntual.",
+  "caracterVariantes": [
+    {
+      "nombre": "...d6 y ...O-O contra h3 y Ae2",
+      "jugadas": "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 d7d6 h2h3 e8h8 f1e2 c7c5",
+      "texto": "Es el esquema central del curso. El blanco juega h3 para darle al alfil la casilla h2 si llega ...Ch5, y desarrolla el alfil de f1 a e2 sin comprometerse. El negro enroca y golpea con ...c5. Dembo prefiere Ae2 a cualquier otra casilla para el alfil."
+    },
+    {
+      "nombre": "...O-O y ...c5 con c3",
+      "jugadas": "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 e8h8 f1e2 c7c5 c2c3 d7d6",
+      "texto": "El negro enroca primero y recién después ataca d4 con ...c5. El blanco sostiene el centro con c3. Con ...d6 el negro sostiene la estructura y se reserva ...Db6 o ...Ae6. Es una posición de maniobra, donde todavía no está decidido el plan de ninguno de los dos bandos."
+    },
+    {
+      "nombre": "...c5 inmediato y ...Db6",
+      "jugadas": "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 c7c5 c2c3 d8b6 d1b3",
+      "texto": "El negro ataca d4 sin enrocar y lleva la dama a b6 para presionar b2. El blanco responde con c3 y Db3, que defiende el peón y ofrece cambiar damas. El blanco tiene que resolver el problema de b2 antes de seguir desarrollándose."
+    },
+    {
+      "nombre": "...Ch5 contra el alfil",
+      "jugadas": "d2d4 g8f6 g1f3 g7g6 c1f4 f6h5 f4g5 h7h6 g5h4",
+      "texto": "El negro ataca el alfil de f4 con ...Ch5. El blanco lo retira a g5 y, si recibe ...h6, lo mantiene en h4. Hecha demasiado pronto, la idea sale cara: después de ...g5 y Ag3 el flanco de rey negro queda debilitado. Más adelante, en cambio, ...Ch5 es una opción real."
+    },
+    {
+      "nombre": "Ad3 y ...Cbd7",
+      "jugadas": "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 d7d6 f1d3 b8d7",
+      "texto": "El blanco coloca el alfil en d3, apoyando un futuro e4, en lugar de e2. El negro desarrolla el caballo de b8 para preparar ...e5. Dembo no ve ninguna casilla mejor que e2 para el alfil, y el curso la toma como la forma más segura de desarrollar."
+    }
+  ],
+  "historia": "La guía de Lemos para ICC cuenta que el Londres se armó a partir de tres líneas. Una de ellas es la de este curso: 1.d4 Cf6 2.Cf3 g6 3.Af4.",
   "planesBlancas": [
     "Mantener el alfil de f4 con h3 y responder a ...e5 con dxe5 o Ah2.",
     "Desarrollo tranquilo: e3, Ae2, O-O, c3 y Cbd2."
@@ -41,7 +70,7 @@
       "porQue": "Enroca."
     },
     "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 d7d6 h2h3 e8g8 f1e2": {
-      "porQue": "Desarrolla de forma tranquila."
+      "porQue": "Dembo prefiere Ae2 porque el blanco todavía no sabe qué plan elegirá el negro. Si llega ...e5, el blanco tiene a mano una ofensiva con peones por el ala de dama."
     },
     "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 d7d6 h2h3 e8g8 f1e2 c7c5": {
       "porQue": "Ataca d4."
@@ -110,7 +139,7 @@
       "porQue": "Pregunta al alfil."
     },
     "d2d4 g8f6 g1f3 g7g6 c1f4 f6h5 f4g5 h7h6 g5h4": {
-      "porQue": "Mantiene el alfil en la diagonal."
+      "porQue": "Para Dembo, ...Ch5 jugada muy temprano no funciona: tras Ag5 h6 Ah4 g5 Ag3, el flanco de rey negro queda flojo."
     },
     "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 d7d6 h2h3 e8g8 f1e2 c7c5 c2c3 b8c6 e1g1 c5d4": {
       "porQue": "Cambia en d4."
@@ -167,7 +196,7 @@
       "porQue": "Desarrolla."
     },
     "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 e8g8 f1e2 c7c5 c2c3 d7d6": {
-      "porQue": "Sostiene la estructura."
+      "porQue": "Dembo coloca el alfil en e6 antes de ...Db6, así Db3 no obliga a cambiar damas. Por eso el blanco debe vigilar b2."
     },
     "d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 e8g8 f1e2 c7c5 c2c3 d7d6 h2h3": {
       "porQue": "Le quita g4 a las piezas negras."
@@ -208,6 +237,14 @@
   },
   "fuentes": [
     {
+      "titulo": "Yelena Dembo — Fighting the Anti-King's Indians (Everyman, 2008)",
+      "capitulo": "cap. 4 «The London System» (1.d4 Cf6 2.Cf3 g6 3.Af4)"
+    },
+    {
+      "titulo": "Damian Lemos — The London System (guía del curso en video de ICC)",
+      "capitulo": "introducción"
+    },
+    {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
@@ -216,7 +253,7 @@
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "d2d4 g8f6 g1f3 g7g6 c1f4": {
         "ok": true,

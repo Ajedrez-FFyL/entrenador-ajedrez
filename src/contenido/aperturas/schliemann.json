@@ -3,6 +3,35 @@
   "nombre": "Defensa Schliemann (Gambito Jaenisch)",
   "raiz": "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5",
   "resumen": "Un Gambito de Rey con colores invertidos contra la Española: en lugar de defender e5, el negro ataca e4 con 3...f5. Siempre se la miró con desconfianza en el nivel más alto, pero tiene muchos seguidores en el club, porque pide variantes concretas y la preparación pesa mucho. Para Stockfish es perfectamente jugable (pierde muy poco frente a 3...a6). La prueba más seria es 4.Cc3; contra 4.d4, el negro responde 4...fxe4 5.Cxe5 Cxe5 6.dxe5 c6, y 4.d3 es sólido pero no preocupa al negro.",
+  "organizacion": "La Schliemann, o Gambito Jaenisch, responde a 3.Ab5 con 3...f5. Es un Gambito de Rey con los colores invertidos: el negro no defiende e5 sino que ataca e4. El curso se organiza por la respuesta de las blancas a ese golpe.\n\nLa más seria es 4.Cc3. Tras 4...fxe4 5.Cxe4 el negro elige entre 5...d5, la línea principal, y 5...Cf6, más prudente. En la principal, las blancas devuelven una pieza con 6.Cxe5, y de ahí salen las variantes con 7...Dd5 y 7...Dg5. 4.d3 es sólido, pero según FCO no preocupa al negro. 4.d4 cae en una trampa táctica: 4...fxe4 5.Cxe5 Cxe5 6.dxe5 c6. 4.exf5 e4 es menos peligrosa para el negro de lo que parece.\n\nHay un rasgo común. El negro afloja la defensa de su rey y debilita la diagonal a2-g8. Todo se juega con tácticas concretas sobre el alfil de b5. Por eso la preparación pesa. Seirawan advierte que la variante requiere estudio cuidadoso. Las opiniones sobre su solidez difieren. FCO dice que no es fácil hallarle un punto débil. Aguilera la juzga inferior, y Johnsen y Johannessen la ven muy afilada pero dudosa en teoría.\n\nPara empezar conviene 4.Cc3 con 5...d5 y 6.Cxe5, y después 4.d3, que enseña la estructura sin tácticas tan forzadas.",
+  "caracterVariantes": [
+    {
+      "nombre": "Línea principal (4.Cc3 fxe4 5.Cxe4 d5 6.Cxe5)",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 b1c3 f5e4 c3e4 d7d5 f3e5 d5e4 e5c6 d8d5",
+      "texto": "Con 6.Cxe5 el blanco devuelve una pieza e intenta liquidar la defensa de entrada. Tras 6...dxe4 7.Cxc6, el negro, con un peón menos, tiene dos jugadas que le devuelven la iniciativa. 7...Dd5 fuerza 8.c4, que debilita a las blancas. 7...Dg5 apunta a g2. Según FCO, ambas crecieron hasta ser variantes con teoría propia."
+    },
+    {
+      "nombre": "5...Cf6",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 b1c3 f5e4 c3e4 g8f6",
+      "texto": "Es la opción prudente frente a 5...d5. Tras 6.De2 d5 7.Cxf6+ gxf6 8.d4, FCO observa un juego menos enredado que en la línea principal. El negro esquiva así las trampas de 6.Cxe5, aunque su posición resulta algo pasiva. Sirve a quien prefiera no aprender toda la teoría de 5...d5."
+    },
+    {
+      "nombre": "4.d3 fxe4 5.dxe4 Cf6 6.O-O",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d3 f5e4 d3e4 g8f6 e1h1 f8c5",
+      "texto": "Es una jugada razonable, pero FCO opina que no inquieta al negro. Antiguamente se respondía 6...d6; hoy la preferida es 6...Ac5. Si las blancas ganan un peón con 7.Axc6 bxc6 8.Cxe5 O-O, el mejor desarrollo negro lo compensa. Seirawan prefiere a las blancas, con ligera ventaja, en 6...d6 7.Dd3 Ae7 8.Dc4."
+    },
+    {
+      "nombre": "4.exf5 e4",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 e4f5 e5e4 d1e2 d8e7 b5c6 d7c6 f3d4 e7e5",
+      "texto": "La idea de 3...f5 es que tras 4.exf5 e4 el caballo de f3 queda sin casilla cómoda. En la línea 5.De2 De7 6.Axc6 dxc6 7.Cd4 De5, FCO no ve que se refute el gambito negro. Aun así, Stockfish prefiere 4.Cc3 para las blancas."
+    },
+    {
+      "nombre": "4.d4 y la trampa ...c6",
+      "jugadas": "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d4 f5e4 f3e5 c6e5 d4e5 c7c6",
+      "texto": "Parece lógica, pero FCO la descarta por una trampa táctica. Tras 4...fxe4 5.Cxe5 Cxe5 6.dxe5 c6!, el alfil de b5 queda atacado. Según FCO, cualquier jugada suya cuesta un peón. Conviene conocer esta trampa antes de elegir 4.d4."
+    }
+  ],
+  "historia": "Según Aguilera, la defensa fue introducida por Schliemann. FCO la nombra también Gambito Jaenisch.",
   "planesBlancas": [
     "4.Cc3 y, tras 4...fxe4 5.Cxe4 d5, devolver la pieza con 6.Cxe5 para atacar al rey negro.",
     "4.d3: jugar sólido, enrocar y aprovechar las casillas que debilitó ...f5."
@@ -91,7 +120,7 @@
       "porQue": "La principal hoy, más agresiva que 6...d6: si 7.Axc6 bxc6 8.Cxe5 O-O, el desarrollo negro compensa el peón."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 e4f5 e5e4": {
-      "porQue": "El primer punto de 3...f5: el caballo blanco ya no tiene una buena casilla."
+      "porQue": "Aquí está la idea de 3...f5: el caballo de f3 no encuentra buena casilla. Con 5.De2 De7 6.Axc6 dxc6 7.Cd4 De5, FCO no ve una refutación del gambito."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 b1c3 f5e4 c3e4 g8f6 d1e2 d7d5": {
       "porQue": "Ocupa el centro atacando el caballo de e4."
@@ -113,7 +142,7 @@
       "porQue": "Cambia el caballo que defiende e5 y le deja al negro los peones doblados en c."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d4": {
-      "porQue": "Contragolpea en el centro.",
+      "porQue": "Parece natural, pero FCO la descarta. Tras 4...fxe4 5.Cxe5 Cxe5 6.dxe5 c6!, el alfil de b5 está en problemas. Cualquier jugada suya cuesta un peón.",
       "inferior": true
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d4 f5e4": {
@@ -133,7 +162,7 @@
       "error": true
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d3": {
-      "porQue": "Defiende e4."
+      "porQue": "Sólido y lógico, pero FCO lo ve insuficiente para inquietar al negro. Tras 4...fxe4 5.dxe4 Cf6 6.O-O, hoy se juega sobre todo 6...Ac5. Si las blancas ganan el peón con 7.Axc6 bxc6 8.Cxe5 O-O, el negro compensa con su mejor desarrollo."
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d3 f5e4": {
       "porQue": "Cambia peones."
@@ -285,23 +314,38 @@
     },
     "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 b5c6 d7c6 b1c3 g8f6 d1e2 f8d6": {
       "porQue": "Desarrolla."
+    },
+    "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d3 f5e4 d3e4 g8f6 e1g1 d7d6": {
+      "porQue": "6...d6 era la forma antigua de proteger e5. Para Seirawan, las blancas quedan algo mejor con 7.Dd3 Ae7 8.Dc4, ya que el negro aflojó la diagonal a2-g8. FCO destaca hoy 6...Ac5."
     }
   },
   "fuentes": [
     {
       "titulo": "Paul van der Sterren — Fundamental Chess Openings (Gambit, 2009)",
-      "capitulo": "«Ruy Lopez», «Schliemann Defence (or Jaenisch Gambit)»"
+      "capitulo": "«Ruy Lopez», sección «Schliemann Defence (or Jaenisch Gambit)» (pp. 299-300)"
     },
     {
       "titulo": "Catálogo abierto de aperturas de Lichess",
       "url": "https://github.com/lichess-org/chess-openings",
       "licencia": "CC0"
+    },
+    {
+      "titulo": "Yasser Seirawan — Winning Chess Openings (Everyman)",
+      "capitulo": "cap. 3, sección «Schliemann Defense»"
+    },
+    {
+      "titulo": "Ricardo Aguilera — El error en la apertura (5.ª ed., Fundamentos, Madrid, 1988)",
+      "capitulo": "partida con «Defensa Schliemann» (3...f5)"
+    },
+    {
+      "titulo": "Sverre Johnsen y Leif Erlend Johannessen — The Ruy Lopez: A Guide for Black (Gambit, 2007)",
+      "capitulo": "introducción (visión general de las terceras jugadas de las negras)"
     }
   ],
   "verificacion": {
     "motor": "Stockfish",
     "profundidad": 18,
-    "fecha": "2026-11-23",
+    "fecha": "2026-12-20",
     "resultados": {
       "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 b1c3": {
         "ok": true,
@@ -626,6 +670,10 @@
       "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 b5c6 d7c6 b1c3 g8f6 d1e2 f8d6": {
         "ok": true,
         "detalle": "Stockfish (prof. 18): 0,0 para el bando que mueve"
+      },
+      "e2e4 e7e5 g1f3 b8c6 f1b5 f7f5 d2d3 f5e4 d3e4 g8f6 e1g1 d7d6": {
+        "ok": true,
+        "detalle": "Stockfish (prof. 18): −0,6 para el bando que mueve"
       }
     }
   }
