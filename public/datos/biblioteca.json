@@ -82,6 +82,14 @@
    "finales": [],
    "aperturas": [
     {
+     "id": "jobava",
+     "nombre": "Sistema Rapport-Jobava"
+    },
+    {
+     "id": "londres-fianchetto",
+     "nombre": "Londres contra la India de Rey"
+    },
+    {
      "id": "trompowsky",
      "nombre": "Ataque Trompowsky"
     }
@@ -475,12 +483,20 @@
    "finales": [],
    "aperturas": [
     {
+     "id": "ataque-torre",
+     "nombre": "Ataque Torre"
+    },
+    {
      "id": "blackmar-diemer",
      "nombre": "Gambito Blackmar-Diemer"
     },
     {
      "id": "londres",
      "nombre": "Sistema Londres"
+    },
+    {
+     "id": "trompowsky",
+     "nombre": "Ataque Trompowsky"
     }
    ],
    "estrategia": []
@@ -943,6 +959,10 @@
     {
      "id": "apertura-del-alfil",
      "nombre": "Apertura del Alfil"
+    },
+    {
+     "id": "vienesa",
+     "nombre": "Partida Vienesa"
     }
    ],
    "estrategia": []
@@ -1092,6 +1112,10 @@
     {
      "id": "espanola",
      "nombre": "Apertura Española (Ruy López)"
+    },
+    {
+     "id": "schliemann",
+     "nombre": "Defensa Schliemann (Gambito Jaenisch)"
     }
    ],
    "estrategia": []
@@ -1574,8 +1598,20 @@
    "finales": [],
    "aperturas": [
     {
+     "id": "danes",
+     "nombre": "Gambito Danés"
+    },
+    {
+     "id": "evans",
+     "nombre": "Gambito Evans"
+    },
+    {
      "id": "leton",
      "nombre": "Gambito Letón"
+    },
+    {
+     "id": "philidor",
+     "nombre": "Defensa Philidor"
     }
    ],
    "estrategia": []
@@ -1611,6 +1647,14 @@
      "nombre": "Defensa Alekhine"
     },
     {
+     "id": "apertura-del-alfil",
+     "nombre": "Apertura del Alfil"
+    },
+    {
+     "id": "apertura-e3",
+     "nombre": "Apertura Van't Kruijs (1.e3) y otras primeras jugadas raras"
+    },
+    {
      "id": "apertura-g3",
      "nombre": "Apertura 1.g3 (Húngara o Benko)"
     },
@@ -1625,6 +1669,10 @@
     {
      "id": "benko",
      "nombre": "Gambito Benko"
+    },
+    {
+     "id": "benoni-antigua",
+     "nombre": "Benoni Antigua"
     },
     {
      "id": "benoni",
@@ -1643,6 +1691,10 @@
      "nombre": "Gambito Blackmar-Diemer"
     },
     {
+     "id": "blumenfeld",
+     "nombre": "Gambito Blumenfeld"
+    },
+    {
      "id": "bogoindia",
      "nombre": "Defensa Bogoindia"
     },
@@ -1657,6 +1709,10 @@
     {
      "id": "catalana",
      "nombre": "Apertura Catalana"
+    },
+    {
+     "id": "checa",
+     "nombre": "Defensa Checa (Pribyl)"
     },
     {
      "id": "chigorin",
@@ -1731,6 +1787,10 @@
      "nombre": "Gambito de Rey"
     },
     {
+     "id": "gambito-vienes",
+     "nombre": "Gambito Vienés (con 2...Cc6)"
+    },
+    {
      "id": "gdr-cambio",
      "nombre": "Gambito de Dama Rehusado: Variante del Cambio"
     },
@@ -1743,12 +1803,20 @@
      "nombre": "Siciliana Grand Prix (ataque con f4)"
     },
     {
+     "id": "grunfeld-fianchetto",
+     "nombre": "Grünfeld con fianchetto (Neo-Grünfeld)"
+    },
+    {
      "id": "grunfeld",
      "nombre": "Defensa Grünfeld"
     },
     {
      "id": "holandesa",
      "nombre": "Defensa Holandesa"
+    },
+    {
+     "id": "horwitz",
+     "nombre": "Defensa Horwitz (1.d4 e6): Inglesa y Canguro"
     },
     {
      "id": "india-antigua",
@@ -1775,6 +1843,10 @@
      "nombre": "Apertura Larsen"
     },
     {
+     "id": "leon",
+     "nombre": "Defensa León"
+    },
+    {
      "id": "leton",
      "nombre": "Gambito Letón"
     },
@@ -1785,6 +1857,10 @@
     {
      "id": "mexicana",
      "nombre": "Defensa Mexicana (Tango)"
+    },
+    {
+     "id": "mikenas",
+     "nombre": "Defensa Mikenas (1.d4 Cc6)"
     },
     {
      "id": "moderna",
@@ -1801,6 +1877,10 @@
     {
      "id": "owen",
      "nombre": "Defensa Owen"
+    },
+    {
+     "id": "peon-dama-cf3",
+     "nombre": "Peón dama con 2.Cf3"
     },
     {
      "id": "petrov",
@@ -1887,12 +1967,20 @@
      "nombre": "Defensa Siciliana"
     },
     {
+     "id": "smith-morra",
+     "nombre": "Gambito Smith-Morra"
+    },
+    {
      "id": "tarrasch",
      "nombre": "Defensa Tarrasch"
     },
     {
      "id": "trompowsky",
      "nombre": "Ataque Trompowsky"
+    },
+    {
+     "id": "van-geet",
+     "nombre": "Apertura Van Geet (1.Cc3)"
     },
     {
      "id": "veresov",
@@ -2062,6 +2150,10 @@
    "finales": [],
    "aperturas": [
     {
+     "id": "albin",
+     "nombre": "Contragambito Albin"
+    },
+    {
      "id": "apertura-del-alfil",
      "nombre": "Apertura del Alfil"
     },
@@ -2152,12 +2244,28 @@
    "finales": [],
    "aperturas": [
     {
+     "id": "abiertas-otras",
+     "nombre": "Otras partidas abiertas (1.e4 e5)"
+    },
+    {
+     "id": "apertura-del-alfil",
+     "nombre": "Apertura del Alfil"
+    },
+    {
+     "id": "danes",
+     "nombre": "Gambito Danés"
+    },
+    {
      "id": "dos-caballos",
      "nombre": "Defensa de los Dos Caballos"
     },
     {
      "id": "gambito-de-rey",
      "nombre": "Gambito de Rey"
+    },
+    {
+     "id": "ponziani",
+     "nombre": "Apertura Ponziani"
     },
     {
      "id": "vienesa",
@@ -2205,6 +2313,14 @@
    "finales": [],
    "aperturas": [
     {
+     "id": "abiertas-otras",
+     "nombre": "Otras partidas abiertas (1.e4 e5)"
+    },
+    {
+     "id": "danes",
+     "nombre": "Gambito Danés"
+    },
+    {
      "id": "espanola",
      "nombre": "Apertura Española (Ruy López)"
     },
@@ -2215,6 +2331,14 @@
     {
      "id": "italiana",
      "nombre": "Apertura Italiana (Giuoco Piano)"
+    },
+    {
+     "id": "schliemann",
+     "nombre": "Defensa Schliemann (Gambito Jaenisch)"
+    },
+    {
+     "id": "smith-morra",
+     "nombre": "Gambito Smith-Morra"
     }
    ],
    "estrategia": []
@@ -2342,6 +2466,10 @@
    "finales": [],
    "aperturas": [
     {
+     "id": "owen",
+     "nombre": "Defensa Owen"
+    },
+    {
      "id": "san-jorge",
      "nombre": "Defensa San Jorge"
     }
@@ -2386,6 +2514,10 @@
    "partidas": 0,
    "finales": [],
    "aperturas": [
+    {
+     "id": "checa",
+     "nombre": "Defensa Checa (Pribyl)"
+    },
     {
      "id": "pirc",
      "nombre": "Defensa Pirc"
@@ -2594,8 +2726,16 @@
      "nombre": "Siciliana Cerrada"
     },
     {
+     "id": "siciliana-rossolimo",
+     "nombre": "Siciliana Rossolimo"
+    },
+    {
      "id": "siciliana",
      "nombre": "Defensa Siciliana"
+    },
+    {
+     "id": "smith-morra",
+     "nombre": "Gambito Smith-Morra"
     }
    ],
    "estrategia": []
@@ -3803,7 +3943,24 @@
   "enApp": {
    "problemas": 0,
    "partidas": 0,
-   "finales": [],
+   "finales": [
+    {
+     "id": "averbakh-torre",
+     "titulo": "Ejercicios de Averbakh: con torres y damas"
+    },
+    {
+     "id": "averbakh-menores",
+     "titulo": "Ejercicios de Averbakh: piezas menores"
+    },
+    {
+     "id": "averbakh-peones-ganar",
+     "titulo": "Ejercicios de Averbakh: rey y peones, ganar"
+    },
+    {
+     "id": "averbakh-peones-tablas",
+     "titulo": "Ejercicios de Averbakh: rey y peones, defender"
+    }
+   ],
    "aperturas": [],
    "estrategia": []
   }
@@ -5787,7 +5944,24 @@
   "enApp": {
    "problemas": 0,
    "partidas": 0,
-   "finales": [],
+   "finales": [
+    {
+     "id": "bk-peones-ganar",
+     "titulo": "Ejercicios de Barlov y Karaklajić: rey y peones, ganar"
+    },
+    {
+     "id": "bk-peones-tablas",
+     "titulo": "Ejercicios de Barlov y Karaklajić: rey y peones, defender"
+    },
+    {
+     "id": "bk-menores",
+     "titulo": "Ejercicios de Barlov y Karaklajić: piezas menores"
+    },
+    {
+     "id": "bk-torre",
+     "titulo": "Ejercicios de Barlov y Karaklajić: con torres y damas"
+    }
+   ],
    "aperturas": [],
    "estrategia": []
   }
